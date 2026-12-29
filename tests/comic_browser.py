@@ -559,6 +559,51 @@ def check_navigation(p, data):
     p.set_viewport_size(dict(width=1366, height=925))
 
 
+def check_duets(p, data):
+    from itertools import combinations
+
+    labels = {x["id"]: x for x in data["cast"]}
+    ids = list(labels)
+    actual = {i["item"] for i in data["images"]}
+    pairs = set()
+    for i, (left, right) in enumerate(combinations(ids, 2)):
+        actors = [left, right]
+        p.set_viewport_size(dict(width=(320, 390, 768, 1280)[i % 4], height=845))
+        goto(p, data["batch"], "duet/" + left + "/" + right)
+        assert p.locator("[data-duet]").evaluate_all("xs=>xs.map(el=>el.value)") == actors
+        bars = p.locator(".ccMetric i").evaluate_all(
+            "xs=>xs.map(el=>el.getBoundingClientRect().width)"
+        )
+        mm = [v["mm"] for k in actors for v in labels[k].get("measurements", [])]
+        assert len(bars) == len(mm)
+        if bars:
+            assert all(abs(width - max(bars) * n / max(mm)) < 0.5 for n, width in zip(mm, bars))
+        together = [
+            t["art"]["item"]
+            for s in data["stories"]
+            for t in s["shots"]
+            if set(actors) <= set(t["cast"]) and t["art"]["item"] in actual
+        ]
+        if together:
+            pairs.add((left, right))
+        assert (
+            p.locator(".ccShared .ccPanel").evaluate_all("els=>els.map(e=>e.dataset.val)")
+            == together
+        )
+    assert len(pairs) == p.locator(".ccDuet .switches a").count()
+    goto(p, data["batch"], "duet/M01/F05")
+    p.select_option('[data-duet="0"]', "P04")
+    p.wait_for_selector('main[data-view="duet/P04/F05"]')
+    p.select_option('[data-duet="1"]', "T08")
+    p.wait_for_selector('main[data-view="duet/P04/T08"]')
+    assert not p.locator(".ccShared").count()
+    assert "弹簧二重奏" in p.locator(".ccDuet").inner_text()
+    p.locator(".ccLegend a").click()
+    p.wait_for_selector('main[data-view="duet/T08/P04"]')
+    p.set_viewport_size(dict(width=1366, height=925))
+    print(f"QA · {len(ids)} 位住户全部两两核对，{len(pairs)} 组同框，横条与选图一致", flush=True)
+
+
 def inspect_real(browser, entry):
     source = ROOT / "batches/002"
     data = build(source)
@@ -599,6 +644,7 @@ def inspect_real(browser, entry):
     check_navigation(p, data)
     check_rehearsal(p, data)
     check_pairs(p, data)
+    check_duets(p, data)
     print("QA · 全卷翻页、单页打印、按秒试读和选版对照通过", flush=True)
     for person in data["cast"]:
         visit("cast/" + person["id"])

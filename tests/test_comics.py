@@ -141,6 +141,27 @@ class Productions(unittest.TestCase):
                     picture["context"]["branch"] = "broken"
                 inspect_comic(data, self.ledger, self.notes, False)
 
+    def test_scale_labels_and_hero_choice(self):
+        from copy import deepcopy
+
+        from comics import inspect_comic
+
+        for m in (
+            [],
+            [{"label": "头", "mm": False}],
+            [{"label": "头", "mm": -1}],
+            [{"label": "头", "mm": 40}] * 2,
+            [{"label": " ", "mm": 40}],
+        ):
+            g = deepcopy(self.graph)
+            g["cast"][0]["measurements"] = m
+            with self.assertRaisesRegex(ValueError, "角色比例"):
+                inspect_comic(g, self.ledger, self.notes, False)
+        g = deepcopy(self.graph)
+        g["project"]["alternates"].append(g["cast"][0]["ref"])
+        with self.assertRaisesRegex(ValueError, "定妆参考"):
+            inspect_comic(g, self.ledger, self.notes, False)
+
     def test_shelf_accepts_only_unique_complete_episodes(self):
         import copy
 

@@ -19,8 +19,8 @@ window.makeComicDesk = function (api) {
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
   const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
-  const section=view=>({shots:'story',pair:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
-  const title=(view,id)=>((section(view)==='story'&&episodes.get(id)?.title) ||
+  const section=view=>({duet:'cast',shots:'story',pair:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
+  const title=(view,id)=>((view==='duet'&&'同框对照') || (section(view)==='story'&&episodes.get(id)?.title) ||
     (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
   const scopes=[[w.id,w.name],...[...b.sets,...b.props,...b.series].map(x=>[x.id,x.name])];
   const flag = (kind,x,caption='')=>reviewBtn(entry(kind,x.id),caption);
@@ -141,7 +141,7 @@ window.makeComicDesk = function (api) {
   }
   function profile(p){
     return `<section class="productionInfo">${dl([['比例',esc(p.scale)],['习惯',esc(p.habit)],['声音',esc(p.voice)],['能拍什么',esc(p.engine)]])}
-      <div class="links">${anchor('story/'+p.id,'按角色读漫画 ↗','outline')}${anchor('pitch/'+p.id,'相关创意 ↗','outline')}</div></section>`;
+      <div class="links">${duetLink(p.id)}${anchor('story/'+p.id,'按角色读漫画 ↗','outline')}${anchor('pitch/'+p.id,'相关创意 ↗','outline')}</div></section>`;
   }
   function performances(p) {
     const picks = b.performances?.[p.id];
@@ -159,6 +159,67 @@ window.makeComicDesk = function (api) {
         </article>`;
       }).join('')}</div></section>`;
   }
+  const withActor=(s,id)=>s.shots.some(t=>t.cast.includes(id) && t.cast.length>1);
+  function partner(a,b) {
+    const first=people.get(a)||cast.find(p=>eps.some(s=>withActor(s,p.id)))||cast[0];
+    const second=(b!==first.id && people.get(b))
+      || people.get(eps.flatMap(s=>s.shots).find(t=>t.cast.includes(first.id)&&t.cast.length>1)?.cast.find(k=>k!==first.id))
+      || cast.find(p=>p!==first);
+    return [first,second];
+  }
+  const duetLink=(a,caption='同框对照 ↗')=>cast.length<2?'':anchor('duet/'+partner(a).map(p=>p.id).join('/'),caption,'outline');
+
+  function duet(a,b) {
+    const pair=partner(a,b);
+    const together=t=>pair.every(p=>t.cast.includes(p.id));
+    const ideas=d.book.stories.filter(x=>unmade(x)&&together(x));
+    const groups=eps.map(s=>({s,shots:s.shots.filter(t=>together(t)&&frame(t.id))})).filter(x=>x.shots.length);
+    const shared=groups.reduce((n,x)=>n+x.shots.length,0);
+    const max=Math.max(...pair.flatMap(p=>(p.measurements||[]).map(x=>x.mm)),1);
+    const presets=[];
+    for(const s of eps) for(const t of s.shots) {
+      if(!frame(t.id))continue;
+      for(let n=1;n<t.cast.length;n++) for(const k of t.cast.slice(0,n)){
+        const ids=[k,t.cast[n]];
+        if(!presets.some(x=>ids.every(key=>x.includes(key)))) presets.push(ids);
+      }
+    }
+    function actorSide(p,n) {
+      const q=pair[1-n];
+      const options=cast.filter(x=>x!==q).map(x=>`<option value="${x.id}" ${x===p?'selected':''}>${esc(x.name)}　${x.id}</option>`).join('');
+      const scales=(p.measurements||[]).map(x=>`<div class="ccMetric">
+        <div class="spread"><span>${esc(x.label)}</span><b>${x.mm} mm</b></div>
+        <div class="ccTape"><i style="width:${100*x.mm/max}%"></i></div></div>`).join('');
+      return `<article style="--tint:${p.accent}">
+        <select aria-label="${n?'右':'左'}侧角色" data-duet="${n}" data-peer="${q.id}">${options}</select>
+        <div class="ccWho"><div>${picture(reference(p.ref),'ccPanel',true)||label('待画')}</div>
+        <div>${label(p.role)}<h2>${anchor('cast/'+p.id,esc(p.name)+' ↗')}</h2><p>${esc(p.scale)}</p></div></div>
+        <div>${scales}</div><p class="ccCharacterNote">${esc(p.performance)}</p>
+      </article>`;
+    }
+    function scene({s,shots}){
+      return `<section class="ccJoint">
+        ${heading(s.id,s.title,anchor('story/'+s.id,'读漫画 →','more'))}
+        <p>${esc(s.blocking||s.direction)}</p>
+        <div class="ccShared">${shots.map(t=>`<article>
+          ${picture(frame(t.id),'ccPanel')}
+          ${anchor('shots/'+s.id+'/'+t.number,pad(t.number)+'　'+esc(t.purpose)+' ↗','more')}
+          <p>${esc(t.match)}</p>
+        </article>`).join('')}</div></section>`;
+    }
+    return `<section class="ccDuet">
+      ${head('住户手册　/　'+groups.length+' 集　·　'+shared+' 格同框','同框对照',anchor('cast','← 全部住户','outline'))}
+      ${presets.length?`<div class="switches">${presets.map(ids=>anchor('duet/'+ids.join('/'),names(ids,people,' × '),pair.every(p=>ids.includes(p.id))?'chosen':'')).join('')}</div>`:''}
+      <div class="ccPartners">${pair.map(actorSide).join('')}</div>
+      <div class="spread ccLegend">
+        <small>${pair.some(p=>p.measurements?.length)?'横条按设定尺寸同比例绘制，图像保留各自的取景。':''}局部出镜也计入同框。</small>
+        ${anchor('duet/'+pair[1].id+'/'+pair[0].id,'左右互换 ⇄','more')}
+      </div>
+      ${tag(groups.map(scene),'两位还没有画好的同框镜头。')}
+      ${ideas.length?heading('','一起出演的文字提案')+'<div class="links">'+ideas.map(x=>anchor('pitch/'+x.id,esc(x.title)+' ↗','more')).join('')+'</div>':''}
+    </section>`;
+  }
+
   function home(){
     const selection=(d.project.featured||[]).map(id=>episodes.get(id)).filter(s=>s&&ready(s));
     const ordered=[...new Set([...selection,...finished,...eps])];
@@ -257,7 +318,8 @@ window.makeComicDesk = function (api) {
       <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${ready(s)?btn('pace',s.id+'|1','按秒试读','textBtn'):''}${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
       <details class="ccDirector"><summary>本集假设、连戏与拍摄建议</summary>
         ${dl([['仅本集',esc(s.assumption)],['演出',esc(s.direction)],['目检',esc(s.quality||'待连贯性复核')],['环境',names(s.settings,settings)],['道具',names(s.props,props)]])}
-        ${anchor('pitch/'+s.sourceStory,'查看故事提案 ↗','lineLink')}
+        ${s.blocking?'<p>'+esc(s.blocking)+'</p>':''}
+        <div class="links">${s.cast.length===2?anchor('duet/'+s.cast.join('/'),'同框对照 ↗','lineLink'):''}${anchor('pitch/'+s.sourceStory,'查看故事提案 ↗','lineLink')}</div>
       </details>
     </div>`
   }
@@ -328,8 +390,9 @@ function world(id) {
       return world(id)
     }
     if(view==='pitch'||view==='ideas') return pitches(id,view==='ideas');
+    if(view==='duet'&&cast.length>1) return duet(id,n);
     if(view==='cast') return id ? castPage(id) :
-      head(d.project.edition,'住户手册',anchor('world','场景与设定 ↗','outline'))+
+      head(d.project.edition,'住户手册',duetLink()+anchor('world','场景与设定 ↗','outline'))+
       `<div class="ccGrid">${cast.map(p=>actor(p,true)).join('')}</div>`;
     const s=episodes.get(id);
     if(view==='pair'&&s&&ready(s)&&s.shots.length>1) {

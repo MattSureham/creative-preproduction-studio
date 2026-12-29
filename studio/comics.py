@@ -147,6 +147,13 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         "总时长或封面不匹配 " + eid,
     )
     require(set(sum((t["cast"] for t in shots), [])) == set(data["cast"]), "有角色未出场 " + eid)
+    if "blocking" in data:
+        require(
+            isinstance(data["blocking"], str)
+            and data["blocking"].strip()
+            and any(len(set(t["cast"])) > 1 for t in shots),
+            "同框提示需对应至少一格实际双人戏 " + eid,
+        )
     if "pair" in data:
         pair = data["pair"]
         wanted = pair.get("shots") if isinstance(pair, dict) else None
@@ -194,6 +201,23 @@ def inspect_comic(data, run, notes, strict):
     ignored = set(data["project"].get("alternates", []))
     for person in data["cast"]:
         ref = person["ref"]
+        require(ref not in ignored, "定妆参考不能同时标为备查 " + ref)
+        if "measurements" in person:
+            ruler = person["measurements"]
+            require(
+                isinstance(ruler, list)
+                and ruler
+                and all(
+                    isinstance(length, dict)
+                    and isinstance(length.get("label"), str)
+                    and length["label"].strip()
+                    and type(length.get("mm")) is int
+                    and length["mm"] > 0
+                    for length in ruler
+                )
+                and len({q["label"] for q in ruler}) == len(ruler),
+                "角色比例应注明测量位置和正整数毫米数 " + person["id"],
+            )
         require(
             linked.get(ref, {}).get("sourceItem", ref).startswith(person["id"] + "-"),
             "角色引用错配",

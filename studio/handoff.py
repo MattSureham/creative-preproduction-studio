@@ -71,6 +71,7 @@ def materials(data, eid):
             "排版原图",
             "SHA256",
             "直接引用",
+            "同框走位",
         ]
     )
     locations = {x["id"]: x for x in book["sets"] if x["id"] in story["settings"]}
@@ -135,6 +136,7 @@ def materials(data, eid):
             image["file"],
             image["sha256"],
             " ".join(refs),
+            story.get("blocking", "") if len(t["cast"]) > 1 else "",
         ]
         # 表格中的自由文本按字面量导出。
         out.writerow(

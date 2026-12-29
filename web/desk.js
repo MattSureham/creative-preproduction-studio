@@ -700,6 +700,11 @@
       render(false);
       document.getElementById(el.id)?.focus({preventScroll:true});
     }
+    if (el.dataset.duet) {
+      const pair = [el.value, el.dataset.peer];
+      if (el.dataset.duet === '1') pair.reverse();
+      location.hash=route('duet/'+pair.join('/'));
+    }
     if (el.dataset.frameSlot) {
       const s = byId('stories', el.dataset.story),
         box = el.closest('.framePair');

@@ -110,6 +110,7 @@ def render(spec, *, nested=False):
     )
     collection = "".join(shot(t, c) for t, c in zip(shots, timeline))
     identity = "　/　".join(esc(ctx[k]) for k in ("universe", "branch", "style", "production"))
+    blocking = f"<p><b>同框走位　</b>{esc(story['blocking'])}</p>" if story.get("blocking") else ""
     home = ""
     if nested:
         links = ['<a href="../index.html">← 制作手册</a>']
@@ -127,7 +128,7 @@ def render(spec, *, nested=False):
 <div class="top"><span>{identity}</span><span class="state">图文分镜　/　待人工审阅</span></div>
 <h1>{esc(story["title"])}</h1>
 <p class="time"><span>{esc(spec["batch"])}　{esc(story["id"])}</span><span>{len(shots)} 格　/　{story["seconds"]} 秒</span><span>每秒 {story["fps"]} 帧　/　共 {timeline[-1]["endFrameExclusive"]} 帧</span></p>
-<p>{esc(story["direction"])}</p>
+<p>{esc(story["direction"])}</p>{blocking}
 <nav aria-label="按画格跳转">{nav}</nav>
 <small class="navtip">轻点格号跳转，点画面打开原件。帧号从 0 开始，此处显示每格首帧至最后一帧。可再细分镜头或补帧。</small></header>
 <main>{collection}</main>
