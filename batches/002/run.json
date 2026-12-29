@@ -37,27 +37,33 @@
       "E02",
       "E03",
       "E04",
-      "E05"
+      "E05",
+      "E06",
+      "E07"
     ],
     "sets": [
       "L01",
       "L02",
       "L03",
       "L04",
-      "L05"
+      "L05",
+      "L06",
+      "L07"
     ],
     "props": [
       "V01",
       "V02",
       "V03",
       "V04",
-      "V05"
+      "V05",
+      "V06",
+      "V07"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 36,
+  "count": 45,
   "attempts": [
     {
       "no": 1,
@@ -1224,6 +1230,295 @@
       "bytes": 3095479,
       "returned_at": "2026-12-29T08:16:53Z",
       "verified_at": "2026-12-29T08:16:54.101110Z"
+    },
+    {
+      "no": 37,
+      "item": "P04-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:17:17.335958Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. New practical acting reference: the red peg now hangs upside down on a single taut horizontal braided ivory clothesline. Camera stays level with the line. Exactly like a clothespin in use, the two long straight handles are splayed APART UPWARDS in a slim V, silver coiled spring below the handles. The two shorter jaws point DOWN, pinching the line tightly in the hole next to the inscribed face. The clothesline runs through the rounded opening of the peg, both ends visible left and right behind the face and in front of the far wooden jaw. Peg standing UP above the clothesline, hanging with head DOWN. Rotate his little expression WITH the wood so his face is upside down on that short downward end, eyes are BELOW his mouth. Wry, one eyebrow raised. No fabric at all for this image, only one bare string and one peg, leaves and sky completely out of focus. Late morning, warm bright light. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/P04-02-v01.png",
+      "sha256": "83eae54f9aa31b350b158912c0789d027a531f2c919dfe65b543201c06b25ffe",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1881167,
+      "returned_at": "2026-12-29T08:18:02Z",
+      "verified_at": "2026-12-29T08:18:02.182894Z"
+    },
+    {
+      "no": 38,
+      "item": "H06-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:20:23.804521Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. A DIFFERENT expression reference and side acting study, NO seed and NO FOOD anywhere. This is her AFTER EMPTYING BOTH CHEEK POUCHES. A small puzzled mouth, both small cheek pouches completely deflated and symmetrical. 3/4 profile of her face nose pointing to screen LEFT, ear with dark smoky fur seen on right. She leans forward crouching with her two pink tiny paws held open in front, blinks suspiciously with a single raised eyebrow and the little single tooth just poking out. Low angle, all four paws in view, show the softly striped curve of the back, stubby tail. Remove the seed from the scene altogether. Same pale speckled stone and blurred jars, quiet creamy daylight. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/H06-02-v01.png",
+      "sha256": "e7c27209f6963e53b591bd5956f78c418eb5f00fc051b719e27705973b3ee140",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2129864,
+      "returned_at": "2026-12-29T08:21:09Z",
+      "verified_at": "2026-12-29T08:21:09.120429Z"
+    },
+    {
+      "no": 39,
+      "item": "E06-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:21:24.640002Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. A new wide establishing shot: pull way back and add a single light powder blue cotton handkerchief, fine white stitched hem, no pattern. Its upper left corner is pinched to the rope between the two wooden jaws (behind the peg face); fabric hangs vertically below the line in soft folds. Show lots of the draping handkerchief occupying the lower third, its loose edge just lifting toward screen right. This red peg now only 43 percent of image height, center LEFT of frame. Both long handles and bottom end entirely visible. He looks confident, totally in control, half-lidded deadpan. Gentle morning sunshine, blue sky and soft green garden bokeh. Carefully show the folded cotton pinched just behind that jaw. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-01-v01.png",
+      "sha256": "f5f84ea9ee9c8c9454b390bf1377a1faf1762651adc067bf9f8646598668f9e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2156487,
+      "returned_at": "2026-12-29T08:22:19Z",
+      "verified_at": "2026-12-29T08:22:19.727060Z"
+    },
+    {
+      "no": 40,
+      "item": "E06-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:22:30.610712Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. Image 2 is the established composition with powder blue cotton and its tiny white stitched hem. NEXT MOMENT. Huge gust blows from the LEFT: the entire blue cloth billows almost HORIZONTALLY toward the RIGHT edge of frame like a flag, stretched taut at his jaw, rippling furiously above the line in powerful sinuous folds. Cut closer. Peg at left, 65% of image height, leaning strongly AGAINST the wind with his V handles leaning left. Face upside down exactly as ref 1, except this time his eyes squeeze shut with determination, brow pressed straight, little tight line for mouth. A couple of flying small green leaves give scale in the shallow focus behind. Bright sunny courtyard, clear blue sky, blurred green trees. Emphasise strain. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-02-v01.png",
+        "originals/E06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-02-v01.png",
+      "sha256": "67a67d77355bc7ca47e1800696917429be20dffecafc9187e0ee215f80347f4c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2458933,
+      "returned_at": "2026-12-29T08:23:41Z",
+      "verified_at": "2026-12-29T08:23:41.224778Z"
+    },
+    {
+      "no": 41,
+      "item": "E06-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:23:56.119454Z",
+      "status": "failed",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. A very tight CHARACTER REACTION CLOSE-UP. Image 1 gives correct upright face orientation for THIS shot (eyes above mouth, worn paint on upper RIGHT edge; coil loop on LEFT, below chin). Use image 2 for the powder-blue cotton handkerchief with white stitching, single taut braided ivory line through the hole and blurred trees, but turn the whole setup in image 2 by 180 degrees as we switch to the peg's point of view. Crop at silver spring, long handles off the bottom edge. The cloth is still caught against the rope BEHIND his face, but its loose triangular blue corner has FLOPPED gently against the TOP FRONT of the red wood, its white stitched edge actually resting ACROSS his forehead just above the eyes, like a small towel dabbing sweat. Close lid lines for both eyes, mouth stiff, unexpected moment of tenderness. Preserve skinny wood block head and mouth groove. Only this one red peg, no other laundry. Shallow focus, warm sun and leafy green soft bokeh. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png",
+        "originals/E06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "unknown",
+      "sha256": "unknown",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "reason": "08:24:02 UTC 内置生图工具在发送请求时连接失败，未返回图像。",
+      "returned_at": "2026-12-29T08:26:10.492927Z"
+    },
+    {
+      "no": 42,
+      "item": "E06-03",
+      "attempt": 2,
+      "called_at": "2026-12-29T08:26:21.321151Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. A very tight CHARACTER REACTION CLOSE-UP. Image 1 gives correct upright face orientation for THIS shot (eyes above mouth, worn paint on upper RIGHT edge; coil loop on LEFT, below chin). Use image 2 for the powder-blue cotton handkerchief with white stitching, single taut braided ivory line through the hole and blurred trees, but turn the whole setup in image 2 by 180 degrees as we switch to the peg's point of view. Crop at silver spring, long handles off the bottom edge. The cloth is still caught against the rope BEHIND his face, but its loose triangular blue corner has FLOPPED gently against the TOP FRONT of the red wood, its white stitched edge actually resting ACROSS his forehead just above the eyes, like a small towel dabbing sweat. Close lid lines for both eyes, mouth stiff, unexpected moment of tenderness. Preserve skinny wood block head and mouth groove. Only this one red peg, no other laundry. Shallow focus, warm sun and leafy green soft bokeh. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png",
+        "originals/E06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-03-v01.png",
+      "sha256": "a9e2092fd2dc9ea4fd01b94072b2e87d8272fafb533934bc08e5e3cef815d532",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2387305,
+      "returned_at": "2026-12-29T08:27:14Z",
+      "verified_at": "2026-12-29T08:27:14.793843Z"
+    },
+    {
+      "no": 43,
+      "item": "E06-02_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:27:28.525098Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Light continuity repair of image 1, keep its terrific dramatic pose and tight framing: upside-down red wooden clothes peg bracing hard against the wind, clamped eyelids and pressed brow. Single light blue handkerchief billowing horizontally to the right in a gust of wind. Only change: REMOVE the floating bit of beige rope that appears across the middle of the light-blue cotton on screen RIGHT. In that region the cloth should be a continuous rippling blue fabric with no break, naturally hiding the line behind it from the peg all the way to right frame edge. KEEP the horizontal ivory braided rope from screen LEFT up to the left side of the peg as in first image. Preserve V handles, silver spring loop at right, head pointing down with paint chips and the tiny line mouth ABOVE eyes, no appendages. Image 2 only for peg construction. Preserve first image background leaves, sunlight, white hem stitches. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E06-02-v01.png",
+        "originals/P04-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-02-v02.png",
+      "sha256": "6091dc05aae3bd3b09e1fa3d4a2ba93d70adfad8a4c144ac8c7e8b644a2c1ee8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2402472,
+      "returned_at": "2026-12-29T08:30:29Z",
+      "verified_at": "2026-12-29T08:30:29.201927Z"
+    },
+    {
+      "no": 44,
+      "item": "E06-03_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:30:53.782476Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Precise continuity correction in image 1. Preserve image 1's close frame with UPRIGHT face, silver loop at LOWER LEFT, closed eyelids, raised brow, blue cloth corner over his FOREHEAD, chipped red wooden peg, face fully visible. ONLY correct the horizontal cream braided rope which must actually run through the peg. Look carefully at the empty red oval cavity just screen LEFT of the shut eyes in image 1. Fill that oval opening with the existing horizontal rope coming from the left: the ivory braid from the left edge must visibly OVERLAP the back red wooden slab on its way into the cavity. Continue the braid all the way into the hole until it goes behind the front wood slab at his left cheek. The string continues at right edge level with eyes. No string across face itself. It is crucial that this line clearly passes through the opening in the peg, not behind it. Image 2 shows only how the ivory line threads through a clothes peg, though this shot has the opposite orientation. Keep the first image's pose and expression exactly. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E06-03-v01.png",
+        "originals/P04-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-03-v02.png",
+      "sha256": "9b20d185b7883862fb3c52d9deab30cfd54abc29556cb2609fc49841c084bda2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2312815,
+      "returned_at": "2026-12-29T08:32:43Z",
+      "verified_at": "2026-12-29T08:32:43.167490Z"
+    },
+    {
+      "no": 45,
+      "item": "E06-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:32:51.127187Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. Image 2 defines the same powder blue cotton with stitched hem caught by its corner. New, intimate shot AFTER the gust, a small shy smile. Face UPSIDE DOWN as in image 1, the short line of the mouth ABOVE the eyes now makes one subtle inverted smiling arch ∩, the eyes closed with relief, a very slight warm blush on red wood near each eye. Show the head and body from mid-wood handles down to the bottom jaw, filling the center of the square. A little tilt like a polite bow. Restore stillness: the cloth now hangs STRAIGHT DOWN behind his head, falling loosely in calm vertical folds and continuing DOWN past the bottom edge of the frame. Barely a ripple. No flying leaves at all, warm dappled light, green garden bokeh. Preserve one single brow BELOW the eyes. No added accessories, no human characteristics beyond the face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-02-v01.png",
+        "originals/E06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E06-04-v01.png",
+      "sha256": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2025251,
+      "returned_at": "2026-12-29T08:33:32Z",
+      "verified_at": "2026-12-29T08:33:32.891653Z"
     }
   ],
   "completed": [
@@ -1262,7 +1557,15 @@
     "E05-01",
     "E05-02",
     "E05-03",
-    "E05-04"
+    "E05-04",
+    "P04-02",
+    "H06-02",
+    "E06-01",
+    "E06-02",
+    "E06-03",
+    "E06-02_r2",
+    "E06-03_r2",
+    "E06-04"
   ],
   "plan": {
     "M01-01": {
@@ -1810,6 +2113,109 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E06-01": {
+      "refs": [
+        "P04-02"
+      ],
+      "input_sha256": "4ac85ea7faa2aa70253d7cb283303b44ef69e435e83dc26805af579dfe5bff9b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E06-02": {
+      "refs": [
+        "P04-02",
+        "E06-01"
+      ],
+      "input_sha256": "bd2228a9da15163bb512641c36ce50ab9bf82673d7427a3faf067151a2b53455",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E06-03": {
+      "refs": [
+        "P04-01",
+        "E06-01"
+      ],
+      "input_sha256": "276f1d455469909f028b76b2d47f81e3c7d3e571af7c0abb6b54230bcc9c7ba5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E06-04": {
+      "refs": [
+        "P04-02",
+        "E06-01"
+      ],
+      "input_sha256": "ff10658985e4d2276a95b120cd26ea7d3205b2f173ef9ad82980ece414d3fd82",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E06-02_r2": {
+      "refs": [
+        "E06-02",
+        "P04-02"
+      ],
+      "input_sha256": "c7f094437fb97b474a006c506b9afb8ff02829fe5326da610a133cd4e1051e5e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E06-03_r2": {
+      "refs": [
+        "E06-03",
+        "P04-02"
+      ],
+      "input_sha256": "3446353dcb3b76c4230dd065408a1fdf5614ed820bf5650ef9c8ecc6facd60e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E07-01": {
+      "refs": [
+        "G07-01_r2"
+      ],
+      "input_sha256": "54e94446c332dcb47e61474c1922bbac133590436f56a231d40b7c7a0f5a5389",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -1818,15 +2224,15 @@
     "E02 一站直达 · 4 格连续性复核",
     "E03 最后那位 · 4 格连续性复核",
     "E04 明天那份 · 4 格连续性复核",
-    "E05 借过一下 · 4 格连续性复核"
+    "E05 借过一下 · 4 格连续性复核",
+    "E06 松一口 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T08:17:09.031762Z",
+  "last_check": "2026-12-29T08:33:47.479475Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "H06-02",
-    "P04-02"
+    "E07-01"
   ],
   "current": "待选下一项"
 }

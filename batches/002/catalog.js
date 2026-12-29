@@ -27,21 +27,27 @@ window.STUDIO.push({
     "E02",
     "E03",
     "E04",
-    "E05"
+    "E05",
+    "E06",
+    "E07"
    ],
    "sets": [
     "L01",
     "L02",
     "L03",
     "L04",
-    "L05"
+    "L05",
+    "L06",
+    "L07"
    ],
    "props": [
     "V01",
     "V02",
     "V03",
     "V04",
-    "V05"
+    "V05",
+    "V06",
+    "V07"
    ]
   },
   "comic": {
@@ -54,13 +60,17 @@ window.STUDIO.push({
   },
   "display": {
    "E03-01": "E03-01_r2",
-   "E03-04": "E03-04_r2"
+   "E03-04": "E03-04_r2",
+   "E06-02": "E06-02_r2",
+   "E06-03": "E06-03_r2"
   },
   "alternates": [
    "G07-01",
    "D03-01",
    "E03-01",
-   "E03-04"
+   "E03-04",
+   "E06-02",
+   "E06-03"
   ]
  },
  "cast": [
@@ -1551,6 +1561,514 @@ window.STUDIO.push({
     }
    ],
    "revision": "15027ba724b02182ed60d08e11ee084a6947be6a865c367bc35d6bba3d833d8a"
+  },
+  {
+   "id": "E06",
+   "title": "松一口",
+   "version": 1,
+   "sourceStory": "S06",
+   "series": "TOOLS",
+   "cast": [
+    "P04"
+   ],
+   "settings": [
+    "L06"
+   ],
+   "props": [
+    "V06"
+   ],
+   "assumption": "这条晾绳归夹生一个人值守。方巾没有嘴，动作既可以是好意，也可以只是风。",
+   "direction": "前两格让绳子当水平尺。第三格把视点转到夹生这边，让观众正着看他被擦脸；最后回到院子的重力方向。",
+   "highlight": "E06-02",
+   "seconds": 16,
+   "quality": "逐格确认风从左向右、夹口朝下、布只被一只红夹固定。2、3 格换用修订图，前者消除穿布的绳头，后者补回孔内绳子。第三格转正脸靠白缝线接动作，回到末格才让他笑。要拍运动镜头，先给侧面画出绳子、布和后夹片的遮挡，保持木片刚性。",
+   "pitch": "夹生在绳上看守一块小方巾。风把布拉得笔直，他死也不肯松。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E06-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E06-01",
+     "cast": [
+      "P04"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 4,
+     "purpose": "把职责说得像大事",
+     "composition": "红夹占中上部，浅蓝手帕从夹口往下垂，四周留出风的位置",
+     "scale": "全景",
+     "angle": "与绳平齐",
+     "move": "沿绳缓移至红夹",
+     "action": "夹生咬住帕角，试着把长柄晃了晃",
+     "expression": "眼皮平，单眉挑起",
+     "emotion": "例行公事",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "我看着呢。"
+      }
+     ],
+     "sound": "远处孩子拍球，棉布轻响",
+     "match": "长柄向上，右侧见轴头。口鼻倒着，绳子穿夹口",
+     "entry": "空绳先入画",
+     "exit": "第一道褶往右跑",
+     "version": 1,
+     "story": "E06",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E06-01",
+      "sha256": "f5f84ea9ee9c8c9454b390bf1377a1faf1762651adc067bf9f8646598668f9e2"
+     },
+     "revision": "71a9f854bdb6109a92254828b06b99a541b797a1a2373934297dbedb05bbfac7"
+    },
+    {
+     "id": "E06-02",
+     "cast": [
+      "P04"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 4,
+     "purpose": "给一句嘴硬找到对手",
+     "composition": "手帕横飞至右框外，夹生和布拉出斜线",
+     "scale": "中景",
+     "angle": "水平略仰",
+     "move": "顶着风推向夹口",
+     "action": "绳身绷直，木片撑住，手帕抖了两下",
+     "expression": "闭紧嘴，压眉",
+     "emotion": "较劲",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "松一点？你先让风松一点。"
+      }
+     ],
+     "sound": "树叶猛响，弹簧吱一声",
+     "match": "单一布面，受力点始终在孔下，朝右展开",
+     "entry": "手帕升过四十五度",
+     "exit": "外角翻起",
+     "version": 1,
+     "story": "E06",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E06-02_r2",
+      "sha256": "6091dc05aae3bd3b09e1fa3d4a2ba93d70adfad8a4c144ac8c7e8b644a2c1ee8"
+     },
+     "revision": "309344557410a190096002891974645f93bc750ccd8457e848fcf339daa9429a"
+    },
+    {
+     "id": "E06-03",
+     "cast": [
+      "P04"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 3,
+     "purpose": "把抵抗突然变成照料",
+     "composition": "正过来的脸占大半画幅，一角蓝布拂过掉漆的额角",
+     "scale": "特写",
+     "angle": "相机翻转一百八十度，正对夹生",
+     "move": "利用甩来的布掩切，转到他的方向",
+     "action": "风泄了，布角拍上额头再往外滑",
+     "expression": "两眼下意识一闭，嘴还抿着",
+     "emotion": "错愕",
+     "dialogue": [],
+     "sound": "一声轻轻的啪，风声退下",
+     "match": "切换后轴头在画面左，额角在上；不出现手",
+     "entry": "布扫过镜头",
+     "exit": "眼睛迟半拍睁开",
+     "version": 1,
+     "story": "E06",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E06-03_r2",
+      "sha256": "9b20d185b7883862fb3c52d9deab30cfd54abc29556cb2609fc49841c084bda2"
+     },
+     "revision": "03c304b5a31631d1f51d8b963b1b8fabb4d77f1fe02595cff3d14748e859353a"
+    },
+    {
+     "id": "E06-04",
+     "cast": [
+      "P04"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 5,
+     "purpose": "把戒备放松一毫米",
+     "composition": "回到蓝天下，露出原来的夹口，布重新垂下",
+     "scale": "近景",
+     "angle": "绳高，回到院子一侧",
+     "move": "拉开一点后停住",
+     "action": "他没松夹子，只让长柄轻轻点一下",
+     "expression": "眼尾弯起，露一点不习惯的笑",
+     "emotion": "害羞",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "……谢谢。"
+      }
+     ],
+     "sound": "树梢滴一滴水，拍球声又传过来",
+     "match": "脸再次倒置，右边是银轴；手帕还在",
+     "entry": "蓝角滑离额头",
+     "exit": "帕子安静晃一次",
+     "version": 1,
+     "story": "E06",
+     "number": 4,
+     "start": 11,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E06-04",
+      "sha256": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f"
+     },
+     "revision": "ce30c4752831744b0f1a69169045266e2aa1b169f4ba374030ac0a4a5a56795c"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E06-P01",
+     "version": 1,
+     "episode": "E06",
+     "number": 1,
+     "panels": [
+      "E06-01",
+      "E06-02",
+      "E06-03",
+      "E06-04"
+     ],
+     "sources": [
+      "71a9f854bdb6109a92254828b06b99a541b797a1a2373934297dbedb05bbfac7",
+      "309344557410a190096002891974645f93bc750ccd8457e848fcf339daa9429a",
+      "03c304b5a31631d1f51d8b963b1b8fabb4d77f1fe02595cff3d14748e859353a",
+      "ce30c4752831744b0f1a69169045266e2aa1b169f4ba374030ac0a4a5a56795c"
+     ],
+     "revision": "04f52b1d03abe09c2ff3c242172e7066acabcee34ef8a2da4ebb6d0151765cf9"
+    }
+   ],
+   "revision": "6da24c4edba4b6e184cd6f0390514b2768df3ba2ef0d6af11a138c06cc646bfe"
+  },
+  {
+   "id": "E07",
+   "title": "地上那朵云",
+   "version": 1,
+   "sourceStory": "S07",
+   "series": "MIST",
+   "cast": [
+    "G07"
+   ],
+   "settings": [
+    "L07"
+   ],
+   "props": [
+    "V07"
+   ],
+   "assumption": "反面认定青瓷砖是地板，泡泡和天上的云是一家的。池中倒影只在这一刻像另一朵走丢的云。",
+   "direction": "把第一格的砖缝当成地图。反面朝右趴，右边实际通向水面。第三格转回人类的竖直方向。第四格留一拍等倒影显出来。",
+   "highlight": "E07-01",
+   "seconds": 17,
+   "pitch": "反面盯上青砖上一小片白云。他得把它送回天上。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E07-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E07-01",
+     "cast": [
+      "G07"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 4,
+     "purpose": "把一桩很小的麻烦放大",
+     "composition": "反面从画左伸长脖子，面前是一朵比鼻头稍大的白团，砖缝水平",
+     "scale": "近景",
+     "angle": "沿着瓷砖看，机身逆时针转九十度",
+     "move": "擦过砖面推进",
+     "action": "他把脸放低，鼻头凑上去",
+     "expression": "抬一边眼皮，瞳孔朝下",
+     "emotion": "困得很但想管闲事",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "G07",
+       "text": "谁的云掉了？"
+      }
+     ],
+     "sound": "碗碟相碰，一声长长的哈欠",
+     "match": "同一块薄荷砖，泡团在右，见黄趾",
+     "entry": "眼睛还在打盹",
+     "exit": "泡映进金眼睛",
+     "version": 1,
+     "story": "E07",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E07-01",
+      "sha256": null
+     },
+     "revision": "d4c0d8bd3f07d49e9d10d41884e23588cfe0988043553476c69bb36893fb96f4"
+    },
+    {
+     "id": "E07-02",
+     "cast": [
+      "G07"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 3,
+     "purpose": "他要把云吹回天上",
+     "composition": "小嘴与几颗反光的泡泡相对，右侧留空",
+     "scale": "大特写",
+     "angle": "继续侧机位，贴近嘴",
+     "move": "锁住鼻尖",
+     "action": "他抿嘴吹气，泡团飘离瓷砖",
+     "expression": "眼睛眯成一条，嘴嘬紧",
+     "emotion": "笃定",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "G07",
+       "text": "回去。"
+      }
+     ],
+     "sound": "一声气音，极近的泡裂声",
+     "match": "云往画右走；不加发光粒子或风线",
+     "entry": "泡团颤动",
+     "exit": "云与近处的脸拉开",
+     "version": 1,
+     "story": "E07",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E07-02",
+      "sha256": null
+     },
+     "revision": "e5714c0b6134dbe382a0d4c5eca16531f1e3fd4ce48ca71a885fd0239be0612a"
+    },
+    {
+     "id": "E07-03",
+     "cast": [
+      "G07"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 4,
+     "purpose": "揭开真正的上下",
+     "composition": "青砖墙在左，反面朝下，下方白水池，泡沫悬在鼻子与水面之间",
+     "scale": "全景",
+     "angle": "转正机身，略俯",
+     "move": "跟泡团向下快速摇，停在水面上方",
+     "action": "泡团没有飞走，径直落向水面。反面贴稳四掌",
+     "expression": "眼皮一下睁开",
+     "emotion": "诧异",
+     "dialogue": [],
+     "sound": "四周忽然安静，接着嗒一声",
+     "match": "让第三格的向下接第二格向右，窗光从左后方来",
+     "entry": "视线转正",
+     "exit": "泡沫坍在水里",
+     "version": 1,
+     "story": "E07",
+     "number": 3,
+     "start": 7,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E07-03",
+      "sha256": null
+     },
+     "revision": "7e7a5b7c0b8c81f6e1da3d0e984a023cb24cb3d96dc2bb92e26f74e7c80a0051"
+    },
+    {
+     "id": "E07-04",
+     "cast": [
+      "G07"
+     ],
+     "set": "L07",
+     "props": [],
+     "sec": 6,
+     "purpose": "更大的云更难办",
+     "composition": "从他肩后看，水面一圈小波纹，蓝天白云倒在池里",
+     "scale": "过肩近景",
+     "angle": "从墙向下看",
+     "move": "定住等水静",
+     "action": "他探出脑袋，纹路平下去，倒影露出来",
+     "expression": "歪头不动，露一线金色眼沿",
+     "emotion": "认真犯愁",
+     "dialogue": [
+      {
+       "kind": "独白",
+       "speaker": "G07",
+       "text": "还一朵。"
+      },
+      {
+       "kind": "独白",
+       "speaker": "G07",
+       "text": "……我得先学游泳。"
+      }
+     ],
+     "sound": "水滴，过两拍一只鸟飞过",
+     "match": "不复制完整壁虎，云在倒影里，和白泡位置错开",
+     "entry": "涟漪把蓝色搅碎",
+     "exit": "那朵云慢慢飘远",
+     "version": 1,
+     "story": "E07",
+     "number": 4,
+     "start": 11,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E07-04",
+      "sha256": null
+     },
+     "revision": "ddf3c99336909647efd93ef7c204f643da455b23d9c10acc6c2a0d6a27c9a619"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E07-P01",
+     "version": 1,
+     "episode": "E07",
+     "number": 1,
+     "panels": [
+      "E07-01",
+      "E07-02",
+      "E07-03",
+      "E07-04"
+     ],
+     "sources": [
+      "d4c0d8bd3f07d49e9d10d41884e23588cfe0988043553476c69bb36893fb96f4",
+      "e5714c0b6134dbe382a0d4c5eca16531f1e3fd4ce48ca71a885fd0239be0612a",
+      "7e7a5b7c0b8c81f6e1da3d0e984a023cb24cb3d96dc2bb92e26f74e7c80a0051",
+      "ddf3c99336909647efd93ef7c204f643da455b23d9c10acc6c2a0d6a27c9a619"
+     ],
+     "revision": "c03aed7f43fec119cee8a335512464b55705fcd35d32ff74d9e5eed504cab5ce"
+    }
+   ],
+   "revision": "8b2bc35c22b7ac3dfa8f5f3461d8612679f66e05cc28ac1fe65ae29c539092f3"
   }
  ],
  "images": [
@@ -2935,6 +3453,315 @@ window.STUDIO.push({
    "revision": "64ae83615b56bec54de8a543de81e42f4c2ef44c2edb0317164342905aceddf3",
    "version": 1,
    "target": "E05-04"
+  },
+  {
+   "no": 37,
+   "item": "P04-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:17:17.335958Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. New practical acting reference: the red peg now hangs upside down on a single taut horizontal braided ivory clothesline. Camera stays level with the line. Exactly like a clothespin in use, the two long straight handles are splayed APART UPWARDS in a slim V, silver coiled spring below the handles. The two shorter jaws point DOWN, pinching the line tightly in the hole next to the inscribed face. The clothesline runs through the rounded opening of the peg, both ends visible left and right behind the face and in front of the far wooden jaw. Peg standing UP above the clothesline, hanging with head DOWN. Rotate his little expression WITH the wood so his face is upside down on that short downward end, eyes are BELOW his mouth. Wry, one eyebrow raised. No fabric at all for this image, only one bare string and one peg, leaves and sky completely out of focus. Late morning, warm bright light. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/P04-02-v01.png",
+   "sha256": "83eae54f9aa31b350b158912c0789d027a531f2c919dfe65b543201c06b25ffe",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1881167,
+   "returned_at": "2026-12-29T08:18:02Z",
+   "verified_at": "2026-12-29T08:18:02.182894Z",
+   "title": "工作姿势 · 倒挂",
+   "observed": "长柄朝上，夹口在下，单眉随木片翻转。绳子从两片木头间的圆孔穿出，重心、磨损和轴心位置都能读清。",
+   "issue": "镜头从他右侧看见弹簧眼；绳头和绳尾不要穿进表面，嘴和夹口分开。",
+   "revision": "83eae54f9aa31b350b158912c0789d027a531f2c919dfe65b543201c06b25ffe",
+   "version": 1,
+   "target": "P04-02"
+  },
+  {
+   "no": 38,
+   "item": "H06-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:20:23.804521Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. A DIFFERENT expression reference and side acting study, NO seed and NO FOOD anywhere. This is her AFTER EMPTYING BOTH CHEEK POUCHES. A small puzzled mouth, both small cheek pouches completely deflated and symmetrical. 3/4 profile of her face nose pointing to screen LEFT, ear with dark smoky fur seen on right. She leans forward crouching with her two pink tiny paws held open in front, blinks suspiciously with a single raised eyebrow and the little single tooth just poking out. Low angle, all four paws in view, show the softly striped curve of the back, stubby tail. Remove the seed from the scene altogether. Same pale speckled stone and blurred jars, quiet creamy daylight. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/H06-02-v01.png",
+   "sha256": "e7c27209f6963e53b591bd5956f78c418eb5f00fc051b719e27705973b3ee140",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2129864,
+   "returned_at": "2026-12-29T08:21:09Z",
+   "verified_at": "2026-12-29T08:21:09.120429Z",
+   "title": "三分侧 · 口袋空了",
+   "observed": "鼓颊放平后，右侧深耳、偏单牙和两道腰纹依旧清楚。摊开的手和单眼横扫很适合给对手一句无声反问。",
+   "issue": "保留毛绒轮廓，脸颊并非完全对称。要从储粮状态切换必须先有吐出动作。",
+   "revision": "e7c27209f6963e53b591bd5956f78c418eb5f00fc051b719e27705973b3ee140",
+   "version": 1,
+   "target": "H06-02"
+  },
+  {
+   "no": 39,
+   "item": "E06-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:21:24.640002Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. A new wide establishing shot: pull way back and add a single light powder blue cotton handkerchief, fine white stitched hem, no pattern. Its upper left corner is pinched to the rope between the two wooden jaws (behind the peg face); fabric hangs vertically below the line in soft folds. Show lots of the draping handkerchief occupying the lower third, its loose edge just lifting toward screen right. This red peg now only 43 percent of image height, center LEFT of frame. Both long handles and bottom end entirely visible. He looks confident, totally in control, half-lidded deadpan. Gentle morning sunshine, blue sky and soft green garden bokeh. Carefully show the folded cotton pinched just behind that jaw. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-01-v01.png",
+   "sha256": "f5f84ea9ee9c8c9454b390bf1377a1faf1762651adc067bf9f8646598668f9e2",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2156487,
+   "returned_at": "2026-12-29T08:22:19Z",
+   "verified_at": "2026-12-29T08:22:19.727060Z",
+   "title": "值守 · 看风",
+   "observed": "夹生上方的 V 和下方的蓝三角张开成反方向。从白缝线能读出风已卷起一角，布的受力点准确。",
+   "issue": "衣夹只占不到画高三分之一，眼部偏小。下一格要推近看表情。",
+   "revision": "f5f84ea9ee9c8c9454b390bf1377a1faf1762651adc067bf9f8646598668f9e2",
+   "version": 1,
+   "target": "E06-01"
+  },
+  {
+   "no": 40,
+   "item": "E06-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:22:30.610712Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. Image 2 is the established composition with powder blue cotton and its tiny white stitched hem. NEXT MOMENT. Huge gust blows from the LEFT: the entire blue cloth billows almost HORIZONTALLY toward the RIGHT edge of frame like a flag, stretched taut at his jaw, rippling furiously above the line in powerful sinuous folds. Cut closer. Peg at left, 65% of image height, leaning strongly AGAINST the wind with his V handles leaning left. Face upside down exactly as ref 1, except this time his eyes squeeze shut with determination, brow pressed straight, little tight line for mouth. A couple of flying small green leaves give scale in the shallow focus behind. Bright sunny courtyard, clear blue sky, blurred green trees. Emphasise strain. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-02-v01.png",
+    "originals/E06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-02-v01.png",
+   "sha256": "67a67d77355bc7ca47e1800696917429be20dffecafc9187e0ee215f80347f4c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2458933,
+   "returned_at": "2026-12-29T08:23:41Z",
+   "verified_at": "2026-12-29T08:23:41.224778Z",
+   "title": "阵风 · 全身使劲",
+   "observed": "两片叶子顺着缝边往右飞，长柄逆风，倒挂的单眉压成一横；与开场相比力道清楚。",
+   "issue": "画右绳子到布褶中央消失，像是穿了布。长柄也在弹簧处略有弯折感。",
+   "revision": "67a67d77355bc7ca47e1800696917429be20dffecafc9187e0ee215f80347f4c",
+   "version": 1,
+   "target": "E06-02"
+  },
+  {
+   "no": 42,
+   "item": "E06-03",
+   "attempt": 2,
+   "called_at": "2026-12-29T08:26:21.321151Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. A very tight CHARACTER REACTION CLOSE-UP. Image 1 gives correct upright face orientation for THIS shot (eyes above mouth, worn paint on upper RIGHT edge; coil loop on LEFT, below chin). Use image 2 for the powder-blue cotton handkerchief with white stitching, single taut braided ivory line through the hole and blurred trees, but turn the whole setup in image 2 by 180 degrees as we switch to the peg's point of view. Crop at silver spring, long handles off the bottom edge. The cloth is still caught against the rope BEHIND his face, but its loose triangular blue corner has FLOPPED gently against the TOP FRONT of the red wood, its white stitched edge actually resting ACROSS his forehead just above the eyes, like a small towel dabbing sweat. Close lid lines for both eyes, mouth stiff, unexpected moment of tenderness. Preserve skinny wood block head and mouth groove. Only this one red peg, no other laundry. Shallow focus, warm sun and leafy green soft bokeh. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/E06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-03-v01.png",
+   "sha256": "a9e2092fd2dc9ea4fd01b94072b2e87d8272fafb533934bc08e5e3cef815d532",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2387305,
+   "returned_at": "2026-12-29T08:27:14Z",
+   "verified_at": "2026-12-29T08:27:14.793843Z",
+   "title": "转到他这边 · 闭眼",
+   "observed": "角度转过来以后，轴头回到左边，单眉、掉漆和白缝线把擦额头这个动作撑住了。",
+   "issue": "绳子走到了夹子背后，夹口的圆洞空着，与前后不接。",
+   "revision": "a9e2092fd2dc9ea4fd01b94072b2e87d8272fafb533934bc08e5e3cef815d532",
+   "version": 1,
+   "target": "E06-03"
+  },
+  {
+   "no": 43,
+   "item": "E06-02_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:27:28.525098Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Light continuity repair of image 1, keep its terrific dramatic pose and tight framing: upside-down red wooden clothes peg bracing hard against the wind, clamped eyelids and pressed brow. Single light blue handkerchief billowing horizontally to the right in a gust of wind. Only change: REMOVE the floating bit of beige rope that appears across the middle of the light-blue cotton on screen RIGHT. In that region the cloth should be a continuous rippling blue fabric with no break, naturally hiding the line behind it from the peg all the way to right frame edge. KEEP the horizontal ivory braided rope from screen LEFT up to the left side of the peg as in first image. Preserve V handles, silver spring loop at right, head pointing down with paint chips and the tiny line mouth ABOVE eyes, no appendages. Image 2 only for peg construction. Preserve first image background leaves, sunlight, white hem stitches. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E06-02-v01.png",
+    "originals/P04-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-02-v02.png",
+   "sha256": "6091dc05aae3bd3b09e1fa3d4a2ba93d70adfad8a4c144ac8c7e8b644a2c1ee8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2402472,
+   "returned_at": "2026-12-29T08:30:29Z",
+   "verified_at": "2026-12-29T08:30:29.201927Z",
+   "title": "阵风 · 受力修订",
+   "observed": "白绳从左入夹口，右段现在整段被腾起的手帕挡住，布面的褶裥连贯，飞叶和表情都保住了。",
+   "issue": "横风让长柄在轴后略显弯，视频时保持整片木头刚性。",
+   "revision": "6091dc05aae3bd3b09e1fa3d4a2ba93d70adfad8a4c144ac8c7e8b644a2c1ee8",
+   "version": 2,
+   "target": "E06-02"
+  },
+  {
+   "no": 44,
+   "item": "E06-03_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:30:53.782476Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Precise continuity correction in image 1. Preserve image 1's close frame with UPRIGHT face, silver loop at LOWER LEFT, closed eyelids, raised brow, blue cloth corner over his FOREHEAD, chipped red wooden peg, face fully visible. ONLY correct the horizontal cream braided rope which must actually run through the peg. Look carefully at the empty red oval cavity just screen LEFT of the shut eyes in image 1. Fill that oval opening with the existing horizontal rope coming from the left: the ivory braid from the left edge must visibly OVERLAP the back red wooden slab on its way into the cavity. Continue the braid all the way into the hole until it goes behind the front wood slab at his left cheek. The string continues at right edge level with eyes. No string across face itself. It is crucial that this line clearly passes through the opening in the peg, not behind it. Image 2 shows only how the ivory line threads through a clothes peg, though this shot has the opposite orientation. Keep the first image's pose and expression exactly. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E06-03-v01.png",
+    "originals/P04-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-03-v02.png",
+   "sha256": "9b20d185b7883862fb3c52d9deab30cfd54abc29556cb2609fc49841c084bda2",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2312815,
+   "returned_at": "2026-12-29T08:32:43Z",
+   "verified_at": "2026-12-29T08:32:43.167490Z",
+   "title": "闭眼 · 穿绳修订",
+   "observed": "米色绳子在圆孔内可见，白缝边正落在眉毛上方，轴头与磨损位置随镜头反转。",
+   "issue": "孔左缘仍有一线木边遮住绳子，动画若作模型要重查后片木头与绳子的前后关系。",
+   "revision": "9b20d185b7883862fb3c52d9deab30cfd54abc29556cb2609fc49841c084bda2",
+   "version": 2,
+   "target": "E06-03"
+  },
+  {
+   "no": 45,
+   "item": "E06-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:32:51.127187Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Preserve the exact functional hanging pose from image 1. V handles upward, eyes BELOW his mouth, upside down face on the bottom jaws, raised brow BELOW the eyes, silver spring loop on screen RIGHT. One taut ivory braided clothesline across the image, through the hole between jaws just as in image 1. Image 2 defines the same powder blue cotton with stitched hem caught by its corner. New, intimate shot AFTER the gust, a small shy smile. Face UPSIDE DOWN as in image 1, the short line of the mouth ABOVE the eyes now makes one subtle inverted smiling arch ∩, the eyes closed with relief, a very slight warm blush on red wood near each eye. Show the head and body from mid-wood handles down to the bottom jaw, filling the center of the square. A little tilt like a polite bow. Restore stillness: the cloth now hangs STRAIGHT DOWN behind his head, falling loosely in calm vertical folds and continuing DOWN past the bottom edge of the frame. Barely a ripple. No flying leaves at all, warm dappled light, green garden bokeh. Preserve one single brow BELOW the eyes. No added accessories, no human characteristics beyond the face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-02-v01.png",
+    "originals/E06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E06-04-v01.png",
+   "sha256": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2025251,
+   "returned_at": "2026-12-29T08:33:32Z",
+   "verified_at": "2026-12-29T08:33:32.891653Z",
+   "title": "回到院子 · 谢谢",
+   "observed": "布褶恢复下垂，绳子和弹簧回到正确一侧，闭着的眼睛下有一点暖红。抿嘴和笑的差别恰好只是一点弧度。",
+   "issue": "需结合正立特写读倒挂的表情。入帧时让观众看清单眉在下，别误认成第二张嘴。",
+   "revision": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f",
+   "version": 1,
+   "target": "E06-04"
   }
  ],
  "clock": {
@@ -2946,9 +3773,38 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 36,
+ "requests": 45,
  "limit": 160,
- "pending": [],
+ "pending": [
+  {
+   "no": 41,
+   "item": "E06-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:23:56.119454Z",
+   "status": "failed",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. A very tight CHARACTER REACTION CLOSE-UP. Image 1 gives correct upright face orientation for THIS shot (eyes above mouth, worn paint on upper RIGHT edge; coil loop on LEFT, below chin). Use image 2 for the powder-blue cotton handkerchief with white stitching, single taut braided ivory line through the hole and blurred trees, but turn the whole setup in image 2 by 180 degrees as we switch to the peg's point of view. Crop at silver spring, long handles off the bottom edge. The cloth is still caught against the rope BEHIND his face, but its loose triangular blue corner has FLOPPED gently against the TOP FRONT of the red wood, its white stitched edge actually resting ACROSS his forehead just above the eyes, like a small towel dabbing sweat. Close lid lines for both eyes, mouth stiff, unexpected moment of tenderness. Preserve skinny wood block head and mouth groove. Only this one red peg, no other laundry. Shallow focus, warm sun and leafy green soft bokeh. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/E06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "unknown",
+   "sha256": "unknown",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "reason": "08:24:02 UTC 内置生图工具在发送请求时连接失败，未返回图像。",
+   "returned_at": "2026-12-29T08:26:10.492927Z"
+  }
+ ],
  "brief": "6ef04985174e5fcc171d325a7f25b38b3c11ea1ea9a58cd31020dc4dd7f4c229",
  "book": {
   "universe": {
@@ -3113,6 +3969,24 @@ window.STUDIO.push({
      "V05-01"
     ],
     "revision": "57ad5d6d5c07cf5ee4ec5cc4ee977da0e20d37e88e5c0fc076656de99c1c95c2"
+   },
+   {
+    "id": "L06",
+    "name": "临院晾绳",
+    "description": "阳台面向院子的单根浅米色棉绳，在蓝天和树丛前横向拉直。风从画左来。",
+    "version": 1,
+    "guides": [
+     "P04-02",
+     "E06-01"
+    ],
+    "revision": "7a46fd3044d0fb3986dc5b01eb60486890a226c22e0ca53cdc8e0181999b6f2c"
+   },
+   {
+    "id": "L07",
+    "name": "水槽上空",
+    "description": "窗边的青瓷小方砖一直铺到白色陶瓷水槽边。水龙头在右，左侧窗光投进水里。",
+    "version": 1,
+    "revision": "3ea22ed2dc4e1d59f369445bed6502397dcc2a6e6937a50e5e3cee494dc2dee6"
    }
   ],
   "props": [
@@ -3121,7 +3995,11 @@ window.STUDIO.push({
     "name": "薄荷台灯",
     "description": "薄荷绿喷漆金属圆底座，一根细杆。正面一颗小圆琥珀指示灯，睡前只剩它亮。",
     "version": 1,
-    "revision": "82c3355e855eda8cda724ff1eb688d37866dd19beab64699de75aa4a5f133977"
+    "guides": [
+     "V01-01",
+     "E01-01"
+    ],
+    "revision": "66f8f26b02e07cb2777020bcfae439f71ef80ee3c83eda01c1b3ba5c8b511917"
    },
    {
     "id": "V02",
@@ -3139,7 +4017,11 @@ window.STUDIO.push({
     "name": "月白小钟",
     "description": "深孔雀绿圆壳，黄铜短脚、象牙白钟面，十二个短小的黄铜刻点。没有秒针、字样和铃铛。",
     "version": 1,
-    "revision": "9742784ec97c02832ef7f4deb93387e2d613ceeb702f408be648a409cc57676a"
+    "guides": [
+     "V03-01",
+     "E04-03"
+    ],
+    "revision": "0f6bc6ad26a23c8a90b3d4fd7e0e91706c2c624e8d259a5ae1fd83535cc2a3f5"
    },
    {
     "id": "V04",
@@ -3157,7 +4039,28 @@ window.STUDIO.push({
     "name": "窗外的黄花",
     "version": 1,
     "description": "暖棕花心，两层饱满黄瓣，清晨迎窗。只在这组试读里借用了逗号送到的那朵花的造型，没有确认为同一天。",
-    "revision": "94ea5938214ac4b7ef6420f731f54bd0555228468ec2207b82d3231f15cc92c0"
+    "guides": [
+     "V05-01"
+    ],
+    "revision": "b31c7ee98356996631a76f74ee94b6145f149cbb4fca1c7af787af0a6e172048"
+   },
+   {
+    "id": "V06",
+    "name": "晴天方巾",
+    "description": "淡粉蓝的细棉手帕，缝一圈白线。只夹住上沿一角，另一个角可以翻到衣夹脸上。",
+    "version": 1,
+    "guides": [
+     "E06-01",
+     "E06-02_r2"
+    ],
+    "revision": "d9aed933f5f76f10e8e67e3f89a9b7fe6fa23bbb58b019e816e65561622129f4"
+   },
+   {
+    "id": "V07",
+    "name": "一朵泡泡",
+    "description": "白色洗碗泡沫。细泡密，外缘三四个大泡反出虹光，巴掌从底下一托就会散。",
+    "version": 1,
+    "revision": "aef47802144fd18c3e2facc864733c1793b46dfca0e9c0262970010c3b9beec5"
    }
   ],
   "stories": [
