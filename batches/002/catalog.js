@@ -150,7 +150,17 @@ window.STUDIO.push({
     "高抬腿允许夸张，站定后双脚都要着地。",
     "湿身只压低胸毛、尾毛和勾毛，脸形和喙长不变。"
    ],
-   "revision": "07b2a56d29858bab42e075a55e5ac3e085ffe88b5bd7d0eb0778c2016ace498c"
+   "measurements": [
+    {
+     "label": "站高",
+     "mm": 160
+    },
+    {
+     "label": "单蹼长",
+     "mm": 50
+    }
+   ],
+   "revision": "7358f163aef935a4a9c4eddce578590a20c7ba06f85793b66b39534b92bb4ecd"
   },
   {
    "version": 1,
@@ -180,7 +190,17 @@ window.STUDIO.push({
     "收鳍会让身体变窄，禁止额外生成鱼鳍。拐弯时尾巴有半拍滞后。",
     "随窗外色温折射改变，尾泡始终有一点暖色，体内不能再出现第二个光核。"
    ],
-   "revision": "7529d2913853ad2efad9f8a7e9ff8cf298986593e172fa0b36384f8a8fe56293"
+   "measurements": [
+    {
+     "label": "鼻至尾泡",
+     "mm": 60
+    },
+    {
+     "label": "展鳍宽",
+     "mm": 35
+    }
+   ],
+   "revision": "aa9d60dffcb46842d1125412e8769d4dc43361537b7ffe796026868fb8518e96"
   },
   {
    "version": 1,
@@ -210,7 +230,13 @@ window.STUDIO.push({
     "尾钩可以放开但不能分叉。吸盘数优先统一五枚，远景可自然遮挡。",
     "可以倒着、侧着进画面，环境重力不能随他改变。"
    ],
-   "revision": "300e2ecb0b6b7dfa0d8eb76a1d20f8dc4fd3c196f12e8075e3350b65b6c693f6"
+   "measurements": [
+    {
+     "label": "鼻至尾尖",
+     "mm": 110
+    }
+   ],
+   "revision": "d90a9e239d6cfd95fcf7874ffa6e357c98e439c28effcf9f1d67b071901a0bca"
   },
   {
    "version": 1,
@@ -240,7 +266,13 @@ window.STUDIO.push({
     "右颊可逐渐放空，挤压眼睛的方向要跟着调整。倒打不能镜像耳色。",
     "南瓜子只是一件常用食物，必要时双爪可以空出来。"
    ],
-   "revision": "1eb1c93a5b08760d07d63698ec5c70d21108453f42458a62f76bffd24874ff69"
+   "measurements": [
+    {
+     "label": "立起",
+     "mm": 80
+    }
+   ],
+   "revision": "1a5cbd3a05ec56cd6417587b9808643e1217cbc01513a8db7eae180a73c65af2"
   },
   {
    "version": 1,
@@ -271,7 +303,17 @@ window.STUDIO.push({
     "巡夜、睡着或起飞时，触角弧度和翅的开合会变。",
     "背光让触角边缘偏红，夜景领毛保留暖色。遮住的月牙不必挪到背面。"
    ],
-   "revision": "ca35fbd8690f7f7ede9b7d79f5938b0ae9c0fc03c094454ccb7f4fdb02df31e1"
+   "measurements": [
+    {
+     "label": "含触角",
+     "mm": 40
+    },
+    {
+     "label": "站高",
+     "mm": 28
+    }
+   ],
+   "revision": "f81d8181a6b2e7fbce7ccd07ad882948369095882292433af03699a8d859e811"
   },
   {
    "version": 1,
@@ -301,7 +343,17 @@ window.STUDIO.push({
     "两眼可分头工作，眼柄可缩成一半，惊讶时才露出整颗眼白。",
     "铜架可空载或固定轻货。雨后皮肤更亮，壳仍保留一圈圈细肋。"
    ],
-   "revision": "169787067f77a19c29180f8049a925f6ad1f13fe33765be070a9b97d28bfc408"
+   "measurements": [
+    {
+     "label": "腹足长",
+     "mm": 44
+    },
+    {
+     "label": "架面高度",
+     "mm": 22
+    }
+   ],
+   "revision": "9b53b728d9de1f851da1877d1f418e6afec01245195bd666bac6e4edb7370f86"
   },
   {
    "version": 1,
@@ -331,7 +383,13 @@ window.STUDIO.push({
     "夹东西时可倒挂。镜头若随他翻转，靠晒绳和衣摆交代重力。",
     "表情靠上眼睑、单眉的角度和嘴角松紧。不得添加手、鞋或衣服。"
    ],
-   "revision": "2474fdcc85580a449bf7c1c015decbb55562e5091c9f10270c278ef937dbfec0"
+   "measurements": [
+    {
+     "label": "全长",
+     "mm": 70
+    }
+   ],
+   "revision": "8b5317d23b9549c59ba208b92c5a71d0e5ba747ffbfcdcba617549abac187d6f"
   },
   {
    "version": 1,
@@ -361,7 +419,17 @@ window.STUDIO.push({
     "尺带可以伸直或弯曲，但不能从嘴里伸出。",
     "眼弧可翻转或抬高，不长出黑白眼球。"
    ],
-   "revision": "17331c93cd5588af63ec82999903dfecb5cc0dd089ac5a7bceea2cfafdc078cc"
+   "measurements": [
+    {
+     "label": "盒高",
+     "mm": 50
+    },
+    {
+     "label": "带宽",
+     "mm": 8
+    }
+   ],
+   "revision": "0b657cedd883329e727dbb21f339a4151f9cb737b74ba6193d4f9b84eead33cb"
   }
  ],
  "stories": [
@@ -2467,6 +2535,7 @@ window.STUDIO.push({
     ],
     "note": "一格互相追，一格并肩停下来。顺着橙色光点找到呵气，再看绒灯的翅膀朝向哪边。"
    },
+   "blocking": "让绒灯在木沿上试着伸一伸手。她踮起脚能碰到的高度，就是尾泡掠过的位置。见到呵气时把两只小脸摆在一条斜线上，别把尾泡拍成了天边的太阳。",
    "pitch": "绒灯追着一颗乱跑的橙灯喊交班。呵气拐个弯，她才看清那是一条尾巴。",
    "accent": "#187362",
    "fps": 24,
@@ -2907,7 +2976,7 @@ window.STUDIO.push({
      "revision": "1c8a508d77002dbc2bc6891987236c6068f925e49221804bfd2f6dffeae33b25"
     }
    ],
-   "revision": "6c9b8f7f83feec9b5916808d37f7ab218f4ade8e894147622628d276982e8c3f"
+   "revision": "2204ca0e4b8abdfbcb4f28f4b6aa1c5193db2b2a668b402cd970aae3015a5227"
   },
   {
    "id": "E10",
@@ -2938,6 +3007,7 @@ window.STUDIO.push({
     ],
     "note": "半夜与清晨的同一处台面。比对浅碟、蜗牛背架和晚点睡醒的位置。"
    },
+   "blocking": "铜架离桌面只有晚点站高的四分之一多一点。晚点得蹲下，手掌才够得着。送到嘴边还要更低，最后是逗号仰起脸替她走完这点路。",
    "pitch": "晚点请逗号把一颗南瓜子捎给明天的自己。寄件和收件都在同一只小碟子边。",
    "accent": "#187362",
    "fps": 24,
@@ -3412,7 +3482,7 @@ window.STUDIO.push({
      "revision": "9dc06a09a6b2eaf7de099363b1b422627f20f5df258a4884e8632c83c4ce8ab2"
     }
    ],
-   "revision": "48433967df6b3e6a9c61d64db296c61a0daa4a186d30df15156f3c81be9511fc"
+   "revision": "7de561eb1131f59a9862e9c6fc93776b6aa498cd6c3fee6d8504c4020f3a2985"
   },
   {
    "id": "E11",
@@ -3440,6 +3510,7 @@ window.STUDIO.push({
     ],
     "note": "沿着青砖和杏砖找到同一道墙脚，比较两位各自心目中的站直。"
    },
+   "blocking": "让蹼和五枚趾垫先分别占满画面，再让一面墙和一块地砖替它们拼出直角。反面趴得再低，鸭子坐下也得弯点腰，两个才能对上眼。",
    "pitch": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
    "accent": "#187362",
    "fps": 24,
@@ -3670,7 +3741,7 @@ window.STUDIO.push({
      "revision": "d0259f75a406fd423a4f586dc25e0b6df28b452df423ac2564041144811a54f2"
     }
    ],
-   "revision": "97f4491c90b1e58c6579723ce9f17d763c31752a6af0a0dc14a89dee960d9b1f"
+   "revision": "7a6d11d7f418732cc77a85c94b86f385b543a5004496acd4eec4a33f1b485329"
   },
   {
    "id": "E12",
@@ -4230,6 +4301,7 @@ window.STUDIO.push({
     ],
     "note": "先数饼上的小孔，再顺着尺带看银钩。试吃前后的终点刚好隔了一口。"
    },
+   "blocking": "盒子大约到晚点胸口。尺半从自己的右下角伸出一根带，碰到饼干就停。晚点不必走位，让鼓起的半边脸慢慢伸过饼干中线。",
    "pitch": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
    "accent": "#187362",
    "fps": 24,
@@ -4680,7 +4752,7 @@ window.STUDIO.push({
      "revision": "3db197312348144c0a42eb616b6b3478934cf96c673e939ce58816cd1040cac4"
     }
    ],
-   "revision": "341538c5d434de3befbc7d1d4a703467f58c7c75b1fa13adf04e384c92573749"
+   "revision": "10efb5d89e95a74d56463fcfb04674d37067405c12d0e4d7bd7aa21033b83aba"
   },
   {
    "id": "E15",
@@ -4974,6 +5046,7 @@ window.STUDIO.push({
     "note": "盯住雾里被擦亮的那个小圆。最后回来的是谁，另一边还在吗？"
    },
    "quality": "室内机位，反面隔雾，呵气的水翼在前。顺读上页，左下小趾和鳍尖从留有空隙到相抵。第四格和第八格分居两页右下角，第二次只剩黄垫。七、八格的露珠圈、右侧水线和杏色光斑能对位。掌纹以近景为准，远景较简。第五格眼神带点狡黠。第六格仍在回望，向左游走要另补。小比例只适用这一场。",
+   "blocking": "这一场雨快停，呵气蜷起来只有一只前掌大。靠窗外那枚最小的圆垫定位，别让小鳍穿过玻璃。若换回平日的水量，她张开的双鳍会宽得多。",
    "pitch": "反面把五枚趾垫按在起雾的玻璃外面。呵气在里面挑了个最小的圆，拿鳍尖碰了一下。",
    "accent": "#187362",
    "fps": 24,
@@ -5368,7 +5441,7 @@ window.STUDIO.push({
      "revision": "aab7de5cefdce6ef8384dee30179ff88cf1d8cc81fa1c7918cf366add217e9a1"
     }
    ],
-   "revision": "8c56e0f8ede6004f79d87fff2e107c7f7221a8d512e3d2ccf9c63272b7dca6c7"
+   "revision": "84dd8dcc80fe9ac1b3a21afe714d902b3bc35b72078900e5954cf5a7b30b843a"
   },
   {
    "id": "E17",
@@ -6187,6 +6260,8 @@ window.STUDIO.push({
     ],
     "note": "从一排麦片到一张鼓起来的脸，找找领队说话的对象。"
    },
+   "blocking": "两位站直时，晚点头顶刚过踏踏的肚子。发令时让他伸直脖子，最后去问乘客的时候，把喙尖降到她的眼睛下面。",
+   "quality": "第一片卷边，第二格也剩那一片，第三格剩两点屑，最后一格不看食物只看脸。踏踏的发令背影和问话特写朝向相反，晚点始终是画面左侧的脸鼓起，耳斑在另一边。背面蹼膜略窄，转回扇面能数清三趾。俯看时两位都退离砖缝，表演时让这个挪步落在同一拍。",
    "pitch": "踏踏把掉出来的燕麦排成一列，让晚点从队尾领起。等他转过身，整支队伍不见了。",
    "accent": "#187362",
    "fps": 24,
@@ -6212,7 +6287,7 @@ window.STUDIO.push({
      ],
      "sec": 5,
      "purpose": "把队伍摆好",
-     "composition": "左边一张低低的鸭嘴刚摆正一排浅金色燕麦。右边仓鼠蹲着，脸还没鼓，盯着最近的一片",
+     "composition": "左边低低的鸭嘴在摆正一排六片燕麦。晚点在右边蹲着，脸还没鼓，盯着这支队伍。",
      "scale": "双人近景",
      "angle": "贴着地面朝地柜",
      "move": "沿着砖缝平移",
@@ -6246,9 +6321,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E20-01",
-      "sha256": null
+      "sha256": "fd81c22f0c6309a82ad98a1106540d32544c273ba4b4c97596ee3f91ed260c2c"
      },
-     "revision": "12df460d87fdd4fe70c9751809a0790950e8114be3d3592e3e9da9165a4dd00b"
+     "revision": "f951cea4760d7418ac6bb31f459d8e3294f8115d63f51ef38312706c52df6c44"
     },
     {
      "id": "E20-02",
@@ -6277,7 +6352,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "一连串细碎的沙沙声，刹住",
-     "match": "身高约二比一。仓鼠在画右，面向观众的左边颊囊开始变大。余下一片在爪间",
+     "match": "身高约二比一。晚点在画右，画面左边的颊囊鼓起，第一格鸭喙碰到的卷边燕麦最后才轮到她。",
      "entry": "鸭子转身",
      "exit": "最后一片进嘴",
      "version": 1,
@@ -6296,9 +6371,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E20-02",
-      "sha256": null
+      "sha256": "5bc8857f679a8b74c36eaf7337f50d9c5b043c3a8cae877776a1d103afc97c68"
      },
-     "revision": "f0d467cc932d8357ef7d0a4561a84d1454c290a89d4f9deaf1a8cf4a0782dfcb"
+     "revision": "d86bcdb16b3c1ba98ecc8a34297c492f520e1da33f72bac35e39acb40bf1070f"
     },
     {
      "id": "E20-03",
@@ -6316,7 +6391,7 @@ window.STUDIO.push({
      "scale": "稍俯中景",
      "angle": "略高于空地",
      "move": "压低看地面，再抬到鼓包",
-     "action": "晚点往旁边挪了一小步，踏踏也跟着挪一步，目光追上她的脸",
+     "action": "晚点离开砖缝退了半步，摊开双手。踏踏跟着挪一步，先找队伍，才看见她的脸。",
      "expression": "喙慢慢合不上，仓鼠把嘴紧闭",
      "emotion": "困惑，生怕露馅",
      "dialogue": [
@@ -6327,7 +6402,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "仓鼠一声闷响，一声蹼掌擦过干砖",
-     "match": "只有一点屑，地上和爪里都没有完整麦片，深色耳在画面右侧",
+     "match": "地砖上只剩两点屑，双爪也空了。耳斑始终在画右。两位都离开原来的横缝半步。",
      "entry": "找不到踏步的动静",
      "exit": "鼓起来的半张脸动了一下",
      "version": 1,
@@ -6346,9 +6421,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E20-03",
-      "sha256": null
+      "sha256": "6c2e2e47c86d810a5302d6977f7f3f1ba36b4c4f68d72b4b31cb400ee9b39f76"
      },
-     "revision": "3f67c3b2bc16393d45125aa7b07b0d5af29bc148f0ebad7b17796d750c1bb06c"
+     "revision": "8cab20347ffa72d7c8494162ccba5d1b1e194128d5669bbd647707e17d0664bb"
     },
     {
      "id": "E20-04",
@@ -6377,7 +6452,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "几粒麦片细碎的摩擦声，像轻轻的点头",
-     "match": "喙与鼓包隔着一线光，颊囊在画面左边，耳色不对调",
+     "match": "喙尖刚刚挨到一根亮毛，别扎进鼓包。鼓颊在画左，耳斑在画右，嘴角露出一枚牙。",
      "entry": "喙尖探过去",
      "exit": "点头后多留一拍",
      "version": 1,
@@ -6396,9 +6471,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E20-04",
-      "sha256": null
+      "sha256": "8ecfe3739d2ff15f9285a604a71b8378dc7a2da16e96c7ef89048c1979f433a9"
      },
-     "revision": "f1f9924ef36dccaa5b5303e116516d8651751f1c77a28c10624e2de3205712f7"
+     "revision": "24cd7e132237547bbd42c797204772d0401927d217796a174a388a871fdcbd05"
     }
    ],
    "frames": [
@@ -6420,15 +6495,15 @@ window.STUDIO.push({
       "E20-04"
      ],
      "sources": [
-      "12df460d87fdd4fe70c9751809a0790950e8114be3d3592e3e9da9165a4dd00b",
-      "f0d467cc932d8357ef7d0a4561a84d1454c290a89d4f9deaf1a8cf4a0782dfcb",
-      "3f67c3b2bc16393d45125aa7b07b0d5af29bc148f0ebad7b17796d750c1bb06c",
-      "f1f9924ef36dccaa5b5303e116516d8651751f1c77a28c10624e2de3205712f7"
+      "f951cea4760d7418ac6bb31f459d8e3294f8115d63f51ef38312706c52df6c44",
+      "d86bcdb16b3c1ba98ecc8a34297c492f520e1da33f72bac35e39acb40bf1070f",
+      "8cab20347ffa72d7c8494162ccba5d1b1e194128d5669bbd647707e17d0664bb",
+      "24cd7e132237547bbd42c797204772d0401927d217796a174a388a871fdcbd05"
      ],
-     "revision": "7bf0b79bf40adc879222a166658f3cadb959f37f7472742288b2533aa5b40ff6"
+     "revision": "c4046636833d1efc49725d3209e54538580753bb3d617ddc326c90a8ff486155"
     }
    ],
-   "revision": "a15b54d6c2c9b71254ab4725a769b19dac88f39d66b93f10881c7ace56a57241"
+   "revision": "074c1c4a66bf31542e713d6746f05e5f3aefc7e29c621ca4b2bcb7701463af1b"
   }
  ],
  "images": [
@@ -12243,6 +12318,252 @@ window.STUDIO.push({
    "revision": "42e182dba7a312a40ad5b54f0ef811800934ba0c5f8c05964c1e26e514e5976b",
    "version": 1,
    "target": "E19-04"
+  },
+  {
+   "no": 149,
+   "item": "D03-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:14:19.303103Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each.  A new FULL BODY REAR THREE-QUARTER acting model study from BEHIND. His back is to us, turned away, his head in profile and his beak pointing towards the LEFT edge of the page. He is announcing something very important to the empty space in front of him, completely oblivious to what is happening behind him. His neck stretched to its very tallest, chest out, bill proudly open just a bit, eyes closed. See one beautifully groomed curl, his two tidy small cinnamon wings furled against his sides and adorable upturned little tuft of cream down on that pear-shaped rump. Legs apart, feet planted flat pointing LEFT, orange webbing with three pale toe tips each. View from rear and a little to his left side. Keep his proportions, plumage, orange feet and folded wings consistent with images 1 and 3. Dry sage tiles and cream cabinets behind, no other objects. REMOVE umbrella and water, no marching footprint or wetness. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/D03-04-v01.png",
+    "originals/E15-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D03-05-v01.png",
+   "sha256": "271c4fd3ba930f7f3d782f3ce8732aaadc9abd82dbe8c377e96bd4f4f695418f",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1840914,
+   "returned_at": "2026-12-29T11:15:22Z",
+   "verified_at": "2026-12-29T11:15:23.087106Z",
+   "title": "背影 · 发令",
+   "observed": "梨形背部下端露一撮小尾绒，两片褐翼服帖收住，长长的脖颈上扬。喙口朝左张开，双蹼一前一后稳稳踩在绿砖上，两边各能分出三个浅色趾端。",
+   "issue": "侧后看蹼膜变窄，后足像三条并在一起的小指头，造型以正面摊平的扇形蹼为准。卷毛末端向上翘得更高，可用作高兴时的摆动。",
+   "revision": "271c4fd3ba930f7f3d782f3ce8732aaadc9abd82dbe8c377e96bd4f4f695418f",
+   "version": 1,
+   "target": "D03-05"
+  },
+  {
+   "no": 150,
+   "item": "V20-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:15:33.506762Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. Morning. An EXTREME MACRO prop study on this same familiar sage-green GLAZED TILE floor with a thin cream line of grout. Reproduce just the dry sage tiles, cream cabinets and soft golden window light in the references, REMOVE all characters, footprints, umbrella, dishes, water, furniture legs or any other props. The only subjects are exactly SIX single little ROLLED OAT flakes arranged one by one like a very neat funny line of soldiers, left to right along ONE horizontal grout seam at the center, well separated with even spacing; 1, 2, 3, 4, 5, 6. Each oat is flatter and wider than a grain of rice, flattened light straw and biscuit coloured with irregular rolled edges, pale dust, and a visible brown groove down the middle. The far LEFT one slightly curls UP. From a slightly raised three quarter angle looking down the row which is parallel to bottom of frame. Six flakes in total. Not cereal rings, bread, nuts, seeds, kernels, corn flakes or piles. Let the sunshine graze the edges, tiny crisp contact shadows, delightful handmade tactile surfaces. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-01-v02.png",
+    "originals/E15-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V20-01-v01.png",
+   "sha256": "26557068fedc73b7e72d3f58fa0a0de01f2adc55b2019b3dfd419dabdd6ed028",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1847482,
+   "returned_at": "2026-12-29T11:16:13Z",
+   "verified_at": "2026-12-29T11:16:14.070472Z",
+   "title": "道具 · 六位队员",
+   "observed": "六片都分得开，沿横向填缝线站成一排。最左一片边缘翘起来，另外五片中间都有滚压的褐缝，地面干净。",
+   "issue": "这是极近的道具镜头，麦片比角色同框时大很多，入戏要缩到仓鼠双爪能捧住的一片。",
+   "revision": "26557068fedc73b7e72d3f58fa0a0de01f2adc55b2019b3dfd419dabdd6ed028",
+   "version": 1,
+   "target": "V20-01"
+  },
+  {
+   "no": 151,
+   "item": "E20-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:16:24.319345Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT. Playful floor-level cinematic CLOSE TWO-SHOT with the camera looking down JUST enough to see across the floor. Think of the straight horizontal grout line on the floor in image 3 as the stage. Along its length at center of the lower third, arrange exactly SIX tiny, neat, very separate rolled oats from image 3. Each oat is a little pale flat oval with a crease. Oats all in a single left-to-right straight line, separated by small even spaces. All 6 clearly visible in the space between the duckling's bill and the hamster. On the LEFT: duckling is only partly visible leaning way down into frame, neck curves down from TOP LEFT, head very low down by the floor, his side profile large and very concentrated with furrowed brow and single swept chestnut curl. He is nudging the far LEFT end of this line of six oats into position with the very tip of his orange duck bill almost grazing the floor. Eyes look down at his work. Body and feet of duck are off frame to the left. On the RIGHT: show the fluffy little round hamster, facing slightly left, crouched on her toes, gazing eagerly at the closest oat to her with empty little pink paws pressed to her chest and one skew buck tooth showing. Her two cheeks still EMPTY and the same size as in image 2. A hamster standing up is HALF as tall as the duck standing up. In this shot her whole body is about 1.5 duck heads high. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. Reproduce the exact line of six separate flat oats from image 3 with the slightly curled one on the LEFT nearest the bill. Keep six, not piles. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/H06-02-v01.png",
+    "originals/V20-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E20-01-v01.png",
+   "sha256": "fd81c22f0c6309a82ad98a1106540d32544c273ba4b4c97596ee3f91ed260c2c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2265369,
+   "returned_at": "2026-12-29T11:17:10Z",
+   "verified_at": "2026-12-29T11:17:11.006208Z",
+   "title": "整队 · 领哪边",
+   "observed": "左下鸭喙正在拨正第一片，燕麦刚好六片，最左端仍然卷起。晚点深耳在画右，双颊对称、双爪捧在胸前。两边目光都落在同一条队伍上。",
+   "issue": "踏踏脸离镜头更近，透视夸大了脑袋和喙，拉开以后仍按两位平常的高矮。第六片在晚点脚边，记得从这一头领。",
+   "revision": "fd81c22f0c6309a82ad98a1106540d32544c273ba4b4c97596ee3f91ed260c2c",
+   "version": 1,
+   "target": "E20-01"
+  },
+  {
+   "no": 152,
+   "item": "E20-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:17:30.205364Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT. Now PULL BACK for an entirely new WIDE full-length shot of the two in the same space as image 3. The oats have VANISHED, save one tiny, curled oat IN the hamster's paws. Two fully separated figures, separated by a completely bare stretch of green tiles. On the LEFT, precisely the pose and proportions of image 1, chest puffed, full body tall and skinny duckling standing in rear three-quarter profile, facing AWAY TO THE LEFT, closed eyes and bill wide open announcing his important commands. Both feet firmly planted on tile, slightly apart, three wide webbed front toes each per image 4. He is blissfully unaware. On the RIGHT much shorter and plumper dwarf hamster looking at us: her enormous stuffed cheek now puffed out on the viewer's LEFT like image 2, dark ear on viewer's RIGHT. Gleeful expression, with her tiny tooth gleaming as she holds ONLY THE ONE remaining little pale flat dry oat flake in her two tiny pink paws, just BELOW her mouth. Only the one curled-up flake which was at the left end of the line from image 5, tan with curved up edges and crease. NO seeds, nothing green in paws. Her hands are close together. Duckling is TWICE AS TALL as hamster. Show both whole, clearly occupying their own side of the frame, duck's tuft near top of frame, hamster's ears at half frame height. The floor between them is completely EMPTY. Absolutely NO remaining food on the floor, just the single straight ivory horizontal grout line from image 3, level with their toes. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-05-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E20-01-v01.png",
+    "originals/D03-02-v01.png",
+    "originals/V20-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E20-02-v01.png",
+   "sha256": "5bc8857f679a8b74c36eaf7337f50d9c5b043c3a8cae877776a1d103afc97c68",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2018538,
+   "returned_at": "2026-12-29T11:18:16Z",
+   "verified_at": "2026-12-29T11:18:16.826177Z",
+   "title": "背对 · 齐步",
+   "observed": "相同地砖空出来，刚刚鸭喙碰到的卷边麦片到了晚点手里。她只鼓起画左的脸，门牙从另外半边露出来，眼睛笑成两条短弧。踏踏面向左侧闭眼喊口令，正好高一倍。",
+   "issue": "背朝队伍时脚趾尖在透视中靠得很近，下格回身必须看回扇面。最后一片弯成小船，大小仍是两爪间距。",
+   "revision": "5bc8857f679a8b74c36eaf7337f50d9c5b043c3a8cae877776a1d103afc97c68",
+   "version": 1,
+   "target": "E20-02"
+  },
+  {
+   "no": 153,
+   "item": "E20-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:18:37.433498Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT.  A subsequent beat immediately after image 3. New shot from a slightly HIGHER camera to show a very conspicuously EMPTY TILE GROUT LINE running from left to right along the bottom and the bare tiles between these two friends. Same morning light, pale sage green tiles and cream cabinets as images 3 and 4. The entire small runner duckling at screen LEFT has just swung around, facing toward the RIGHT now. Both webbed feet in clear view flat on ground like image 1. He bends forward, his long neck in a gentle questioning S-curve and his head distinctly tilted as he peers down at the empty line in front of his toes, beak parted in genuine bewilderment, eyes wide open in surprise, chestnut curl flopping sideways. The duckling's feet should have three connected forward toes each. The hamster still on RIGHT stares sideways left at him, both tiny pink palms up, empty, trying to look innocent, tiny mouth squeezed SHUT with NO visible tooth. Her entire cheek on viewer LEFT now inflated HUGELY with stored food, even bigger than it was in image 3, as big as her HEAD like image 5. Her left ear always dark on the viewer's right. Hamster about half his unbent height. The LAST OAT has also disappeared inside that cheek. NOTHING in either hand. No visible oats or seeds anywhere, no objects, just 2 nearly invisible crumbs like specks of pale dust near her feet. Delicious guilty silence. Keep a gap between them for a beat of visual comedy. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E20-02-v01.png",
+    "originals/E20-01-v01.png",
+    "originals/H06-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E20-03-v01.png",
+   "sha256": "6c2e2e47c86d810a5302d6977f7f3f1ba36b4c4f68d72b4b31cb400ee9b39f76",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2147327,
+   "returned_at": "2026-12-29T11:19:36Z",
+   "verified_at": "2026-12-29T11:19:37.070280Z",
+   "title": "回头 · 摊手",
+   "observed": "两片扇面蹼各有三枚前趾。踏踏一低头，眼白都露出来了；晚点摊开空手看着他，一边脸鼓到眼下，深色耳斑还在画右。脚下只剩两点碎屑。",
+   "issue": "比上一格离砖缝退了小半步，已经写入动作。小鸭眼白用在这一拍的惊讶，平静时仍保持黑豆眼。",
+   "revision": "6c2e2e47c86d810a5302d6977f7f3f1ba36b4c4f68d72b4b31cb400ee9b39f76",
+   "version": 1,
+   "target": "E20-03"
+  },
+  {
+   "no": 154,
+   "item": "E20-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:20:00.228688Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT.  NEW intimate, warm extreme close up of the pair in image 3, with the camera level with the hamster's head. Keep the EXACT two CHARACTERS and their LEFT/RIGHT orientation from image 3. Now everything but their faces cropped out. The long-necked duckling, on the LEFT, bends way DOWN, his small orange bill slightly open in a tender concerned whisper. His head dips IN from the left side of frame, his visible black eye looks down at the hamster's CHEEK. See his chestnut tuft and profile. Facing the viewer on the RIGHT, hamster's enormous ballooned stuffed furry LEFT-OF-IMAGE cheek is the point of interest in the CENTER of the picture like in image 3 but much closer. Her dark ear patch on the viewer's RIGHT, nostrils and rosy nose to the right of that massive stuffed cheek, her eyes creased up in amusement, lips closed around an immensely content smile. One tiny pink paw supporting that round full cheek from underneath as in image 5. Her head still THREE QUARTERS TOWARDS CAMERA. They are both happy. The duckling aims the tip of his bill squarely at the MIDDLE of the bulging cheek, as if whispering a secret to its contents, NOT to the hamster. Leave a clear slender strip of warm light BETWEEN bill tip and the edge of the cheek: very close but not touching or kissing. Amber morning edge light on down, very shallow focus with simple gentle blur of sage floor and cream cabinet from image 4. Careful micro expressions. Crop bodies all the way out. NO FOOD, NO SEEDS, no feet in frame, no hands except for the one tiny paw cradling underside of cheek, no exertion or distress. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E20-03-v01.png",
+    "originals/E20-01-v01.png",
+    "originals/H06-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E20-04-v01.png",
+   "sha256": "8ecfe3739d2ff15f9285a604a71b8378dc7a2da16e96c7ef89048c1979f433a9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2583873,
+   "returned_at": "2026-12-29T11:21:40Z",
+   "verified_at": "2026-12-29T11:21:41.002959Z",
+   "title": "极近 · 给乘客让座",
+   "observed": "踏踏低着头看画心这只大口袋，喙尖压着一根亮毛。晚点一只粉爪正好托在下面，笑到两只眼只剩亮边，那枚偏向瘪脸的门牙又露出来。",
+   "issue": "喙尖与绒毛几乎相切，后续动作留毫米级距离，别让它扎进脸里。仓鼠深耳被画右裁去一角，耳斑仍可确认。",
+   "revision": "8ecfe3739d2ff15f9285a604a71b8378dc7a2da16e96c7ef89048c1979f433a9",
+   "version": 1,
+   "target": "E20-04"
   }
  ],
  "clock": {
@@ -12254,7 +12575,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 148,
+ "requests": 154,
  "limit": 160,
  "pending": [
   {
@@ -12743,7 +13064,12 @@ window.STUDIO.push({
     "name": "队员们",
     "description": "六片浅金色压扁的燕麦，边缘有一点碎屑。沿厨房地砖横缝隔开站好，左起第一片微微卷边。",
     "version": 1,
-    "revision": "b8e1e8319f9dec7539b659aed46c3d1529920f7fd85adb537190435db1e71072"
+    "guides": [
+     "V20-01",
+     "E20-01",
+     "E20-02"
+    ],
+    "revision": "a1097c2c9c5d51f9b964fbbc4db3031e2da601cab61376bac741e36880229f9a"
    }
   ],
   "stories": [
@@ -13342,6 +13668,11 @@ window.STUDIO.push({
      "panel": "E15-04",
      "label": "脱开拍子",
      "direction": "脚先踢，翅尖后打开。一边高一边低，闭上眼，嘴里的笑一直送到伞尖。"
+    },
+    {
+     "panel": "E20-04",
+     "label": "悄悄发令",
+     "direction": "别抬眼去看晚点。喙尖朝着鼓出来的那一大包说话，把平日两拍一声的口令压成气声。"
     }
    ],
    "H06": [
@@ -13374,6 +13705,11 @@ window.STUDIO.push({
      "panel": "E14-08",
      "label": "还有一边",
      "direction": "举起空颊那边的爪子，抬眉问人。另一边的眼睛仍被储粮顶住，不能跟着睁开。"
+    },
+    {
+     "panel": "E20-03",
+     "label": "你看我也没用",
+     "direction": "双爪摊干净，嘴闭紧，眼睛才敢向左看。转头的动作要被自己那只鼓颊拦住一下。"
     }
    ],
    "F05": [

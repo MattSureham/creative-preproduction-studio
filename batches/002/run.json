@@ -92,7 +92,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 148,
+  "count": 154,
   "attempts": [
     {
       "no": 1,
@@ -5051,6 +5051,216 @@
       "bytes": 2350392,
       "returned_at": "2026-12-29T11:13:20Z",
       "verified_at": "2026-12-29T11:13:20.373489Z"
+    },
+    {
+      "no": 149,
+      "item": "D03-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:14:19.303103Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each.  A new FULL BODY REAR THREE-QUARTER acting model study from BEHIND. His back is to us, turned away, his head in profile and his beak pointing towards the LEFT edge of the page. He is announcing something very important to the empty space in front of him, completely oblivious to what is happening behind him. His neck stretched to its very tallest, chest out, bill proudly open just a bit, eyes closed. See one beautifully groomed curl, his two tidy small cinnamon wings furled against his sides and adorable upturned little tuft of cream down on that pear-shaped rump. Legs apart, feet planted flat pointing LEFT, orange webbing with three pale toe tips each. View from rear and a little to his left side. Keep his proportions, plumage, orange feet and folded wings consistent with images 1 and 3. Dry sage tiles and cream cabinets behind, no other objects. REMOVE umbrella and water, no marching footprint or wetness. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/D03-04-v01.png",
+        "originals/E15-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D03-05-v01.png",
+      "sha256": "271c4fd3ba930f7f3d782f3ce8732aaadc9abd82dbe8c377e96bd4f4f695418f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1840914,
+      "returned_at": "2026-12-29T11:15:22Z",
+      "verified_at": "2026-12-29T11:15:23.087106Z"
+    },
+    {
+      "no": 150,
+      "item": "V20-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:15:33.506762Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Morning. An EXTREME MACRO prop study on this same familiar sage-green GLAZED TILE floor with a thin cream line of grout. Reproduce just the dry sage tiles, cream cabinets and soft golden window light in the references, REMOVE all characters, footprints, umbrella, dishes, water, furniture legs or any other props. The only subjects are exactly SIX single little ROLLED OAT flakes arranged one by one like a very neat funny line of soldiers, left to right along ONE horizontal grout seam at the center, well separated with even spacing; 1, 2, 3, 4, 5, 6. Each oat is flatter and wider than a grain of rice, flattened light straw and biscuit coloured with irregular rolled edges, pale dust, and a visible brown groove down the middle. The far LEFT one slightly curls UP. From a slightly raised three quarter angle looking down the row which is parallel to bottom of frame. Six flakes in total. Not cereal rings, bread, nuts, seeds, kernels, corn flakes or piles. Let the sunshine graze the edges, tiny crisp contact shadows, delightful handmade tactile surfaces. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/E03-01-v02.png",
+        "originals/E15-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V20-01-v01.png",
+      "sha256": "26557068fedc73b7e72d3f58fa0a0de01f2adc55b2019b3dfd419dabdd6ed028",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1847482,
+      "returned_at": "2026-12-29T11:16:13Z",
+      "verified_at": "2026-12-29T11:16:14.070472Z"
+    },
+    {
+      "no": 151,
+      "item": "E20-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:16:24.319345Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT. Playful floor-level cinematic CLOSE TWO-SHOT with the camera looking down JUST enough to see across the floor. Think of the straight horizontal grout line on the floor in image 3 as the stage. Along its length at center of the lower third, arrange exactly SIX tiny, neat, very separate rolled oats from image 3. Each oat is a little pale flat oval with a crease. Oats all in a single left-to-right straight line, separated by small even spaces. All 6 clearly visible in the space between the duckling's bill and the hamster. On the LEFT: duckling is only partly visible leaning way down into frame, neck curves down from TOP LEFT, head very low down by the floor, his side profile large and very concentrated with furrowed brow and single swept chestnut curl. He is nudging the far LEFT end of this line of six oats into position with the very tip of his orange duck bill almost grazing the floor. Eyes look down at his work. Body and feet of duck are off frame to the left. On the RIGHT: show the fluffy little round hamster, facing slightly left, crouched on her toes, gazing eagerly at the closest oat to her with empty little pink paws pressed to her chest and one skew buck tooth showing. Her two cheeks still EMPTY and the same size as in image 2. A hamster standing up is HALF as tall as the duck standing up. In this shot her whole body is about 1.5 duck heads high. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. Reproduce the exact line of six separate flat oats from image 3 with the slightly curled one on the LEFT nearest the bill. Keep six, not piles. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/H06-02-v01.png",
+        "originals/V20-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E20-01-v01.png",
+      "sha256": "fd81c22f0c6309a82ad98a1106540d32544c273ba4b4c97596ee3f91ed260c2c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2265369,
+      "returned_at": "2026-12-29T11:17:10Z",
+      "verified_at": "2026-12-29T11:17:11.006208Z"
+    },
+    {
+      "no": 152,
+      "item": "E20-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:17:30.205364Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT. Now PULL BACK for an entirely new WIDE full-length shot of the two in the same space as image 3. The oats have VANISHED, save one tiny, curled oat IN the hamster's paws. Two fully separated figures, separated by a completely bare stretch of green tiles. On the LEFT, precisely the pose and proportions of image 1, chest puffed, full body tall and skinny duckling standing in rear three-quarter profile, facing AWAY TO THE LEFT, closed eyes and bill wide open announcing his important commands. Both feet firmly planted on tile, slightly apart, three wide webbed front toes each per image 4. He is blissfully unaware. On the RIGHT much shorter and plumper dwarf hamster looking at us: her enormous stuffed cheek now puffed out on the viewer's LEFT like image 2, dark ear on viewer's RIGHT. Gleeful expression, with her tiny tooth gleaming as she holds ONLY THE ONE remaining little pale flat dry oat flake in her two tiny pink paws, just BELOW her mouth. Only the one curled-up flake which was at the left end of the line from image 5, tan with curved up edges and crease. NO seeds, nothing green in paws. Her hands are close together. Duckling is TWICE AS TALL as hamster. Show both whole, clearly occupying their own side of the frame, duck's tuft near top of frame, hamster's ears at half frame height. The floor between them is completely EMPTY. Absolutely NO remaining food on the floor, just the single straight ivory horizontal grout line from image 3, level with their toes. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/D03-05-v01.png",
+        "originals/H06-01-v01.png",
+        "originals/E20-01-v01.png",
+        "originals/D03-02-v01.png",
+        "originals/V20-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E20-02-v01.png",
+      "sha256": "5bc8857f679a8b74c36eaf7337f50d9c5b043c3a8cae877776a1d103afc97c68",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2018538,
+      "returned_at": "2026-12-29T11:18:16Z",
+      "verified_at": "2026-12-29T11:18:16.826177Z"
+    },
+    {
+      "no": 153,
+      "item": "E20-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:18:37.433498Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT.  A subsequent beat immediately after image 3. New shot from a slightly HIGHER camera to show a very conspicuously EMPTY TILE GROUT LINE running from left to right along the bottom and the bare tiles between these two friends. Same morning light, pale sage green tiles and cream cabinets as images 3 and 4. The entire small runner duckling at screen LEFT has just swung around, facing toward the RIGHT now. Both webbed feet in clear view flat on ground like image 1. He bends forward, his long neck in a gentle questioning S-curve and his head distinctly tilted as he peers down at the empty line in front of his toes, beak parted in genuine bewilderment, eyes wide open in surprise, chestnut curl flopping sideways. The duckling's feet should have three connected forward toes each. The hamster still on RIGHT stares sideways left at him, both tiny pink palms up, empty, trying to look innocent, tiny mouth squeezed SHUT with NO visible tooth. Her entire cheek on viewer LEFT now inflated HUGELY with stored food, even bigger than it was in image 3, as big as her HEAD like image 5. Her left ear always dark on the viewer's right. Hamster about half his unbent height. The LAST OAT has also disappeared inside that cheek. NOTHING in either hand. No visible oats or seeds anywhere, no objects, just 2 nearly invisible crumbs like specks of pale dust near her feet. Delicious guilty silence. Keep a gap between them for a beat of visual comedy. The setting is a quiet DRY sage GREEN glazed tile kitchen floor, thin ivory grout seams edged by soft bands of window light from the left, cream cabinets softly out of focus behind them. Keep the tiles dry, no footprints, no water, no cereal bowl, no distractions. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/H06-01-v01.png",
+        "originals/E20-02-v01.png",
+        "originals/E20-01-v01.png",
+        "originals/H06-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E20-03-v01.png",
+      "sha256": "6c2e2e47c86d810a5302d6977f7f3f1ba36b4c4f68d72b4b31cb400ee9b39f76",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2147327,
+      "returned_at": "2026-12-29T11:19:36Z",
+      "verified_at": "2026-12-29T11:19:37.070280Z"
+    },
+    {
+      "no": 154,
+      "item": "E20-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:20:00.228688Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 defines the dwarf hamster, softly striped cream and smoky cocoa fur, pink paws and pink nose, black bead eyes and one slightly skew front tooth. DO NOT MIRROR the dark ear patch; keep it on viewer's RIGHT.  NEW intimate, warm extreme close up of the pair in image 3, with the camera level with the hamster's head. Keep the EXACT two CHARACTERS and their LEFT/RIGHT orientation from image 3. Now everything but their faces cropped out. The long-necked duckling, on the LEFT, bends way DOWN, his small orange bill slightly open in a tender concerned whisper. His head dips IN from the left side of frame, his visible black eye looks down at the hamster's CHEEK. See his chestnut tuft and profile. Facing the viewer on the RIGHT, hamster's enormous ballooned stuffed furry LEFT-OF-IMAGE cheek is the point of interest in the CENTER of the picture like in image 3 but much closer. Her dark ear patch on the viewer's RIGHT, nostrils and rosy nose to the right of that massive stuffed cheek, her eyes creased up in amusement, lips closed around an immensely content smile. One tiny pink paw supporting that round full cheek from underneath as in image 5. Her head still THREE QUARTERS TOWARDS CAMERA. They are both happy. The duckling aims the tip of his bill squarely at the MIDDLE of the bulging cheek, as if whispering a secret to its contents, NOT to the hamster. Leave a clear slender strip of warm light BETWEEN bill tip and the edge of the cheek: very close but not touching or kissing. Amber morning edge light on down, very shallow focus with simple gentle blur of sage floor and cream cabinet from image 4. Careful micro expressions. Crop bodies all the way out. NO FOOD, NO SEEDS, no feet in frame, no hands except for the one tiny paw cradling underside of cheek, no exertion or distress. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/H06-01-v01.png",
+        "originals/E20-03-v01.png",
+        "originals/E20-01-v01.png",
+        "originals/H06-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E20-04-v01.png",
+      "sha256": "8ecfe3739d2ff15f9285a604a71b8378dc7a2da16e96c7ef89048c1979f433a9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2583873,
+      "returned_at": "2026-12-29T11:21:40Z",
+      "verified_at": "2026-12-29T11:21:41.002959Z"
     }
   ],
   "completed": [
@@ -5200,7 +5410,13 @@
     "E19-01",
     "E19-02",
     "E19-03",
-    "E19-04"
+    "E19-04",
+    "D03-05",
+    "V20-01",
+    "E20-01",
+    "E20-02",
+    "E20-03",
+    "E20-04"
   ],
   "plan": {
     "M01-01": {
@@ -7518,6 +7734,76 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E20-01": {
+      "refs": [
+        "D03-02",
+        "H06-02",
+        "V20-01"
+      ],
+      "input_sha256": "47b5c02424bdbd026358524780e76ae8a6d2faea3a8e5686c2c6be52cdbbd25e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E20-02": {
+      "refs": [
+        "D03-05",
+        "H06-01",
+        "E20-01",
+        "D03-02",
+        "V20-01"
+      ],
+      "input_sha256": "9c16c256c9c4768af3e3d73e9c12f862ebe05c9752a54c87f17f5f790f2c0578",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E20-03": {
+      "refs": [
+        "D03-02",
+        "H06-01",
+        "E20-02",
+        "E20-01",
+        "H06-04"
+      ],
+      "input_sha256": "4747f2c0d576d8c94a51bbd8ef542e6fbbeb5597e55bc5f8f619e58e98a45d6f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E20-04": {
+      "refs": [
+        "D03-02",
+        "H06-01",
+        "E20-03",
+        "E20-01",
+        "H06-04"
+      ],
+      "input_sha256": "5d2742150dd00064b29bcf2f2ec8247a90f0cdab970abf62196cdee4a34ff8eb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -7540,16 +7826,14 @@
     "E16 隔着一毫米 · 8 格连续性复核",
     "E17 分头行动 · 4 格连续性复核",
     "E18 五分钟 · 4 格连续性复核",
-    "E19 下来谢幕 · 4 格连续性复核"
+    "E19 下来谢幕 · 4 格连续性复核",
+    "E20 请排成一列 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T11:13:52.334726Z",
+  "last_check": "2026-12-29T11:22:09.537049Z",
   "unresolved": [],
   "blocked": [],
-  "queue": [
-    "V20-01",
-    "D03-05"
-  ],
+  "queue": [],
   "current": "待选下一项",
   "profile_binding": {
     "sha256": "e51e9741171929127557ad6779700752080e83aeb029c61065f4d24c28a390cb",
