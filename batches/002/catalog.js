@@ -33,7 +33,8 @@ window.STUDIO.push({
     "E08",
     "E09",
     "E10",
-    "E11"
+    "E11",
+    "E12"
    ],
    "sets": [
     "L01",
@@ -55,7 +56,9 @@ window.STUDIO.push({
     "V05",
     "V06",
     "V07",
-    "V08"
+    "V08",
+    "V12",
+    "V10"
    ]
   },
   "comic": {
@@ -89,7 +92,7 @@ window.STUDIO.push({
    "E09",
    "E02",
    "E06",
-   "E04",
+   "E10",
    "E03"
   ]
  },
@@ -1106,7 +1109,8 @@ window.STUDIO.push({
    ],
    "props": [
     "V03",
-    "V04"
+    "V04",
+    "V10"
    ],
    "assumption": "这只台钟不响闹铃。换日明确以越过十二点为准，最后一粒是晚点自己留给自己的。",
    "direction": "用逐渐放大的嘀嗒声抵住想伸出来的爪子。第三格可以拆成指针和耳朵两个近景。到点后声音停半拍。",
@@ -1134,7 +1138,8 @@ window.STUDIO.push({
      "set": "L04",
      "props": [
       "V03",
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 5,
      "purpose": "替明天留一颗",
@@ -1174,7 +1179,7 @@ window.STUDIO.push({
       "item": "E04-01",
       "sha256": "cd1031d8ebf07d51a484b11a4623537c697013cacfef9ac02195718bf6eadf1b"
      },
-     "revision": "c56bba8b4b5e1ec832270bc666ba5422b1234e3aa44de325e673e80f038f1ed9"
+     "revision": "31cc0b1466e9bece1a346ae05ff5d78a9176e5824738ed7a72a2ffd92d09e293"
     },
     {
      "id": "E04-02",
@@ -1184,7 +1189,8 @@ window.STUDIO.push({
      "set": "L04",
      "props": [
       "V03",
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 5,
      "purpose": "一秒钟也太长",
@@ -1218,7 +1224,7 @@ window.STUDIO.push({
       "item": "E04-02",
       "sha256": "957271f268694506db54125073314f22cdc49f82049787bb44a11963660602f0"
      },
-     "revision": "c956e126478dc6939e0bd545bd5062bf4cf82ace2c0daa29b60dc06a8164af6c"
+     "revision": "a3f31b17a16184893a2e43cb0b2ef90ba2b09d5955074ceef4f5d995c151f7c8"
     },
     {
      "id": "E04-03",
@@ -1275,7 +1281,8 @@ window.STUDIO.push({
      "set": "L04",
      "props": [
       "V03",
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 5,
      "purpose": "两位自己完成交接",
@@ -1315,7 +1322,7 @@ window.STUDIO.push({
       "item": "E04-04",
       "sha256": "e241cf78d5ea6df0ee42296077bcdba2db328fbb881341508085a65bd745ae18"
      },
-     "revision": "ffbf6f3981120b889091a78f88819299f93a9ccc2c1c7b86414be296b622b79d"
+     "revision": "c946f7748d7db9013e9290d1e4e70784dd71968c261c4700b9579f160d278d0d"
     }
    ],
    "frames": [
@@ -1337,15 +1344,15 @@ window.STUDIO.push({
       "E04-04"
      ],
      "sources": [
-      "c56bba8b4b5e1ec832270bc666ba5422b1234e3aa44de325e673e80f038f1ed9",
-      "c956e126478dc6939e0bd545bd5062bf4cf82ace2c0daa29b60dc06a8164af6c",
+      "31cc0b1466e9bece1a346ae05ff5d78a9176e5824738ed7a72a2ffd92d09e293",
+      "a3f31b17a16184893a2e43cb0b2ef90ba2b09d5955074ceef4f5d995c151f7c8",
       "af3774e68dd670fe5630fb70d3f711e689f92d1b0d6c0b9679e4d6ac881e102a",
-      "ffbf6f3981120b889091a78f88819299f93a9ccc2c1c7b86414be296b622b79d"
+      "c946f7748d7db9013e9290d1e4e70784dd71968c261c4700b9579f160d278d0d"
      ],
-     "revision": "23a36cfa4a9d5c51adc031bcab2e7ac66dd49c1f0bcebcdde7ca678cc3758242"
+     "revision": "44e1c4ff69c306617583c7f359990ac41eb65f8cec676150407bd8a46ac35c33"
     }
    ],
-   "revision": "4a99acd33b4a13cc701a286b29b8970dd835a0a41a12523247350c8f331c2b95"
+   "revision": "c3e6f313fe600b949b8e24a76b7f2f8430a27e7b8e5eac9d58d582cf54f8bddf"
   },
   {
    "id": "E05",
@@ -2828,12 +2835,14 @@ window.STUDIO.push({
     "L04"
    ],
    "props": [
-    "V04"
+    "V04",
+    "V10"
    ],
    "assumption": "本集把碟子当一圈就能从夜里走到早晨的路线。逗号接受南瓜子仁，不必开收据。",
    "direction": "夜班和早班都在碟边。让仓鼠蹲下来，逗号的货架高度够她够到。前四格侧重时间，后四格看她愿意给谁留一份。",
    "highlight": "E10-01",
    "seconds": 34,
+   "quality": "第 1、5 格由月亮换到太阳，站位、碟子和窗格能对齐。第 4 格的弧线带过一夜。逐格核过碟中一粒、装架、空碟、掰开、各半，蜗牛一直没有手。第 7 格先用一只眼回头，晚点在画外说话。宽屏和手机都能看清两半，按秒试读在第 17 秒到早晨，末两句各三秒。远近景瓜子略有缩放，装货时铜栏左角重叠。后续须统一短边，补取货和蜗牛转身。",
    "pitch": "晚点请逗号把一颗南瓜子捎给明天的自己。寄件和收件都在同一只小碟子边。",
    "accent": "#187362",
    "fps": 24,
@@ -2855,7 +2864,8 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 5,
      "purpose": "让快递员先弄清收件人",
@@ -2863,7 +2873,7 @@ window.STUDIO.push({
      "scale": "双人全景",
      "angle": "碟沿高度微俯",
      "move": "从空货架移向双爪",
-     "action": "晚点用一根小指头指自己，逗号看着她",
+     "action": "晚点一边碰自己的胸口一边按住碟边，逗号看着她",
      "expression": "两只眼柄抬高，仓鼠笑得心虚",
      "emotion": "试探",
      "dialogue": [
@@ -2900,7 +2910,7 @@ window.STUDIO.push({
       "item": "E10-01",
       "sha256": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347"
      },
-     "revision": "64b8784d348c27da7671983db0ecfb605db063ae00c6d15fc4a4507fe2b64fcf"
+     "revision": "cdd35084d8ddaf63b762f138e71c8b5dcf037a12b00ce6adb69d71a454cba9a9"
     },
     {
      "id": "E10-02",
@@ -2910,11 +2920,11 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V10"
      ],
      "sec": 4,
      "purpose": "装货时才想到地址",
-     "composition": "聚焦伸来的双爪把大瓜子放平在铜架上，蜗牛回头看",
+     "composition": "从壳尾拍双爪把瓜子放平在铜架上，左侧逗号一眼看货，一眼看人",
      "scale": "近景",
      "angle": "略俯三分侧",
      "move": "推向铜架",
@@ -2929,7 +2939,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "铆钉轻响",
-     "match": "一粒绿色瓜子，不加包装。蓝绿织带从壳到架上",
+     "match": "一粒绿色瓜子，不加包装。带子贴在铜架下面，爪子从画右进。碟子在画外",
      "entry": "货物悬在架上",
      "exit": "双爪空了",
      "version": 1,
@@ -2950,7 +2960,7 @@ window.STUDIO.push({
       "item": "E10-02",
       "sha256": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670"
      },
-     "revision": "d4e0d37eb498ebff184d2b1a59a773c9606fa816e6aa706ad5b1ac5782750355"
+     "revision": "4a308bdbef9f4f8d74b4b4496520100896c724835be20d1aa8f943a547869aa2"
     },
     {
      "id": "E10-03",
@@ -3009,7 +3019,8 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 5,
      "purpose": "让一圈变成一整夜",
@@ -3049,7 +3060,7 @@ window.STUDIO.push({
       "item": "E10-04",
       "sha256": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526"
      },
-     "revision": "cbf094e0c71f5bfd6db0bcc9676c749d19dc12f49e446e1479ebd9a05f312fb8"
+     "revision": "60ad8618fef85e3e14130d920e8eb5fcbfe987dabae3d1ab1b4279899012ff38"
     },
     {
      "id": "E10-05",
@@ -3059,7 +3070,8 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 4,
      "purpose": "到达和出发用同一只碟子",
@@ -3067,7 +3079,7 @@ window.STUDIO.push({
      "scale": "双人中景",
      "angle": "原来碟沿高度",
      "move": "往前一小步",
-     "action": "货架停在她的爪子前，眼柄一齐朝上",
+     "action": "逗号朝上看，晚点睁开一只眼揉着另一只，一只爪仍搭在碟沿",
      "expression": "逗号歪笑，晚点一只眼先开",
      "emotion": "准时",
      "dialogue": [
@@ -3080,7 +3092,7 @@ window.STUDIO.push({
      "sound": "窗外鸟鸣，软爪擦眼",
      "match": "颜色切暖，铜架上的瓜子仍完整。刻意接第一格的轴线",
      "entry": "货架慢慢进画面",
-     "exit": "双爪接近货架",
+     "exit": "揉眼的爪子落下，转向货架",
      "version": 1,
      "story": "E10",
      "number": 5,
@@ -3097,9 +3109,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-05",
-      "sha256": null
+      "sha256": "735445bb2e0bae6b2241568d7b5ab4d8c0dfed78305bfd30586b30cfdc948c76"
      },
-     "revision": "86db56a802bdf083144915bc799ee6d04d69e0a6331f31553a4f125cac6c38ee"
+     "revision": "100aeea901ce5748ab4e4f048b5875a977c42059841830b0b52ecab3af9ef7a3"
     },
     {
      "id": "E10-06",
@@ -3108,7 +3120,8 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 3,
      "purpose": "她第一次主动把它掰开",
@@ -3117,7 +3130,7 @@ window.STUDIO.push({
      "angle": "正面，收窄视角",
      "move": "跟到断口就停",
      "action": "晚点一掰，沿着仁的中线分成两半",
-     "expression": "咬着下唇，很专心",
+     "expression": "嘴抿紧，注意力都落在两爪中间",
      "emotion": "决心",
      "dialogue": [
       {
@@ -3128,7 +3141,7 @@ window.STUDIO.push({
      ],
      "sound": "瓜子断开的轻脆声",
      "match": "展示两片断口，颜色与整粒一致，没有额外整颗",
-     "entry": "双爪握在一起",
+     "entry": "从架上接过，双爪握在一起",
      "exit": "两手分开",
      "version": 1,
      "story": "E10",
@@ -3146,9 +3159,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-06",
-      "sha256": null
+      "sha256": "db7f4eeb3473702cf8a895e5f9d0731db2ac8ac977901a27e86ed2a12e53a222"
      },
-     "revision": "4a7492ac69b62167848b40c0411ee2c7d1920969a038942445f468d7379c3ae2"
+     "revision": "bc038a18af6f9850639013e5799e2ed5e45ae64657c2f590db8e50a3acfa769b"
     },
     {
      "id": "E10-07",
@@ -3159,12 +3172,12 @@ window.STUDIO.push({
      "props": [],
      "sec": 4,
      "purpose": "他准备空车回去",
-     "composition": "左边侧面看空架和两根眼柄，桌面暖光越过壳上白纹",
+     "composition": "空架在画右，蜗牛在画左，一只眼回望画外。早晨的窗光穿过尘埃",
      "scale": "近景",
      "angle": "与眼柄同高",
      "move": "跟走再停",
      "action": "蜗牛朝左走，听见声音，一只眼回转",
-     "expression": "一侧眼睛睁圆",
+     "expression": "一侧眼睛睁圆，嘴成一个小圆圈",
      "emotion": "迟疑",
      "dialogue": [
       {
@@ -3176,7 +3189,7 @@ window.STUDIO.push({
      "sound": "壳边铜环轻响",
      "match": "晚点在画外发问，架子确实空",
      "entry": "背向碟子",
-     "exit": "一只眼回头",
+     "exit": "一只眼回头，另一只还看着路",
      "version": 1,
      "story": "E10",
      "number": 7,
@@ -3193,9 +3206,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-07",
-      "sha256": null
+      "sha256": "4c0e4f2ed34013cdb81a9b555b3db9e92bb0ea90a8395abcba2b90afde9b36e9"
      },
-     "revision": "6924fee6ffb32effb5ae9cb11726deb09801fdd5895a7168b46cb97fbfc91c46"
+     "revision": "90a3cb54794646e3146ea4d3b2d3a27568238c78f79210b13fefb2814ca5cb3e"
     },
     {
      "id": "E10-08",
@@ -3205,7 +3218,8 @@ window.STUDIO.push({
      ],
      "set": "L04",
      "props": [
-      "V04"
+      "V04",
+      "V10"
      ],
      "sec": 6,
      "purpose": "回程只有一张嘴那么远",
@@ -3230,7 +3244,7 @@ window.STUDIO.push({
      ],
      "sound": "早餐锅里第一声滋啦",
      "match": "单手只有半片，架上空，碟中另一半。仓鼠比蜗牛高",
-     "entry": "眼柄转回来",
+     "entry": "先转回两只眼，壳随身体兜一个弯。切到侧面",
      "exit": "在碰到前一瞬停画",
      "version": 1,
      "story": "E10",
@@ -3248,9 +3262,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-08",
-      "sha256": null
+      "sha256": "e111213c5dc840ebe1d141505481647c4143054144e18d6451eac1c5bd71b863"
      },
-     "revision": "e7eb203a5686a73c67baf5e88f3e76f9594046defcb589c57761b077e686c397"
+     "revision": "67107be369ff6a05058407fcf88ae6f48031f0f8cfc8ea886f28b97e5b4628eb"
     }
    ],
    "frames": [
@@ -3276,12 +3290,12 @@ window.STUDIO.push({
       "E10-04"
      ],
      "sources": [
-      "64b8784d348c27da7671983db0ecfb605db063ae00c6d15fc4a4507fe2b64fcf",
-      "d4e0d37eb498ebff184d2b1a59a773c9606fa816e6aa706ad5b1ac5782750355",
+      "cdd35084d8ddaf63b762f138e71c8b5dcf037a12b00ce6adb69d71a454cba9a9",
+      "4a308bdbef9f4f8d74b4b4496520100896c724835be20d1aa8f943a547869aa2",
       "d856aec83263b549a3d56f583982a97468c909d135084c0e7e227c4c6f3e4717",
-      "cbf094e0c71f5bfd6db0bcc9676c749d19dc12f49e446e1479ebd9a05f312fb8"
+      "60ad8618fef85e3e14130d920e8eb5fcbfe987dabae3d1ab1b4279899012ff38"
      ],
-     "revision": "a6e10ec20540e4a35b712e39aa94e53b5bb9c832241cb8b5399776ae36482a53"
+     "revision": "f600ba32e9064f9433b8f4be18ed175b2d6c284fcc7f2e2bed4874cd3a9364f2"
     },
     {
      "id": "E10-P02",
@@ -3295,15 +3309,15 @@ window.STUDIO.push({
       "E10-08"
      ],
      "sources": [
-      "86db56a802bdf083144915bc799ee6d04d69e0a6331f31553a4f125cac6c38ee",
-      "4a7492ac69b62167848b40c0411ee2c7d1920969a038942445f468d7379c3ae2",
-      "6924fee6ffb32effb5ae9cb11726deb09801fdd5895a7168b46cb97fbfc91c46",
-      "e7eb203a5686a73c67baf5e88f3e76f9594046defcb589c57761b077e686c397"
+      "100aeea901ce5748ab4e4f048b5875a977c42059841830b0b52ecab3af9ef7a3",
+      "bc038a18af6f9850639013e5799e2ed5e45ae64657c2f590db8e50a3acfa769b",
+      "90a3cb54794646e3146ea4d3b2d3a27568238c78f79210b13fefb2814ca5cb3e",
+      "67107be369ff6a05058407fcf88ae6f48031f0f8cfc8ea886f28b97e5b4628eb"
      ],
-     "revision": "df86a1c777120cba1d9dc4877db4c498fc0bb075b499ece6e9b003efe333d53c"
+     "revision": "d1b172292e9ea43d91d4fc819bd03c6c575c21a045f060935870fe600e1fbad5"
     }
    ],
-   "revision": "6d8653a15a44ca9be2c819bcffef953faf64f8e5c138c3d4e3d0ee6188ecdd7a"
+   "revision": "aa208b6259e6cdfb1564fc4922d1f6b2a407c4ad2890698afffd0f868e82de3c"
   },
   {
    "id": "E11",
@@ -3554,6 +3568,263 @@ window.STUDIO.push({
     }
    ],
    "revision": "14a076c2da454fbc030dd4b8f8cb4f55f22d7577f34a466c6ba7b85ce810eb15"
+  },
+  {
+   "id": "E12",
+   "title": "熄灯以后",
+   "version": 1,
+   "sourceStory": "S12",
+   "series": "NITE",
+   "cast": [
+    "M01"
+   ],
+   "settings": [
+    "L01"
+   ],
+   "props": [
+    "V12"
+   ],
+   "assumption": "本集的两弯亮纹来自翅面在黑屏上的倒影。屏幕从头到尾都没有亮起。",
+   "direction": "先让读者和她一起找小灯，再转到翅膀后面。末格说名字和说下班之间停一下。她是头一回给自己交班。",
+   "highlight": "E12-02",
+   "seconds": 17,
+   "pitch": "灯灭了，绒灯掀翅发现地上还有两道亮弯。她往前走，弯弯也跟着走。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E12-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E12-01",
+     "cast": [
+      "M01"
+     ],
+     "set": "L01",
+     "props": [
+      "V12"
+     ],
+     "sec": 4,
+     "purpose": "新发现打断了收工",
+     "composition": "黑玻璃上近处露出两道淡黄弯弯，绒灯的棕靴在后，玫红翅角只见一截",
+     "scale": "局部特写",
+     "angle": "从屏幕边缘贴地斜看",
+     "move": "沿着两道弯纹慢移",
+     "action": "脚步停住，两只靴子往后撤一点",
+     "expression": "只见脚和翅角，犹豫",
+     "emotion": "疑心",
+     "dialogue": [
+      {
+       "kind": "独白",
+       "speaker": "M01",
+       "text": "还漏了两盏。"
+      }
+     ],
+     "sound": "远处开关轻响，绒脚停步",
+     "match": "窗台上的手机已经黑屏，蓝光有冷暖。只见反光",
+     "entry": "周围最后一盏灯灭",
+     "exit": "脚下出现两弯浅黄",
+     "version": 1,
+     "story": "E12",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E12-01",
+      "sha256": null
+     },
+     "revision": "8505424816f33004dd88b2a9d97ba768925f462cc1e616bd0b4e90b47d9ac3fb"
+    },
+    {
+     "id": "E12-02",
+     "cast": [
+      "M01"
+     ],
+     "set": "L01",
+     "props": [
+      "V12"
+     ],
+     "sec": 4,
+     "purpose": "问清是哪一班的",
+     "composition": "绒灯走在黑玻璃上，回头低看，抬起一只脚。身后是旧木窗的灯火",
+     "scale": "中全景",
+     "angle": "左侧略俯",
+     "move": "平移跟上她",
+     "action": "走一步急刹车，先转触角再转脸",
+     "expression": "眼睑一高一低，嘴巴微开",
+     "emotion": "警觉",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "您二位……跟着我干吗？"
+      }
+     ],
+     "sound": "脚底轻轻擦响",
+     "match": "位置在铜边以内，屏幕无内容。翅外有黄纹，玻璃里是反光",
+     "entry": "触角朝后",
+     "exit": "靴子悬空",
+     "version": 1,
+     "story": "E12",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E12-02",
+      "sha256": null
+     },
+     "revision": "544cee2212670c1f3d195c773a2b879f8b22a8dedaa26a83cb3bcd3079b1342d"
+    },
+    {
+     "id": "E12-03",
+     "cast": [
+      "M01"
+     ],
+     "set": "L01",
+     "props": [
+      "V12"
+     ],
+     "sec": 4,
+     "purpose": "让读者先认出那两盏",
+     "composition": "正背面，两扇月牙翅膀和黑玻璃里的倒影隔着两只小脚对齐",
+     "scale": "全景",
+     "angle": "斜后方低机位",
+     "move": "往下退一点，让出倒影",
+     "action": "她慢慢拢起双翅，两道弯纹也靠近",
+     "expression": "看不见脸，触角停了一拍",
+     "emotion": "恍然",
+     "dialogue": [],
+     "sound": "翅膀刷的一声",
+     "match": "只一只蛾和它的倒影，屏内反光暗一档，羽触角不增加",
+     "entry": "两翅在身后分开",
+     "exit": "翅缝与倒影相接",
+     "version": 1,
+     "story": "E12",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E12-03",
+      "sha256": null
+     },
+     "revision": "abef3bd263f184e8c98e46cd0fdfcc31f62eec60a9116c57554a318eb4579f2e"
+    },
+    {
+     "id": "E12-04",
+     "cast": [
+      "M01"
+     ],
+     "set": "L01",
+     "props": [
+      "V12"
+     ],
+     "sec": 5,
+     "purpose": "第一次好好对自己说晚安",
+     "composition": "转正面，绒灯垂眼，把一只手放在鹅黄领毛上。前景一截铜边",
+     "scale": "近景",
+     "angle": "眼平",
+     "move": "很轻地推到脸",
+     "action": "郑重地点头，把下巴埋进领毛，收起触角",
+     "expression": "闭眼，嘴角松下来",
+     "emotion": "释然",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "绒灯。"
+      },
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "下班。"
+      }
+     ],
+     "sound": "屋外末班车远去",
+     "match": "只留近处玻璃反光，领毛顶着下巴。屏幕始终不亮",
+     "entry": "眼睛还在看脚下",
+     "exit": "嘴角慢慢翘起",
+     "version": 1,
+     "story": "E12",
+     "number": 4,
+     "start": 12,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E12-04",
+      "sha256": null
+     },
+     "revision": "9e0729dc273292c47a5c036068da13a452cbdfd992b48a9a27aa9ced046d64d9"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E12-P01",
+     "version": 1,
+     "episode": "E12",
+     "number": 1,
+     "panels": [
+      "E12-01",
+      "E12-02",
+      "E12-03",
+      "E12-04"
+     ],
+     "sources": [
+      "8505424816f33004dd88b2a9d97ba768925f462cc1e616bd0b4e90b47d9ac3fb",
+      "544cee2212670c1f3d195c773a2b879f8b22a8dedaa26a83cb3bcd3079b1342d",
+      "abef3bd263f184e8c98e46cd0fdfcc31f62eec60a9116c57554a318eb4579f2e",
+      "9e0729dc273292c47a5c036068da13a452cbdfd992b48a9a27aa9ced046d64d9"
+     ],
+     "revision": "e33f9be410bf2604939130e6e28a32a93de14d9e4757dbc40ab2d37b5177fb0e"
+    }
+   ],
+   "revision": "53edbf17c5ce54d6964a42c34db481dec6a52290c6db5d7301c05fad43b5bea0"
   }
  ],
  "images": [
@@ -6391,6 +6662,169 @@ window.STUDIO.push({
    "revision": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526",
    "version": 1,
    "target": "E10-04"
+  },
+  {
+   "no": 75,
+   "item": "E10-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:21:05.757948Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  This new shot is MORNING in the exact same location and angle as image 3. Match-cut to sunrise. New action: the snail has arrived with the one flat elongated olive-green pumpkin kernel on top of his brass luggage rack as in image 4. He is on the LEFT facing RIGHT with a tired proud crooked smile, eyes lifted toward the hamster. She is on the RIGHT and has just started to uncurl from her sleepy pose in image 5, rubbing one closed eye with ONE fuzzy paw, other eye squinting toward him, other paw on the counter. Her dark ear patch and one tooth on picture right, giant stuffed cheek on picture left. Keep the snail about half as tall as her seated height. In front of them the ONE thin teal-rimmed cream porcelain saucer of image 3 remains TOTALLY EMPTY. Clear relationship between her sleepy gaze and the neat delivery. Early warm GOLDEN SUNLIGHT spilling onto the speckled surface, glowing through her fur from a bright apricot and sky-blue window at the left with blurred green leafy trees outside. No moon, no alarm clock or additional food. One kernel in total, on the brass rack. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E10-01-v01.png",
+    "originals/E10-02-v01.png",
+    "originals/H06-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-05-v01.png",
+   "sha256": "735445bb2e0bae6b2241568d7b5ab4d8c0dfed78305bfd30586b30cfdc948c76",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2287064,
+   "returned_at": "2026-12-29T09:21:53Z",
+   "verified_at": "2026-12-29T09:21:53.792355Z",
+   "title": "签收 · 昨晚的位置",
+   "observed": "镜头几乎对齐首格。蓝月切到金色朝阳，板、罐、窗格都能接上，盘空，货架满，晚点单爪揉眼。",
+   "issue": "明暗和眼神交代一夜过去。架上的瓜子比最初碟里的小，仍然同形同色。制片以货架宽度校尺寸。",
+   "revision": "735445bb2e0bae6b2241568d7b5ab4d8c0dfed78305bfd30586b30cfdc948c76",
+   "version": 1,
+   "target": "E10-05"
+  },
+  {
+   "no": 76,
+   "item": "E10-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:22:18.440620Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact morning lighting and shallow cream saucer with one very thin teal border. Image 3 shows what ONE large flat olive-green pumpkin kernel looks like BEFORE being broken in half. Cut to an extreme MACRO FRONT close-up of that little hamster's nose, skew tooth, whiskers, two paws and the SINGLE KERNEL that she has just snapped IN TWO across the middle of its short dimension. Tiny pink paws just separating, each holding one broken half, almost touching. One left half and one right half, two chunky shallow D shapes with green skins, one rounded end, pale raw broken edge facing each other, a hairline golden sunbeam through the gap. Clearly these two matching fragments would make ONE olive-shaped oval when joined, not two whole seeds. Concentration, pressed lips and eyes looking downwards. Blurred empty cream saucer low in foreground. Same warm morning edge light and kitchen bokeh. No other seeds or food, no snail in this CLOSE UP. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/E10-05-v01.png",
+    "originals/E10-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-06-v01.png",
+   "sha256": "db7f4eeb3473702cf8a895e5f9d0731db2ac8ac977901a27e86ed2a12e53a222",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2545584,
+   "returned_at": "2026-12-29T09:23:26Z",
+   "verified_at": "2026-12-29T09:23:26.473603Z",
+   "title": "分一半 · 咔",
+   "observed": "两枚浅色断口隔着一线晨光，拼起来是一整粒。晚点两眼看着自己的两只爪子，歪门牙没有碰到瓜子。",
+   "issue": "这格的瓜子相对脸宽比前格略大。可用作断面与双爪动作参考；从取件到掰开的视频需补拿取动作。",
+   "revision": "db7f4eeb3473702cf8a895e5f9d0731db2ac8ac977901a27e86ed2a12e53a222",
+   "version": 1,
+   "target": "E10-06"
+  },
+  {
+   "no": 77,
+   "item": "E10-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:23:33.357857Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. Image 2 shows his TWO eyes working independently and the brass rack with a single crossbar, image 3 is the exact setting and golden dawn light only. Dramatic NEW COMPOSITION going the other direction. Eye level intimate medium-close shot of the small snail alone. Show FULL snail facing LEFT, gliding off that way across the counter with his head on the LEFT side, his brass luggage rack on the RIGHT now completely EMPTY, as he is leaving after the delivery. A call from behind makes him pause. One eye continues to point LEFT, the other eyestalk arches back toward frame RIGHT in surprise with one eyelid raised. His little mouth makes a very small quizzical O. Three bright yellow cheek dots. Clean silhouette in warm raking light. Under him the speckled counter. Soft defocused sunlit window and jars behind, golden dust motes. Do not show the other character, no hamster, food, dishes, packages, objects or seeds. No limbs. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/N02-03-v02.png",
+    "originals/E10-05-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-07-v01.png",
+   "sha256": "4c0e4f2ed34013cdb81a9b555b3db9e92bb0ea90a8395abcba2b90afde9b36e9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2171989,
+   "returned_at": "2026-12-29T09:24:23Z",
+   "verified_at": "2026-12-29T09:24:23.257014Z",
+   "title": "听见了 · 一眼先回头",
+   "observed": "左眼仍朝前看，右边的眼柄回望，眼皮抬高，嘴缩成小圆。左右脸颊各三点可数。空架与灰青带一目了然。",
+   "issue": "前进方向转为左，罐子也在后方换到画右。下一镜要给眼柄和壳都留转身时间。可复用作反向站位。",
+   "revision": "4c0e4f2ed34013cdb81a9b555b3db9e92bb0ea90a8395abcba2b90afde9b36e9",
+   "version": 1,
+   "target": "E10-07"
+  },
+  {
+   "no": 78,
+   "item": "E10-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:24:32.608030Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  Image 3 provides the exact two sizes, setting, lighting and screen direction at sunrise. Image 4 gives the broken kernel: there are now exactly TWO HALF-PIECES of ONE olive green pumpkin seed, each like a little rounded triangle or D with a flat beige broken edge. NEW SHOT. Tender, intimate close TWO SHOT at snail eye height. On LEFT the snail, turned back around to face RIGHT, raises both his eyes in delighted surprise as a little snack approaches his small open smiling mouth. His brass rack is completely EMPTY. On RIGHT the larger hamster now crouches very low, soft expression of a generous little friend, her furry lopsided face nearly touching him. With ONE small pink right paw, she OFFERS ONE SMALL D-shaped HALF, BROKEN EDGE toward him, at the snail's mouth height. His open little mouth is just short of touching the food. Her OTHER paw rests lower. At the bottom of frame THE OTHER matching small D-shaped HALF remains on the one cream thin teal-rimmed saucer. TWO SMALL HALVES TOTAL, each about the width of the snail's lips. No whole seed anywhere, no other food, no crumbs, empty rack. Focus on their emotional connection, clear negative space between faces. Warm morning crown of rim-light on her fluffy fur, kitchen bokeh and sunlit speckled counter. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E10-05-v01.png",
+    "originals/E10-06-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-08-v01.png",
+   "sha256": "e111213c5dc840ebe1d141505481647c4143054144e18d6451eac1c5bd71b863",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2314362,
+   "returned_at": "2026-12-29T09:25:58Z",
+   "verified_at": "2026-12-29T09:25:58.708687Z",
+   "title": "返程单 · 就送到嘴边",
+   "observed": "架子是空的，半片在爪尖，半片在碟心。断面正好对着逗号张开的嘴，眼神从两处汇到这一口。两位靠近了，嘴还没碰到。",
+   "issue": "手里的半片比碟子里的小，画左眼球内缘挨在一起。若拍视频，留两次伸手的空间，不能让蜗牛瞬间掉头。",
+   "revision": "e111213c5dc840ebe1d141505481647c4143054144e18d6451eac1c5bd71b863",
+   "version": 1,
+   "target": "E10-08"
   }
  ],
  "clock": {
@@ -6402,7 +6836,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 74,
+ "requests": 78,
  "limit": 160,
  "pending": [
   {
@@ -6585,9 +7019,10 @@ window.STUDIO.push({
     "version": 1,
     "guides": [
      "V03-01",
-     "E10-01"
+     "E10-01",
+     "E10-05"
     ],
-    "revision": "b37a04750bc0c1898b748522367911c7dd5951e02e198a780663d0a7a4904c37"
+    "revision": "754db3750b57a751052eb68daeed4720949486ead0da4ba61bc92a01ce11fc7b"
    },
    {
     "id": "L05",
@@ -6740,6 +7175,26 @@ window.STUDIO.push({
      "E08-02"
     ],
     "revision": "8cb6b2afa83fd08426a84a2689c89ca152f90c27fcaa6551f85dc80dbe99b7de"
+   },
+   {
+    "id": "V12",
+    "name": "关了屏的手机",
+    "version": 1,
+    "description": "平躺在内窗台上的大块黑玻璃，一圈圆角薄铜边，短边横跨两只蛾。没有亮屏。正反光时翅上的浅黄月牙映得最清楚。",
+    "revision": "47de0957bf4f9714aaea60a61bd0d6de0dbef9b76357cbf96efeb061d471af74"
+   },
+   {
+    "id": "V10",
+    "name": "一粒南瓜子",
+    "version": 1,
+    "description": "椭圆、扁平、两端收尖，橄榄绿薄皮下是奶白仁。掰开以后有两片，留着不齐的浅色断面。能横放在逗号的架子上。",
+    "guides": [
+     "E04-04",
+     "E10-02",
+     "E10-06",
+     "E10-08"
+    ],
+    "revision": "875c8824549bf3ede3ddb25a86095efd0e5a4400d0ac214ae6a805a693aca56b"
    }
   ],
   "stories": [
@@ -6988,6 +7443,56 @@ window.STUDIO.push({
     "ending": "鼓着一边脸的晚点往旁边挪一步。踏踏也挪一步，对着那张脸小声发令。都坐稳了？",
     "version": 1,
     "revision": "b7b2766352066110b0e8ea8aabf6d12dc6304e2ed6f32b07814bef7b8181cbc2"
+   },
+   {
+    "id": "S21",
+    "series": "TOOLS",
+    "cast": [
+     "P04",
+     "T08"
+    ],
+    "title": "弹簧二重奏",
+    "logline": "人一出门，抽屉深处响起一长一短的两声。夹生开合弹簧，尺半伸缩钢尺，各自想等对方停下再练琴。",
+    "ending": "两个越让越快，抽屉快被敲开了。终于合上最后一拍。安静里，最里头一枚回形针慢悠悠地滚下来，叮。",
+    "version": 1,
+    "revision": "70a3ebc1c7f9b0c3d937f7eaae5f64942d15e64586fec513f28db54dcf71e5f2"
+   },
+   {
+    "id": "S22",
+    "series": "MIST",
+    "cast": [
+     "F05"
+    ],
+    "title": "寻人启事",
+    "logline": "呵气照着玻璃上一个小手印描边。画到小指时，原来的水汽干了。一年四季，她一直留意那只手。",
+    "ending": "下回终于等来的掌印，比她记住的大了一圈。她重新描了一遍，把去年那只留在掌心。全篇不露脸也不说话。",
+    "version": 1,
+    "revision": "a5f97ac8a87c48ba3e9d100a9b349a6863fa5ca0d1569e4de756081260a3e4a2"
+   },
+   {
+    "id": "S23",
+    "series": "SLOW",
+    "cast": [
+     "N02",
+     "P04"
+    ],
+    "title": "不许带走",
+    "logline": "晾衣绳上只剩一只小黄袜子。夹生怎么也不肯让逗号取件，说要等另一只一起走。",
+    "ending": "逗号背着货停稳。另一只黄袜子早就在他背上，慢得没被发现。夹生一松口，两只袜子一上一下刚好对了脚尖。",
+    "version": 1,
+    "revision": "b27fba7bafab8485dbd22e58d0ecbfd7a37c5a9ea0df5211b88f1f670ab1f4d7"
+   },
+   {
+    "id": "S24",
+    "series": "NITE",
+    "cast": [
+     "M01"
+    ],
+    "title": "门缝里的同事",
+    "logline": "绒灯给冰箱里的小灯送去一张花瓣做的席子。门一关，她在黑暗里听了一会儿。跟自己换班的家伙根本没来。",
+    "ending": "门开，小灯准时亮起。门合，准时熄灭。她在门外贴着胶条小声请教。您是怎么做到一躺下就睡着的？",
+    "version": 1,
+    "revision": "c881c1e9580ee31e67bab585a9cc42376cd9fd8c8d5e72cad1f9ce88646a441e"
    }
   ],
   "performances": {
@@ -7028,6 +7533,11 @@ window.STUDIO.push({
      "panel": "E10-02",
      "label": "分头看",
      "direction": "上眼皮先别动。一眼看顾客，一眼看她手下的货，让小心思迟半拍才露出来。"
+    },
+    {
+     "panel": "E10-07",
+     "label": "一眼先回头",
+     "direction": "想走的眼睛别眨，另一边的眼皮一下抬起来。等两只眼睛都回头了，再带动身体。"
     }
    ],
    "D03": [
@@ -7057,6 +7567,11 @@ window.STUDIO.push({
      "panel": "E10-03",
      "label": "送到这儿",
      "direction": "大脸先贴住台面。笑只留在门牙那边，指尖比视线晚到，声音从牙缝里挤出来。"
+    },
+    {
+     "panel": "E10-06",
+     "label": "掰开",
+     "direction": "两只爪子朝反方向拉，胡须跟着绷紧。等手已经分开了才算好要给谁。"
     }
    ],
    "F05": [
