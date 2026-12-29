@@ -70,6 +70,14 @@ open "$album"
 
 手册放在 `review-data/002/workbooks-…/` 中，只引用项目里的原图，不访问个人审阅记录。目录名按内容生成，相同内容重复执行只会核验，不会覆盖已有改动。移动工作副本时请保持相对路径，跨设备交接单个角色或单集可按下文生成带图包。
 
+可选的整卷检查使用本机 Chrome 离线打开每份工作册，分别核对展开和收起时的排版、交叉跳转、图像、镜头表、帧数和浏览器读出的字幕时间。它只读实际交付的工作册，不载入用户的浏览器配置。
+
+```sh
+python3 -m pip install --target .tmp/qa -r requirements-test.txt
+book=$(PYTHONPATH=.tmp/qa python3 -B run.py workbooks 002)
+PYTHONPATH=.tmp/qa python3 -B tests/workbook_checks.py "$book"
+```
+
 ## 单个角色的工作册
 
 ```sh
