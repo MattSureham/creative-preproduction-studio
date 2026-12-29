@@ -49,7 +49,9 @@
       "E14",
       "E15",
       "E16",
-      "E17"
+      "E17",
+      "E18",
+      "E19"
     ],
     "sets": [
       "L01",
@@ -63,7 +65,8 @@
       "L09",
       "L11",
       "L13",
-      "L16"
+      "L16",
+      "L19"
     ],
     "props": [
       "V01",
@@ -79,13 +82,15 @@
       "V13",
       "V14",
       "V15",
-      "V17"
+      "V17",
+      "V18",
+      "V19"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 117,
+  "count": 125,
   "attempts": [
     {
       "no": 1,
@@ -3973,6 +3978,282 @@
       "bytes": 2353813,
       "returned_at": "2026-12-29T10:29:23Z",
       "verified_at": "2026-12-29T10:29:23.506680Z"
+    },
+    {
+      "no": 118,
+      "item": "L16-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:29:47.483742Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A reusable shot of a setting for two small characters. Background ONLY. Remove all creatures and lights attached to them. NO character at all in frame. This is a new tiny patch of kitchen window glass, at the very end of a rain shower. We look FROM INSIDE the kitchen through a vertical, evenly misted pane OUT to an out-of-focus garden from the references. Exact high quality glass and liquid textures in references, atmosphere of the first. A sharp veil of silver-blue FOG across the entire foreground like satin. A very sparse few pinhead drops of water with pearly caustics on the window. ONE distinctive single long tapered vertical rivulet of rain trickling at 80% of the width on the RIGHT edge. Empty center. Hazy garden bokeh, muted soft blue and teal tones and just a SLIVER of muted turquoise railing low across the bottom. A wash of diffuse pale apricot sunset at upper LEFT, wet foliage soft out of focus. The central fog is blank, no marks made by anyone yet, consistency of condensation you could draw on. Stillness, liminal late afternoon. Camera normal to the surface, macro lens, frame entirely filled with window, zero window frame. No bright orange bubble, no creature, no illustration. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-02-v01.png",
+        "originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/L16-01-v01.png",
+      "sha256": "5e518b219c00cc5f838bb3c173b80d323065e757d22248a78c564dd645f2d135",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2813785,
+      "returned_at": "2026-12-29T10:30:29Z",
+      "verified_at": "2026-12-29T10:30:29.438274Z"
+    },
+    {
+      "no": 119,
+      "item": "G07-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:30:37.994862Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Anatomical detail reference for animation. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 helps with toe count. Image 3 is the condensed window. Show ONLY ONE beautiful, lilac front foot of this gecko, pressed lightly against the far side of a clear pane of glass. Macro AS SEEN FROM UNDERNEATH, SOLE VIEW, perpendicular to the pane. A single slender pale lilac wrist comes from the RIGHT edge of frame and ends in one fan shaped foot, smooth cream palm with purple pebbled edges and five separate slim lilac digits. Tips round, each of the five toes ends in a warm buttery yellow oval pad, clearly spread apart like five petals. Each pad has extremely fine parallel adhesion ridges. Five yellow pads EXACTLY in total. The lowest LEFTWARD toe is the tiniest of the five, in the lower LEFT. Do not show any other body parts, no head, no tail, no other feet or animals. Focus on the compressed suction pad texture where pads touch the glass surface. Little beads of dew around the outside of the foot and a hazy silver blue glass gradient behind. The palm and pads are crisp and in focus. No tile or plants in focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png",
+        "originals/G07-02-v02.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/G07-03-v01.png",
+      "sha256": "4cab2437e2a6a4cbd530502e7e97bc554ee50bd36797598fc01d6bdf6a956e39",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2746673,
+      "returned_at": "2026-12-29T10:31:23Z",
+      "verified_at": "2026-12-29T10:31:23.232524Z"
+    },
+    {
+      "no": 120,
+      "item": "F05-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:31:33.204852Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 2 confirms exact tail connection and proportions in cool light, image 3 for the foggy glass background. A NEW SIDE view performance study, entire figure in frame. Imagine this transparent manta is shyly REACHING OUT as far as possible to touch a new friend just out of frame to screen RIGHT, using the very tip of her nearer broad fin. One curved fin swept back in the air for balance, the other stretching almost horizontally across the foreground to screen RIGHT like an offered fingertip, single narrowing wingtip, NO arms, NO fingers. Face on the RIGHT side of the body looking to the right in a tiny three-quarter view with soft upward-curved eyes, small hesitant closed smile and blush. Round front, two thin translucent wing-fins, beautiful water caustics, tail drifting away to screen LEFT; only ONE clear bubble at its tip with orange light inside. Small drops on top of head. Empty space between the outstretched fin and right frame edge. Soft foggy window, no objects, absolutely NO animals or hands. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/F05-02-v01.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/F05-03-v01.png",
+      "sha256": "c57277382e4d258a8241f39228749c929bfa1c2208c2a4cf0b17059b7e192108",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2528630,
+      "returned_at": "2026-12-29T10:32:24Z",
+      "verified_at": "2026-12-29T10:32:25.097341Z"
+    },
+    {
+      "no": 121,
+      "item": "G07-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:32:32.853659Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. An animation anatomy and pose study showing the UNDERSIDE of a single small gecko, clinging to the other side of vertical GLASS. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 for face, image 3 for SOLES. A ventral view of the entire silhouette, gecko head tilted at lower LEFT, tail curling at upper RIGHT. Both front and back feet on the glass between his soft pale belly and us. Four limbs total. Exactly FIVE distinct round yellow toe pads on each foot, no more, like image 3 only MUCH smaller and splayed elegantly around the belly. Show cream belly, white underside of jaw and the soft inside of curled tail. His three dark orange back stripes are barely visible as a little orange stripe at each FLANK. The pale belly is plain, NO orange across belly. He turns his head slightly SIDEWAYS against the glass to gaze through it at us out of one beautiful half-lidded amber cat eye, showing his little crooked smile. Keep entire gecko in frame on the window from image 4, left rim lit with peach light, recognizable pose and proportions of image 1 FROM THE OTHER SIDE. Glass is clear enough for all soft details to be seen. No plants or foreground objects in focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png",
+        "originals/G07-02-v02.png",
+        "originals/G07-03-v01.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/G07-04-v01.png",
+      "sha256": "a5bd98c472ddded4eaf7ab616ea29aa9b75b1b3220f83c0bfb4ba4cca14423d4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2688985,
+      "returned_at": "2026-12-29T10:33:19Z",
+      "verified_at": "2026-12-29T10:33:19.371734Z"
+    },
+    {
+      "no": 122,
+      "item": "E16-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:33:38.643528Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. An entirely NEW scene of the gecko, a wide establishing view through the foggy window in IMAGE 3. A delicate cool silver-blue misty kitchen window at the end of the rain, muted leaf shadows and teal railing low along the bottom edge, a diffuse apricot glow at upper left, pinhead drops of condensation. We always look from indoors outwards, sharp dew on the inside pane, filtered light and bluish haze on the far side. Important framing change: Move the entire little gecko over to the UPPER RIGHT. Leave at least half the frame EMPTY window with apricot light on mist, soft distant cool leaf shadows. A much SMALLER nearly vertical upside-down gecko descending the outside of the pane. Rotate him so his body is nearly VERTICAL with tail above him reaching up out of shot, his head hanging straight DOWN, nose tilted at a slight angle towards bottom left. Show his CREAM BELLY, soles and one turned cheek through the fog like image 1, hidden orange back bars (image 2 shows his back only for identity) and the pressed little fanned yellow pads of image 4. Two front legs each with FIVE little yellow tips, back limbs recede behind the fog. One relaxed half-lidded golden eye has just opened to look DOWN in mild curiosity at something offscreen. Do NOT repeat the sideways pose in image 1. His forehead and little face closest to the glass, head near x=69%, y=46%, relatively sharp. The rest fades away into a SOFT MILKY HAZE of condensation, not a clear window. A thin winding raindrop track falls vertically near the RIGHT EDGE of the frame. No creature on the inside yet. Delicate silence. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-04-v01.png",
+        "originals/G07-01-v02.png",
+        "originals/L16-01-v01.png",
+        "originals/G07-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E16-01-v01.png",
+      "sha256": "3d8668feb98a3624c516e25b82499cbecee52eab78296c86079d91c8a3cdf1f2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2797700,
+      "returned_at": "2026-12-29T10:34:49Z",
+      "verified_at": "2026-12-29T10:34:49.422677Z"
+    },
+    {
+      "no": 123,
+      "item": "E16-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:35:04.165855Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is the sole of a small gecko, a cream palm framed by lilac pebbled skin with a fan of five individual digits. Exactly FIVE buttery yellow oval pads with delicate parallel ridges, three fanned above and two toward the lower left, the LOWEST toe is smallest. The wrist extends off-screen out of the RIGHT edge. A delicate cool silver-blue misty kitchen window at the end of the rain, muted leaf shadows and teal railing low along the bottom edge, a diffuse apricot glow at upper left, pinhead drops of condensation. We always look from indoors outwards, sharp dew on the inside pane, filtered light and bluish haze on the far side.  NEW composition. A movie close up at a little DISTANCE. On the RIGHT HALF of the frame, this one pale wrist with five buttery fingertips in a small fan is just pressing against the FAR SIDE of the cold misted window. Foot fills 55 percent of frame width, with left third of frame ENTIRELY EMPTY. All five separate fingers as in image 1, turned a bit so the very smallest bottom left yellow toe now lands near horizontal center at x=50%, y=65%. The four larger pads are already flat to the glass; the little one just gently alights. Only where the fingers actually touch can they be seen clearly through the fog, the rest of the palm and the wrist are soft, MILKY, hazy lavender on the far side, quickly fading away into the silver fog like the leg in image 2. A delicate pale glow under each toe where the setting sun touches it. The mist on the pane is still COMPLETE, no clear patch yet, no animal or other body part in view, NO face, NO other foot, NO person, no ghostly face in the background. Sparse pinhead drops on glass. Same apricot light and rain streak in the far right margin as image 3. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-03-v01.png",
+        "originals/E16-01-v01.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E16-02-v01.png",
+      "sha256": "da4091a1a981584352cd79f3b108467ebe8004d519ff1bfc23367466cfc80ca4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2736171,
+      "returned_at": "2026-12-29T10:35:49Z",
+      "verified_at": "2026-12-29T10:35:50.064985Z"
+    },
+    {
+      "no": 124,
+      "item": "E16-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:36:10.837179Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 2 for one lilac gecko foot with exactly FIVE yellow pads. Use image 3 as the immediately preceding establishing shot and scene layout. Keep the same single pale lilac underside of foot seen through misty glass to SCREEN RIGHT, its lowest toe at (57%,62%) the tiny one closest to the new visitor. ONLY THE FOOT of the gecko here. The soft apricot sunset, the teal low railing and vertical rain trail on the far right CONTINUE across the image. NEW ACTION: On THIS (inside) side of the window a delicate little manta has glided in FROM THE LEFT. Show her in CLEAR sharp profile facing RIGHT towards the SMALLEST TOE. New startled pause, one arched navy eye a tiny bit higher than the other and a small amazed O mouth. Translucent blue FIN HAS ONLY JUST BEGUN TO UNFURL towards the lowermost small toe; a VISIBLE GAP of blue glass between them, they are NOT touching yet! She has tucked her other flowing fin upwards behind her. Foreshorten her curving tail in a graceful half-loop beneath her, enclosing the ONE amber orb in the trailing bubble to extreme lower left. Her head alone is half the size of the foot, keep the curved tail and fins as much in frame as possible. Image 4 for eyes and glowing tail, image 5 for scene. No clear round patch on the window yet. Do not add heads behind the glass, no humans, no waving hands. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/F05-03-v01.png",
+        "originals/G07-03-v01.png",
+        "originals/E16-02-v01.png",
+        "originals/F05-01-v01.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E16-03-v01.png",
+      "sha256": "2f093160347b29232fa2ba4aadf738f89c48cc0802f4b522dc83a5d79261e8ce",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2773665,
+      "returned_at": "2026-12-29T10:37:05Z",
+      "verified_at": "2026-12-29T10:37:06.025710Z"
+    },
+    {
+      "no": 125,
+      "item": "E16-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:37:30.303544Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. EXTREME MACRO INSERT. Move the camera dramatically CLOSER to the lowest of the five pads in image 3, to show ONLY the two extremities intimately meeting on opposite sides of the same misted glass. NO faces, no eyes, no heads, no tail bulbs. The entire scene is just one tiny expressive touch. From the RIGHT into the CENTER, the ONE lowest tiny yellow gecko fingertip of image 1 is pressed against the far side, finger angled slightly down and to the left. Warm yellow with clear curved fine closely spaced parallel adhesive ridges, attached to a lilac pebbled finger which emerges at right edge. It takes up 28% of frame width. Second pad at most a very blurry hint high at top. From the LEFT edge a single tapering smooth thin translucent BLUE MANTA FIN like the one projecting to the right in image 2, extending from OFFSCREEN, reaches to touch the middle of that pad. It almost seems to glow with an iridescent opal sheen. ONLY THE LAST PART OF THE SINGLE FIN TIP. The point where they meet EXACTLY IN THE CENTER OF THE FRAME at the glass creates a round transparent clearing in the condensation, beaded round the rim with tiny droplets, just the size of that yellow pad. Razor glint of white between the sky blue and the warm yellow showing the pane of glass separating them. NO reaching through it. Image 4 background color only, soft cool blue condensation around the circle, a warm light in upper left. A tender fragile moment. No floating orb, no human. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/G07-03-v01.png",
+        "originals/F05-03-v01.png",
+        "originals/E16-03-v01.png",
+        "originals/L16-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E16-04-v01.png",
+      "sha256": "76ac35beb4319c3a7f23473c8222cd58f2ec02858a9a7f778a51b96c00632dc9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2465511,
+      "returned_at": "2026-12-29T10:38:21Z",
+      "verified_at": "2026-12-29T10:38:21.838675Z"
     }
   ],
   "completed": [
@@ -4091,7 +4372,15 @@
     "E15-01",
     "E15-02",
     "E15-03",
-    "E15-04"
+    "E15-04",
+    "L16-01",
+    "G07-03",
+    "F05-03",
+    "G07-04",
+    "E16-01",
+    "E16-02",
+    "E16-03",
+    "E16-04"
   ],
   "plan": {
     "M01-01": {
@@ -5942,6 +6231,137 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "G07-04": {
+      "refs": [
+        "G07-01_r2",
+        "G07-02_r2",
+        "G07-03",
+        "L16-01"
+      ],
+      "input_sha256": "c3987c9c83b4869f30fae92b240001ff886cbbc6d6dd154c783d8b5cdaf95849",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "V18-01": {
+      "refs": [
+        "T08-01",
+        "E08-01"
+      ],
+      "input_sha256": "d7d0cbf3eaed78529e9d42ff444e24f746c4dc7f8554fd5a2f0a5e24b1e40723",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E16-01": {
+      "refs": [
+        "G07-04",
+        "G07-01_r2",
+        "L16-01",
+        "G07-03"
+      ],
+      "input_sha256": "44fad7a7d57ad0f4b72ec4b4fe3ab064938ce75c251d5562ccdb5bac55869fa0",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E16-02": {
+      "refs": [
+        "G07-03",
+        "E16-01",
+        "L16-01"
+      ],
+      "input_sha256": "21fdb0784693212e1921c85a59437af1563a452a5a45c3f7c99f3c713ba5a24b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E16-03": {
+      "refs": [
+        "F05-03",
+        "G07-03",
+        "E16-02",
+        "F05-01",
+        "L16-01"
+      ],
+      "input_sha256": "b043a4424873409aa9ddb22dc5535213951efbf1aa49a61a97619be3ff6988bc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "M01-05": {
+      "refs": [
+        "M01-01",
+        "M01-02",
+        "M01-03"
+      ],
+      "input_sha256": "588335a5f6b58f36965d3bad740078cc35c4efc2f82f6f10d1c22c76933856b5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "V19-01": {
+      "refs": [
+        "V01-01",
+        "V12-01"
+      ],
+      "input_sha256": "a5b344cd45d7be16e5d88601d29f0ea46b7bcd97529103383f6a9ed48e224594",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E16-04": {
+      "refs": [
+        "G07-03",
+        "F05-03",
+        "E16-03",
+        "L16-01"
+      ],
+      "input_sha256": "e5658364666847a9fa5064c5543d2eb6e34fcd651eeb691afae1967a533cd3b1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -5963,13 +6383,15 @@
     "E15 乱了拍子 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T10:29:39.575077Z",
+  "last_check": "2026-12-29T10:38:37.549184Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "L16-01",
     "N02-04",
-    "V17-01"
+    "V17-01",
+    "V18-01",
+    "M01-05",
+    "V19-01"
   ],
   "current": "待选下一项",
   "profile_binding": {
