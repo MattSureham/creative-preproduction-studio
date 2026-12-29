@@ -332,6 +332,40 @@ def printed_pages(p):
     return count
 
 
+def check_pairs(p, data):
+    for s in data["stories"]:
+        if not s.get("quality") or len(s["shots"]) < 2:
+            continue
+        sid = s["id"]
+        page = len(s["pages"])
+        goto(p, "002", f"story/{sid}/{page}")
+        href = f"pair/{sid}/{page}"
+        p.locator(f".reading a[href$='/{href}']").click()
+        box = p.locator(".ccCompare")
+        box.wait_for()
+        decoded(p)
+        chosen = s.get("pair", {}).get("shots", [1, len(s["shots"])])
+        pics = box.locator(".compareItem .picture")
+        items = [s["shots"][n - 1]["art"]["item"] for n in chosen]
+        assert [pics.nth(k).get_attribute("data-val") for k in range(2)] == items
+        assert box.locator(".ccMatch").count() == 2
+        if s.get("pair"):
+            assert s["pair"]["note"] in box.inner_text()
+        if sid == "E03":
+            slot = box.locator('select[data-frame-slot="1"]')
+            slot.select_option("E03-01")
+            assert pics.last.get_attribute("data-val") == "E03-01"
+            assert pics.first.get_attribute("data-val") == "E03-01_r2"
+            pics.last.click()
+            assert p.locator("#modal .canvas img").get_attribute("src").endswith("E03-01-v01.png")
+            p.keyboard.press("Escape")
+            box.locator("[data-do=reset-pair]").click()
+            assert pics.last.get_attribute("data-val") == items[1]
+        box.locator(f"a[href$='/story/{sid}/{page}']").click()
+        p.wait_for_selector(f".ccPage[data-page='{sid}-P{page:02}']")
+        assert p.evaluate("localStorage.length") == 0
+
+
 def check_rehearsal(p, data):
     # 用真实分镜验证逐帧进度、选用版本、同格两句和隐藏字幕。
     for story in data["stories"]:
@@ -444,7 +478,8 @@ def inspect_real(browser, entry):
         p.wait_for_selector(".sillCover")
     check_navigation(p, data)
     check_rehearsal(p, data)
-    print("QA · 全卷翻页、单页打印和按秒试读通过", flush=True)
+    check_pairs(p, data)
+    print("QA · 全卷翻页、单页打印、按秒试读和选版对照通过", flush=True)
     for person in data["cast"]:
         visit("cast/" + person["id"])
         amount = len([k for k in keys if k.startswith(person["id"] + "-")])
@@ -579,6 +614,7 @@ def inspect_real(browser, entry):
             "cast/G07",
             "story",
             "story/E01",
+            "pair/E03/1",
             "shots/E01/2",
             "world",
             "pitch",

@@ -3,7 +3,7 @@
 window.makeComicDesk = function (api) {
   const {data:d, base, add, entry, last, esc, pad, tc, textList, btn, anchor, route, src,
     heading, crumb, reviewBtn, picture, frame, alternatives, im, reference, imageCaption, sourcePanel,
-    castPage, shelf, proof, show} = api;
+    castPage, compareFrames, shelf, proof, show} = api;
   const b=d.book, w=b.universe, ctx=d.project.comic, cast=d.cast, eps=d.stories;
   const key=JSON.stringify([ctx.universe,ctx.branch,ctx.style,ctx.production]);
   const matches=x=>!!x && Object.keys(ctx).every(k=>ctx[k]===x[k]);
@@ -19,7 +19,7 @@ window.makeComicDesk = function (api) {
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
   const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
-  const section=view=>({shots:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
+  const section=view=>({shots:'story',pair:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
   const title=(view,id)=>((section(view)==='story'&&episodes.get(id)?.title) ||
     (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
   const scopes=[[w.id,w.name],...[...b.sets,...b.props,...b.series].map(x=>[x.id,x.name])];
@@ -205,7 +205,7 @@ window.makeComicDesk = function (api) {
   function reader(s,n) {
     const pg=s.pages[Number(n)-1]||s.pages[0];
     return `<div class="reading ${fitted?'fit':''}">
-      <div class="spread">${anchor('story/'+s.series,'← '+esc(series.get(s.series).name),'lineLink')}${label(s.id+'　/　'+meta(s))}</div>
+      <div class="spread">${anchor('story/'+s.series,'← '+esc(series.get(s.series).name),'lineLink')}${label(s.id+'　/　'+meta(s))}${ready(s)&&s.shots.length>1?anchor('pair/'+s.id+'/'+pg.number,'两格对照 ↗','lineLink'):''}</div>
       <div class="readHead"><h1>${esc(s.title)}</h1><div class="actions">
        <button id="fit" class="outline" data-do="fit" aria-pressed="${fitted}">${fitted?'放大排版':'整页适配'}</button>
        <button id="letters" class="outline" data-do="lettering" aria-pressed="${lettering}">${lettering?'隐藏台词':'显示台词'}</button>
@@ -290,6 +290,13 @@ function world(id) {
       head(d.project.edition,'住户手册',anchor('world','场景与设定 ↗','outline'))+
       `<div class="ccGrid">${cast.map(p=>actor(p,true)).join('')}</div>`;
     const s=episodes.get(id);
+    if(view==='pair'&&s&&ready(s)&&s.shots.length>1) {
+      const page=s.pages[Number(n)-1]?.number||1;
+      return `<section class="ccCompare">
+        <div class="spread">${anchor('story/'+s.id+'/'+page,'← 回《'+esc(s.title)+'》第 '+page+' 页','lineLink')}${btn('reset-pair',s.id,'恢复推荐对照','textBtn')}</div>
+        ${compareFrames(s,true)}
+      </section>`;
+    }
     if(view==='story')return s?reader(s,n):directory(id);
     if(view==='shots'||view==='script')return s?shot(s,n):directory();
     return home()

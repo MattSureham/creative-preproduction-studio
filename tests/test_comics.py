@@ -245,6 +245,17 @@ class Productions(unittest.TestCase):
         self.assertNotIn("E03-01-v01.png", html)
         self.assertIn('type="checkbox"', html)
 
+    def test_suggested_comparison_uses_two_distinct_in_range_panels(self):
+        from comics import episode_data
+
+        story = read_json(self.folder / "stories/E01.json")
+        with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+            path = Path(tmp) / "E01.json"
+            for chosen in ([1, 1], [0, 2], [4, 5], [1], [False, 2]):
+                write(path, dict(story, pair={"shots": chosen, "note": "试比"}))
+                with self.assertRaisesRegex(ValueError, "推荐对照"):
+                    episode_data(path, self.graph["book"], self.ledger["context"])
+
     def test_intentional_short_last_page_never_pads_or_loses_a_panel(self):
         from comics import episode_data
         from reader import reader
@@ -253,6 +264,7 @@ class Productions(unittest.TestCase):
             return episode_data(path, self.graph["book"], self.ledger["context"])
 
         template = read_json(self.folder / "stories/E09.json")
+        template.pop("pair", None)
         with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
             path = Path(tmp) / "E09.json"
             for n in (1, 2, 3):

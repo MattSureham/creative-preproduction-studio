@@ -99,7 +99,7 @@
     }
     comics = d.book ? window.makeComicDesk({
       data, base, add, entry, last, state, esc, pad, tc, textList, byId, btn, anchor, route, src, heading, crumb,
-      reviewBtn, picture, frame, alternatives, im, reference, imageCaption, sourcePanel, castPage, shelf, proof,
+      reviewBtn, picture, frame, alternatives, im, reference, imageCaption, sourcePanel, castPage, compareFrames, shelf, proof,
       show: () => render(false), keys: () => parts()
     }) : null;
     storeKey = 'chaosheng.desk.v1.' + batch + '.' + d.brief + (comics ? '.' + comics.key : '');
@@ -231,25 +231,28 @@
 
 
   function compareFrames(s, open = false) {
-    if (!s.pair) return '';
-    const wanted = s.pair.shots.map(n => s.id + '-' + pad(n));
+    const pair = s.pair || (comics && s.shots.length > 1 ? {
+      shots: [1,s.shots.length], note: '对照开头和结尾，也可以选取同一画格的两版。'
+    } : null);
+    if (!pair) return '';
+    const wanted = pair.shots.map(n => s.id + '-' + pad(n));
     if (!wanted.every(id => frame(id))) return '';
     const pool = s.shots.flatMap(t => alternatives(t.id));
     const chosen = compare['pair/' + s.id] ||= wanted.map(id => frame(id).item);
-    const suggested = chosen.every((id, n) => im(id)?.target === wanted[n]);
+    const suggested = chosen.every((id, n) => comics ? id===frame(wanted[n]).item : im(id)?.target === wanted[n]);
     const pane = (id, n) => {
       const pic = im(id), t = s.shots.find(t => t.id === pic.target);
-      const opts = pool.map(i => `<option value="${i.item}" ${id===i.item?'selected':''}>${i.target} · ${version(i.version)}　${esc(i.title)}</option>`);
+      const opts = pool.map(i => `<option value="${i.item}" ${id===i.item?'selected':''}>${i.target} · ${version(i.version)}${comics?(i===frame(i.target)?' · 选用':' · 备查'):''}　${esc(i.title)}</option>`);
       return `<div class="compareItem"><div class="spread">
         <span class="folio">${n?'乙':'甲'}</span>
-        <select aria-label="镜头对照${n?'乙':'甲'}" data-story="${s.id}" data-frame-slot="${n}">${opts.join('')}</select>
-      </div>${picture(pic,'wide')}
+        <select aria-label="${comics?'画格':'镜头'}对照${n?'乙':'甲'}" data-story="${s.id}" data-frame-slot="${n}">${opts.join('')}</select>
+      </div>${picture(pic,comics?'ccPanel':'wide')}
       <div class="spread under">${anchor('shots/'+s.id+'/'+t.number,t.id+'　'+tc(t.start)+' ↗','lineLink')}${reviewBtn(entry('image',id),'原图')}</div>
-      <p>${esc(t.action)}</p><p class="issue">${esc(pic.issue)}</p></div>`;
+      <p>${esc(t.action)}</p>${comics?`<p class="ccMatch">连戏　${esc(t.match)}</p>`:''}<p class="issue">${esc(pic.issue)}</p></div>`;
     };
     return `<details class="framePair" ${open?'open':''}>
-      <summary>两镜对照　${chosen.map(id=>im(id).target).join('　⇄　')}</summary>
-      <p>${suggested?esc(s.pair.note):'可任意选取两个镜头或同镜两版。原图与分镜分别审阅。'}</p>
+      <summary>${comics?'画格对照':'两镜对照'}　${chosen.map(id=>im(id).target+(comics?' '+version(im(id).version):'')).join(comics?' ⇄ ':'　⇄　')}</summary>
+      <p>${suggested?esc(pair.note):comics?'选取本集任意两格或同格两版。更换对照图不改变排版与审阅状态。':'可任意选取两个镜头或同镜两版。原图与分镜分别审阅。'}</p>
       <div class="two">${chosen.map(pane).join('')}</div></details>`;
   }
 
@@ -627,6 +630,9 @@
         $('.lightLeft button[data-do=size]', modal).textContent = on ? '适合窗口' : '原尺寸';
         break;
       }
+      case 'reset-pair':
+        delete compare['pair/' + val];
+        return render(false);
       case 'pick': {
         const [id, k] = val.split('|');
         compare[id.split('-')[0]][+k] = id;

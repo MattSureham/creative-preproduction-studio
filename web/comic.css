@@ -254,3 +254,23 @@
 .ccPitches .ccBeats ol { margin:16px 0 0; padding:0; list-style:none }
 .ccBeats li { display:grid; grid-template-columns:50px 1fr; align-items:baseline; gap:6px; border-top:1px solid var(--rule); padding:8px 0; font-size:14px; line-height:1.8 }
 .ccBeats b { font-size:13px; color:var(--red); font-variant-numeric:tabular-nums }
+.ccCompare { width:min(100%, 1050px); margin:auto }
+.ccCompare>.spread { margin:0 0 18px; flex-wrap:wrap; gap:8px }
+.ccCompare .compareItem { min-width:0 }
+.ccCompare .compareItem .ccPanel { margin-top:12px }
+.ccCompare .ccMatch { color:var(--deep) }
+.ccCompare .framePair .two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:clamp(9px,2vw,24px) }
+.ccCompare .framePair .under { flex-wrap:wrap }
+.ccCompare .framePair select { min-width:0; max-width:calc(100% - 40px) }
+@media(max-width:610px) {
+  .ccCompare .framePair { padding:10px 8px }
+  .ccCompare .framePair .spread { gap:4px }
+  .ccCompare .framePair p,.ccCompare .framePair .lineLink { font-size:13px }
+  .ccCompare .framePair summary { font-size:13px; letter-spacing:0 }
+  .ccCompare .framePair select { padding:5px 2px; max-width:100%; font-size:12px }
+  .ccCompare .framePair .folio { display:none }
+}
+.ccCompare .issue::before { content:"目检　" }
+@media screen and (min-width: 760px) {
+ .ccCompare { max-width:clamp(680px, 200dvh - 640px,1050px) }
+}

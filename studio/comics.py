@@ -147,6 +147,18 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         "总时长或封面不匹配 " + eid,
     )
     require(set(sum((t["cast"] for t in shots), [])) == set(data["cast"]), "有角色未出场 " + eid)
+    if "pair" in data:
+        pair = data["pair"]
+        wanted = pair.get("shots") if isinstance(pair, dict) else None
+        require(
+            isinstance(wanted, list)
+            and len(wanted) == 2
+            and all(type(i) is int and 1 <= i <= len(shots) for i in wanted)
+            and wanted[0] != wanted[1]
+            and isinstance(pair.get("note"), str)
+            and pair["note"].strip(),
+            "推荐对照需指定本集中不同的两格和对照说明 " + eid,
+        )
     data["shots"] = shots
     data["frames"] = list(range(1, len(shots) + 1))
     data["pages"] = [
