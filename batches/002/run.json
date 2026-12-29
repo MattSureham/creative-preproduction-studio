@@ -35,22 +35,26 @@
     "stories": [
       "E01",
       "E02",
-      "E03"
+      "E03",
+      "E04"
     ],
     "sets": [
       "L01",
       "L02",
-      "L03"
+      "L03",
+      "L04"
     ],
     "props": [
       "V01",
-      "V02"
+      "V02",
+      "V03",
+      "V04"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 19,
+  "count": 26,
   "attempts": [
     {
       "no": 1,
@@ -656,6 +660,235 @@
       "bytes": 1856835,
       "returned_at": "2026-12-29T07:36:48Z",
       "verified_at": "2026-12-29T07:36:48.453187Z"
+    },
+    {
+      "no": 20,
+      "item": "E03-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:37:48.064368Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. New dynamic wide storytelling shot: the entire duckling on the LEFT third is proudly marching toward the lower left of frame, straight and tall like a very serious little parade leader, one orange webbed foot lifts, one planted. A slight smile and chest out. The main storytelling feature is a CLEAR trail of about FIVE distinct, regularly spaced WATER PRINTS of its duck feet on the glossy pale sage green kitchen tiles. Each is a thin puddle the shape and size of a three-toed webbed duck foot, a little darker sage than the floor with a bright specular wet edge, broad ends with three tips pointing towards the duck, following close behind him to the upper right corner. They look like fresh wet footprints, transparent, not paint. Elevated front three-quarter from a couple of feet away, leave space for this diagonal line, warm sunlight stripes, cream kitchen cupboard plinth in the top background, no objects. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-01-v01.png",
+      "sha256": "c4124ad814b41ced5ede0572ac0e95cb460e0b7cf97ec4ff6aea198184b846f4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2163382,
+      "returned_at": "2026-12-29T07:38:45Z",
+      "verified_at": "2026-12-29T07:38:45.648523Z"
+    },
+    {
+      "no": 21,
+      "item": "E03-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:39:07.490578Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Image 1 is the exact animation film frame to correct, image 2 is the already correct front view of this same duckling with THREE toes. Preserve first image exactly except fix only the orange foot that is lifted off the floor at the left and the shape of the trail of water. In image 1 the raised orange foot incorrectly has only two tips; rotate it so its sole faces the camera, give this fan-shaped lifted webbed foot THREE very clearly separated rounded orange toe tips spread wide with two scalloped notches between the tips just like image 2's feet. BOTH FEET show THREE forward toes each. The water tracks trailing behind on floor should be wet silhouettes of the duck's sole, each shaped like a small TRIANGULAR DUCK FOOT with THREE FANNED, ROUNDED TOES pointing toward the lower left and only ONE short heel pointing to upper right, little scallops in the web between toes, one marching line into distance. Transparent wet water, no ink. Do not change the beak, face, brown tuft, body proportions, camera angle, pose or kitchen. One square full-bleed stylized 3D animated cinematic still, no text, no other subjects or props.",
+      "refs": [
+        "originals/E03-01-v01.png",
+        "originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-01-v02.png",
+      "sha256": "d8c1db5bb0e2ee1f43a6f316c46143a14bd9c39aa24a6e00ab4b176090c03bd8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2129939,
+      "returned_at": "2026-12-29T07:40:06Z",
+      "verified_at": "2026-12-29T07:40:06.869619Z"
+    },
+    {
+      "no": 22,
+      "item": "E03-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:40:28.091302Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 locks scene, lighting and single diagonal trail of wet footprints. Now show the same duckling PAUSED, both feet planted, head turned right looking down and backward along that trail to the very last wet footprint, stubby brown wings opened and one wing gesturing back like a concerned parade commander. CLOSE medium 3/4 profile, crop off feet at lower frame edge and concentrate on the distinct change in body language. Body faces left but elegant neck arches back to right, his orange bill wide OPEN CALLING out with great urgency, eyes earnest, brow furrowed. Strong diagonal movement from the duck's shoulder on the left toward the top right where a short line of three shiny fresh water imprints of his webbed foot are clearly visible on the pale sage tiles. Preserve warm sun stripes on tiles, cream cupboard plinth and contact shadows. NO other ducks or props. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/E03-01-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-02-v01.png",
+      "sha256": "f35c953c3571d5d6e736b034670351a24868cedaf518d7d5d61c048066cb1137",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2392130,
+      "returned_at": "2026-12-29T07:43:27Z",
+      "verified_at": "2026-12-29T07:43:27.688876Z"
+    },
+    {
+      "no": 23,
+      "item": "E03-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:43:56.792466Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 establishes the light and the precise shape of the webbed water footprints on the sage kitchen floor. New composition: an INTIMATE LOW GROUND-LEVEL CLOSE-UP of his fuzzy face as he bends his long flexible neck way DOWN over the ONE small forlorn wet duck-foot-shaped imprint, almost dry, on the tile at the bottom RIGHT in the foreground. He leans in from frame LEFT, head tilted comically sideways, orange bill almost touching the print as if asking a timid friend a quiet, tender question; his eyes are soft, worried and kind, closed mouth with a small concerned downturn. The tip of his bill is reflected in the thin film of water. A little brown tuft bending under gravity, soft highlights. Body outside the left edge. No need to see his feet, arms, or whole body. Just one duckling head, curving neck, and the one glistening three-toed print near his face. Strong clear framing and focus. Soft warm side light, creamy out-of-focus plinth. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/E03-01-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-03-v01.png",
+      "sha256": "42605eda3b14f191c888c4b096db8a7afc3a8c82ea38dc10251ca87338767c76",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2042292,
+      "returned_at": "2026-12-29T07:45:53Z",
+      "verified_at": "2026-12-29T07:45:53.187729Z"
+    },
+    {
+      "no": 24,
+      "item": "E03-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:46:11.427054Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 establishes wet footprint shapes, sage tile floor and warm shadows. A COMPLETELY NEW COMPOSITION: high overhead wide shot looking down from the ceiling, camera nearly VERTICAL, no walls visible. The joke is the tiny sole duckling has marched in ONE big perfect CIRCLE. On the pale sage square tiled floor we can plainly see a single file trail of about SIXTEEN small glistening, transparent, three-toed webbed wet duck footprints arranged as one CLOSED CIRCULAR LOOP which fills most of the square frame like the hour markers on a clock face. Prints oriented tangentially around the circle, each pointing forward along the path, NOT pointing into the center. A large empty center. The single actual little duckling stands on the BOTTOM of that ring at the six o'clock position between the last and first prints, the circle connects at his two orange feet. Somewhat small compared to the entire circle, head tilted way up toward the camera, beak parted in bewilderment, brown wings slightly open to either side in an exasperated shrug, dark cowlick. Hilarious lost expression. Full circle is visible with margins. Late afternoon diagonal sunlight stripes. Just floor and one tiny duckling and wet prints. No drawn actual circle or graphics, no clock or signs. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-02-v01.png",
+        "originals/E03-01-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-04-v01.png",
+      "sha256": "0395f716f77f79ade744afcb9ad6883884b5fb2e692eea6271fbee39e7209e07",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2607453,
+      "returned_at": "2026-12-29T07:48:15Z",
+      "verified_at": "2026-12-29T07:48:16.064780Z"
+    },
+    {
+      "no": 25,
+      "item": "V03-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:48:34.833664Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is a reference only for the speckled cream kitchen countertop, glass jars and warm miniature rendering. NO hamster anywhere. Empty still life with no people or pets. Design two highly legible supporting props for a night-time animated comedy: a SINGLE small round dark peacock-green enamel desk clock about 8 centimetres tall on two short brass feet, NO bells, beside it on the LEFT in foreground a tiny shallow cream saucer with very thin peacock-green rim, one oversized oval olive green pumpkin kernel resting in its center. This little seed resembles the seed in the first reference. The clock on the RIGHT is a plain INANIMATE object, not a character, straight-on view of its entire ivory cream dial with precisely 12 evenly spaced gold DOT markers INSTEAD of numbers. Two distinct dark metal hands from the same central brass pivot: short hour hand pointing straight UP to twelve o'clock and longer minutes hand pointing to the ELEVEN at upper left. Time 11:55 PM. No second hand. Large clearly legible analog timepiece, minimalist vintage shape. Clock is a little larger than the saucer, leave open space to their left. Cool indigo moonlight on jars and window in background, warm low soft sidelight on objects, reflections controlled, cinematic detail. Keep foreground tack sharp. No numbers, text, decoration or logos. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V03-01-v01.png",
+      "sha256": "b9ed24b1a0fb70cce47d2aa447d8185cde7c888c1acae20f729844bab6fe42e8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1956920,
+      "returned_at": "2026-12-29T07:50:39Z",
+      "verified_at": "2026-12-29T07:50:39.446187Z"
+    },
+    {
+      "no": 26,
+      "item": "E03-04_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:50:52.614508Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Improve the continuity of the CIRCULAR WET DUCK FOOTPRINTS in image 1 only. Keep the whole circle, exactly one tiny duck in the gap at six o'clock, the same puzzled gaze up at us, tile grid and diagonal afternoon sunlight. Image 2 is the character for reference. Each transparent water print is the shape of a duck sole, with three wide scalloped toes at the front and one narrow heel at the back. They must ALL lead around the circular route counterclockwise, like a duck walking forward on the track. The toes point to the very next footprint on the circle. The prints along the LEFT of the circle are already right, three toes pointing DOWN. Turn the wet footprints along the RIGHT side of the circle, so that their wide three-toed edges point UP, heel DOWN, as the duck walked UP the right-hand curve of the ring, then toward the left across the top. Make the water marks shaped and oriented consistently. Do not make a radial sunburst. Keep the entire duck with its own two webbed orange feet and brown cowlick and short open wings. Cast one natural duck shadow on the tiles. No lines or text, no clock, no arrows, no new objects or extra actors. Same square lovely cinematic 3D animation, exact same palette.",
+      "refs": [
+        "originals/E03-04-v01.png",
+        "originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E03-04-v02.png",
+      "sha256": "96ddd759cec03502017941f8b5ff7b4d1ed16c9b65b31faf3da028ac4a8cb4fb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2376088,
+      "returned_at": "2026-12-29T07:53:29Z",
+      "verified_at": "2026-12-29T07:53:29.431114Z"
     }
   ],
   "completed": [
@@ -677,7 +910,14 @@
     "E02-02",
     "E02-03",
     "E02-04",
-    "D03-02"
+    "D03-02",
+    "E03-01",
+    "E03-01_r2",
+    "E03-02",
+    "E03-03",
+    "E03-04",
+    "V03-01",
+    "E03-04_r2"
   ],
   "plan": {
     "M01-01": {
@@ -956,19 +1196,216 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E03-01_r2": {
+      "refs": [
+        "E03-01",
+        "D03-02"
+      ],
+      "input_sha256": "3aaaefd0fe2811d67e3487c238701c6d4da038021ab5fba0ee1f81711ba5823a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E03-02": {
+      "refs": [
+        "D03-02",
+        "E03-01_r2"
+      ],
+      "input_sha256": "397d28b2dbd420136228ac4b32082083a1335d9576d2af9742d5664f79cbe57d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E03-03": {
+      "refs": [
+        "D03-02",
+        "E03-01_r2"
+      ],
+      "input_sha256": "16655a272e1c10bc9debd87c03ed4ce84d7665084b8d1e5580cb7e19c52266ef",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E03-04": {
+      "refs": [
+        "D03-02",
+        "E03-01_r2"
+      ],
+      "input_sha256": "e2f2d17d5a5f9df5b02e3364e127128a72bcc1c1f7ea92e7871a1cfc7fbb1312",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "V03-01": {
+      "refs": [
+        "H06-01"
+      ],
+      "input_sha256": "e51a85de85a8290e97cf86f1918c0de7c24afe4d9a284838e29ca9177cd82f61",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E03-04_r2": {
+      "refs": [
+        "E03-04",
+        "D03-02"
+      ],
+      "input_sha256": "52a25cbf56ed384324b84bacacb0836e6d3c626ed73593852f95e677ff6b7943",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "H06-02": {
+      "refs": [
+        "H06-01"
+      ],
+      "input_sha256": "c149a68db4dab08159575388ef67a837593ad70dbbb42d478ac3bc04dfa4dd23",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "F05-02": {
+      "refs": [
+        "F05-01"
+      ],
+      "input_sha256": "670ea70810b21f0b9f310e1d99d48fab0c1b6930f4aeb7635565e4c12502e85f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "P04-02": {
+      "refs": [
+        "P04-01"
+      ],
+      "input_sha256": "def3081fe426185038682ebb0888b4a2868b4e65b241797b11fc8ddc1bdc3104",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E04-01": {
+      "refs": [
+        "H06-01",
+        "V03-01"
+      ],
+      "input_sha256": "b31b06b9ae51f88d3060fe8691492d4506ed8586067588c22a59f20490daf5db",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E04-02": {
+      "refs": [
+        "H06-01",
+        "V03-01",
+        "E04-01"
+      ],
+      "input_sha256": "68fe4e9c7f59489f8adb2481c7d32b45dfd459d7c7d1d3f14a4e721370cdee6b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E04-03": {
+      "refs": [
+        "V03-01"
+      ],
+      "input_sha256": "06b9302be0887c6042698814cb05050e7449d6daf680831dbd3ff062c37e5cdb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E04-04": {
+      "refs": [
+        "H06-01",
+        "E04-01",
+        "E04-03"
+      ],
+      "input_sha256": "834fd5e5a7378e4e2d14d53b532732874ef7686507049624e63a8a8b2bdb99b5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
     "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标",
     "E01 你先睡 · 4 格连续性复核",
-    "E02 一站直达 · 4 格连续性复核"
+    "E02 一站直达 · 4 格连续性复核",
+    "E03 最后那位 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T07:37:43.637993Z",
+  "last_check": "2026-12-29T07:54:08.782809Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "E03-01"
+    "H06-02",
+    "F05-02",
+    "P04-02",
+    "E04-01",
+    "E04-03"
   ],
   "current": "待选下一项"
 }

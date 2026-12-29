@@ -25,16 +25,20 @@ window.STUDIO.push({
    "stories": [
     "E01",
     "E02",
-    "E03"
+    "E03",
+    "E04"
    ],
    "sets": [
     "L01",
     "L02",
-    "L03"
+    "L03",
+    "L04"
    ],
    "props": [
     "V01",
-    "V02"
+    "V02",
+    "V03",
+    "V04"
    ]
   },
   "comic": {
@@ -45,10 +49,15 @@ window.STUDIO.push({
    "production": "SQ4-1",
    "definition": "book.json"
   },
-  "display": {},
+  "display": {
+   "E03-01": "E03-01_r2",
+   "E03-04": "E03-04_r2"
+  },
   "alternates": [
    "G07-01",
-   "D03-01"
+   "D03-01",
+   "E03-01",
+   "E03-04"
   ]
  },
  "cast": [
@@ -371,7 +380,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "ccb88747c7db62c5e351588e633efd783711ff0df9344f43ac676314a967c348"
+     "art": {
+      "item": "E01-01",
+      "sha256": "3c330df032351e8d012baf3c0fa0e455da728b0087fed15a33324c446e8a958f"
+     },
+     "revision": "826d6f6a2e1e2b783cbf007509cf7f66759751190f52e9adef76eee55be2c855"
     },
     {
      "id": "E01-02",
@@ -416,7 +429,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "958e9fd32b1450100dc898fbccfc0e62f7e1b22e0282212bf66ba321252fb639"
+     "art": {
+      "item": "E01-02",
+      "sha256": "ae8208aed539ed60c84c28bf65ac2b3a12c9648b9b0b003d7ea65cfb70ce22d4"
+     },
+     "revision": "29e33c34ba2fd60984e4e2a787afcf7fc7e98fa473f6609b116602a08935e1be"
     },
     {
      "id": "E01-03",
@@ -461,7 +478,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "f7b67486b14370311a59a37a7c2c8c75150de852d6b337503668593ef387c74c"
+     "art": {
+      "item": "E01-03",
+      "sha256": "7732d3eee8fa7247ebc2db32d0a383ac50d9788f277e6faca4ae2470fc86b371"
+     },
+     "revision": "8437127f1c139aa646ac0deb81a6ca3e32b06826ca5cff65fd35b1eda40e1ab0"
     },
     {
      "id": "E01-04",
@@ -500,7 +521,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "33874244f0568354206e94df134616331058ad1196ee2a0314b39803ae5e825f"
+     "art": {
+      "item": "E01-04",
+      "sha256": "94fb386c1219cc624f11251084f54baeed93f09a3f412cf7fbad6f0165e2853c"
+     },
+     "revision": "71af5354226270503ea9b2f9d3747f4d90d729deff8be76347520a7e053c3bfd"
     }
    ],
    "frames": [
@@ -522,15 +547,15 @@ window.STUDIO.push({
       "E01-04"
      ],
      "sources": [
-      "ccb88747c7db62c5e351588e633efd783711ff0df9344f43ac676314a967c348",
-      "958e9fd32b1450100dc898fbccfc0e62f7e1b22e0282212bf66ba321252fb639",
-      "f7b67486b14370311a59a37a7c2c8c75150de852d6b337503668593ef387c74c",
-      "33874244f0568354206e94df134616331058ad1196ee2a0314b39803ae5e825f"
+      "826d6f6a2e1e2b783cbf007509cf7f66759751190f52e9adef76eee55be2c855",
+      "29e33c34ba2fd60984e4e2a787afcf7fc7e98fa473f6609b116602a08935e1be",
+      "8437127f1c139aa646ac0deb81a6ca3e32b06826ca5cff65fd35b1eda40e1ab0",
+      "71af5354226270503ea9b2f9d3747f4d90d729deff8be76347520a7e053c3bfd"
      ],
-     "revision": "69e63069a21a0e37bc0d375356dbee18c09f07769e979f47d1130da9b8748b46"
+     "revision": "1eebe28a5291db1a9a7ec1ed6f0a51380ed9332fa9395c03b2d0be4f7df3236c"
     }
    ],
-   "revision": "03187ccd1f3f03b5082ae80660aa45f6cff0d560eba5e50ccc68020d37b877ae"
+   "revision": "4bf43e0e7c0fd91f00fdbc2bfba841927b471aab8d889aedb23a7c5dd04c3fb0"
   },
   {
    "id": "E02",
@@ -608,7 +633,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "29034a729b9e3cbc4302d26f5dc9493d58f49f115f432e9d11d8182087e9b198"
+     "art": {
+      "item": "E02-01",
+      "sha256": "6e4bc394a981c341b331ea0e72ef54d683edcac399c62cd30bfac7235a9c9cc1"
+     },
+     "revision": "99a3786a5b2dfe0b050c942d3f936980bde1b1fe3e82ad6f5d26bfa310b20ba9"
     },
     {
      "id": "E02-02",
@@ -647,7 +676,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "fdc52a86035869754b0fec30f17c68f9c362a70df2d319c0e375af93d0dff7da"
+     "art": {
+      "item": "E02-02",
+      "sha256": "11e9c57c7d74d829d4b3efdfc2e97ba1e295eff81cb7e6263314b861d0ab541f"
+     },
+     "revision": "0023429b70614920208595a49c397a7e20874c678a46dbb7b2b0ddb93eee74e8"
     },
     {
      "id": "E02-03",
@@ -692,7 +725,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "ed7aadb8b40f839088aa4f89144775cc4c6030def1ef1850458917af780d40a6"
+     "art": {
+      "item": "E02-03",
+      "sha256": "c330bc702d61cfbe12cad72a7eb5ad8c6d06f287c79ab77ea24b95d81d5ade75"
+     },
+     "revision": "82eeee089e07f5b806fe1fa3b19376aab9da286ab03749aff87527e6429d639a"
     },
     {
      "id": "E02-04",
@@ -737,7 +774,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "6f32df63e3ca68bca0ac409b6a659c5ca33cf323c72b71570e4ed0ed66bf5735"
+     "art": {
+      "item": "E02-04",
+      "sha256": "41e57c45a55e65948f6175ae69e46142625fd7fb79c4b9045803dcf693f3fc74"
+     },
+     "revision": "c2f096952b865955422c3cd377dfe7c7dcfb2b2cb353abba2c6285900aaa155a"
     }
    ],
    "frames": [
@@ -759,15 +800,15 @@ window.STUDIO.push({
       "E02-04"
      ],
      "sources": [
-      "29034a729b9e3cbc4302d26f5dc9493d58f49f115f432e9d11d8182087e9b198",
-      "fdc52a86035869754b0fec30f17c68f9c362a70df2d319c0e375af93d0dff7da",
-      "ed7aadb8b40f839088aa4f89144775cc4c6030def1ef1850458917af780d40a6",
-      "6f32df63e3ca68bca0ac409b6a659c5ca33cf323c72b71570e4ed0ed66bf5735"
+      "99a3786a5b2dfe0b050c942d3f936980bde1b1fe3e82ad6f5d26bfa310b20ba9",
+      "0023429b70614920208595a49c397a7e20874c678a46dbb7b2b0ddb93eee74e8",
+      "82eeee089e07f5b806fe1fa3b19376aab9da286ab03749aff87527e6429d639a",
+      "c2f096952b865955422c3cd377dfe7c7dcfb2b2cb353abba2c6285900aaa155a"
      ],
-     "revision": "4da5cfdcd7cc61baf020533b29529c524618c99d09d1a14a878f02d9ecd8bf4a"
+     "revision": "a156dfc311a2c2a84ea2939763aecc62563f7355ed047d40e8bb8cfceec08cdf"
     }
    ],
-   "revision": "18275a2cd70ebc4bd2f868c519e0d0ed562827f807fd6f0a0fb701a2cbbb636d"
+   "revision": "191d87fd5a749c9d8622b0f3fdd57b25ed0bcfaf4f555cee339b0b9a95e8b176"
   },
   {
    "id": "E03",
@@ -786,6 +827,7 @@ window.STUDIO.push({
    "direction": "前两格在鸭子的高度。第三格压到水印的高度，让观众像被他赶回来。第四格正上方留一个停顿才响起最后一句。",
    "highlight": "E03-01",
    "seconds": 18,
+   "quality": "第一、四格换成第二版。连看高抬脚、向后发令、凑低说话、拉成一个圆，景别逐次收紧后放开。三趾和水印宽端可读，右侧的水印方向已校正。结尾为喜剧构图，鸭身与地面俯角有偏差。若转三维镜头需要重算最后两步、足迹间距和投影。",
    "pitch": "踏踏头一次带队。队伍越走越长，最后那位却总也跟不上。",
    "accent": "#187362",
    "fps": 24,
@@ -840,7 +882,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "18fec62a22b8e9d1b3e0719be65d1cbe2aa5a3a6f1347fcb42c05cc240da9709"
+     "art": {
+      "item": "E03-01_r2",
+      "sha256": "d8c1db5bb0e2ee1f43a6f316c46143a14bd9c39aa24a6e00ab4b176090c03bd8"
+     },
+     "revision": "934161eb3708f15d5d5d32b27288dc9d871855981fca9b9af4d44d7cb6474c11"
     },
     {
      "id": "E03-02",
@@ -883,7 +929,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "55c4db3445773ef9c82d92c71c8d7b0c8b7775dbe4e864e70a2a52f613a20f00"
+     "art": {
+      "item": "E03-02",
+      "sha256": "f35c953c3571d5d6e736b034670351a24868cedaf518d7d5d61c048066cb1137"
+     },
+     "revision": "b479c4d93b3518f521d2cf0b57bc0c26e897c0ae4936861fb108c5986a32bc94"
     },
     {
      "id": "E03-03",
@@ -926,7 +976,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "e73faff7ceaeb23665a72bfb263303ddb1c63dd134e2452bb4064a68c2bf45a2"
+     "art": {
+      "item": "E03-03",
+      "sha256": "42605eda3b14f191c888c4b096db8a7afc3a8c82ea38dc10251ca87338767c76"
+     },
+     "revision": "b502bfa32f0bb868af039084d2f6ef0d10b5c92af3f707a03262cab7fc32d53c"
     },
     {
      "id": "E03-04",
@@ -969,7 +1023,11 @@ window.STUDIO.push({
       "production": "SQ4-1",
       "definition": "book.json"
      },
-     "revision": "902432586c793316e2a834ae906ab91f82dfbc0949d6e835e93f6b7b9d37bab0"
+     "art": {
+      "item": "E03-04_r2",
+      "sha256": "96ddd759cec03502017941f8b5ff7b4d1ed16c9b65b31faf3da028ac4a8cb4fb"
+     },
+     "revision": "0d24ae172723d9da978476bdf3a0081826907a89c717a04684e7d665538acfea"
     }
    ],
    "frames": [
@@ -991,15 +1049,269 @@ window.STUDIO.push({
       "E03-04"
      ],
      "sources": [
-      "18fec62a22b8e9d1b3e0719be65d1cbe2aa5a3a6f1347fcb42c05cc240da9709",
-      "55c4db3445773ef9c82d92c71c8d7b0c8b7775dbe4e864e70a2a52f613a20f00",
-      "e73faff7ceaeb23665a72bfb263303ddb1c63dd134e2452bb4064a68c2bf45a2",
-      "902432586c793316e2a834ae906ab91f82dfbc0949d6e835e93f6b7b9d37bab0"
+      "934161eb3708f15d5d5d32b27288dc9d871855981fca9b9af4d44d7cb6474c11",
+      "b479c4d93b3518f521d2cf0b57bc0c26e897c0ae4936861fb108c5986a32bc94",
+      "b502bfa32f0bb868af039084d2f6ef0d10b5c92af3f707a03262cab7fc32d53c",
+      "0d24ae172723d9da978476bdf3a0081826907a89c717a04684e7d665538acfea"
      ],
-     "revision": "ebb94d82cea48bcb4286a4251be0d845356f63f0f967d48242c14e9a05b5d22c"
+     "revision": "155e16051e7c6749b30397d10f2b4737958085b7f2c3b7c33e8bf0b5eba93e24"
     }
    ],
-   "revision": "0bcaac2f3212590ade46d0e54e1903215b016c91505dcc3a249b11e0a799549c"
+   "revision": "9fb11c2786a0d568d7c0fb372ee2074aa0275ccc90f8acc86263c801d6a0301e"
+  },
+  {
+   "id": "E04",
+   "title": "明天那份",
+   "version": 1,
+   "sourceStory": "S04",
+   "series": "LATER",
+   "cast": [
+    "H06"
+   ],
+   "settings": [
+    "L04"
+   ],
+   "props": [
+    "V03",
+    "V04"
+   ],
+   "assumption": "这只台钟不响闹铃。换日明确以越过十二点为准，最后一粒是晚点自己留给自己的。",
+   "direction": "用逐渐放大的嘀嗒声抵住想伸出来的爪子。第三格可以拆成指针和耳朵两个近景。到点后声音停半拍。",
+   "highlight": "E04-02",
+   "seconds": 18,
+   "pitch": "晚点答应把最后一颗南瓜子留给明天的自己。快到半夜了，她仍旧守着小碟子。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E04-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E04-01",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V03",
+      "V04"
+     ],
+     "sec": 5,
+     "purpose": "替明天留一颗",
+     "composition": "晚点在左，爪子把浅碟向右推，钟在远一点的位置",
+     "scale": "中全景",
+     "angle": "斜侧平视",
+     "move": "与碟子同速轻移",
+     "action": "把碟子推到两爪刚够不到的地方",
+     "expression": "抿嘴满意，右边脸鼓起",
+     "emotion": "郑重",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "这颗，留给明天的我。"
+      }
+     ],
+     "sound": "瓷底轻轻擦过台面",
+     "match": "深色耳根在画右，瓜子在碟心，窗外已黑",
+     "entry": "爪子贴住碟边",
+     "exit": "放开碟子",
+     "version": 1,
+     "story": "E04",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E04-01",
+      "sha256": null
+     },
+     "revision": "3897ebbfb055b4e1a033bac559d70a50cd0ddd1df564cddd97a9f889adcdbe12"
+    },
+    {
+     "id": "E04-02",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V03",
+      "V04"
+     ],
+     "sec": 5,
+     "purpose": "一秒钟也太长",
+     "composition": "脸蹭在台面上，碟沿和瓜子挡在眼前，背后有绿钟",
+     "scale": "近景",
+     "angle": "贴台面",
+     "move": "轻推到眼睛",
+     "action": "伏低，把一只爪放到身后，眼珠使劲向上瞟",
+     "expression": "眼睑压低，眉梢却提着",
+     "emotion": "又困又馋",
+     "dialogue": [],
+     "sound": "钟声放大，听见一次很轻的吞咽",
+     "match": "同一颗瓜子，脸颊挤扁，手不碰碟子",
+     "entry": "眼珠先盯瓜子",
+     "exit": "一只耳朵忽然竖起",
+     "version": 1,
+     "story": "E04",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E04-02",
+      "sha256": null
+     },
+     "revision": "2b3bf695f4e3a0e6b23aeb29219a0baf3b0a3d5f9f0c3e966189cb78f87f972e"
+    },
+    {
+     "id": "E04-03",
+     "cast": [],
+     "set": "L04",
+     "props": [
+      "V03"
+     ],
+     "sec": 3,
+     "purpose": "时间给了许可",
+     "composition": "金属指针在十二点处重合，钟面占画面",
+     "scale": "大特写",
+     "angle": "正对钟轴",
+     "move": "锁定",
+     "action": "分针越过最上方的点",
+     "expression": "无脸部，轻震代替眨眼",
+     "emotion": "突然清醒",
+     "dialogue": [
+      {
+       "kind": "拟声",
+       "speaker": "声",
+       "text": "嗒。"
+      }
+     ],
+     "sound": "最后一下齿轮跳动，接半秒静音",
+     "match": "钟壳和之前同色，钟面不出现数字",
+     "entry": "分针差一小格",
+     "exit": "十二点整",
+     "version": 1,
+     "story": "E04",
+     "number": 3,
+     "start": 10,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E04-03",
+      "sha256": null
+     },
+     "revision": "0b85298519bc96db4322cda86f518f4192430b7bb7a89ca1be36ae58d4dd3bbc"
+    },
+    {
+     "id": "E04-04",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V03",
+      "V04"
+     ],
+     "sec": 5,
+     "purpose": "两位自己完成交接",
+     "composition": "两只短爪把瓜子抱在胸口，空碟在前，绿钟在右后",
+     "scale": "中近景",
+     "angle": "轻轻仰拍",
+     "move": "定住",
+     "action": "把脸贴在南瓜子上，闭眼，轻轻晃一次",
+     "expression": "歪门牙露出，耳根松下来",
+     "emotion": "真心感激",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "昨天的我，真好。"
+      }
+     ],
+     "sound": "细小的毛擦声，钟继续走",
+     "match": "只有一颗瓜子，不能在碟中再出现一颗",
+     "entry": "种子刚离开碟子",
+     "exit": "鼻尖贴着种皮",
+     "version": 1,
+     "story": "E04",
+     "number": 4,
+     "start": 13,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E04-04",
+      "sha256": null
+     },
+     "revision": "4358232ee6c5b4e257994a9c94c060e6cb6b430285a8b1f4c35c3cac9416822c"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E04-P01",
+     "version": 1,
+     "episode": "E04",
+     "number": 1,
+     "panels": [
+      "E04-01",
+      "E04-02",
+      "E04-03",
+      "E04-04"
+     ],
+     "sources": [
+      "3897ebbfb055b4e1a033bac559d70a50cd0ddd1df564cddd97a9f889adcdbe12",
+      "2b3bf695f4e3a0e6b23aeb29219a0baf3b0a3d5f9f0c3e966189cb78f87f972e",
+      "0b85298519bc96db4322cda86f518f4192430b7bb7a89ca1be36ae58d4dd3bbc",
+      "4358232ee6c5b4e257994a9c94c060e6cb6b430285a8b1f4c35c3cac9416822c"
+     ],
+     "revision": "816aed87bb728bcba4c7da97b18e2d6135494f6f9a9bd6ab45cbba2c1d8a9cd8"
+    }
+   ],
+   "revision": "1f9b12318b7cc63b79f8e522f7f2804efc238d249990f27cb9d63ec05e0ad13e"
   }
  ],
  "images": [
@@ -1721,6 +2033,277 @@ window.STUDIO.push({
    "revision": "b11b5607620ca50002c0ba7b4d4766577f5575e3e3e972c7a4410d2cdd75ed8a",
    "version": 1,
    "target": "D03-02"
+  },
+  {
+   "no": 20,
+   "item": "E03-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:37:48.064368Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. New dynamic wide storytelling shot: the entire duckling on the LEFT third is proudly marching toward the lower left of frame, straight and tall like a very serious little parade leader, one orange webbed foot lifts, one planted. A slight smile and chest out. The main storytelling feature is a CLEAR trail of about FIVE distinct, regularly spaced WATER PRINTS of its duck feet on the glossy pale sage green kitchen tiles. Each is a thin puddle the shape and size of a three-toed webbed duck foot, a little darker sage than the floor with a bright specular wet edge, broad ends with three tips pointing towards the duck, following close behind him to the upper right corner. They look like fresh wet footprints, transparent, not paint. Elevated front three-quarter from a couple of feet away, leave space for this diagonal line, warm sunlight stripes, cream kitchen cupboard plinth in the top background, no objects. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-01-v01.png",
+   "sha256": "c4124ad814b41ced5ede0572ac0e95cb460e0b7cf97ec4ff6aea198184b846f4",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2163382,
+   "returned_at": "2026-12-29T07:38:45Z",
+   "verified_at": "2026-12-29T07:38:45.648523Z",
+   "title": "初稿 · 第一步",
+   "observed": "地砖上七枚水印排成一队，鸭子领队的方向成立，翅和喙都跟正面照一致。",
+   "issue": "抬起的脚尖只读出两趾，水印近似一块星形水洼，需缩短脚跟并把三趾表现清楚。",
+   "revision": "c4124ad814b41ced5ede0572ac0e95cb460e0b7cf97ec4ff6aea198184b846f4",
+   "version": 1,
+   "target": "E03-01"
+  },
+  {
+   "no": 21,
+   "item": "E03-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:39:07.490578Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Image 1 is the exact animation film frame to correct, image 2 is the already correct front view of this same duckling with THREE toes. Preserve first image exactly except fix only the orange foot that is lifted off the floor at the left and the shape of the trail of water. In image 1 the raised orange foot incorrectly has only two tips; rotate it so its sole faces the camera, give this fan-shaped lifted webbed foot THREE very clearly separated rounded orange toe tips spread wide with two scalloped notches between the tips just like image 2's feet. BOTH FEET show THREE forward toes each. The water tracks trailing behind on floor should be wet silhouettes of the duck's sole, each shaped like a small TRIANGULAR DUCK FOOT with THREE FANNED, ROUNDED TOES pointing toward the lower left and only ONE short heel pointing to upper right, little scallops in the web between toes, one marching line into distance. Transparent wet water, no ink. Do not change the beak, face, brown tuft, body proportions, camera angle, pose or kitchen. One square full-bleed stylized 3D animated cinematic still, no text, no other subjects or props.",
+   "refs": [
+    "originals/E03-01-v01.png",
+    "originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-01-v02.png",
+   "sha256": "d8c1db5bb0e2ee1f43a6f316c46143a14bd9c39aa24a6e00ab4b176090c03bd8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2129939,
+   "returned_at": "2026-12-29T07:40:06Z",
+   "verified_at": "2026-12-29T07:40:06.869619Z",
+   "title": "开步 · 立正之后",
+   "observed": "抬起的橙脚蹼现在有三个圆趾端，身后七枚透亮水印呈现一头窄一头宽的蹼形，方向都朝鸭子。",
+   "issue": "选这张排版。水印间隔像踩在一根线上，作为整齐列队的夸张保留。",
+   "revision": "d8c1db5bb0e2ee1f43a6f316c46143a14bd9c39aa24a6e00ab4b176090c03bd8",
+   "version": 2,
+   "target": "E03-01"
+  },
+  {
+   "no": 22,
+   "item": "E03-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:40:28.091302Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 locks scene, lighting and single diagonal trail of wet footprints. Now show the same duckling PAUSED, both feet planted, head turned right looking down and backward along that trail to the very last wet footprint, stubby brown wings opened and one wing gesturing back like a concerned parade commander. CLOSE medium 3/4 profile, crop off feet at lower frame edge and concentrate on the distinct change in body language. Body faces left but elegant neck arches back to right, his orange bill wide OPEN CALLING out with great urgency, eyes earnest, brow furrowed. Strong diagonal movement from the duck's shoulder on the left toward the top right where a short line of three shiny fresh water imprints of his webbed foot are clearly visible on the pale sage tiles. Preserve warm sun stripes on tiles, cream cupboard plinth and contact shadows. NO other ducks or props. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-02-v01.png",
+   "sha256": "f35c953c3571d5d6e736b034670351a24868cedaf518d7d5d61c048066cb1137",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2392130,
+   "returned_at": "2026-12-29T07:43:27Z",
+   "verified_at": "2026-12-29T07:43:27.688876Z",
+   "title": "队尾！ · 反身发令",
+   "observed": "视线、喙与伸直的栗色翼都指向水印。半身景留下四枚水迹，和第一格相同的方向、轮廓、亮边和柜脚。",
+   "issue": "表情急得露了眼白，展开的翼比收翅定妆显长，作为发令时的夸张。第三格需立即收住音量。",
+   "revision": "f35c953c3571d5d6e736b034670351a24868cedaf518d7d5d61c048066cb1137",
+   "version": 1,
+   "target": "E03-02"
+  },
+  {
+   "no": 23,
+   "item": "E03-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:43:56.792466Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 establishes the light and the precise shape of the webbed water footprints on the sage kitchen floor. New composition: an INTIMATE LOW GROUND-LEVEL CLOSE-UP of his fuzzy face as he bends his long flexible neck way DOWN over the ONE small forlorn wet duck-foot-shaped imprint, almost dry, on the tile at the bottom RIGHT in the foreground. He leans in from frame LEFT, head tilted comically sideways, orange bill almost touching the print as if asking a timid friend a quiet, tender question; his eyes are soft, worried and kind, closed mouth with a small concerned downturn. The tip of his bill is reflected in the thin film of water. A little brown tuft bending under gravity, soft highlights. Body outside the left edge. No need to see his feet, arms, or whole body. Just one duckling head, curving neck, and the one glistening three-toed print near his face. Strong clear framing and focus. Soft warm side light, creamy out-of-focus plinth. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-03-v01.png",
+   "sha256": "42605eda3b14f191c888c4b096db8a7afc3a8c82ea38dc10251ca87338767c76",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2042292,
+   "returned_at": "2026-12-29T07:45:53Z",
+   "verified_at": "2026-12-29T07:45:53.187729Z",
+   "title": "队列尾端 · 弯下腰",
+   "observed": "喙尖已碰到砖面，湿印在右前方还剩一道亮边。两道眉反向垂下，照应上一格用力向内收的焦急。",
+   "issue": "焦点落在眼睛和鼻孔，地上只有喙尖的反光。印子比脚蹼更扁，仍有三个朝左的宽趾。",
+   "revision": "42605eda3b14f191c888c4b096db8a7afc3a8c82ea38dc10251ca87338767c76",
+   "version": 1,
+   "target": "E03-03"
+  },
+  {
+   "no": 24,
+   "item": "E03-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:46:11.427054Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 establishes wet footprint shapes, sage tile floor and warm shadows. A COMPLETELY NEW COMPOSITION: high overhead wide shot looking down from the ceiling, camera nearly VERTICAL, no walls visible. The joke is the tiny sole duckling has marched in ONE big perfect CIRCLE. On the pale sage square tiled floor we can plainly see a single file trail of about SIXTEEN small glistening, transparent, three-toed webbed wet duck footprints arranged as one CLOSED CIRCULAR LOOP which fills most of the square frame like the hour markers on a clock face. Prints oriented tangentially around the circle, each pointing forward along the path, NOT pointing into the center. A large empty center. The single actual little duckling stands on the BOTTOM of that ring at the six o'clock position between the last and first prints, the circle connects at his two orange feet. Somewhat small compared to the entire circle, head tilted way up toward the camera, beak parted in bewilderment, brown wings slightly open to either side in an exasperated shrug, dark cowlick. Hilarious lost expression. Full circle is visible with margins. Late afternoon diagonal sunlight stripes. Just floor and one tiny duckling and wet prints. No drawn actual circle or graphics, no clock or signs. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-04-v01.png",
+   "sha256": "0395f716f77f79ade744afcb9ad6883884b5fb2e692eea6271fbee39e7209e07",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2607453,
+   "returned_at": "2026-12-29T07:48:15Z",
+   "verified_at": "2026-12-29T07:48:16.064780Z",
+   "title": "第一版 · 又是我",
+   "observed": "高位拉开一整圈亮边水印，踏踏张着短翅向上望，站在两头之间，整页缩小仍能读出圆形。",
+   "issue": "画右约三点钟的几枚水印歪向圆心。鸭身比俯视角度应有的更直，投影有一处接缝。重试修印。",
+   "revision": "0395f716f77f79ade744afcb9ad6883884b5fb2e692eea6271fbee39e7209e07",
+   "version": 1,
+   "target": "E03-04"
+  },
+  {
+   "no": 25,
+   "item": "V03-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:48:34.833664Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 is a reference only for the speckled cream kitchen countertop, glass jars and warm miniature rendering. NO hamster anywhere. Empty still life with no people or pets. Design two highly legible supporting props for a night-time animated comedy: a SINGLE small round dark peacock-green enamel desk clock about 8 centimetres tall on two short brass feet, NO bells, beside it on the LEFT in foreground a tiny shallow cream saucer with very thin peacock-green rim, one oversized oval olive green pumpkin kernel resting in its center. This little seed resembles the seed in the first reference. The clock on the RIGHT is a plain INANIMATE object, not a character, straight-on view of its entire ivory cream dial with precisely 12 evenly spaced gold DOT markers INSTEAD of numbers. Two distinct dark metal hands from the same central brass pivot: short hour hand pointing straight UP to twelve o'clock and longer minutes hand pointing to the ELEVEN at upper left. Time 11:55 PM. No second hand. Large clearly legible analog timepiece, minimalist vintage shape. Clock is a little larger than the saucer, leave open space to their left. Cool indigo moonlight on jars and window in background, warm low soft sidelight on objects, reflections controlled, cinematic detail. Keep foreground tack sharp. No numbers, text, decoration or logos. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V03-01-v01.png",
+   "sha256": "b9ed24b1a0fb70cce47d2aa447d8185cde7c888c1acae20f729844bab6fe42e8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1956920,
+   "returned_at": "2026-12-29T07:50:39Z",
+   "verified_at": "2026-12-29T07:50:39.446187Z",
+   "title": "道具组合 · 午夜前五分",
+   "observed": "孔雀绿钟壳、黄铜点刻度与短脚，短针靠近十二，长针指十一，奶油碟内是一枚放大的瓜子。罐子、砧板与窗玻璃交代同一处厨房。",
+   "issue": "这是道具参考，不能拿来充当第三格。月亮和窗实际在左后，拍摄按图调整。钟脚离碟边很近。",
+   "revision": "b9ed24b1a0fb70cce47d2aa447d8185cde7c888c1acae20f729844bab6fe42e8",
+   "version": 1,
+   "target": "V03-01"
+  },
+  {
+   "no": 26,
+   "item": "E03-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:50:52.614508Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Improve the continuity of the CIRCULAR WET DUCK FOOTPRINTS in image 1 only. Keep the whole circle, exactly one tiny duck in the gap at six o'clock, the same puzzled gaze up at us, tile grid and diagonal afternoon sunlight. Image 2 is the character for reference. Each transparent water print is the shape of a duck sole, with three wide scalloped toes at the front and one narrow heel at the back. They must ALL lead around the circular route counterclockwise, like a duck walking forward on the track. The toes point to the very next footprint on the circle. The prints along the LEFT of the circle are already right, three toes pointing DOWN. Turn the wet footprints along the RIGHT side of the circle, so that their wide three-toed edges point UP, heel DOWN, as the duck walked UP the right-hand curve of the ring, then toward the left across the top. Make the water marks shaped and oriented consistently. Do not make a radial sunburst. Keep the entire duck with its own two webbed orange feet and brown cowlick and short open wings. Cast one natural duck shadow on the tiles. No lines or text, no clock, no arrows, no new objects or extra actors. Same square lovely cinematic 3D animation, exact same palette.",
+   "refs": [
+    "originals/E03-04-v01.png",
+    "originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E03-04-v02.png",
+   "sha256": "96ddd759cec03502017941f8b5ff7b4d1ed16c9b65b31faf3da028ac4a8cb4fb",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2376088,
+   "returned_at": "2026-12-29T07:53:29Z",
+   "verified_at": "2026-12-29T07:53:29.431114Z",
+   "title": "殿后 · 闭合的一圈",
+   "observed": "右侧趾端由下到上转向前，顶部往左，左边向下，形成逆时针连续路线。仰头张翼和旁边的水印仍都能读清。",
+   "issue": "选修订版。顶部两枚略偏斜。角色正面比例为可读性做了夸张，真实垂直航拍需把身体纵向压短并统一脚下阴影。",
+   "revision": "96ddd759cec03502017941f8b5ff7b4d1ed16c9b65b31faf3da028ac4a8cb4fb",
+   "version": 2,
+   "target": "E03-04"
   }
  ],
  "clock": {
@@ -1732,7 +2315,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 19,
+ "requests": 26,
  "limit": 160,
  "pending": [],
  "brief": "6ef04985174e5fcc171d325a7f25b38b3c11ea1ea9a58cd31020dc4dd7f4c229",
@@ -1822,6 +2405,27 @@ window.STUDIO.push({
     "description": "踏踏的队伍一路排过厨房。够高的东西可以当旗杆，排得整齐的就得算一个。",
     "version": 1,
     "revision": "23c4a18bf84bde8e63579ded349b099e39e2a99bb2c87bfa80139daaa6f2eb22"
+   },
+   {
+    "id": "LATER",
+    "name": "留到晚点",
+    "description": "一张小小的餐桌，同时招待昨天、今天和明天。",
+    "version": 1,
+    "revision": "38a6bae7e816c2d4724fa7b32e23d13efd3aea94f6cf35f938eda4d06de7155a"
+   },
+   {
+    "id": "MIST",
+    "name": "玻璃两面",
+    "description": "水珠、窗雾和上下颠倒的天气。换个位置，刚才发生的事就变了。",
+    "version": 1,
+    "revision": "690713a12d671a2057b8ca8b722933292d0674fd170783a2787f5a1cac95fdd4"
+   },
+   {
+    "id": "TOOLS",
+    "name": "请勿收起",
+    "description": "日用品对自己的用法各有主张。收进抽屉之前，请听他们说两句。",
+    "version": 1,
+    "revision": "372fa46f18ff527b1b8dd75760b560e0a4d8942a61ebca6d36769ddf131afe69"
    }
   ],
   "sets": [
@@ -1845,6 +2449,13 @@ window.STUDIO.push({
     "description": "蛋壳色地柜下踢脚线，青瓷色小方砖，象牙色细缝。一扇窗从左边投下日光。砖边约九厘米。",
     "version": 1,
     "revision": "e169ab6da2e9226192c9f7a3d514f5f78d0ee127b630c57076c8b0c6a55e6bc8"
+   },
+   {
+    "id": "L04",
+    "name": "罐子背后",
+    "description": "燕麦色斑点台面，左后方是玻璃储物罐和小窗，右边立着砧板和奶油白瓷罐。夜里蓝色月光从左侧进来。",
+    "version": 1,
+    "revision": "5c8408a4eac0f5c7c140fc700efdb518a6dc12c23dec7f689dc6067bb0788e44"
    }
   ],
   "props": [
@@ -1861,6 +2472,20 @@ window.STUDIO.push({
     "description": "壳宽约三分之一的钴蓝圆花盆，直身，盆口翻边。土里一粒瓜子状浅色种子。没有托盘。",
     "version": 1,
     "revision": "aafa9daa939b13192fad9bc93b64d304419226a98a03a71fbf2d1e11ce01c7df"
+   },
+   {
+    "id": "V03",
+    "name": "月白小钟",
+    "description": "深孔雀绿圆壳，黄铜短脚、象牙白钟面，十二个短小的黄铜刻点。没有秒针、字样和铃铛。",
+    "version": 1,
+    "revision": "9742784ec97c02832ef7f4deb93387e2d613ceeb702f408be648a409cc57676a"
+   },
+   {
+    "id": "V04",
+    "name": "明天的碟子",
+    "description": "一只奶油瓷浅碟，窄窄的孔雀绿边，放一粒格外大的橄榄绿南瓜子仁。",
+    "version": 1,
+    "revision": "a08ecd6f64e2b8a6a2814dffd9b4886993f33ed9ceec0043d2cb212021c69e21"
    }
   ],
   "stories": [
@@ -1899,6 +2524,117 @@ window.STUDIO.push({
     "ending": "他原地掉头去殿后，脚印排成了一个圈。好奇怪，又是他打头。",
     "version": 1,
     "revision": "043179d13d4adb9142cd587a0c267a21de8a276ca0517462bd18f3b6ed9724e6"
+   },
+   {
+    "id": "S04",
+    "series": "LATER",
+    "cast": [
+     "H06"
+    ],
+    "title": "明天那份",
+    "logline": "晚点答应把最后一颗南瓜子留给明天的自己。快到半夜了，她仍旧守着小碟子。",
+    "ending": "分针越过十二点，她赶紧收下礼物。昨天的我，真好。",
+    "version": 1,
+    "revision": "54eb8ace94b46b81713d58f27ff59358dc73417bebb82e5db898356e619eceef"
+   },
+   {
+    "id": "S05",
+    "series": "MIST",
+    "cast": [
+     "F05"
+    ],
+    "title": "借过一下",
+    "logline": "浓雾挡住了窗外的花。呵气在玻璃上游出一块刚好够看一只眼睛的空白。",
+    "ending": "她转到里面偷看。花正好从外面凑了上来，把整个小窗口堵成一轮金黄。",
+    "version": 1,
+    "revision": "73044e2994f9c5494cc5f8079817299ca08dfadbcb96231260798f8aaabfe4f7"
+   },
+   {
+    "id": "S06",
+    "series": "TOOLS",
+    "cast": [
+     "P04"
+    ],
+    "title": "松一口",
+    "logline": "夹生在绳上看守一块小方巾。风把布拉得笔直，他死也不肯松。",
+    "ending": "风停了，方巾贴过来给他擦了擦额头。夹生客气地说了声谢谢。",
+    "version": 1,
+    "revision": "75ccd37777d75aa0047becb62158f6379430b9587c2a0ef3f8f60eac53ac0236"
+   },
+   {
+    "id": "S07",
+    "series": "MIST",
+    "cast": [
+     "G07"
+    ],
+    "title": "地上那朵云",
+    "logline": "反面盯上青砖上一小片白云。他得把它送回天上。",
+    "ending": "镜头翻过来，一小团洗碗泡沫落进水池。他看着水里第二朵云，决定先学游泳。",
+    "version": 1,
+    "revision": "50307e77d1adc73409e0899d172d604fc49778b0e18fde2acd01b8ad551ce405"
+   },
+   {
+    "id": "S08",
+    "series": "TOOLS",
+    "cast": [
+     "T08"
+    ],
+    "title": "得再近一点",
+    "logline": "两只木线轴隔着一段木纹站着，尺半伸尺帮它们挑一个合适的间距。",
+    "ending": "钩子套住一只，自己靠着另一只。刹车一松，三位抱在一起。他第一次报出零。",
+    "version": 1,
+    "revision": "b9e867ddef0c6f27ac580c820da52af310f2679eedd29d9ad998fe3a035411aa"
+   },
+   {
+    "id": "S09",
+    "series": "NITE",
+    "cast": [
+     "M01",
+     "F05"
+    ],
+    "title": "这盏灯会跑",
+    "logline": "绒灯追着一颗乱跑的橙灯喊交班。呵气拐个弯，她才看清那是一条尾巴。",
+    "ending": "呵气在窗上绕出月亮大小的圆，绒灯终于看见自己错过了好多次的日出。",
+    "version": 1,
+    "revision": "4bf179bda01c259b8b6f873038e13b619ffe0dbc3d34615a9e23b40eb3133bc1"
+   },
+   {
+    "id": "S10",
+    "series": "SLOW",
+    "cast": [
+     "N02",
+     "H06"
+    ],
+    "title": "空车回去",
+    "logline": "晚点借逗号的车送回一颗没舍得吃的南瓜子，收件地址就在自己面前。",
+    "ending": "寄到明天。逗号在碟子边走了长长一圈，刚好赶上早饭。",
+    "version": 1,
+    "revision": "d51d71acf6d0083d066696caa05c942ec1825a1f524fa5dce27efde9cae59647"
+   },
+   {
+    "id": "S11",
+    "series": "FLOOR",
+    "cast": [
+     "D03",
+     "G07"
+    ],
+    "title": "稍息",
+    "logline": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
+    "ending": "两位坐在墙脚折角处，同时把脚搭到对方的地板上。",
+    "version": 1,
+    "revision": "711fe598ef7eebca09816ccba6975d77ade1278c9d9c541c38b41d9b484bbebe"
+   },
+   {
+    "id": "S12",
+    "series": "NITE",
+    "cast": [
+     "M01"
+    ],
+    "title": "熄灯以后",
+    "logline": "灯灭了，绒灯掀翅发现地上还有两道亮弯。她往前走，弯弯也跟着走。",
+    "ending": "原来是背上的两弯月牙映在玻璃里。今天得给自己签退。",
+    "version": 1,
+    "revision": "d428962ebfec0516a0b163757abf1821b8424b9134378ec355f0f16832db8c86"
    }
   ]
  }
