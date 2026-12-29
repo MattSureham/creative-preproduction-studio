@@ -1,0 +1,394 @@
+"""离线核对真实漫画。所有模拟审阅仅限独立临时 QA 批次和空白浏览器配置。"""
+
+import json
+import shutil
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+from browser_checks import ROOT, decoded, goto
+from catalog import build, index_current
+from comics import new_context
+from dispatch import plan_request, read_json, reserve, write
+from ingest import finish
+from playwright.sync_api import sync_playwright
+from timing import now
+from workflow import archive, canonical_manifest, close, create, verify_seal
+
+
+def start(browser, uri, width=1366):
+    p = browser.new_page(
+        viewport=dict(width=width, height=925), device_scale_factor=1, accept_downloads=True
+    )
+    p.context.set_offline(True)
+    errors = []
+    p.on("pageerror", lambda exc: errors.append(str(exc)))
+    p.on("requestfailed", lambda req: errors.append("失败 " + req.url.split("/")[-1]))
+    p.on(
+        "request",
+        lambda req: errors.append("远端请求") if req.url.startswith(("http:", "https:")) else None,
+    )
+    p.set_default_timeout(11000)
+    p.goto(uri)
+    assert p.evaluate("localStorage.length") == 0
+    return p, errors
+
+
+def fixture(root):
+    shutil.copy2(ROOT / "index.html", root / "index.html")
+    shutil.copytree(ROOT / "web", root / "web")
+    brief = root / "test.md"
+    brief.write_text("隔离 QA。复用真实样本验证离线逻辑，无真实生成、审阅或交付。")
+    ctx = new_context("TEST", "local", "test-style", "test-size")
+    create("QACOMIC", brief, root, context=ctx)
+    d = root / "batches/QACOMIC"
+    p = read_json(d / "project.json")
+    p["scope"].update(cast=["A1"], stories=["B1"], sets=["T1"], props=["T2"])
+    p["display"] = {"B1-01": "B1-01_r2"}
+    p["alternates"] = ["B1-01"]
+    write(d / "project.json", p)
+    b = read_json(d / "book.json")
+    b.update(
+        facts=[dict(id="F1", title="试验", text="没有自动确认")],
+        sets=[dict(id="T1", name="室内", description="测试场景")],
+        props=[dict(id="T2", name="白纸", description="测试道具")],
+        series=[dict(id="A", name="试验", description="隔离")],
+        stories=[
+            dict(id="S1", series="A", cast=["A1"], title="图层测试", logline="试读", ending="完")
+        ],
+    )
+    write(d / "book.json", b)
+    c = dict(
+        version=1,
+        id="A1",
+        name="测试甲",
+        ref="A1-01",
+        accent="#135355",
+        anchors=["试"],
+        variables=["验"],
+    )
+    c.update(
+        {
+            field: "测试"
+            for field in "habit engine scale role logline voice category quote want blind bio cost performance".split()
+        }
+    )
+    write(d / "cast/A1.json", c)
+    pages = []
+    for n in range(1, 5):
+        t = dict(
+            id=f"B1-{n:02}",
+            set="T1",
+            props=["T2"],
+            cast=["A1"],
+            sec=4,
+            dialogue=[dict(kind="独白", speaker="A1", text="仅限测试")],
+        )
+        t.update(
+            {
+                field: "测试"
+                for field in "purpose composition scale angle move action expression emotion sound match entry exit".split()
+            }
+        )
+        pages.append(t)
+    write(
+        d / "stories/B1.json",
+        dict(
+            version=1,
+            id="B1",
+            series="A",
+            sourceStory="S1",
+            title="图层测试",
+            settings=["T1"],
+            props=["T2"],
+            cast=["A1"],
+            highlight="B1-01",
+            assumption="仅测试",
+            direction="试验",
+            seconds=16,
+            quality="样本复用",
+            panels=pages,
+        ),
+    )
+    # 只在即将销毁的独立目录复用字节测试离线导入与版本引用。
+    samples = ["M01-01", "V01-01", "E01-01", "E01-02", "E01-03", "E01-04", "N02-01"]
+    ids = ["A1-01", "T2-01", "B1-01", "B1-02", "B1-03", "B1-04", "B1-01_r2"]
+    for n, item in enumerate(ids):
+        (d / "inputs" / (item + ".txt")).write_text("QA only. No generation.")
+        refs = [] if n < 2 else ["A1-01", "T2-01"]
+        if n == 6:
+            refs.append("B1-01")
+        plan_request(d, item, refs)
+        receipt = reserve("QACOMIC", item, root=root)
+        finish(d, receipt["no"], ROOT / ("batches/002/originals/" + samples[n] + "-v01.png"), now())
+    write(d / "notes.json", {i: ["样本", "观察", "测试"] for i in ids})
+    close(d, "COMPLETE", "隔离测试已结束", root)
+    return d
+
+
+def exercise(browser, root):
+    d = fixture(root)
+    uri = (root / "index.html").as_uri() + "#/QACOMIC/"
+    p, errors = start(browser, uri + "home", 390)
+
+    def visit(page):
+        goto(p, "QACOMIC", page)
+
+    def mark(key, status, word, canon=False):
+        p.locator(f'main [data-do=review][data-val="{key}"]').first.click()
+        r = p.locator("#review[open]")
+        r.locator(f"fieldset label.state{status}").click()
+        assert r.locator("#canon").is_visible() == (
+            status == 1 and key.split("/")[0] in ("fact", "image")
+        )
+        if canon:
+            r.locator("#canon").check()
+        if status == 3:
+            r.locator("#saveReview").click()
+            assert r.is_visible()
+            r.locator("#confirmArchive").check()
+        r.locator("#note").fill(word)
+        r.locator("#saveReview").click()
+        p.wait_for_selector("#review[open]", state="detached")
+
+    def expect(key, state):
+        assert p.locator(f'main .state{state}[data-val="{key}"]').count() > 0, key
+
+    p.wait_for_selector(".sillCover")
+    visit("story/B1")
+    assert p.locator(".ccCell [data-do=zoom]").first.get_attribute("data-val") == "B1-01_r2"
+    mark("story/B1", 2, "退回故事")
+    mark("shot/B1-01", 0, "修改第一格　<script>doNotRun()</script>")
+    mark("page/B1-P01", 3, "保留整页")
+    expect("shot/B1-02", 0)
+    visit("cast/A1")
+    expect("cast/A1", 0)
+    expect("image/A1-01", 0)
+    mark("cast/A1", 1, "保留角色")
+    expect("image/A1-01", 0)
+    mark("image/A1-01", 1, "指定参考", True)
+    visit("world")
+    mark("fact/F1", 1, "指定设定", True)
+    mark("prop/T2", 1, "仅通过")
+    expect("world/TEST", 0)
+    visit("pitch")
+    expect("pitch/S1", 0)
+    visit("story/B1")
+    expect("story/B1", 2)
+    expect("page/B1-P01", 3)
+    visit("shots/B1/1")
+    assert "修改第一格" in p.locator(".comment").inner_text()
+    assert p.locator(".ccVariants article").count() == 2
+    visit("shelf")
+    with p.expect_download() as info:
+        p.locator("main [data-do=export]").click()
+    report = root / "review.json"
+    info.value.save_as(report)
+    assert not errors, errors
+    p.context.close()
+    log = read_json(report)
+    assert len(log["events"]) == 7
+    manifest = read_json(canonical_manifest(d, report, root))
+    assert [i["content"]["id"] for i in manifest["canonicalFacts"]] == ["F1"]
+    assert [i["content"]["item"] for i in manifest["canonicalAssets"]] == ["A1-01"]
+    with zipfile.ZipFile(archive(d, report, root)) as bundle:
+        manifest = json.loads(bundle.read("manifest.json"))
+        assert [i["content"]["id"] for i in manifest["archived"]] == ["B1-P01"]
+        assert len(manifest["references"]) == 7
+    p, errors = start(browser, uri + "shelf")
+    p.on("dialog", lambda x: x.accept())
+
+    def restore(path):
+        p.locator("#restore").set_input_files(str(path))
+
+    mismatch = root / "mismatch.json"
+    write(mismatch, dict(log, context=dict(log["context"], branch="different")))
+    restore(mismatch)
+    p.wait_for_function("document.getElementById('flash').textContent.includes('不匹配')")
+    assert p.evaluate("localStorage.length") == 0
+    restore(report)
+    p.wait_for_function("document.getElementById('flash').textContent.includes('已合并')")
+    restore(report)
+    p.wait_for_function("document.getElementById('flash').textContent.includes('没有新的')")
+    p.reload()
+    expect("cast/A1", 1)
+    expect("story/B1", 2)
+    expect("page/B1-P01", 3)
+    expect("image/A1-01", 1)
+    visit("world")
+    assert p.locator(".ccNotes").first.locator("article").count() == 1
+    mark("fact/F1", 2, "撤回")
+    assert not p.locator(".ccNotes").first.locator("article").count()
+    assert not errors, errors
+    p.context.close()
+    verify_seal(d)
+    print("QA · 角色与单集独立、逐格批注、修订、正式库、手动归档及跨分支导入隔离通过", flush=True)
+
+
+def inspect_real(browser, entry):
+    source = ROOT / "batches/002"
+    data = build(source)
+    assert index_current(source, data), "有新回执或改稿，先执行 publish 002"
+    p, errors = start(browser, entry.resolve().as_uri() + "#/002/home")
+    p.wait_for_selector(".sillCover")
+    decoded(p)
+    count = 0
+    shots = 0
+    completed = 0
+    files = {i["item"]: i for i in data["images"]}
+    expected = set()
+    keys = sorted(files)
+
+    def visit(path):
+        goto(p, "002", path)
+
+    if p.locator("#batch").count():
+        p.select_option("#batch", "001")
+        p.wait_for_selector(".folioHead")
+        assert not p.locator(".ccPage").count()
+        assert not p.locator(".reviewBtn:not(.state0)").count()
+        p.select_option("#batch", "002")
+        p.wait_for_selector(".sillCover")
+    for person in data["cast"]:
+        visit("cast/" + person["id"])
+        amount = len([k for k in keys if k.startswith(person["id"] + "-")])
+        assert p.locator(".looks article").count() == amount
+        assert p.locator(".bioCover").get_attribute("data-val") == person["ref"]
+    for s in data["stories"]:
+        eid = s["id"]
+        done = True
+        for pg in s["pages"]:
+            visit("story/" + eid + "/" + str(pg["number"]))
+            cells = p.locator(".ccCell")
+            assert cells.count() == 4
+            assert cells.evaluate_all("els=>els.map(e=>e.dataset.panel)") == pg["panels"]
+            assert (
+                p.locator(".ccPage").evaluate(
+                    "e=>getComputedStyle(e).gridTemplateColumns.split(' ').length"
+                )
+                == 2
+            )
+            p.locator("#letters").click()
+            assert p.locator(".ccLines:visible").count() == 0
+            p.locator("#letters").click()
+            assert p.locator(".ccLines p:visible").count() == sum(
+                len(t["dialogue"]) for t in s["shots"] if t["page"] == pg["number"]
+            )
+            count += 1
+            for idx, key in enumerate(pg["panels"]):
+                actual = data["project"]["display"].get(key, key)
+                if actual not in files:
+                    done = False
+                    assert cells.nth(idx).locator(".ccMissing").count()
+                    continue
+                image = cells.nth(idx).locator(".ccPanel")
+                assert image.get_attribute("data-val") == actual
+                assert image.locator("img").evaluate(
+                    "el=>el.naturalWidth===el.naturalHeight && el.naturalWidth>=1024"
+                )
+                image.click()
+                zoom = p.locator("#modal[open]")
+                assert (
+                    zoom.locator(".canvas img").get_attribute("src").endswith(files[actual]["file"])
+                )
+                zoom.locator(".source summary").click()
+                assert files[actual]["prompt"] in zoom.locator(".source").inner_text()
+                zoom.locator("button[data-do=size]").click()
+                assert zoom.locator(".canvas.full").count()
+                p.keyboard.press("Escape")
+                shots += 1
+        for t in s["shots"]:
+            visit(f"shots/{eid}/{t['number']}")
+            text = p.locator(".ccScript").inner_text()
+            for field in (
+                "entry",
+                "exit",
+                "scale",
+                "angle",
+                "action",
+                "composition",
+                "sound",
+                "match",
+                "move",
+                "expression",
+                "emotion",
+            ):
+                assert t[field] in text, (t["id"], field)
+            expected.add(t["id"])
+            actual = t["art"]["item"]
+            if actual not in files:
+                continue
+            assert t["art"]["sha256"] == files[actual]["sha256"]
+            refs = p.locator(".ccRefs img").evaluate_all(
+                "els=>els.map(i=>i.getAttribute('src').split('002/').pop())"
+            )
+            assert refs == files[actual]["refs"]
+            assert p.locator(".ccVariants article").count() == sum(
+                i["target"] == t["id"] for i in files.values()
+            )
+        if done:
+            completed += 1
+
+    for path in ("world", "story", "pitch", "shelf", "proof"):
+        visit(path)
+        assert p.locator("main .reviewBtn:not(.state0)").count() == 0
+        if path == "shelf":
+            total = p.locator("main .shelf article").count()
+            assert p.locator("main .state0").count() == total
+            assert not p.locator("main .comment").count()
+        if path == "proof":
+            assert p.locator(".ledger img").count() == len(keys)
+    for width in (320, 390, 768):
+        p.set_viewport_size(dict(width=width, height=848))
+        for path in (
+            "home",
+            "cast",
+            "cast/G07",
+            "story",
+            "story/E01",
+            "shots/E01/2",
+            "world",
+            "pitch",
+            "shelf",
+        ):
+            visit(path)
+    assert p.evaluate("localStorage.length") == 0
+    assert not errors, errors
+    p.context.close()
+    p, errors = start(browser, (source / "reader.html").as_uri(), 390)
+    decoded(p)
+    assert p.locator(".grid").count() == sum(
+        len(s["pages"])
+        for s in data["stories"]
+        if all(t["art"]["item"] in files for t in s["shots"])
+    )
+    assert p.locator("figure").count() == p.locator(".grid").count() * 4
+    p.locator("label[for=clean]").click()
+    assert p.locator("figcaption:visible").count() == 0
+    assert not errors, errors
+    p.context.close()
+    print(
+        f"{entry.name} · {completed} 完整集，{count} 个分页，{shots} 格，{len(keys)} 张原图，{total} 个待审版本，正式库为空。",
+        flush=True,
+    )
+
+
+def main():
+    (ROOT / ".tmp").mkdir(exist_ok=True)
+    with sync_playwright() as pw, tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as tmp:
+        browser = pw.chromium.launch(channel="chrome", headless=True)
+        try:
+            if "--only-real" not in sys.argv:
+                exercise(browser, Path(tmp))
+            if "--only-qa" not in sys.argv:
+                inspect_real(browser, ROOT / "index.html")
+                snapshot = ROOT / "snapshots/002-review.html"
+                if snapshot.is_file():
+                    inspect_real(browser, snapshot)
+        finally:
+            browser.close()
+
+
+if __name__ == "__main__":
+    main()

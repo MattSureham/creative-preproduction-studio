@@ -66,7 +66,7 @@ def read_book(folder, project, run):
     return book
 
 
-def episode_data(path, book, ctx):
+def episode_data(path, book, ctx, *, rendered=None, display=None):
     data = read(path)
     eid = check_id(data["id"])
     require(path.stem == eid, "单集编号不符")
@@ -124,6 +124,8 @@ def episode_data(path, book, ctx):
             cell=(n - 1) % 4 + 1,
             context=ctx,
         )
+        selected = (display or {}).get(key, key)
+        t["art"] = dict(item=selected, sha256=(rendered or {}).get(selected))
         mark(t)
         duration += t["sec"]
     require(

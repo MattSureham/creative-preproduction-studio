@@ -14,6 +14,7 @@ from timing import now, wait_seconds
 from workflow import (
     archive,
     build,
+    canonical_manifest,
     checkpoint,
     close,
     create,
@@ -67,6 +68,7 @@ def parser():
     q = add("close", "收束并保护批次。无人工审阅动作")
     q.add_argument("result", choices=["COMPLETE", "PARTIAL", "BLOCKED"])
     q.add_argument("reason")
+    add("canon", "从人工审阅单提取明确指定的正式设定和资产").add_argument("review", type=Path)
     add("archive", "仅按人工导出审阅单打包已归档版本及引用").add_argument("review", type=Path)
     return p
 
@@ -165,6 +167,8 @@ def main(argv=None):
     elif a.cmd == "close":
         close(folder, a.result, a.reason)
         output(status(folder))
+    elif a.cmd == "canon":
+        print(canonical_manifest(folder, a.review).relative_to(ROOT))
     elif a.cmd == "archive":
         print(archive(folder, a.review).relative_to(ROOT))
 

@@ -102,7 +102,11 @@ def build(folder, full=False, strict=False):
         from comics import episode_data, inspect_comic, read_book
 
         book = read_book(folder, project, run)
-        stories = [episode_data(p, book, project["comic"]) for p in stories_on_disk]
+        rendered = {r["item"]: r["sha256"] for r in run["attempts"] if r["status"] == "success"}
+        stories = [
+            episode_data(p, book, project["comic"], rendered=rendered, display=project["display"])
+            for p in stories_on_disk
+        ]
     else:
         stories = [story_data(p) for p in stories_on_disk]
     images = []

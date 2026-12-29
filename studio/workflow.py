@@ -315,8 +315,8 @@ def close(folder, result, reason, root=ROOT):
     return verify_seal(folder)
 
 
-def archive(folder, path, root=ROOT):
-    """仅打包导出记录里最后一次明确归档的对象，引用另列，不改变任何审阅状态。"""
+def reviewed_versions(folder, path):
+    """按版本号与内容摘要重建人工导出单，忽略导出文件中的可改内容副本。"""
     if (folder / "sealed.json").exists():
         verify_seal(folder)
     data = build(folder, full=True)
@@ -327,15 +327,22 @@ def archive(folder, path, root=ROOT):
         and report.get("brief") == data["brief"],
         "审阅单与批次不符",
     )
-    chosen = {}
+    if "book" in data:
+        require(report.get("context") == data["project"]["comic"], "审阅单创作上下文不符")
+    latest = {}
     for ev in sorted(report["events"], key=lambda x: utc(x["at"])):
         require(type(ev["status"]) is int and ev["status"] in range(4), "未知审阅状态")
         if ev["status"] == 3:
             require(ev.get("manualArchive") is True, "缺人工归档确认")
-            chosen[ev["uid"]] = ev
-        else:
-            chosen.pop(ev["uid"], None)
-    require(chosen, "未选择归档对象")
+        if ev.get("canonical"):
+            require(
+                "book" in data
+                and ev["status"] == 1
+                and ev["canonical"] is True
+                and ev["uid"].split("/")[0] in ("fact", "image"),
+                "正式版本需单独批准",
+            )
+        latest[ev["uid"]] = ev
     records = {}
     links = {}
     uids = {}
@@ -377,10 +384,70 @@ def archive(folder, path, root=ROOT):
                     or i["item"] == t.get("study", {}).get("item")
                 ],
             )
+        for pg in s.get("pages", []):
+            register(
+                "page",
+                pg["id"],
+                pg,
+                [i["item"] for i in data["images"] if i["target"] in pg["panels"]],
+            )
+    if "book" in data:
+        book = data["book"]
+        world = book["universe"]
+        register("world", world["id"], world, [])
+        for name, kind in (
+            ("facts", "fact"),
+            ("stories", "pitch"),
+            ("sets", "place"),
+            ("props", "prop"),
+        ):
+            for obj in book[name]:
+                edges = [
+                    i["item"]
+                    for i in data["images"]
+                    if kind in ("place", "prop") and i["target"].startswith(obj["id"] + "-")
+                ]
+                register(kind, obj["id"], obj, edges)
     byfile = {i["file"]: i["item"] for i in data["images"]}
     imgs = {i["item"]: i for i in data["images"]}
     for k, i in imgs.items():
         register("image", k, i, [k])
+    return data, latest, records, links, uids, byfile, imgs
+
+
+def canonical_manifest(folder, path, root=ROOT):
+    """只导出被人工显式认定的正式事实及资产，不改变创作批次。"""
+    data, latest, records, *_ = reviewed_versions(folder, path)
+    require("book" in data, "仅适用于漫画分支")
+    manifest = dict(
+        batch=folder.name,
+        brief=data["brief"],
+        context=data["project"]["comic"],
+        source=checksum(Path(path)),
+        canonicalFacts=[],
+        canonicalAssets=[],
+    )
+    for uid, event in latest.items():
+        if event.get("canonical") is not True:
+            continue
+        require(uid in records, "正式记录已不是当前版本，请从对应 Git 快照导出")
+        group = "canonicalFacts" if uid.startswith("fact/") else "canonicalAssets"
+        manifest[group].append(dict(uid=uid, event=event, content=records[uid]))
+    output = root / "review-data" / folder.name
+    output.mkdir(parents=True, exist_ok=True)
+    out = output / ("canon-" + manifest["source"][:16] + ".json")
+    if out.exists():
+        require(read_json(out) == manifest, "已有清单不一致，禁止覆盖")
+    else:
+        write(out, manifest)
+    return out
+
+
+def archive(folder, path, root=ROOT):
+    """仅打包最后一次明确归档的对象，引用另列，不改变任何审阅状态。"""
+    data, latest, records, links, uids, byfile, imgs = reviewed_versions(folder, path)
+    chosen = {k: v for k, v in latest.items() if v["status"] == 3}
+    require(chosen, "未选择归档对象")
     require(all(x in records for x in chosen), "导出记录中有非当前版本，请从对应 Git 快照打包")
 
     def relations(uid):
@@ -395,6 +462,33 @@ def archive(folder, path, root=ROOT):
             keys.extend(("shot", t["id"]) for t in content["shots"])
         if kind == "cast":
             keys.extend(("story", s["id"]) for s in data["stories"] if item in s["cast"])
+        if "book" in data:
+            if kind == "page":
+                keys.append(("story", content["episode"]))
+                keys.extend(("shot", x) for x in content["panels"])
+            if kind == "story":
+                keys.append(("pitch", content["sourceStory"]))
+                keys.extend(("page", p["id"]) for p in content["pages"])
+            if kind == "shot":
+                keys.append(("page", f"{content['story']}-P{content['page']:02}"))
+                keys.append(("place", content["set"]))
+                keys.extend(("prop", x) for x in content["props"])
+                keys.extend(("cast", x) for x in content["cast"])
+            if kind == "pitch":
+                keys.extend(("cast", x) for x in content["cast"])
+                keys.extend(("story", s["id"]) for s in data["stories"] if s["sourceStory"] == item)
+            if kind == "world":
+                keys.extend(("fact", x["id"]) for x in data["book"]["facts"])
+            if kind == "fact":
+                keys.append(("world", data["book"]["universe"]["id"]))
+            if kind in ("prop", "place"):
+                keys.extend(
+                    ("story", s["id"])
+                    for s in data["stories"]
+                    if item in s["settings"] + s["props"]
+                )
+            if kind == "image":
+                keys.extend((t, item.split("-")[0]) for t in ("place", "prop"))
         if kind == "image":
             keys.append(("shot", content["target"]))
             keys.append(("cast", item.split("-", 1)[0]))
@@ -424,6 +518,7 @@ def archive(folder, path, root=ROOT):
             for uid, ev in chosen.items()
         ],
         references=used,
+        **(dict(context=data["project"]["comic"]) if "book" in data else {}),
         note="仅 archived 中的版本被手动归档。related 列出直接关联的版本，references 含各级引用图。关联项的审阅状态不变。",
     )
     output = root / "review-data" / folder.name
