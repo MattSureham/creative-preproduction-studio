@@ -34,7 +34,8 @@ window.STUDIO.push({
     "E09",
     "E10",
     "E11",
-    "E12"
+    "E12",
+    "E13"
    ],
    "sets": [
     "L01",
@@ -46,7 +47,8 @@ window.STUDIO.push({
     "L07",
     "L08",
     "L09",
-    "L11"
+    "L11",
+    "L13"
    ],
    "props": [
     "V01",
@@ -58,7 +60,8 @@ window.STUDIO.push({
     "V07",
     "V08",
     "V12",
-    "V10"
+    "V10",
+    "V13"
    ]
   },
   "comic": {
@@ -75,7 +78,8 @@ window.STUDIO.push({
    "E06-02": "E06-02_r2",
    "E06-03": "E06-03_r2",
    "E07-03": "E07-03_r2",
-   "E09-04": "E09-04_r2"
+   "E09-04": "E09-04_r2",
+   "E11-02": "E11-02_r2"
   },
   "alternates": [
    "G07-01",
@@ -86,14 +90,16 @@ window.STUDIO.push({
    "E06-03",
    "E07-03",
    "E09-04",
-   "N02-03"
+   "N02-03",
+   "G07-02",
+   "E11-02"
   ],
   "featured": [
    "E09",
    "E02",
    "E06",
    "E10",
-   "E03"
+   "E11"
   ]
  },
  "cast": [
@@ -3337,6 +3343,7 @@ window.STUDIO.push({
    "direction": "前两格各认一面为地，各自站得端端正正。第三格揭露真实的直角，第四格等脚跟都放稳以后，才一起松口气。",
    "highlight": "E11-01",
    "seconds": 18,
+   "quality": "第一格青砖在下，第二格转到壁虎的脚底，青砖在左；修订版去掉了仍直立的远处橱柜。第三格无字，第四格两位共用一句口令。四格连起来时，脚的方向和砖色能解释两套站法。三趾蹼、黄掌五垫和三道橙纹均有依据。壁虎试脚的前臂略长，落座时需补一下爬低动作。",
    "pitch": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
    "accent": "#187362",
    "fps": 24,
@@ -3363,7 +3370,7 @@ window.STUDIO.push({
      "scale": "单人全景",
      "angle": "与胸口同高",
      "move": "从并拢的蹼上摇",
-     "action": "踏踏抻直脖子，双翼紧贴裤缝般夹紧",
+     "action": "踏踏抻直脖子，双翼紧贴两侧，脚尖并在同一条缝上",
      "expression": "喙张开，顶毛挺得高",
      "emotion": "神气",
      "dialogue": [
@@ -3393,9 +3400,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E11-01",
-      "sha256": null
+      "sha256": "1c1baf2fd299b32c1c5828643367b6e7f183bf8db1c8f761f8ffa43577cfe30d"
      },
-     "revision": "c1b54c896497832e6b6a467f43a17ac3499520b4f18076967c7f8bb32378e0d1"
+     "revision": "9ade0c53c553d72b0f263c5036604b5e645f1c5a2d4627f410d4407f7c9dffc3"
     },
     {
      "id": "E11-02",
@@ -3439,10 +3446,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E11-02",
-      "sha256": null
+      "item": "E11-02_r2",
+      "sha256": "ca3e3ed9a0051e6a1f57c5089415a08664aa47332bd0dcc776c6f4e44324c916"
      },
-     "revision": "75cc48feff99b1986273366c76da9bf718be827730b6ff373e8c88f0f05535a0"
+     "revision": "8ee74dfca4eb75053816e8644970d9edb68f40927b6a15dc1a135126b5b49fbe"
     },
     {
      "id": "E11-03",
@@ -3454,7 +3461,7 @@ window.STUDIO.push({
      "props": [],
      "sec": 4,
      "purpose": "第一次看清两面地的关系",
-     "composition": "只看接缝，鸭蹼从左下伸来往墙上试，黄趾垫从右边往地上探",
+     "composition": "只看接缝，一只蹼从左贴住墙，一只紫掌从右上落到地砖上",
      "scale": "脚部特写",
      "angle": "回到原来方向，墙地各占半幅",
      "move": "沿折缝往前挪",
@@ -3482,9 +3489,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E11-03",
-      "sha256": null
+      "sha256": "74b449d045e92a333118544fa8a296cca0389ddb25ff96fd61735eb997b39a3c"
      },
-     "revision": "b846e4b9d040538e5dc2665f96a9af2d5a8c7abadd763a4ae265370716af9eb5"
+     "revision": "637f46486a4b38e2003c240901aa2acd87eb522c6d6aa9320d36e00001b9d7c1"
     },
     {
      "id": "E11-04",
@@ -3496,9 +3503,9 @@ window.STUDIO.push({
      "props": [],
      "sec": 6,
      "purpose": "终于有一个双方都能执行的口令",
-     "composition": "地上坐着一只鸭，脚掌蹬墙。墙边卧着一只壁虎，前掌落到地上。脸贴得近",
+     "composition": "踏踏在左坐下蹬墙，反面自右边墙上探下两只前脚，两个卷钩隔空相对",
      "scale": "双人全景",
-     "angle": "地砖上方略俯",
+     "angle": "低机位，沿着墙脚拍",
      "move": "拉远一点，留出折角",
      "action": "鸭子落座，壁虎贴到墙根，两边都松下来",
      "expression": "鸭眼眯起，壁虎眼皮掉下来",
@@ -3535,9 +3542,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E11-04",
-      "sha256": null
+      "sha256": "9091a8ef7c1cd78962c66308eb31472e383dedc603eabc201c7997e8a95241e0"
      },
-     "revision": "0b6b5effec8cae475521cf63c0ec9394e2b0c1aa2cba7f993d70287808bf4ebb"
+     "revision": "6c3cade27767c6537e0682b68ba2295c973bdd6866c666e8ceb2bc1b47b527c4"
     }
    ],
    "frames": [
@@ -3559,15 +3566,15 @@ window.STUDIO.push({
       "E11-04"
      ],
      "sources": [
-      "c1b54c896497832e6b6a467f43a17ac3499520b4f18076967c7f8bb32378e0d1",
-      "75cc48feff99b1986273366c76da9bf718be827730b6ff373e8c88f0f05535a0",
-      "b846e4b9d040538e5dc2665f96a9af2d5a8c7abadd763a4ae265370716af9eb5",
-      "0b6b5effec8cae475521cf63c0ec9394e2b0c1aa2cba7f993d70287808bf4ebb"
+      "9ade0c53c553d72b0f263c5036604b5e645f1c5a2d4627f410d4407f7c9dffc3",
+      "8ee74dfca4eb75053816e8644970d9edb68f40927b6a15dc1a135126b5b49fbe",
+      "637f46486a4b38e2003c240901aa2acd87eb522c6d6aa9320d36e00001b9d7c1",
+      "6c3cade27767c6537e0682b68ba2295c973bdd6866c666e8ceb2bc1b47b527c4"
      ],
-     "revision": "a70c0727326c42c57e4d1158ad320cf6d805a08992a24fa37f53c38585aa7144"
+     "revision": "57b327fa2f5e3a7c011fe65ca4bc47115faf339bea9ecf5f04c7b4e6bd268692"
     }
    ],
-   "revision": "14a076c2da454fbc030dd4b8f8cb4f55f22d7577f34a466c6ba7b85ce810eb15"
+   "revision": "ca2a692b81b9ff3d624e714bec72163fa93aad2438f4e47c3dfc61167875c263"
   },
   {
    "id": "E12",
@@ -3825,6 +3832,263 @@ window.STUDIO.push({
     }
    ],
    "revision": "53edbf17c5ce54d6964a42c34db481dec6a52290c6db5d7301c05fad43b5bea0"
+  },
+  {
+   "id": "E13",
+   "title": "就停在这儿",
+   "version": 1,
+   "sourceStory": "S13",
+   "series": "TOOLS",
+   "cast": [
+    "P04"
+   ],
+   "settings": [
+    "L13"
+   ],
+   "props": [
+    "V13"
+   ],
+   "assumption": "夹生第一次接看书的活。他认定画里的小船正好也在等人来接，自己不能翻到下一页去。",
+   "direction": "前三格只有纸响和夹子说话。他越怕船出事，声音越客气。最后不要给船的结果，把翻页权交给读者。",
+   "highlight": "E13-01",
+   "seconds": 19,
+   "pitch": "夹生临时给一本图画书当书签。船遇上风浪，偏偏读到这里，主人把书合上了。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E13-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E13-01",
+     "cast": [
+      "P04"
+     ],
+     "set": "L13",
+     "props": [
+      "V13"
+     ],
+     "sec": 5,
+     "purpose": "给夹生一份普通差事",
+     "composition": "灯光照到右页的黄帆，夹口咬住画页下边缘，脸朝向画里",
+     "scale": "斜俯全景",
+     "angle": "读者胸口高度",
+     "move": "由书脊移到书口",
+     "action": "夹生弹簧轻扣一下，守着这一页",
+     "expression": "眼皮耷拉，挑起单眉",
+     "emotion": "胸有成竹",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "就停在这儿。记住了。"
+      }
+     ],
+     "sound": "灯丝低鸣，夹口咔嗒",
+     "match": "深青封面，黄帆红船朝浪头。红夹握柄向下伸出书外",
+     "entry": "打开到船那页",
+     "exit": "书页压住下颚",
+     "version": 1,
+     "story": "E13",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E13-01",
+      "sha256": null
+     },
+     "revision": "b528b72b81c703d0136c5e67b76849a0beec3151f28f1f53d04f833a008caea7"
+    },
+    {
+     "id": "E13-02",
+     "cast": [
+      "P04"
+     ],
+     "set": "L13",
+     "props": [
+      "V13"
+     ],
+     "sec": 3,
+     "purpose": "书合上时他才看清危险",
+     "composition": "夹生的脸和压下来的深蓝大浪占满画面，扇形阴影盖住一角",
+     "scale": "极近景",
+     "angle": "贴纸斜看",
+     "move": "跟着页影下压",
+     "action": "夹子抬眼，弹簧往紧处缩",
+     "expression": "双眼一下睁圆，嘴缩小",
+     "emotion": "吃惊",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "等会儿！"
+      }
+     ],
+     "sound": "厚纸翻动，远处水壶烧开像浪声",
+     "match": "浪在纸上，船没有真的从页面跑出来，夹口不搬家",
+     "entry": "页角开始落影",
+     "exit": "船头只差一点碰浪花",
+     "version": 1,
+     "story": "E13",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E13-02",
+      "sha256": null
+     },
+     "revision": "69a029676f500ad962348e496762ab366215cc502cc52a027383c6002034b301"
+    },
+    {
+     "id": "E13-03",
+     "cast": [
+      "P04"
+     ],
+     "set": "L13",
+     "props": [
+      "V13"
+     ],
+     "sec": 5,
+     "purpose": "夜里这页书只有一个读者醒着",
+     "composition": "合起来的布书封面留一条缝，伸出一对红柄和一段簧圈。缝里一只眼睛没睡",
+     "scale": "近景",
+     "angle": "书口平视",
+     "move": "缓推至窄缝",
+     "action": "他夹住纸不肯走，听一晚上动静",
+     "expression": "单眼瞪着，嘴不说话",
+     "emotion": "惦记",
+     "dialogue": [],
+     "sound": "水管里的水声一阵一阵，跟着时钟滴答",
+     "match": "夹生还在右页下方，书因木夹微微撑开，灯已灭",
+     "entry": "封面落到夹子背上",
+     "exit": "第一道窗光照进缝",
+     "version": 1,
+     "story": "E13",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E13-03",
+      "sha256": null
+     },
+     "revision": "e48c083ce8f9363cd8bf2d5364d96078e1211cf56176dc2eddd5c1ec140e8cfc"
+    },
+    {
+     "id": "E13-04",
+     "cast": [
+      "P04"
+     ],
+     "set": "L13",
+     "props": [
+      "V13"
+     ],
+     "sec": 6,
+     "purpose": "他比来读书的人更想往下翻",
+     "composition": "晨光里，画页重新打开。夹生还叼住原地，朝上看着画外的人，画里仍是同一艘船",
+     "scale": "中近景",
+     "angle": "从读者视角向下",
+     "move": "稍微贴近，等他开口",
+     "action": "两根手柄轻抖，朝读者斜过一点",
+     "expression": "眉毛软下来，眼巴巴看人",
+     "emotion": "心急又客气",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "劳驾，快翻一页。"
+      },
+      {
+       "kind": "对白",
+       "speaker": "P04",
+       "text": "他上岸没有？"
+      }
+     ],
+     "sound": "远处椅子拉开声，纸轻轻抖一下",
+     "match": "同一页同一只船，灯熄着。人不入镜",
+     "entry": "床边响起脚步",
+     "exit": "停在下一页还没揭开的瞬间",
+     "version": 1,
+     "story": "E13",
+     "number": 4,
+     "start": 13,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E13-04",
+      "sha256": null
+     },
+     "revision": "f759cb1b6f0d4d6ef76c593a4ac91ce462ec74d13a2d6850ed06803fed8dac36"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E13-P01",
+     "version": 1,
+     "episode": "E13",
+     "number": 1,
+     "panels": [
+      "E13-01",
+      "E13-02",
+      "E13-03",
+      "E13-04"
+     ],
+     "sources": [
+      "b528b72b81c703d0136c5e67b76849a0beec3151f28f1f53d04f833a008caea7",
+      "69a029676f500ad962348e496762ab366215cc502cc52a027383c6002034b301",
+      "e48c083ce8f9363cd8bf2d5364d96078e1211cf56176dc2eddd5c1ec140e8cfc",
+      "f759cb1b6f0d4d6ef76c593a4ac91ce462ec74d13a2d6850ed06803fed8dac36"
+     ],
+     "revision": "48f22a65ad98b540f3af184196c5fa16abe5197f6ab8f84e6ea01a6604fcdec2"
+    }
+   ],
+   "revision": "b574ce5eace042b30d20da42d41be961253e4c40bad4e1e0acfc7ae14c7c4ba0"
   }
  ],
  "images": [
@@ -6825,6 +7089,359 @@ window.STUDIO.push({
    "revision": "e111213c5dc840ebe1d141505481647c4143054144e18d6451eac1c5bd71b863",
    "version": 1,
    "target": "E10-08"
+  },
+  {
+   "no": 79,
+   "item": "L11-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:27:14.067299Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A clean, empty location study for a story about a 90-degree corner. Take just the setting, color and light from the reference. NO duck, characters, animals or objects. Camera barely 8 centimeters from the floor, at the scale of the character in the reference, looking along a simple base seam which recedes towards the left of frame. Low three-quarter view. The exact dusty sage green glazed square tiled FLOOR and delicate cream grout from the reference takes up the bottom 35% of the frame, and meets a smooth PALE APRICOT CREAM glazed square tiled VERTICAL WALL flush at a 90-degree interior corner on the RIGHT. No baseboard, no transition lip. Matching tile size on floor and wall. See a generous section of wall on right at an oblique angle, and a glimpse of the softly blurred warm-white paneled kitchen cabinets far down the wall in the distance on the left. A late-afternoon window casts beautiful long bands of sunlight and leaf shadow from the LEFT across the tiles spilling up the wall to clearly show the bend in plane. Warm sun within soft teal-reflected shadows and convincing luminous ceramic detail, no clutter or actual objects. No footprints, no window in frame. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/L11-01-v01.png",
+   "sha256": "16e654103ebc6dbd471a22601e2e40cf51ba465d43ab5f09a6ec299b9f669eeb",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1922624,
+   "returned_at": "2026-12-29T09:28:48Z",
+   "verified_at": "2026-12-29T09:28:48.926043Z",
+   "title": "两块地板 · 空景",
+   "observed": "青瓷砖由下向左后方延伸，杏色砖墙在右侧落地，斑驳的窗影沿着转角上墙。左后橱柜和踏踏定妆的厨房色调接得上。",
+   "issue": "地面砖比墙砖大，透视明显，右侧还露一小段外阳角。取景用长墙与地板的内折缝，别让两个角混为一处。",
+   "revision": "16e654103ebc6dbd471a22601e2e40cf51ba465d43ab5f09a6ec299b9f669eeb",
+   "version": 1,
+   "target": "L11-01"
+  },
+  {
+   "no": 80,
+   "item": "D03-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:28:56.188588Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. New pose, a side seated stretch for the design archive. Show his FULL BODY in a three-quarter view from the SIDE facing towards screen RIGHT. He SITS with his fluffy bottom directly on this same soft green kitchen tile floor, neck sloped back, cinnamon wings at his sides. Both legs extended diagonally to screen right IN FRONT with soles turned upright showing two BIG orange webbed feet, EACH has precisely THREE distinct long toe tips pointing up, no more. Legs remarkably relaxed, both heels on the stone. Maintain long neck, short lower legs, bright black eyes but eyelids half closed, lopsided little open grin of relief, top curl slightly collapsed. Tiny tail tuft. Empty background with shade and late afternoon sunlight from left. No other objects. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D03-03-v01.png",
+   "sha256": "6c8e72462956ac2f2c1b9293be5950c925d2696a0c41448d2e7774e25ee1f44d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1929768,
+   "returned_at": "2026-12-29T09:29:57Z",
+   "verified_at": "2026-12-29T09:29:57.200481Z",
+   "title": "歇脚 · 双蹼朝上",
+   "observed": "坐下后颈子往后仰，歪着喙笑，眼皮快垂下来。两只脚跟都沾地，每只脚蹼的三枚趾尖能数清。小尾毛和贴身栗翅都在。",
+   "issue": "座姿中腿比站立时显长，后趾藏住。用作放松的姿态和脚跟参考，起立时回到 D03-02 的腿比。",
+   "revision": "6c8e72462956ac2f2c1b9293be5950c925d2696a0c41448d2e7774e25ee1f44d",
+   "version": 1,
+   "target": "D03-03"
+  },
+  {
+   "no": 81,
+   "item": "G07-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:30:02.871210Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. New acting pose for this particular gecko. Expressive proud 'standing tall' on four feet, chin lifted, subtly smug grin, still sleepy eyes, one eyelid raised. FULL BODY. Stretching his arms to push his chest up as high as possible while in a pushup stance. Lower abdomen near the floor, straight forelegs under raised shoulders. Four purple feet with five distinct lemon-yellow pads each press on a pale apricot ivory ceramic floor. ABSOLUTELY NO upright human posture. View at his eye level from his side, in three quarter profile. He faces screen LEFT looking out of frame. His one long tail with gently hooked end is on the right, back showing three tangerine bands. Far legs legitimately hidden slightly by his slim body. A simple warm apricot tile surface, directional window glow, soft blue-tinted shadows, eye-level tactile detail. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/G07-02-v01.png",
+   "sha256": "78853fbabad21a19cceb9853f62e3841741d8ebd62482a98753ed6006c794fac",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1993034,
+   "returned_at": "2026-12-29T09:30:53Z",
+   "verified_at": "2026-12-29T09:30:54.077090Z",
+   "title": "撑高 · 抬起下巴",
+   "observed": "三条鲜橙背纹、一条尾钩、窄瞳和斜嘴角都对。前肢撑直，把胸口尽量抬高，眼皮仍然垂着。",
+   "issue": "近侧前掌可见七枚黄垫，近后掌也疑似多了一枚。脸与背部值得保留，脚掌需重修。",
+   "revision": "78853fbabad21a19cceb9853f62e3841741d8ebd62482a98753ed6006c794fac",
+   "version": 1,
+   "target": "G07-02"
+  },
+  {
+   "no": 82,
+   "item": "E11-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:31:44.303417Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 provides the EXACT space: glazed sage green tiled FLOOR meets pale cream apricot tiled WALL on the RIGHT. Late afternoon leaf shadow, receding cream panel cabinets far left. Photogenic medium wide shot. This duckling is standing at ATTENTION on the green floor on the left third of the image, chest out, head erect, feet planted firmly side by side, all THREE rounded toe tips on EACH webbed orange foot clearly visible. His head is turned three-quarters RIGHT and his beak open energetically issuing an order to someone just off screen to the right. Eyebrows lowered with comical solemnity, hooked tuft held high, wings tight at sides. Full body and feet in frame at a duckling chest height with breathing room, he is about two tiles tall. Draped sunlight coming from LEFT, reflected teal in shadows. NO trails or footprints. No other animal. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/L11-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E11-01-v01.png",
+   "sha256": "1c1baf2fd299b32c1c5828643367b6e7f183bf8db1c8f761f8ffa43577cfe30d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2133119,
+   "returned_at": "2026-12-29T09:32:58Z",
+   "verified_at": "2026-12-29T09:32:58.772723Z",
+   "title": "立正 · 向我看齐",
+   "observed": "双蹼三趾并在一条砖缝上，脖颈竖得笔直。目光和张开的喙都对准画右，栗色翼、勾毛与身形对上造型。",
+   "issue": "压眉比平常严厉，靠下一格的懒洋洋回应化解。杏墙在右，青砖在脚下。",
+   "revision": "1c1baf2fd299b32c1c5828643367b6e7f183bf8db1c8f761f8ffa43577cfe30d",
+   "version": 1,
+   "target": "E11-01"
+  },
+  {
+   "no": 83,
+   "item": "G07-02_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:33:04.387309Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Make an extremely precise anatomy correction to IMAGE 1. This gecko has too many yellow toes especially on his near front foot in the bottom center. Replace the toes and yellow pads of the feet in image 1 with FIVE larger and distinct toes per foot in a very simple fan as shown by the reference IMAGE 2. The yellow finger tips of the feet should form one row, NOT two. At the NEAR FRONT hand on the bottom center of the image: remove the two extra tiny yellow pads peeking from BEHIND the five clear toes; keep only the five front tips. At the NEAR REAR foot on the right side of the image: remove the two partly occluded tips peeking from behind the five clear pads. Every foot has just 5 uniformly spaced tips each and NO other yellow bits. Check anatomy is believable. Keep camera angle, droll smug expression, tail curl, orange bands, all four purple arms and legs, cream belly, wink of sunshine, shadows and background tile exactly as in image 1. Do not introduce any new figures or marks. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-02-v01.png",
+    "originals/G07-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/G07-02-v02.png",
+   "sha256": "df854c601675f3eca17779ba7adbbdb6ae50597678e9128b27c99ce2aaf58dbc",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1910404,
+   "returned_at": "2026-12-29T09:34:24Z",
+   "verified_at": "2026-12-29T09:34:24.881303Z",
+   "title": "撑高 · 四掌站稳",
+   "observed": "放大看四只脚，每只五个黄垫成扇形，脚背不再冒出额外趾尖。保留了扬起的嘴角、窄眼和背上三段橘色。",
+   "issue": "现选这版做挺胸和侧身参考。抬高时下巴和颈腹拉长，贴面或匍匐应回到首张的扁头轮廓。",
+   "revision": "df854c601675f3eca17779ba7adbbdb6ae50597678e9128b27c99ce2aaf58dbc",
+   "version": 2,
+   "target": "G07-02"
+  },
+  {
+   "no": 84,
+   "item": "E11-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:34:37.665814Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 gives the kitchen set; image 3 confirms the details of his face, stripe pattern and five-toed feet. A new medium shot in the GECKO’S coordinate system. Rotate the ROOM in image 2 CLOCKWISE through 90 degrees so warm APRICOT GLAZED WALL TILES are now a FLOOR under the gecko. On the far LEFT of the frame, several glossy sage-green floor tiles are now a VERTICAL WALL. The perspective and even cut of the sunshine and leaf shadows should feel tilted. The little gecko holds himself very high like image 1, angled in a more FRONT three-quarter view, all four small feet down on apricot tiles. He has turned his head and raised one brow, opened a little smile and squinted at someone OFF CAMERA on the LEFT like a delighted deadpan tease. Compose him proudly in the right half, not too symmetrical. Emphasize the wide stance of the front feet with five clear lemon pads each. Strong quality of downstage rim light from above. Leave air to the left. No duck or other animals. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-02-v02.png",
+    "originals/L11-01-v01.png",
+    "originals/G07-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E11-02-v01.png",
+   "sha256": "ec55701c675177c1009a2c89e91c7d5670ce13695dc8b33fd2fc2d5c8a4c7449",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2008901,
+   "returned_at": "2026-12-29T09:35:43Z",
+   "verified_at": "2026-12-29T09:35:43.232190Z",
+   "title": "换边看 · 你先站直",
+   "observed": "杏砖成了反面的地，青砖直立到画左，脚趾和橙纹齐，斜眼看人。头顶的弯钩和踏踏的呆毛在一页里形成呼应。",
+   "issue": "远处柜门和台面仍按通常方向竖直，破坏了机位随墙面翻转的线索。下一版尝试清掉远端的方向标志。",
+   "revision": "ec55701c675177c1009a2c89e91c7d5670ce13695dc8b33fd2fc2d5c8a4c7449",
+   "version": 1,
+   "target": "E11-02"
+  },
+  {
+   "no": 85,
+   "item": "E11-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:35:51.287676Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. A tight photographic INSERT shot of JUST TWO FEET comparing the two directions of gravity. DO NOT show heads, faces or bodies. Image 1 shows the exact duckling's orange shank and webbed foot with three rounded tips. Image 2 shows the exact little lilac gecko's forearm and five splayed yellow pads. Image 3 gives the light and space. Macro side-view along the skirting seam where a soft sage-green horizontal ceramic FLOOR meets an apricot glazed tiled WALL at right angles, no baseboard. Camera CLOSE and low, looking along the corner towards the left background. No outside corner. On the LEFT half one thin orange duck leg enters horizontally from the left. It ends in one webbed orange flat foot, VERTICAL like in image 1, PRESSING against the WALL. Three webbed toe tips visible pointing UP. On the RIGHT half one little purple forearm reaches DOWN the wall from top edge. This arm bends at the wrist onto the green FLOOR, where the lilac hand rests HORIZONTALLY, radiating five delicate purple fingers with exactly five distinct yellow pads on the green floor. This gecko hand is much smaller than the duck foot. Leave space between these two feet. Few soft dapples of sunshine from upper left. Emphasize planes and contact shadows. Nothing else. No floating limbs, each leg leads off-screen on its own side. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-03-v01.png",
+    "originals/G07-01-v02.png",
+    "originals/L11-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E11-03-v01.png",
+   "sha256": "74b449d045e92a333118544fa8a296cca0389ddb25ff96fd61735eb997b39a3c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2160254,
+   "returned_at": "2026-12-29T09:36:48Z",
+   "verified_at": "2026-12-29T09:36:48.410472Z",
+   "title": "试一下 · 对方的地",
+   "observed": "橙蹼三个趾尖朝上贴着杏砖，紫掌五个黄垫分开压青砖。两边影子接地，脚跟特写可以不靠字交代空间。",
+   "issue": "反面伸下来的前臂从画顶入，显得偏长。回到全景让胸口靠近地面，使短前爪能自然触地。",
+   "revision": "74b449d045e92a333118544fa8a296cca0389ddb25ff96fd61735eb997b39a3c",
+   "version": 1,
+   "target": "E11-03"
+  },
+  {
+   "no": 86,
+   "item": "E11-02_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:36:55.218903Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Retouch JUST the far background at upper right of IMAGE 1, leaving foreground, camera angle, pose, composition and lighting absolutely intact. Our camera has rolled sideways, so the distant cabinets cannot be upright as they are now. COMPLETELY REMOVE the blurry kitchen cabinets, cupboard doors, plants, counter and window from the background beyond the gecko in image 1. Replace them with an out of focus plain luminous ivory surface and diagonal soft dappled sunlight, no furniture, no objects and NO orientation clues. Let the green wall and pale apricot tiled floor meet and continue away into that soft bokeh. Image 3 is the direction of the kitchen for comparison only; THE FLOOR IN THIS SHOT MUST REMAIN APRICOT AND THE WALL ON THE LEFT MUST REMAIN GREEN, just as in image 1. Maintain EXACTLY the little gecko from image 1 in his triumphant chin-up stance, the warm highlights, skin texture, curled tail, stripes, half-closed eyes. Image 2 confirms correct anatomy. Preserve EXACTLY five yellow pads on EACH foot as in image 1. No other changes. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E11-02-v01.png",
+    "originals/G07-02-v02.png",
+    "originals/L11-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E11-02-v02.png",
+   "sha256": "ca3e3ed9a0051e6a1f57c5089415a08664aa47332bd0dcc776c6f4e44324c916",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1995597,
+   "returned_at": "2026-12-29T09:37:37Z",
+   "verified_at": "2026-12-29T09:37:37.367900Z",
+   "title": "反面的地板 · 去除方向干扰",
+   "observed": "原本的远端柜门改为一片斑驳日光。画左青砖直立，反面的四只爪落在杏砖上。逐掌仍各五个趾垫。",
+   "issue": "选这版，人物占比和表情没变。近处的折缝在下一格转回真实方向。",
+   "revision": "ca3e3ed9a0051e6a1f57c5089415a08664aa47332bd0dcc776c6f4e44324c916",
+   "version": 2,
+   "target": "E11-02"
+  },
+  {
+   "no": 87,
+   "item": "E11-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:37:56.831764Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 3 sets the exact space in afternoon golden leaf shadows; image 4 reveals how their feet are placed. A NEW WIDE TWO SHOT with both full bodies at that INNER junction of sage-green tile floor and pale apricot tiled wall on the RIGHT. The characters are taking a break together, smiling sleepily at each other. On the LEFT sits the duck in exactly the pose of image 1, leaning back, legs stretched toward frame right. Both big webbed feet are comfortably propped up vertically against the low wall tile, orange heels on green floor. To the RIGHT of the duck's feet, the little gecko hangs HEAD-DOWN from the vertical wall, his hind feet and upward hooked tail are on the apricot wall, his nose only a couple of centimeters OFF the floor. His front paws touch the green floor as in image 4. His eyes slitted and lazy grin as he looks up toward the duck. Gecko much smaller, length including his tail about 2/3 of the seated duck's height. A sliver of light BETWEEN them, completely separate silhouettes, each limb naturally attached. They are comfortable, no longer arguing. Crisp soft contact shadows. Low intimate side view looking along the foot of the wall into distance, no outside corner. Leave ample room around at top and sides. No other props or marks. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/D03-03-v01.png",
+    "originals/G07-01-v02.png",
+    "originals/L11-01-v01.png",
+    "originals/E11-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E11-04-v01.png",
+   "sha256": "9091a8ef7c1cd78962c66308eb31472e383dedc603eabc201c7997e8a95241e0",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2287306,
+   "returned_at": "2026-12-29T09:39:02Z",
+   "verified_at": "2026-12-29T09:39:02.420326Z",
+   "title": "全体稍息 · 靠一会儿",
+   "observed": "两扇三趾鸭蹼同时蹬住杏砖。壁虎后掌贴墙前掌落地，脚尖各五枚，画左前掌的外侧两垫略压叠。抬起的两个嘴角和两个卷钩遥相呼应。",
+   "issue": "双腿的橙色边贴得很近，近侧脚跟比远侧略低。壁虎要沿墙下行后再放前掌，别一步跳到这个姿势。",
+   "revision": "9091a8ef7c1cd78962c66308eb31472e383dedc603eabc201c7997e8a95241e0",
+   "version": 1,
+   "target": "E11-04"
   }
  ],
  "clock": {
@@ -6836,7 +7453,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 78,
+ "requests": 87,
  "limit": 160,
  "pending": [
   {
@@ -7084,7 +7701,18 @@ window.STUDIO.push({
     "name": "两块地板",
     "version": 1,
     "description": "厨房尽头一道直角。右手墙贴奶油杏色方砖，下方是踩过脚印的青瓷方砖。墙脚没有踢脚线。窗格的影子从地面一直折到墙上。",
-    "revision": "8a884c70072618dca5a272822951e57bc74a172e49406c86c3ac7e0091b7ef5e"
+    "guides": [
+     "L11-01",
+     "E11-01"
+    ],
+    "revision": "98a5e62b7e4122d5f0027319961ccffdfd3e36eb395cf5f123fb6ccd2cfb009d"
+   },
+   {
+    "id": "L13",
+    "name": "靠窗的矮桌",
+    "version": 1,
+    "description": "木窗下靠墙的小书桌，木纹和窗台一色。桌边的台灯偏左，胡桃木椅背在右。看书时人留在画外。",
+    "revision": "14ffa86f29bc158aa3464fb675fb3b68299807ef01ab25c01044843e2e3522e4"
    }
   ],
   "props": [
@@ -7195,6 +7823,13 @@ window.STUDIO.push({
      "E10-08"
     ],
     "revision": "875c8824549bf3ede3ddb25a86095efd0e5a4400d0ac214ae6a805a693aca56b"
+   },
+   {
+    "id": "V13",
+    "name": "风浪那一页",
+    "version": 1,
+    "description": "深蓝绿布面硬皮绘本，厚象牙纸，右页只有一只芥黄三角帆的红船。浪头是蓝色版画。书口外侧留有一小块空边。",
+    "revision": "4317cc6b828c3758d357053dc5a96642ad3eeff824646a5885cd9c1ded9fee0e"
    }
   ],
   "stories": [
@@ -7550,6 +8185,16 @@ window.STUDIO.push({
      "panel": "E03-03",
      "label": "我听不见",
      "direction": "把整段脖子折下来，先碰到地的是喙尖，担心到最后才让眉毛松下来。"
+    },
+    {
+     "panel": "E11-01",
+     "label": "发号施令",
+     "direction": "先停住，脚尖踩实，眉头一收。让口令从很长很直的脖子里冲出来。"
+    },
+    {
+     "panel": "E11-04",
+     "label": "放假一分钟",
+     "direction": "气从喙里一下泄光，背往后倒，脚尖照样朝上并齐。脖子最后才松。"
     }
    ],
    "H06": [
@@ -7618,6 +8263,16 @@ window.STUDIO.push({
      "panel": "E07-02",
      "label": "一口气",
      "direction": "鼓起腮，收小嘴，金色瞳孔挤成细线。吹完要把脸收回原来那片扁三角。"
+    },
+    {
+     "panel": "E11-02",
+     "label": "谁歪了",
+     "direction": "把肩和胸撑得极高，攒足了道理。就算这样也不肯把眼皮全部抬起来。"
+    },
+    {
+     "panel": "E11-03",
+     "label": "试地",
+     "direction": "从墙面放下前掌时，小趾先试一下温度，剩下四枚软垫再慢慢压平。"
     }
    ],
    "T08": [
