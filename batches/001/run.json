@@ -331,7 +331,7 @@
       "item": "B-05",
       "attempt": 1,
       "called_at": "2026-12-29T03:14:15.492Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -342,11 +342,112 @@
         "originals/C01-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/B-05-v01.png",
+      "sha256": "13f51dc94a92e8fa971ae535475ed96f970abc61079377d8fbc6dfe959f7137b",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3372042,
+      "returned_at": "2026-12-29T03:17:00Z",
+      "verified_at": "2026-12-29T03:17:00.525Z"
+    },
+    {
+      "no": 15,
+      "item": "A-07",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:17:13.738Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. One 16:9 horizontal insert shot, painterly cinematic production board. The reference shows exact indigo jacket, warm brass key on an orange cord and the painterly style of the woman who stands just out of frame. Straight down close on a worn blue-grey projection machine case used as a wooden tabletop. Exactly TWO small identical faded salmon card ferry tickets lie slightly separated like two dominoes in lower left; each ticket has a silhouette of a steam ferry, one punched hole and perforated edge, no legible text. On the upper right a little olive steel intercom with one round pushbutton and a perforated speaker. A slender tan woman's right index fingertip with worn nail is just pressing the button, indigo cuff seen. Her brass key on a fine red-orange cord dangles into the top foreground. A sharp shadow falling between the two tickets. One amber work lamp off screen, dark maritime blue ambient. Airy arrangement of only these objects; rich handmade gouache paint on paper with sharp details. No extra people, no graphics or lettering.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-07-v01.png",
+      "sha256": "4d5359c554b12ca33984f378534548461b7be5bdd11e94573ac3adec2eca7e29",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3116559,
+      "returned_at": "2026-12-29T03:18:34Z",
+      "verified_at": "2026-12-29T03:18:35.019Z"
+    },
+    {
+      "no": 16,
+      "item": "A-12",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:19:23.804Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. One new cinematic 16:9 horizontal extreme close-up insert. Inside the shadowed projection booth on the wharf. The narrow brown fingers of Zhu Qing's RIGHT hand in a rolled indigo cotton work cuff from Image 1 firmly turning ONE big black fluted bakelite rotary dimmer on an angled, battered dark olive metal control box. White line indicator on knob now at two o'clock. Her thumb rests naturally against the ribbed side and the index finger hooks over top. A diagonal amber stripe of fresh light glances off the right edge of her palm. The rest falls away into indigo. View low over desk from the side; in the BACKGROUND ONLY, far away and very out of focus, the tiny round red recording light and vague tripod camcorder silhouette in front of distant glowing muslin like image 2. No visible face. Scene of deliberate risk. Image 1 reference for sleeve color and style, image 2 for the space and palette. Almost-tactile drybrush gouache realism with lively broken edges on paper; beautiful negative space, no typography or logos, no modern electronics or screens in foreground. Only one hand in the entire painting.\nImage 3 is the immediate preceding shot, match this precise fluted black knob with the white indicator and its tarnished brass-edged box; change angle to focus on the TURN.",
+      "refs": [
+        "originals/C01-01-v01.png",
+        "originals/A-01-v01.png",
+        "originals/A-10-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-12-v01.png",
+      "sha256": "9ef5f26fee915794a47db31d58af8ea9d92201418a6dec5569bed8251804b8ce",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2472155,
+      "returned_at": "2026-12-29T03:20:41Z",
+      "verified_at": "2026-12-29T03:20:41.974Z"
+    },
+    {
+      "no": 17,
+      "item": "B-18",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:21:23.871Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single horizontal 16:9 epilogue painting. Direct continuation of image 1, same high white sunlit roof above Chinese fishing harbor. Exact woman from image 2 on left gripping the edge of the huge handmade ivory paper POSTER which is now BLANK except for a giant clean fish-shaped silhouette CUT OUT OF THE PAPER, complete with forked tails toward left, head to right, opening onto the real turquoise harbor. The paper is lifted up vertically stretched to dry in the sun between two poles. Composition straight on at human eye level, focused on the negative space of the fish. A small real distant rusty red sail boat on the water is neatly framed by the opening just where its eye should be. The paper casts a crisp shadow onto the sunlit ground. At the right edge the stocky bald moustached man in image 3 holding his now upright red bowl laughs quietly through his glasses. No fish painting or living fish in view, just one big empty FISH-SHAPED WINDOW in the sheet and brilliant blue harbor THROUGH it. No printing, no text, no type. Same graphic dry gouache on toothy paper, brilliant midday cobalt shadows, romantic vivid vermilion accents.",
+      "refs": [
+        "originals/B-01-v01.png",
+        "originals/C01-02-v01.png",
+        "originals/C02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/B-18-v01.png",
+      "sha256": "90fb050e3d67b999ccc0322f2380e4181444e858ba05295038af228c81a9a43c",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3213266,
+      "returned_at": "2026-12-29T03:22:17Z",
+      "verified_at": "2026-12-29T03:22:17.390Z"
+    },
+    {
+      "no": 18,
+      "item": "B-08",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:24:07.263Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Create an absurd but beautiful action gag on the sunlit white rooftop of the cinema in image 1. One wide 16:9 frame viewed from just above the ground straight across the giant ivory poster toward the blue harbor. Keep the vivid VERMILION carp with the ivory EMPTY EYE patch STRICTLY a flat DRY ink drawing on the RIGHT HALF of the paper, head to the right. But its two soaked red tail ribbons on the LEFT have magically peeled OFF the wet paper and are whipping upwards like powerful, dripping crimson brushstrokes, smacking a wet fan of droplets across the startled bespectacled white moustached man at LEFT (image 2). He keeps the small red enamel basin upside down, one stick in hand. A tiny dark raincloud directly over the two moving tail tips sheds a very narrow band of rain, clear blue skies everywhere else. A little fleck of red on his glasses. Watch the boundary between wet, living tail and completely flat ink scales. Woman out of frame. Sun-bleached ivory, turquoise and brilliant vermilion, fast gestural arcs, dry brush and lively marks on rough paper, stylized realism, lighthearted. Single clear composition, no extra fish, no text, no graphic effects.",
+      "refs": [
+        "originals/B-01-v01.png",
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "B-05",
+  "current": "B-08",
   "completed": [
     "C01-01",
     "C02-01",
@@ -360,8 +461,12 @@
     "B-15",
     "B-12",
     "C01-03",
-    "C02-03"
+    "C02-03",
+    "B-05",
+    "A-07",
+    "A-12",
+    "B-18"
   ],
   "state": "ACTIVE",
-  "count": 14
+  "count": 18
 }
