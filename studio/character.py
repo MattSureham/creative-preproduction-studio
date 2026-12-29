@@ -73,17 +73,22 @@ def select(data, actor):
 def export(folder, actor, media=False, root=ROOT):
     if (folder / "sealed.json").exists():
         verify_seal(folder)
-    spec = select(build(folder, full=True), check_id(actor))
-    add_paths(folder, spec, media)
-    page = render(spec)
-    files = {
+    spec, files = contents(folder, build(folder, full=True), check_id(actor), media)
+    key = digest(dict(spec=spec, page=files["index.html"].decode("utf-8")))
+    return write_package(folder, root, actor, key, spec, files)
+
+
+def contents(folder, data, actor, media, *, nested=False):
+    spec = select(data, actor)
+    add_paths(folder, spec, media, nested=nested)
+    page = render(spec, nested=nested)
+    return spec, {
         "character.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
         "index.html": page.encode("utf-8"),
     }
-    return write_package(folder, root, actor, digest(dict(spec=spec, page=page)), spec, files)
 
 
-def render(spec):
+def render(spec, *, nested=False):
     """工作册仅使用相对路径与原图，离线可开，备查版本在审阅室查看。"""
     a = spec["actor"]
     ctx = spec["context"]
@@ -110,11 +115,13 @@ def render(spec):
         <p class="note">{esc(x.get("issue", ""))}</p></article>"""
 
     def moment(pick):
+        address = f"../{esc(pick['episode'])}/index.html#{esc(pick['panel'])}"
+        related = f'<p><a href="{address}">到分镜看前后动作 ↗</a></p>' if nested else ""
         return f"""<article>{picture(pick["item"], pick["label"])}
         <small>{esc(pick["item"])}　·　《{esc(pick["title"])}》</small>
         <h3>{esc(pick["label"])}</h3><p>{esc(pick["direction"])}</p>
         <details><summary>动作与连续性</summary><p>{esc(pick["action"])}</p>
-        <p>{esc(pick["expression"])}</p><p>{esc(pick["match"])}</p></details></article>"""
+        <p>{esc(pick["expression"])}</p><p>{esc(pick["match"])}</p></details>{related}</article>"""
 
     gallery = "".join(study(k) for k in spec["studies"][1:])
     examples = "".join(moment(p) for p in spec["performances"])
@@ -124,6 +131,7 @@ def render(spec):
         return f'<h2>{name}</h2><div class="grid">{content}</div>' if content else ""
 
     context = esc("　/　".join((spec["universe"], spec["branch"], ctx["style"], ctx["production"])))
+    home = '<a href="../index.html">← 制作手册</a>' if nested else ""
     return f"""<!doctype html>
 <html lang="zh-CN">
 <meta charset="utf-8">
@@ -132,7 +140,7 @@ def render(spec):
 <style>
 *{{box-sizing:border-box}}
 body{{margin:auto;padding:36px clamp(18px,4vw,60px);max-width:1160px;background:#faf7f0;color:#183936;font:15px/1.75 "PingFang SC", sans-serif;overflow-wrap:anywhere}}
-header,footer{{display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap}}
+a{{color:inherit;text-underline-offset:4px}}header,footer{{display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap}}
 header small{{color:#9b411e}}
 h1,h2,h3{{font-family:"Songti SC",serif;line-height:1.3;margin:.35em 0}}
 h1{{font-size:clamp(38px,6vw,68px)}} h2{{font-size:27px;border-top:1px solid #b7c7ba;margin-top:1.4em;padding:1em 0 .3em}}
@@ -153,7 +161,7 @@ footer{{border-top:1px solid #b7c7ba;margin-top:32px;padding:18px 0}}
 @media(max-width:580px){{.grid,.grid:has(>article:nth-child(2):last-child),.lead,.rules{{grid-template-columns:1fr}}body{{padding-top:16px}}}}
 @media print{{body{{padding:0;font-size:11pt}}h2{{break-after:avoid}} .lead{{break-inside:avoid}}}}
 </style>
-<header><b>{context}</b><small>角色工作册　/　待人工审阅</small></header>
+<header>{home}<b>{context}</b><small>角色工作册　/　待人工审阅</small></header>
 <div class="lead"><div>{picture(lead, a["name"])}<small>{esc(lead)}　·　定妆参考　/　点图打开原件</small></div>
 <div><strong>{esc(a["id"])}　{esc(a["role"])}</strong>
 <h1>{esc(a["name"])}</h1><p class="quote">「{esc(a["quote"])}」</p>

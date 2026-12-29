@@ -48,7 +48,7 @@ footer{padding:20px 0;border-top:2px solid #21514a}
 """
 
 
-def render(spec):
+def render(spec, *, nested=False):
     """时间来自镜表，图片来自实际采用的版本。路径由打包层统一提供。"""
     story = spec["story"]
     ctx = spec["context"]
@@ -110,13 +110,20 @@ def render(spec):
     )
     collection = "".join(shot(t, c) for t, c in zip(shots, timeline))
     identity = "　/　".join(esc(ctx[k]) for k in ("universe", "branch", "style", "production"))
+    home = ""
+    if nested:
+        links = ['<a href="../index.html">← 制作手册</a>']
+        links.extend(
+            f'<a href="../{esc(k)}/index.html">{esc(name)} · 角色册</a>' for k, name in cast.items()
+        )
+        home = '<div class="links">' + "".join(links) + "</div>"
     return f"""<!doctype html>
 <html lang="zh-Hans">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(story["title"])} · 图文分镜</title>
 <style>{STYLE}</style>
-<header id="top">
+<header id="top">{home}
 <div class="top"><span>{identity}</span><span class="state">图文分镜　/　待人工审阅</span></div>
 <h1>{esc(story["title"])}</h1>
 <p class="time"><span>{esc(spec["batch"])}　{esc(story["id"])}</span><span>{len(shots)} 格　/　{story["seconds"]} 秒</span><span>每秒 {story["fps"]} 帧　/　共 {timeline[-1]["endFrameExclusive"]} 帧</span></p>

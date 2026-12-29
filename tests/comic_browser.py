@@ -1,6 +1,7 @@
 """离线核对真实漫画。所有模拟审阅仅限独立临时 QA 批次和空白浏览器配置。"""
 
 import base64
+import csv
 import json
 import re
 import shutil
@@ -159,9 +160,49 @@ def check_boards(browser, root, folder):
     print("QA · 图文分镜的原地包和带图包均可离线查看、跳格及追溯", flush=True)
 
 
+def check_workbooks(browser, root, folder):
+    from workbooks import export
+
+    index = export(folder, root)
+    assert index == export(folder, root)
+    dest = index.parent
+    assert not list(dest.rglob("*.png"))
+    shots = dest / "shots.csv"
+    with shots.open(encoding="utf-8-sig", newline="") as file:
+        table = list(csv.DictReader(file))
+    assert len(table) == 4 and {r["单集号"] for r in table} == {"B1"}
+    assert table[0]["首帧"] == "0" and table[-1]["止帧（不含）"] == "480"
+    assert table[0]["排版原图"].endswith("B1-01-v02.png")
+    p, errors = start(browser, index.as_uri(), 390)
+    decoded(p)
+    assert p.locator(".card").count() == 2
+    assert p.locator(".card img").last.get_attribute("src").endswith("B1-01-v02.png")
+    p.locator(".card").last.click()
+    decoded(p)
+    assert p.locator("article").first.get_attribute("data-image") == "B1-01_r2"
+    assert p.locator("img").first.get_attribute("src").startswith("../../../../batches/")
+    p.locator('header a[href="../A1/index.html"]').click()
+    assert p.locator("h1").inner_text() == "测试甲"
+    p.evaluate("Promise.all([...document.images].map(i=>i.decode()))")
+    p.locator('header a[href="../index.html"]').click()
+    assert p.url == index.as_uri()
+    assert p.evaluate("!localStorage.length")
+    assert not errors, errors
+    p.context.close()
+    shots.write_text("QA 已有修改")
+    try:
+        export(folder, root)
+        raise AssertionError("不应覆盖已有文件")
+    except ValueError as exc:
+        assert "已保留" in str(exc)
+    assert shots.read_text() == "QA 已有修改"
+    print("QA · 整卷手册可交叉查阅、按版本汇总并保留已有改动", flush=True)
+
+
 def exercise(browser, root):
     d = fixture(root)
     check_boards(browser, root, d)
+    check_workbooks(browser, root, d)
     uri = (root / "index.html").as_uri() + "#/QACOMIC/"
     p, errors = start(browser, uri + "home", 390)
 

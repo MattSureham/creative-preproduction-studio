@@ -165,26 +165,31 @@ def handoff(folder, eid, media=False, root=ROOT):
         verify_seal(folder)
     data = build(folder, full=True)
     require("book" in data, "只适用于漫画批次")
-    spec, csv_data, subtitles = materials(data, check_id(eid))
-    add_paths(folder, spec, media)
-    entries = {
-        "index.html": render(spec).encode("utf-8"),
-        "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
-        "shots.csv": csv_data,
-        "dialogue.vtt": subtitles,
-    }
+    spec, entries = contents(folder, data, check_id(eid), media)
     key = digest({name: raw.decode("utf-8") for name, raw in entries.items()})
     return write_package(folder, root, eid, key, spec, entries)
 
 
-def add_paths(folder, spec, media):
+def contents(folder, data, eid, media, *, nested=False):
+    spec, csv_data, subtitles = materials(data, eid)
+    add_paths(folder, spec, media, nested=nested)
+    return spec, {
+        "index.html": render(spec, nested=nested).encode("utf-8"),
+        "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
+        "shots.csv": csv_data,
+        "dialogue.vtt": subtitles,
+    }
+
+
+def add_paths(folder, spec, media, *, nested=False):
     """原始引用按批次路径保留，打包位置另列。"""
     from library import archive_name
 
     spec["mediaIncluded"] = media
     if media:
         spec["assetPaths"] = {k: archive_name(i) for k, i in spec["assets"].items()}
-    spec["sourceRoot"] = "." if media else "../../../batches/" + folder.name
+    base = "../../../../" if nested else "../../../"
+    spec["sourceRoot"] = "." if media else base + "batches/" + folder.name
 
 
 def write_package(folder, root, label, key, spec, entries):

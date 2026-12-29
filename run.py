@@ -75,7 +75,8 @@ def parser():
     q = add("character", "生成单个角色的造型和表演工作册")
     q.add_argument("actor")
     q.add_argument("--media", action="store_true", help="附带定妆、补充造型和表演选段的原图")
-    q = add("handoff", "生成单集分镜表、节奏字幕和引用清单")
+    add("workbooks", "生成本批次的本机制作手册和全卷镜头表")
+    q = add("handoff", "生成单集图文分镜、镜头表、节奏字幕和引用清单")
     q.add_argument("episode")
     q.add_argument("--media", action="store_true", help="带入入选画格及其上游实际参考原件")
     add("canon", "从人工审阅单提取明确指定的正式设定和资产").add_argument("review", type=Path)
@@ -192,6 +193,10 @@ def main(argv=None):
         from character import export
 
         print(export(folder, a.actor, a.media).relative_to(ROOT))
+    elif a.cmd == "workbooks":
+        import workbooks
+
+        print(workbooks.export(folder).relative_to(ROOT))
     elif a.cmd == "handoff":
         from handoff import handoff
 
