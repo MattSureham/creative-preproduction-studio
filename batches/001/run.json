@@ -757,7 +757,7 @@
       "item": "C-15",
       "attempt": 1,
       "called_at": "2026-12-29T03:47:52.980249Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -768,11 +768,131 @@
         "originals/C01-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C-15-v01.png",
+      "sha256": "75db783242e66210dd2ed8df9214c5521b5ada55b2786fb6e39aa0bb1aeffca1",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3317375,
+      "returned_at": "2026-12-29T03:50:54Z",
+      "verified_at": "2026-12-29T03:50:54.690461Z"
+    },
+    {
+      "no": 32,
+      "item": "C01-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:51:12.511715Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. This is one dedicated wardrobe and prop detail painting for the woman from image 1. New pose and different framing, horizontal 3:2 view directly at her chest and lower chin, let her cropped indigo work jacket fill the frame. Show anatomically coherent close-up of her tan LEFT hand with short unpolished nails holding the small worn brass key flat on the upturned palm, its simple round brass bow with a drilled hole, short shaft and single step tooth, tied by one fine orange-red cord looping back to her neck. The rough seamed ochre inverted triangular repair on the outer corner of the wearer's LEFT breast pocket is visible in the same frame at screen right. Ivory ribbed shirt, plain flat buttons, indigo jacket stays open. Late sunlight across palm, many warm creases and tiny work scars in the thumb pad, light reflected on metal and thread. Rich analog gouache and pencil on warm paper as in the original, precise material study, no face necessary, no text, no diagrams, one hand only.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-06-v01.png",
+      "sha256": "e3a221518af5e28661bcf9612b0127ce36746de4942026177447ae2f8d635bbb",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3184801,
+      "returned_at": "2026-12-29T03:52:03Z",
+      "verified_at": "2026-12-29T03:52:03.793602Z"
+    },
+    {
+      "no": 33,
+      "item": "C02-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:52:45.600192Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. A new, horizontal 3:2 tight overhead detail, tactile prop and costume continuity study. Image 1 is the exact character and material reference. Point down at his belly and his familiar chipped red enamel washbasin on a rough wooden workbench, its ivory inside and chipped dark navy rim tilted toward the viewer, vermilion exterior visible on near edge. Two stocky, sun-spotted hands with clipped nails: his left hand rests on the far rim, his RIGHT hand holding his short yellow pencil by its pointed tip like a tiny drumstick about to strike the rim with the flat end. Same worn chestnut canvas apron with one horizontal cream darn on bib, rolled muted celadon sleeves, two buckled straps just at top of frame, all in a single natural composition. No face in shot. Realistic proportions, compelling deep diagonal shadow and hard afternoon light bring out nicks, warm ivory reflections on knuckles, paper grain, gouache with tiny drybrush flecks. No labels or type, no extra tools. The chipped enamel rim is the hero.",
+      "refs": [
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-06-v01.png",
+      "sha256": "a3feb72e92d5275e9b9671e3656dbe8194440b614fff703c14ff178bb0081092",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3175116,
+      "returned_at": "2026-12-29T03:54:09Z",
+      "verified_at": "2026-12-29T03:54:09.940773Z"
+    },
+    {
+      "no": 34,
+      "item": "C03-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:54:49.498251Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. One entirely ORIGINAL character portrait painted by hand for a quiet new winter short film, not based on any real person, existing fiction or reference. Vertical waist-up portrait, direct and ready to meet someone's gaze. Lu Xiaohan, a Chinese woman aged 29, carpenter who salvages woodwork in a northern port. Sturdy athletic compact build, square jaw, full round cheeks flushed by wind, broad mouth with slightly asymmetrical top lip, one dimple appearing in the wearer's RIGHT cheek as she holds back a quick retort. Deep set lively dark eyes beneath thick arched brows with a tiny break in her RIGHT brow. Warm tan, no freckles, no makeup or glasses. Very tight dark curls escaping around her forehead and ears from a distinctive close fitting burnt CRANBERRY RED knitted watch cap with one short thick ribbed fold. A single small flat pale mint round stud on each ear. Thick, boxy, faded moss-green quilted work coat with large wooden toggle closures and a dark plum wool scarf wrapped snugly at neck. A yellow wooden folding carpenter ruler, stacked neatly, pokes out of her RIGHT chest patch pocket. A snowflake or two on the wool. Turns a little toward screen right, broad enough to support a door, listening with impudent tenderness. Warm reflected winter sun strikes from the right and cold blue bounces from snow below. Plain muted shell-pink limewashed wall with a patch of pale blue reflected snow shadow. Museum-quality tactile analog gouache with dry brush, defined dark blue pencil accents, fine toothy paper grain, expressive muted color planes, cinematic portrait, mature proportions. Do not crop the hat. No anime, no glossy rendering, no text, no panels, no other person or props.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/C03-01-v01.png",
+      "sha256": "77fcd35c241bd170a5fa21d0dc6736526061f9dfce3beb0c91d3f7fb0b85efc5",
+      "format": "PNG",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGB",
+      "bytes": 3125016,
+      "returned_at": "2026-12-29T03:56:37Z",
+      "verified_at": "2026-12-29T03:56:37.827016Z"
+    },
+    {
+      "no": 35,
+      "item": "C-20",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:56:51.972851Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. A quiet one-frame coda, horizontal 16:9 close two-shot. The EXACT 63 year old Foley artist from image 1 stands on the LEFT, the EXACT 34 year old projectionist from image 2 stands on the RIGHT, waist-up facing one another on a high catwalk at the edge of the flooded film studio from image 3 after the storm. Both look down at the same small brass door key between them. With her open palm she holds it out from her chest, STILL ATTACHED to a thin vermilion neck cord. From the LEFT the old man is tapping that little round-headed brass key using the blunt butt end of his one short yellow pencil. His right ear is now EMPTY. Match their features: low round wire spectacles, silver fringe and thick white moustache, rolled celadon shirt under patched brown waxed apron, her freckles and single mole, short black bob, two parallel red hair slides above left ear, triangular yellow patch on left chest of indigo work jacket. Damp, slightly frayed, exhausted with a tiny tentative lift of the man's eyebrow, unsentimental. A glint on brass, storm rain thinning to mist, a sliver of pale blue predawn skylight on their faces, very dark soft background. Sparse, compelling analog gouache with layered dry brush and colored pencil, no other people, no text or effects.",
+      "refs": [
+        "originals/C02-01-v01.png",
+        "originals/C01-01-v01.png",
+        "originals/C-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-20-v01.png",
+      "sha256": "66d57d6d0a265651f156a959152b4e639a75e839359578f4e7d420a3cf3dc38d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2654790,
+      "returned_at": "2026-12-29T04:01:01Z",
+      "verified_at": "2026-12-29T04:01:01.813659Z"
+    },
+    {
+      "no": 36,
+      "item": "C03-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:01:18.423431Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Image 1 is THE character and style reference, the same compact, athletic carpenter Lu Xiaohan aged 29. One new vertical full-body costume and luggage design study, single person, winter light, both feet and hat fully visible and generous paper margin. She stands sturdily with feet apart on compact snow, facing slightly to screen right, her sharp eyes looking straight at us with a tiny smirk. Her exact red rib-knit cap with short tight dark curls, small pale mint round studs, tan ruddy cheeks, right eyebrow break and right cheek dimple. Her boxy moss quilted thigh-length winter work coat with wooden toggle buttons, deep plum scarf, the short yellow folding ruler in her RIGHT chest pocket. Straight roomy cinnamon brown work trousers, ecru thick wool socks peeking above dark brown laced snow boots. Her muscular RIGHT arm carries a long narrow honey pine carpenter toolbox by the worn leather handle horizontally at her side. Box length about HALF of her height, flat hinged lid, two darkened brass catches. Her left hand tucked into the coat pocket. A snowy doorstep, empty pale shell-pink plaster wall and slanting winter sunlight, icy blue floor shadow. Same refined layered dry brush and colored pencil, extraordinarily warm humane gouache realism on paper. No type, no other person, no diagrams. Preserve her build, not a fashion model.",
+      "refs": [
+        "originals/C03-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C-15",
+  "current": "C03-02",
   "completed": [
     "C01-01",
     "C02-01",
@@ -803,42 +923,48 @@
     "A-16",
     "A-18",
     "C-04",
-    "C-08"
-  ],
-  "state": "ACTIVE",
-  "count": 31,
-  "phase": "PRODUCE",
-  "last_check": "2026-12-29T03:49:17.531084Z",
-  "unresolved": [
-    31
-  ],
-  "blocked": [
-    "C-15"
-  ],
-  "queue": [
+    "C-08",
+    "C-15",
     "C01-06",
     "C02-06",
-    "C-20",
+    "C03-01",
+    "C-20"
+  ],
+  "state": "ACTIVE",
+  "count": 36,
+  "phase": "PRODUCE",
+  "last_check": "2026-12-29T04:09:05.817639Z",
+  "unresolved": [
+    36
+  ],
+  "blocked": [
+    "C03-02"
+  ],
+  "queue": [
     "C01-07",
     "C02-07",
     "B-18_r2",
     "A-01_r2",
     "A-04_r2",
-    "A-16_r2"
+    "A-16_r2",
+    "C03-03"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
     "cast": [
       "C01",
-      "C02"
+      "C02",
+      "C03"
     ],
     "stories": [
       "A",
       "B",
-      "C"
+      "C",
+      "D"
     ],
     "worlds": [
-      "潮港"
+      "潮港",
+      "北埠"
     ]
   },
   "checklist": [
@@ -846,7 +972,11 @@
     "首张内置原图验收",
     "两份角色小传及临时定妆基准",
     "三案故事与 56 镜分镜脚本",
-    "双案本地审阅试开，桌面与移动视口"
+    "双案本地审阅试开，桌面与移动视口",
+    "三位人物定妆与小传",
+    "四个完整故事与 74 镜脚本，核对 380 秒",
+    "前三案 22 个镜号关键帧与逐张观察",
+    "隔离测试验证审阅持久化、归档、恢复和模拟超时"
   ],
   "plan": {
     "C01-01": {
@@ -1116,6 +1246,100 @@
         "A-16"
       ],
       "input_sha256": "b9140ebbb94051eefe2a038bfa8309769e9656082c35335251bb366345897464"
+    },
+    "C03-01": {
+      "refs": [],
+      "input_sha256": "e01db8b3cb788c6c60fba0944d4700bf39504111531526f495233a636c830ce4"
+    },
+    "C03-02": {
+      "refs": [
+        "C03-01"
+      ],
+      "input_sha256": "92dd0fe0f8ba7ab28653c229d9170997da74f50a64b6c08deac83c89c4088071"
+    },
+    "C03-03": {
+      "refs": [
+        "C03-01"
+      ],
+      "input_sha256": "a82d32a7ad2ecd6d823a4b9b22e76bc23c67af257ba7e5fa24ec22fb61506cac"
+    },
+    "C03-04": {
+      "refs": [
+        "C03-01",
+        "C03-03"
+      ],
+      "input_sha256": "72b69ee9c3b8c902f3df71ae5bc6e0d609204271cb266c6aca127e6002c5fda2"
+    },
+    "C03-05": {
+      "refs": [
+        "C03-01",
+        "C03-02"
+      ],
+      "input_sha256": "ca658283ffc4989bf673f826e4bfd372326b16a066683426598e61b247ce8833"
+    },
+    "C03-06": {
+      "refs": [
+        "C03-01",
+        "C03-02"
+      ],
+      "input_sha256": "b6d20ae5f3c7691144035da82e4e68a4148f177a5a175e906b3e35cac355488c"
+    },
+    "C03-07": {
+      "refs": [
+        "C03-01",
+        "C03-03"
+      ],
+      "input_sha256": "9a85f331d27761b5c625131fc0c4e090d698d051f32a53a89670e25fda8b5fa2"
+    },
+    "D-01": {
+      "refs": [
+        "C03-02",
+        "C02-02"
+      ],
+      "input_sha256": "6dc295f4b7895a090815bdf10413eb6bfd3e730986ab5515d820b9ad63ee275a"
+    },
+    "D-12": {
+      "refs": [
+        "C03-03",
+        "C02-01",
+        "D-01"
+      ],
+      "input_sha256": "dfda2b409bc60956c335063fcdb56188cad57cff258db458bf44b141015f84de"
+    },
+    "D-06": {
+      "refs": [
+        "D-01"
+      ],
+      "input_sha256": "4100c946d685e4d2af98179715d2e8a16756569c95f1ad1631784efaddf608fe"
+    },
+    "D-10": {
+      "refs": [
+        "D-01"
+      ],
+      "input_sha256": "5aa4ee89fae2b063905877346654740676410abd4360b3600e3680df3e24672e"
+    },
+    "D-14": {
+      "refs": [
+        "C03-02",
+        "D-01"
+      ],
+      "input_sha256": "42540532e524a8a86c134a74615652f4a66985d84362d88e664273e8146cdb0f"
+    },
+    "D-16": {
+      "refs": [
+        "D-06",
+        "D-14",
+        "C03-02"
+      ],
+      "input_sha256": "747477b5e334a201efbaa8ecfccb11fb598f1e22ca361616fd8cb1d03aa54df7"
+    },
+    "D-18": {
+      "refs": [
+        "C03-01",
+        "C02-01",
+        "D-14"
+      ],
+      "input_sha256": "9f373745eccaec3d0d41bcf07a022298cd708f8616efedbc5bfbd958bf96c4a6"
     }
   }
 }
