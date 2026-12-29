@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "studio"))
+from catalog import index_current
 from dispatch import ROOT, directory, fail, plan_request, read_json, reserve
 from timing import now, wait_seconds
 from workflow import (
@@ -121,10 +122,14 @@ def main(argv=None):
         data = build(
             folder, full=True, strict=read_json(folder / "run.json")["state"] == "COMPLETE"
         )
+        current = index_current(folder, data)
+        if sealed and not current:
+            raise ValueError("交付索引与原始数据不一致")
         output(
             dict(
                 batch=a.batch,
                 sealed=sealed,
+                index_current=current,
                 cast=len(data["cast"]),
                 images=len(data["images"]),
                 shots=sum(len(s["shots"]) for s in data["stories"]),

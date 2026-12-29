@@ -315,18 +315,28 @@ def archive(folder, path, root=ROOT):
             [i["item"] for i in data["images"] if i["item"].startswith(c["id"] + "-")],
         )
     for s in data["stories"]:
+        studies = {t["study"]["item"] for t in s["shots"] if "study" in t}
         register(
             "story",
             s["id"],
             s,
-            [i["item"] for i in data["images"] if root_item(i["item"]).split("-")[0] == s["id"]],
+            [
+                i["item"]
+                for i in data["images"]
+                if root_item(i["item"]).split("-")[0] == s["id"] or i["item"] in studies
+            ],
         )
         for t in s["shots"]:
             register(
                 "shot",
                 t["id"],
                 t,
-                [i["item"] for i in data["images"] if root_item(i["item"]) == t["id"]],
+                [
+                    i["item"]
+                    for i in data["images"]
+                    if root_item(i["item"]) == t["id"]
+                    or i["item"] == t.get("study", {}).get("item")
+                ],
             )
     byfile = {i["file"]: i["item"] for i in data["images"]}
     imgs = {i["item"]: i for i in data["images"]}

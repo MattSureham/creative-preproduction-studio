@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "studio"))
-from catalog import build
+from catalog import build, index_current
 from dispatch import plan_request, read_json, reserve, write
 from ingest import finish
 from timing import now
@@ -56,6 +56,7 @@ def goto(p, name, path):
 
 def inspect_real(browser, entry):
     d = build(ROOT / "batches/001", full=True)
+    assert index_current(ROOT / "batches/001", d), "有新回执或改稿，先运行 python3 run.py publish 001"
     page, errors = open_page(browser, entry)
     decoded(page)
     assert page.locator(".personCard").count() == len(d["cast"])
@@ -127,6 +128,16 @@ def inspect_real(browser, entry):
                     assert page.locator(".variants .picture").count() == len(real)
             else:
                 assert page.locator(".scriptOnly").count() == 1
+            if t.get("study") and any(i["item"] == t["study"]["item"] for i in d["images"]):
+                assert (
+                    page.locator(".studyLink button").get_attribute("data-val")
+                    == t["study"]["item"]
+                )
+                assert t["study"]["purpose"] in page.locator(".studyLink").inner_text()
+                page.locator(".studyLink button").click()
+                page.wait_for_selector("#modal[open]")
+                assert t["study"]["item"] in page.locator("#modal .figCap").inner_text()
+                page.keyboard.press("Escape")
             total += 1
         page.keyboard.press("ArrowLeft")
         page.wait_for_function(

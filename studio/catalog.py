@@ -59,6 +59,10 @@ def story_data(path):
         )
         require(row["sec"] > 0, "镜时长必须为正")
         duration += row["sec"]
+        if row["id"] in data.get("studies", {}):
+            ref, purpose = data["studies"][row["id"]]
+            require(ref.split("-")[0] in data["cast"] and purpose.strip(), "人物参考无效")
+            row["study"] = dict(item=check_id(ref), purpose=purpose)
         shots.append(mark(row))
     require(duration == data["seconds"], f"{sid} 时长应为 {duration} 秒")
     require(
@@ -67,6 +71,7 @@ def story_data(path):
         sid + " 段落范围不完整",
     )
     ids = [s["id"] for s in shots]
+    require(set(data.get("studies", {})) <= set(ids), sid + " 人物参考镜号不匹配")
     require(all(v in ids for v in (data["highlight"], data["cover"])), sid + " 主镜号错误")
     require(all(0 < x <= len(shots) for x in data["frames"]), sid + " 关键帧编号错误")
     if "pair" in data:
@@ -207,6 +212,10 @@ def build(folder, full=False, strict=False):
             require({p["ref"], p["costumeRef"]} <= imageids, "缺角色基准")
         for s in stories:
             require(
+                all(k in imageids for k, _ in s.get("studies", {}).values()),
+                "缺镜头人物参考 " + s["id"],
+            )
+            require(
                 {s["id"] + "-%02d" % i for i in s["frames"]} <= imageids,
                 "关键帧未齐 " + s["id"],
             )
@@ -234,10 +243,18 @@ def build(folder, full=False, strict=False):
     )
 
 
+def serialized(data):
+    return "window.STUDIO.push(" + json.dumps(data, ensure_ascii=False, indent=1) + ");\n"
+
+
+def index_current(folder, data):
+    out = folder / "catalog.js"
+    return out.is_file() and out.read_text(encoding="utf-8") == serialized(data)
+
+
 def publish(folder, root=ROOT, **kwargs):
     data = build(folder, **kwargs)
     out = folder / "catalog.js"
-    val = "window.STUDIO.push(" + json.dumps(data, ensure_ascii=False, indent=1) + ");\n"
-    if not out.exists() or out.read_text() != val:
-        atomic_text(out, val)
+    if not index_current(folder, data):
+        atomic_text(out, serialized(data))
     return data
