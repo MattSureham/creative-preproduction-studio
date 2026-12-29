@@ -6,13 +6,22 @@
 
 人类不在家的时候，一公分也能走很久。
 
+卷一《临窗住户》有 8 位候选角色、20 篇漫画、24 页共 96 格，另有 8 篇文字提案。[第二轮交付报告](PHASE2.md) 收录完整目录、角色选图、制作记录和仍需留意的地方。全部 368 个版本等待人工审阅。
+
+先看 [E09《这盏灯会跑》](batches/002/reader.html#E09-P01)。夜巡蛾快下班了，偏偏有一盏小灯会跑。再翻到 [E16《隔着一毫米》](batches/002/reader.html#E16-P01)，比较上下两页的右下角。想试试搭档喜剧，可以从 [E20《请排成一列》](batches/002/reader.html#E20-P01) 的六片麦片看起。
+
 | [绒灯 · 你先睡](batches/002/reader.html#E01-P01) | [逗号 · 一站直达](batches/002/reader.html#E02-P01) | [踏踏 · 最后那位](batches/002/reader.html#E03-P01) | [晚点 · 明天那份](batches/002/reader.html#E04-P01) |
 | --- | --- | --- | --- |
 | [![小蛾子给台灯接班](batches/002/originals/E01-02-v01.png)](batches/002/originals/E01-02-v01.png) | [![蜗牛带着盆栽穿过阵雨](batches/002/originals/E02-02-v01.png)](batches/002/originals/E02-02-v01.png) | [![领队鸭正给队尾发令](batches/002/originals/E03-02-v01.png)](batches/002/originals/E03-02-v01.png) | [![仓鼠压着脸等到半夜](batches/002/originals/E04-02-v01.png)](batches/002/originals/E04-02-v01.png) |
 
+| [呵气 · 借过一下](batches/002/reader.html#E05-P01) | [夹生 · 松一口](batches/002/reader.html#E06-P01) | [反面 · 地上那朵云](batches/002/reader.html#E07-P01) | [尺半 · 得再近一点](batches/002/reader.html#E08-P01) |
+| --- | --- | --- | --- |
+| [![水鳐在玻璃上游出一小段晴天](batches/002/originals/E05-02-v01.png)](batches/002/originals/E05-02-v01.png) | [![红木夹顶着风抓紧手帕](batches/002/originals/E06-02-v02.png)](batches/002/originals/E06-02-v02.png) | [![壁虎伏低身子看一朵泡泡](batches/002/originals/E07-01-v02.png)](batches/002/originals/E07-01-v02.png) | [![卷尺打量两只线轴的距离](batches/002/originals/E08-01-v01.png)](batches/002/originals/E08-01-v01.png) |
+
 - [连续阅读本](batches/002/reader.html) 包含已经画完的故事。每格一张无字原图，可以单独隐藏台词或按纸页打印。请在下载到本地的项目中打开 HTML。
 - [漫画审阅室](index.html#/002/home) 可以逐个角色、系列、单集、页、画格或原图提出意见。设定和故事提案也单独审阅。候选分支不会自动转为正式历史。
 - [制作与审阅说明](COMICS.md) 包含建批、隔离与挂接、续画和归档步骤。`python3 run.py check 002` 只读核验，`python3 run.py handoff 002 E02` 可导出分镜、独立字幕和引用记录。
+- [卷一审阅快照](snapshots/002-review.html) 固定当时的界面和数据。若需制作手册、镜头表或带目录的合订本，按[本机导出步骤](COMICS.md)生成。它们不包含审阅意见。
 - 交付素材位于 [batches/002](batches/002/)。[分支设定与提案](batches/002/book.json)、[角色手册](batches/002/cast/)、[分镜](batches/002/stories/)、[逐图目检](batches/002/notes.json) 和[生成账本](batches/002/run.json) 分别保存。
 
 ## 001 · 潮声放映队
@@ -98,6 +107,7 @@ e096aac29887f6541f076283c9f6dcec17d400a5bc9bf2302f91448f633af587
 python3 -m unittest discover -s tests -v
 python3 -m pip install --target .tmp/qa -r requirements-test.txt
 PYTHONPATH=.tmp/qa python3 tests/browser_checks.py
+PYTHONPATH=.tmp/qa python3 tests/comic_browser.py
 ```
 
 浏览器测试使用本机 Chrome，检查入口页和交付快照的窄屏与桌面布局。真实批次只读取图片、链接、镜号、来源与筛选状态。隔离样例另测单个人物和单镜归档、跨批次误导入、切换新旧版本、导入去重与审阅恢复。所有写入演练都在临时目录、独立浏览器上下文和测试委托中执行，复用本批图片作解码样本，不发图。时间边界、额度和权限失败使用模拟条件。测试不会写入真实审阅数据。
