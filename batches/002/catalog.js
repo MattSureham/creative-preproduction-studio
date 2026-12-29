@@ -38,7 +38,8 @@ window.STUDIO.push({
     "E13",
     "E14",
     "E15",
-    "E16"
+    "E16",
+    "E17"
    ],
    "sets": [
     "L01",
@@ -67,7 +68,8 @@ window.STUDIO.push({
     "V10",
     "V13",
     "V14",
-    "V15"
+    "V15",
+    "V17"
    ]
   },
   "comic": {
@@ -372,6 +374,13 @@ window.STUDIO.push({
    "highlight": "E01-04",
    "seconds": 19,
    "quality": "四格按停步、接班、自欺、睡着走。灯座一直在右，窗外灯火逐渐熄灭。第二格的点光略高，第三格用一次吸气接住机位变化。第四格留白，笑点让观众自己看见。",
+   "pair": {
+    "shots": [
+     2,
+     4
+    ],
+    "note": "从绒灯伸出去的小手看回灯座那一点琥珀光。这两格里，谁在照看谁？"
+   },
    "pitch": "值夜的小蛾发现台灯底座还有一粒小灯没睡。她要陪它熬到最后。",
    "accent": "#187362",
    "fps": 24,
@@ -603,7 +612,7 @@ window.STUDIO.push({
      "revision": "1eebe28a5291db1a9a7ec1ed6f0a51380ed9332fa9395c03b2d0be4f7df3236c"
     }
    ],
-   "revision": "4bf43e0e7c0fd91f00fdbc2bfba841927b471aab8d889aedb23a7c5dd04c3fb0"
+   "revision": "dba9fc6394ab0d0f328d0ea9ca026368f8595ec32e501979cd1676264c02434e"
   },
   {
    "id": "E02",
@@ -625,6 +634,13 @@ window.STUDIO.push({
    "highlight": "E02-01",
    "seconds": 20,
    "quality": "连排看种子、幼芽、垂头的苞、展开的花，右行方向和盆的位置稳定。第二格切特写，第四格大幅拉远，变化足够清楚。花在路上的生长速度只属于这集。若拍连续镜头，第二格盆径的透视稍夸张，按首格比例校正。口信说完保留一秒环境声。",
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "认准橙壳背后的蓝花盆，再去找传话的那粒种子。"
+   },
    "pitch": "逗号接了一盆加急件。出发以后，没停下来歇过一次。",
    "accent": "#187362",
    "fps": 24,
@@ -856,7 +872,7 @@ window.STUDIO.push({
      "revision": "a156dfc311a2c2a84ea2939763aecc62563f7355ed047d40e8bb8cfceec08cdf"
     }
    ],
-   "revision": "191d87fd5a749c9d8622b0f3fdd57b25ed0bcfaf4f555cee339b0b9a95e8b176"
+   "revision": "bc4e5541558122956e87c35e769d87de746668fa94fa53df463b107a258b68ce"
   },
   {
    "id": "E03",
@@ -876,6 +892,13 @@ window.STUDIO.push({
    "highlight": "E03-01",
    "seconds": 18,
    "quality": "第一、四格换成第二版。连看高抬脚、向后发令、凑低说话、拉成一个圆，景别逐次收紧后放开。三趾和水印宽端可读，右侧的水印方向已校正。结尾为喜剧构图，鸭身与地面俯角有偏差。若转三维镜头需要重算最后两步、足迹间距和投影。",
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "沿着水印从队首找队尾。也能切换两格各自的初版，看看蹼尖和脚印的方向。"
+   },
    "pitch": "踏踏头一次带队。队伍越走越长，最后那位却总也跟不上。",
    "accent": "#187362",
    "fps": 24,
@@ -1105,7 +1128,7 @@ window.STUDIO.push({
      "revision": "155e16051e7c6749b30397d10f2b4737958085b7f2c3b7c33e8bf0b5eba93e24"
     }
    ],
-   "revision": "9fb11c2786a0d568d7c0fb372ee2074aa0275ccc90f8acc86263c801d6a0301e"
+   "revision": "75e8a3aab5306ac82f681365175809ecca5ff503ae2f4526f02fd26cb2e69349"
   },
   {
    "id": "E04",
@@ -1129,6 +1152,13 @@ window.STUDIO.push({
    "highlight": "E04-02",
    "seconds": 18,
    "quality": "把四张图并排检查，角色、钟和碟子的左右顺序不变。双针由十一点五十五到十二点，碟里的唯一一粒瓜子最后移进双爪。第二格压扁脸颊，第三格停在钟面，给出足够的等待。镜头若做成连续时间，需补抓起瓜子和扶直身体两段中间动作。",
+   "pair": {
+    "shots": [
+     2,
+     4
+    ],
+    "note": "先别看钟，比较脸颊承受的分量和碟子里的东西。"
+   },
    "pitch": "晚点答应把最后一颗南瓜子留给明天的自己。快到半夜了，她仍旧守着小碟子。",
    "accent": "#187362",
    "fps": 24,
@@ -1364,7 +1394,7 @@ window.STUDIO.push({
      "revision": "44e1c4ff69c306617583c7f359990ac41eb65f8cec676150407bd8a46ac35c33"
     }
    ],
-   "revision": "c3e6f313fe600b949b8e24a76b7f2f8430a27e7b8e5eac9d58d582cf54f8bddf"
+   "revision": "bd2628908aa31c8e0c128d6c170e63fc57d123984de9e128b5d1194ec23db4ed"
   },
   {
    "id": "E05",
@@ -1386,6 +1416,13 @@ window.STUDIO.push({
    "highlight": "E05-02",
    "seconds": 16,
    "quality": "整篇无台词。藏住形状、擦出弧线、只露瓣尖、花盘贴窗，信息逐格增加。保持白框在左、玻璃在中间、花在外侧，呵气的尾泡始终只有一颗。第二到三格的擦痕大小与位置需要补一圈游动，花和快递员的联系只作为候选彩蛋。",
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "隔着两层水汽，最初看不清的一块黄色和最后迎上来的是同一种颜色。"
+   },
    "pitch": "浓雾挡住了窗外的花。呵气在玻璃上游出一块刚好够看一只眼睛的空白。",
    "accent": "#187362",
    "fps": 24,
@@ -1599,7 +1636,7 @@ window.STUDIO.push({
      "revision": "9a4d99ceecdda8f969b3e64a2a730da959ec270407be23c4ff0b70f9923f9fbf"
     }
    ],
-   "revision": "15027ba724b02182ed60d08e11ee084a6947be6a865c367bc35d6bba3d833d8a"
+   "revision": "19c374dbe986a461b5db7a9624df4cdfc76a1b2299f0e9a0b132c4f88247f031"
   },
   {
    "id": "E06",
@@ -1621,6 +1658,13 @@ window.STUDIO.push({
    "highlight": "E06-02",
    "seconds": 16,
    "quality": "逐格确认风从左向右、夹口朝下、布只被一只红夹固定。2、3 格换用修订图，前者消除穿布的绳头，后者补回孔内绳子。第三格转正脸靠白缝线接动作，回到末格才让他笑。要拍运动镜头，先给侧面画出绳子、布和后夹片的遮挡，保持木片刚性。",
+   "pair": {
+    "shots": [
+     2,
+     3
+    ],
+    "note": "认准夹口和手帕的白线，再把画面在心里转半圈。风从哪边来？"
+   },
    "pitch": "夹生在绳上看守一块小方巾。风把布拉得笔直，他死也不肯松。",
    "accent": "#187362",
    "fps": 24,
@@ -1852,7 +1896,7 @@ window.STUDIO.push({
      "revision": "77bbeb08cf88e2a821f0df6958ab28896481f07d70d5618a95495ddb1b8e7907"
     }
    ],
-   "revision": "1275848462aaad2c9d3b547ea5eda16e58bf155ebe1d9ae186623e63edab51f3"
+   "revision": "18e06cd76daa3eaaab5abd657714d3aa970ff2ad3404e53fd5a8a95e258a24b7"
   },
   {
    "id": "E07",
@@ -1874,6 +1918,13 @@ window.STUDIO.push({
    "highlight": "E07-01",
    "seconds": 17,
    "quality": "按从左到右、从鼻尖到水面的路线读，开始以为是地面，第三格水龙头和白池把位置翻回来。第三格修正两只前脚，保留微距第一格掌后趾尖的遮挡。末格的窗格和云之间天空稍亮，运动时可加一道破开倒影的波纹，再听他说学游泳。",
+   "pair": {
+    "shots": [
+     2,
+     3
+    ],
+    "note": "从吹走泡泡的那口气，接到整个水槽的视野。用水面找出真正的上下。"
+   },
    "pitch": "反面盯上青砖上一小片白云。他得把它送回天上。",
    "accent": "#187362",
    "fps": 24,
@@ -2108,7 +2159,7 @@ window.STUDIO.push({
      "revision": "10f7cab653179f4aa622927f5f83df984daa0caf65589c88fd354477911f7fe0"
     }
    ],
-   "revision": "68daeba182f963d479211d52152149a03f92dbd65d3d0cf835278487d52cdad0"
+   "revision": "fc17ca8f57ff2255a57d0bb925266a13be47c3e6d4a3205844851d3d44d59575"
   },
   {
    "id": "E08",
@@ -2130,6 +2181,13 @@ window.STUDIO.push({
    "highlight": "E08-01",
    "seconds": 16,
    "quality": "以左绿右红和窗影为基准，四格可以不读字就看到间距从很宽变成零。钩子实际绕到下圈棉线上，第三格弹起刹车、盒子歪了。动画用同一幅尺带贴图，明确松钩再回卷，补一拍红轴滑向绿轴。两个线轴本身不长脸。",
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "两只线轴颜色没换，距离变了。再看尺半靠哪一点把它们牵在一起。"
+   },
    "pitch": "两只木线轴隔着一段木纹站着，尺半伸尺帮它们挑一个合适的间距。",
    "accent": "#187362",
    "fps": 24,
@@ -2367,7 +2425,7 @@ window.STUDIO.push({
      "revision": "0df5279fd94fabdb6337d371a840f4e96406cb54858542a85bff35bc363e3a16"
     }
    ],
-   "revision": "e1338686f55884ebe38a4124e645304c360f0412d7cfda6f7216a9c767c381b4"
+   "revision": "316c058487070c560c38303e5dcac708389c2398614dc0aa2a158700f5296bea"
   },
   {
    "id": "E09",
@@ -2391,6 +2449,13 @@ window.STUDIO.push({
    "highlight": "E09-03",
    "seconds": 34,
    "quality": "第一页走蓝调，先见到灯孔熄灭，再见橙点。修正同框多翅后，双手位置、尾巴和视线足以讲清误会。第二页从哈欠那滴泪到眼里的日出，水珠圈和屋顶在两次玻璃全景里保持方向。翻页后天亮得快，建议让短暂停顿承担时间跳接。收翅落地、尾泡近远尺寸需在视频里补过渡。",
+   "pair": {
+    "shots": [
+     3,
+     8
+    ],
+    "note": "一格互相追，一格并肩停下来。顺着橙色光点找到呵气，再看绒灯的翅膀朝向哪边。"
+   },
    "pitch": "绒灯追着一颗乱跑的橙灯喊交班。呵气拐个弯，她才看清那是一条尾巴。",
    "accent": "#187362",
    "fps": 24,
@@ -2831,7 +2896,7 @@ window.STUDIO.push({
      "revision": "1c8a508d77002dbc2bc6891987236c6068f925e49221804bfd2f6dffeae33b25"
     }
    ],
-   "revision": "02ac9c749f9decd6a50a0570c39048f46deecead5807c574fef7f86b10ac6a79"
+   "revision": "6c9b8f7f83feec9b5916808d37f7ab218f4ade8e894147622628d276982e8c3f"
   },
   {
    "id": "E10",
@@ -2855,6 +2920,13 @@ window.STUDIO.push({
    "highlight": "E10-01",
    "seconds": 34,
    "quality": "第 1、5 格由月亮换到太阳，站位、碟子和窗格能对齐。第 4 格的弧线带过一夜。逐格核过碟中一粒、装架、空碟、掰开、各半，蜗牛一直没有手。第 7 格先用一只眼回头，晚点在画外说话。宽屏和手机都能看清两半，按秒试读在第 17 秒到早晨，末两句各三秒。远近景瓜子略有缩放，装货时铜栏左角重叠。后续须统一短边，补取货和蜗牛转身。",
+   "pair": {
+    "shots": [
+     1,
+     5
+    ],
+    "note": "半夜与清晨的同一处台面。比对浅碟、蜗牛背架和晚点睡醒的位置。"
+   },
    "pitch": "晚点请逗号把一颗南瓜子捎给明天的自己。寄件和收件都在同一只小碟子边。",
    "accent": "#187362",
    "fps": 24,
@@ -3329,7 +3401,7 @@ window.STUDIO.push({
      "revision": "9dc06a09a6b2eaf7de099363b1b422627f20f5df258a4884e8632c83c4ce8ab2"
     }
    ],
-   "revision": "5f50d221d108fe013fca9d29eaf1bdf5b1371f712c76fa189d196721b66c25b7"
+   "revision": "48433967df6b3e6a9c61d64db296c61a0daa4a186d30df15156f3c81be9511fc"
   },
   {
    "id": "E11",
@@ -3350,6 +3422,13 @@ window.STUDIO.push({
    "highlight": "E11-01",
    "seconds": 18,
    "quality": "第一格青砖在下，第二格转到壁虎的脚底，青砖在左。修订版去掉了仍直立的远处橱柜。第三格无字，第四格两位共用一句口令。四格连起来时，脚的方向和砖色能解释两套站法。三趾蹼、黄掌五垫和三道橙纹均有依据。壁虎试脚的前臂略长，落座时需补一下爬低动作。",
+   "pair": {
+    "shots": [
+     1,
+     2
+    ],
+    "note": "沿着青砖和杏砖找到同一道墙脚，比较两位各自心目中的站直。"
+   },
    "pitch": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
    "accent": "#187362",
    "fps": 24,
@@ -3580,7 +3659,7 @@ window.STUDIO.push({
      "revision": "d0259f75a406fd423a4f586dc25e0b6df28b452df423ac2564041144811a54f2"
     }
    ],
-   "revision": "5f0d9e69c5550e5ebeaafb223c60420750708986af550d83ef4e3f1d73d36348"
+   "revision": "97f4491c90b1e58c6579723ce9f17d763c31752a6af0a0dc14a89dee960d9b1f"
   },
   {
    "id": "E12",
@@ -3602,6 +3681,13 @@ window.STUDIO.push({
    "highlight": "E12-02",
    "seconds": 17,
    "quality": "首格用翅下特写藏住真月牙，第二格的浅倒影用来拉开距离，第三格的开口方向随玻璃上下翻转。末格贴胸的小动作和第 1 篇的执勤口气相呼应。靴下反光有意加强，三格的黑玻璃长宽、倒影压缩不完全一致。视频需按实物重新做光线与倒影，给转身补中间帧。",
+   "pair": {
+    "shots": [
+     2,
+     3
+    ],
+    "note": "找一找屏幕里的两道月牙和翅上那一对，反光该怎么跟着转身变？"
+   },
    "pitch": "灯灭了，绒灯掀翅发现地上还有两道亮弯。她往前走，弯弯也跟着走。",
    "accent": "#187362",
    "fps": 24,
@@ -3836,7 +3922,7 @@ window.STUDIO.push({
      "revision": "0adfde9bbc71babcb3089c46e38721bbacb80176c10b23c2d8967a7dc99dacc6"
     }
    ],
-   "revision": "102255372289175aca4f72e7c63b07972b98eff5d5de1c3f8ff4f26f06c46c60"
+   "revision": "30db07b1b0bdc6fb03be5940cad084783c2644e4c01feeab3ba2c7161d00684e"
   },
   {
    "id": "E13",
@@ -3859,6 +3945,13 @@ window.STUDIO.push({
    "highlight": "E13-01",
    "seconds": 19,
    "quality": "按第一、四格对位看，书口弧线、帆船大小和握柄方向可互接。第二格只让页影追上船，第三格用月色和一只眼睛把一晚略过去，早晨仍然不翻页。第二格的碎浪印纹、末格的虹膜高光有微差。空景台灯在左，第一格右上，末格画外，拍视频时留出挪灯声。按一、四格的开本厚度做道具，合上后局部被木夹顶高。",
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "小船还停在同一页。只看夹生的眼睛和那一道眉，就能看出谁急着要往下读。"
+   },
    "pitch": "夹生临时给一本图画书当书签。船遇上风浪，偏偏读到这里，主人把书合上了。",
    "accent": "#187362",
    "fps": 24,
@@ -4096,7 +4189,7 @@ window.STUDIO.push({
      "revision": "44b762899c25fa8463cade1d5afe3ddbef25491dc950aac351d5cb5f5403f46b"
     }
    ],
-   "revision": "7e87528698545d5261222d756339f053128302e6b1571889e780fcd56eaff53f"
+   "revision": "bc42a36ad95681847c27fa8fd93de342cc618898d5a6247de2b8c1417b836ab6"
   },
   {
    "id": "E14",
@@ -4119,6 +4212,13 @@ window.STUDIO.push({
    "highlight": "E14-01",
    "seconds": 33,
    "quality": "上页把八个孔看清楚，翻到第二页先静四秒，半块四孔，右边碎屑，再拉回钢钩。晚点的右颊始终在画左，额纹和深耳斑没反过来。两次抬爪要隔一拍才好笑。第二格背景罐子偏右，第五格尺盒略小，银钩过冲，刻度不能逐条接。末格指尖稍长。制作时以整饼两倍尺盒宽、断口一盒宽和腰侧条纹为准。",
+   "pair": {
+    "shots": [
+     4,
+     6
+    ],
+    "note": "先数饼上的小孔，再顺着尺带看银钩。试吃前后的终点刚好隔了一口。"
+   },
    "pitch": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
    "accent": "#187362",
    "fps": 24,
@@ -4569,7 +4669,7 @@ window.STUDIO.push({
      "revision": "3db197312348144c0a42eb616b6b3478934cf96c673e939ce58816cd1040cac4"
     }
    ],
-   "revision": "0ff8b2a8898aa3404e229860245787d717240df3cd712cda86fcfec8f9f0cb12"
+   "revision": "341538c5d434de3befbc7d1d4a703467f58c7c75b1fa13adf04e384c92573749"
   },
   {
    "id": "E15",
@@ -4590,6 +4690,14 @@ window.STUDIO.push({
    "direction": "让铁盆先响，脚板后响。前两格每次只闻一响，第三格密到踩不过来，第四格空一拍才放开翅膀。窗光透过雨，地砖只湿一小片。",
    "highlight": "E15-02",
    "seconds": 17,
+   "pair": {
+    "shots": [
+     2,
+     4
+    ],
+    "note": "比较报数和即兴起舞时的脚蹼、长颈、翅尖，看看是谁先打乱了节拍。"
+   },
+   "quality": "报数、踩空、乱跳都以同一只鸭蹼朝左为轴。二、四格对看，第二格翅膀贴身，末格翅膀张开，三趾和支撑脚数目清楚。第三格眼白放大，脚并拢，水滴变密，提供唯一一次明显的变速。盆口在低机位显小，若接成运动镜头，要按砖缝和伞尖的投影统一。",
    "pitch": "滴答，滴答。水从伞尖往铁盆里落，踏踏觉得终于有谁能跟上自己的脚步了。",
    "accent": "#187362",
    "fps": 24,
@@ -4618,8 +4726,8 @@ window.STUDIO.push({
      "scale": "双主体特写",
      "angle": "靠着盆沿看",
      "move": "焦点从伞尖落到眼睛",
-     "action": "踏踏把耳朵凑近，等铁盆再敲一次",
-     "expression": "勾毛立起，一只小眼睛朝水面",
+     "action": "踏踏把下喙轻搭在盆沿上，歪头听下一声，盯着水里的倒影",
+     "expression": "勾毛跟着脑袋垂下来，眼珠向下看，眉头稍稍提起",
      "emotion": "好奇",
      "dialogue": [
       {
@@ -4648,9 +4756,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E15-01",
-      "sha256": null
+      "sha256": "b2fa4e43f243a3f44646f1e18320a3503097ab113659f64f18d269c89ee5ea33"
      },
-     "revision": "b1d47de43b220f5eea3d351b7bfc04dfae0504862c3c860141a992c5fc738cc0"
+     "revision": "267784e349d9e339ec409fc1db98363cdc86c1721ce893a7163a626d135fca10"
     },
     {
      "id": "E15-02",
@@ -4697,9 +4805,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E15-02",
-      "sha256": null
+      "sha256": "6ded05d0d41a989110a1b0513d83e1325e823f62a9e7e9bf5fbd25a8d8025037"
      },
-     "revision": "249e21d3fa8b9e13c3f27b8d61d9c775d58e15d4d5ef686419a6e7042e21557f"
+     "revision": "42a0c7f1a9e5362b6651b00061050b74f16c3e4c87a72406fe20245d2d561fc1"
     },
     {
      "id": "E15-03",
@@ -4746,9 +4854,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E15-03",
-      "sha256": null
+      "sha256": "469f308f16a7196688af33b111c3d074d6030527ddbe221fbdf70c4a360627fb"
      },
-     "revision": "1cac79a7c1cc3ce4cba639151f4aa5bd81c5d124e1b2537bab26f73db8797d3f"
+     "revision": "c13100d6884c5685622b56f8a18205dca05eb239b93e882c2e67fac811c7614c"
     },
     {
      "id": "E15-04",
@@ -4795,9 +4903,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E15-04",
-      "sha256": null
+      "sha256": "d1724f72801c5fce4b406604ef65ed9c355f224cb0546b4742dd5dfef2cefbcf"
      },
-     "revision": "d9718324ee8584e27c7be174d3d83baca86883734b259a31289f51ab7502d189"
+     "revision": "c55bfb01b56a47ccd57b1679ee4efc802769d46696aae587e5fb0dc0427c2dea"
     }
    ],
    "frames": [
@@ -4819,15 +4927,15 @@ window.STUDIO.push({
       "E15-04"
      ],
      "sources": [
-      "b1d47de43b220f5eea3d351b7bfc04dfae0504862c3c860141a992c5fc738cc0",
-      "249e21d3fa8b9e13c3f27b8d61d9c775d58e15d4d5ef686419a6e7042e21557f",
-      "1cac79a7c1cc3ce4cba639151f4aa5bd81c5d124e1b2537bab26f73db8797d3f",
-      "d9718324ee8584e27c7be174d3d83baca86883734b259a31289f51ab7502d189"
+      "267784e349d9e339ec409fc1db98363cdc86c1721ce893a7163a626d135fca10",
+      "42a0c7f1a9e5362b6651b00061050b74f16c3e4c87a72406fe20245d2d561fc1",
+      "c13100d6884c5685622b56f8a18205dca05eb239b93e882c2e67fac811c7614c",
+      "c55bfb01b56a47ccd57b1679ee4efc802769d46696aae587e5fb0dc0427c2dea"
      ],
-     "revision": "314e69a01a30e9065cea91c09c03a88eccd65d721d23925237e5fab4e894b30a"
+     "revision": "bf7c0c3ce2e26d09e8406fff27d79695d451a90ce564378de6f2fed71dac9a4f"
     }
    ],
-   "revision": "f306ed9dbc07791ee92045cb7bad95b575e1e0f0fb7c5ca2170b9b48717a6007"
+   "revision": "1709b867f9d795d97b4734d2eac652b5ee5a7f582963332a93b4fa6de098102e"
   },
   {
    "id": "E16",
@@ -4847,6 +4955,13 @@ window.STUDIO.push({
    "direction": "全篇无字。镜头一直在厨房内，反面隔一层雾，呵气的水膜清亮。第一面让五枚黄色趾垫里最靠近她的那一枚落在画心。第二面盯住同一个小圆，观众先看到它空下来，再等对面把它填上。",
    "highlight": "E16-03",
    "seconds": 35,
+   "pair": {
+    "shots": [
+     4,
+     8
+    ],
+    "note": "盯住雾里被擦亮的那个小圆。最后回来的是谁，另一边还在吗？"
+   },
    "pitch": "反面把五枚趾垫按在起雾的玻璃外面。呵气在里面挑了个最小的圆，拿鳍尖碰了一下。",
    "accent": "#187362",
    "fps": 24,
@@ -5241,7 +5356,264 @@ window.STUDIO.push({
      "revision": "22c9f88fbc5f7f49022db9490aa7a7fb002fd152623e5970fa9ca7b7011b4350"
     }
    ],
-   "revision": "7f561c28fcb7b13d40e17ba39ae84b8a7bf7fbc355b16357b11cd7c8d14acc7c"
+   "revision": "f8b1d96be4f6fa618c9228aaddd0521af766c1651b0feb8d584344603ecef70d"
+  },
+  {
+   "id": "E17",
+   "title": "分头行动",
+   "version": 1,
+   "sourceStory": "S17",
+   "series": "SLOW",
+   "cast": [
+    "N02"
+   ],
+   "settings": [
+    "L02"
+   ],
+   "props": [
+    "V17"
+   ],
+   "assumption": "两只眼睛各有主意，共用一张嘴和一副铜架。远处花箱碰巧全落进了路边这滴雨里。",
+   "direction": "先看一个蜗牛把自己指向两条路，再让观众钻进他眼里的小花园。给最后一句的「您」留一阵风，别催着他赶路。",
+   "highlight": "E17-01",
+   "seconds": 18,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "看两根眼柄的落点。花箱很远，他最后把身子往前挪了多少？"
+   },
+   "pitch": "逗号让两只眼睛分头认路。左眼想看对面花箱，右眼惦记路边那一小滴水。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E17-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E17-01",
+     "cast": [
+      "N02"
+     ],
+     "set": "L02",
+     "props": [
+      "V17"
+     ],
+     "sec": 5,
+     "purpose": "一对眼睛分配差事",
+     "composition": "腹足贴着湿木纹。画右的眼仰着找花箱，画左的眼离一滴水只有半根眼柄那么远",
+     "scale": "全身近景",
+     "angle": "木沿上略高过水珠",
+     "move": "顺着缩下来的眼柄轻摇",
+     "action": "逗号一只眼瞄向远处的花箱，另一只眼就地停下",
+     "expression": "两眼一高一低，嘴角还是斜的",
+     "emotion": "各司其职",
+     "dialogue": [
+      {
+       "kind": "独白",
+       "speaker": "N02",
+       "text": "你认路。我看水。"
+      }
+     ],
+     "sound": "木沿还在滴答，铜架弹了一下",
+     "match": "左边水珠，右边是空载的逗号。蜗牛自己的右眼在画面左面",
+     "entry": "两眼原本一般高",
+     "exit": "右眼几乎够着水珠",
+     "version": 1,
+     "story": "E17",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E17-01",
+      "sha256": null
+     },
+     "revision": "a2aa5ac85105508b70e7520b82646e1e0f8c5ac8ae7d56af3927679334dd8993"
+    },
+    {
+     "id": "E17-02",
+     "cast": [
+      "N02"
+     ],
+     "set": "L02",
+     "props": [
+      "V17"
+     ],
+     "sec": 4,
+     "purpose": "腹足不知道该跟谁",
+     "composition": "嘴巴夹在两根拧麻花的眼柄下方，水珠留在左前景，壳只露一小截",
+     "scale": "正脸特写",
+     "angle": "平视，正对嘴角",
+     "move": "轻推到两眼交叉",
+     "action": "两只眼抢着换地方看，眼柄在根部上方交成一个叉，腰还没往前挪",
+     "expression": "一边眼皮不服气地压下来，另一边瞪圆",
+     "emotion": "忙得挪不动",
+     "dialogue": [
+      {
+       "kind": "独白",
+       "speaker": "N02",
+       "text": "往这儿。那儿。这……"
+      }
+     ],
+     "sound": "一声很轻的橡皮摩擦，啪",
+     "match": "眼柄压在一前一后，不长出第三只。三颗雀斑在眼柄根外侧",
+     "entry": "右眼抢先从下面钻过",
+     "exit": "视线碰在水珠里",
+     "version": 1,
+     "story": "E17",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E17-02",
+      "sha256": null
+     },
+     "revision": "9e23d2fd375dccd64e967f5be468cfd911be62b3d0d7efd89f1b14953f36c91c"
+    },
+    {
+     "id": "E17-03",
+     "cast": [],
+     "set": "L02",
+     "props": [
+      "V17"
+     ],
+     "sec": 4,
+     "purpose": "花箱自己来了",
+     "composition": "一滴水占了大半个画幅，里面的小雏菊倒着开，真实的花箱在上方虚掉",
+     "scale": "极近特写",
+     "angle": "贴着水珠中线",
+     "move": "焦点落进倒着的小花园",
+     "action": "一阵风掠过，花箱里的花一齐点头，水滴里的白花跟着晃一下",
+     "expression": "空镜，晃完不动",
+     "emotion": "忽然安静",
+     "dialogue": [],
+     "sound": "一声极远的自行车铃，叶片细响",
+     "match": "花箱是长条陶色，在水里底朝天。水珠还没有破",
+     "entry": "雏菊只有几团白影",
+     "exit": "看清一朵黄花心",
+     "version": 1,
+     "story": "E17",
+     "number": 3,
+     "start": 9,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E17-03",
+      "sha256": null
+     },
+     "revision": "b61023c4760c74e4d854866d66de51b4245364504d6ee0fc6ab8e7bdf351c64c"
+    },
+    {
+     "id": "E17-04",
+     "cast": [
+      "N02"
+     ],
+     "set": "L02",
+     "props": [
+      "V17"
+     ],
+     "sec": 5,
+     "purpose": "让风先过",
+     "composition": "两只眼整整齐齐趴在低处看水珠。身后的一片小叶子从右向左掠过",
+     "scale": "侧前近景",
+     "angle": "齐腹足，正对水珠",
+     "move": "沿木纹慢慢后退",
+     "action": "逗号总算把两只眼睛送到了同一个地方，腹足安稳地收在壳底下",
+     "expression": "两边眼皮都低下来，一边嘴角笑得更高",
+     "emotion": "礼让、舍不得走",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "N02",
+       "text": "风先生，您先走。"
+      }
+     ],
+     "sound": "短短一阵风，接着只剩屋檐滴水的声音",
+     "match": "同一滴水在左，空黄铜行李架朝上，眼柄已经松开",
+     "entry": "先是其中一只看清楚了",
+     "exit": "叶子先出了画，逗号留在原地",
+     "version": 1,
+     "story": "E17",
+     "number": 4,
+     "start": 13,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E17-04",
+      "sha256": null
+     },
+     "revision": "8944936305ddaee2f8e39029937405d56e3d00ff54286a624e1e415706a60d82"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E17-P01",
+     "version": 1,
+     "episode": "E17",
+     "number": 1,
+     "panels": [
+      "E17-01",
+      "E17-02",
+      "E17-03",
+      "E17-04"
+     ],
+     "sources": [
+      "a2aa5ac85105508b70e7520b82646e1e0f8c5ac8ae7d56af3927679334dd8993",
+      "9e23d2fd375dccd64e967f5be468cfd911be62b3d0d7efd89f1b14953f36c91c",
+      "b61023c4760c74e4d854866d66de51b4245364504d6ee0fc6ab8e7bdf351c64c",
+      "8944936305ddaee2f8e39029937405d56e3d00ff54286a624e1e415706a60d82"
+     ],
+     "revision": "f63ff103acd2b8bbfd7334377aea6a2b4b84ec9ab1d3b988d10d02f202aca474"
+    }
+   ],
+   "revision": "ff73e94fe070828a0439cbbd8e445260998ad5234cf0f81d95c2b105fb02e73a"
   }
  ],
  "images": [
@@ -9557,6 +9929,248 @@ window.STUDIO.push({
    "revision": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d",
    "version": 1,
    "target": "E14-08"
+  },
+  {
+   "no": 112,
+   "item": "V15-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:18:26.392580Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. PROP and environment study for a rainy afternoon. Use the two references only for the clean pale jade green tile floor with fine ivory grout lines and the creamy old kitchen cabinets behind it. REMOVE duckling and all footprints from this view. No characters. Camera almost at floor-level, looking across the tiles. Hero prop on LEFT side, an everyday shallow open spun silver tin bowl, circular, plain rolled rim, silhouette gently curved, a tiny ding in its left rim. Its diameter is about one and a half tiles. A little water inside, a small splash crown and ONE circular ripple like a cymbal being played. Directly ABOVE this bowl the damp closed folds of a TEAL umbrella, cropped near the very bottom, vertical, with a single small shiny round-tipped metal ferrule pointing straight DOWN just a hand's width above the water. ONE pearly drop clings to its round tip. The right half of the shot is clear empty tile, no bird, nothing else. Diffused rainy blue window light from left, pale buttery soft bounce, tame reflections on wet tin and tiles, little puddle by the bowl. Visual interplay of the reflections and curved ripple pattern. No umbrella handle, no open umbrella. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V15-01-v01.png",
+   "sha256": "6873b60534bf120bf4a4cca305d8ee8199e65223c3321c6e618b41aefd52dbad",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2121692,
+   "returned_at": "2026-12-29T10:20:08Z",
+   "verified_at": "2026-12-29T10:20:08.755393Z",
+   "title": "伞尖和小铁盆 · 叮",
+   "observed": "深青伞尖挂一滴，下面是落水的冠和一圈涟漪，盆沿左边一个压痕。左窗蓝光，浅绿方砖和地柜回到踏踏的厨房。",
+   "issue": "水已接到盆的大半高，实际水位高于最初的浅水设想。脚边的小水洼来自溅出去的雨，留出右半格站位。",
+   "revision": "6873b60534bf120bf4a4cca305d8ee8199e65223c3321c6e618b41aefd52dbad",
+   "version": 1,
+   "target": "V15-01"
+  },
+  {
+   "no": 113,
+   "item": "D03-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:20:20.662344Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 only for the toe shape and fuzzy tail nub. Fresh full-length acting pose: skipping sideways with one foot on the floor and the other stretched out to screen left about to hit the beat. A joyful small dance step. One cinnamon wing high above its shoulder, the other wing extending outward. These are very small layered real wings with cinnamon down, no hands, no fingers or human arms. Front three quarter view facing screen LEFT, his long flexible swan-like neck slightly curved like a bow, beak wide open and eyelids smiling nearly shut, heavy tuft arcing away in the opposite direction. Exactly TWO visible oversized orange webbed feet, clearly THREE forward cream toe tips per foot connected by orange webbing and TWO slender legs in all, no extra digits. Both legs separate in silhouette, feet fully visible. Pay attention to keeping the very long neck, tilt and silhouette generous and loose. Confident, unrestrained and having fun. Kitchen cabinets and jade green tile floor of image 1, diffused cool light from the rain outside, warm shaft of light from left. No footprints or props. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/D03-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D03-04-v01.png",
+   "sha256": "33735d2cbb56d7024e17b5a86fef80944579e8ef3b7de4200a6aa49d75c2a1dd",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1950515,
+   "returned_at": "2026-12-29T10:21:02Z",
+   "verified_at": "2026-12-29T10:21:02.164154Z",
+   "title": "领舞 · 抬腿时连呆毛也摆动",
+   "observed": "两只大蹼各有三枚浅色前趾，单足压着砖缝，抬腿和笑弯的眼睛平衡了高低两片棕翅。梨形腹、长颈、尾绒都见得着。",
+   "issue": "勾毛随动作拉出更长的弧，脚跟弯折明显。转到中立位用 D03-02 收回。仅作放开手脚的舞姿，行进时不要先笑。",
+   "revision": "33735d2cbb56d7024e17b5a86fef80944579e8ef3b7de4200a6aa49d75c2a1dd",
+   "version": 1,
+   "target": "D03-04"
+  },
+  {
+   "no": 114,
+   "item": "E15-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:21:36.736184Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 ONLY for how far down he can bend his long neck, the inquisitive face and tuft. Image 3 EXACT NEW PROPS and setting: pale jade kitchen tiles, shallow silver bowl with dent on near left rim, wet dark teal closed umbrella tip directly over water center on the left, cream cupboard background and soft blue rain light coming from left. This single tiny duckling listens. LOW INTIMATE CLOSE-UP at the rim of the tin bowl. Frame just the HEAD and a portion of his long neck entering from screen RIGHT, curling down to bring his ear to the water. Head tilted comically almost sideways in profile, inspecting the splash crown of a single previous raindrop in that tin bowl on the LEFT, a tiny musical note of water in the form of a natural splash crown and its beautiful little reflection. Dark alert bead eye and one small arched brow, orange bill CLOSED and very close to but not touching the bowl, quietly expectant. A single large drop gathering on the little silver ferrule of the closed teal umbrella at upper LEFT, cropped fabric glistening. Splash and head close together in focus. Pose clear even at thumbnail size. No other body parts in shot, no feet, no footprints, no literal notes, no printed marks. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E03-03-v01.png",
+    "originals/V15-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E15-01-v01.png",
+   "sha256": "b2fa4e43f243a3f44646f1e18320a3503097ab113659f64f18d269c89ee5ea33",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2374381,
+   "returned_at": "2026-12-29T10:22:30Z",
+   "verified_at": "2026-12-29T10:22:30.465141Z",
+   "title": "等一声 · 接雨的盆",
+   "observed": "画面左侧青伞尖、一滴水、浅盆水冠上下对齐，踏踏从画右凑近，侧脸的视线落在倒影处。左前方铁皮的小凹口保住了。",
+   "issue": "喙下沿看起来正好搭在盆沿。瞳孔下移后露出一小圈眼白，回全身时保持小黑眼。",
+   "revision": "b2fa4e43f243a3f44646f1e18320a3503097ab113659f64f18d269c89ee5ea33",
+   "version": 1,
+   "target": "E15-01"
+  },
+  {
+   "no": 115,
+   "item": "E15-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:23:05.828128Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. Image 2 reference for ONE lifted leg with three cream toe tips and one planted foot with exactly THREE cream toe tips. NOT smiling like that yet. Image 3 is the exact setting and umbrella over the little dented silver rain bowl, Image 4 last shot. New full wide two-subject composition like Image 3. The exact teal wet umbrella hanging above the little rain bowl RIGHT THERE ON THE LEFT, with ONE small raindrop in midair between ferrule and water. On screen RIGHT show the entire little duckling from tuft to toes. He has stood up proudly to attention taking his first very formal military parade step IN TIME with that drop, his neck very LONG and STRETCHED straight UP. Winglets tightly folded by his sides, chin held high, alert little black eyes and important raised eyebrows, his bill slightly open calling out the count. Front three-quarter view, facing slightly left. One giant webbed foot forward and lifted like Image 2 showing EXACTLY 3 front rounded cream toe tips as in image 1, the other orange leg grounded on sage green tile with its 3-toed foot flat on the floor. Clear space between lifted foot and tin bowl. His height roughly 1.5 bowl diameters. Cabinet plinth and window light as in image 3, full body and tin bowl at low level and all feet visible, cozy blue and gold reflections on jade kitchen tiles. No dance, no outstretched wings in this one, the picture of discipline. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/D03-04-v01.png",
+    "originals/V15-01-v01.png",
+    "originals/E15-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E15-02-v01.png",
+   "sha256": "6ded05d0d41a989110a1b0513d83e1325e823f62a9e7e9bf5fbd25a8d8025037",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2209350,
+   "returned_at": "2026-12-29T10:24:01Z",
+   "verified_at": "2026-12-29T10:24:02.000921Z",
+   "title": "立正 · 伞左鸭右",
+   "observed": "铁盆一点凹痕在画左，盆径约为身高三分之二。踏踏下巴抬高，长颈直，收起两翅，左右两蹼各有三个前趾。",
+   "issue": "伞尖上还含着一滴，水面已溅起一朵，和第一格的落点接近。两次声响要错开，下一格用滴数加快。",
+   "revision": "6ded05d0d41a989110a1b0513d83e1325e823f62a9e7e9bf5fbd25a8d8025037",
+   "version": 1,
+   "target": "E15-02"
+  },
+  {
+   "no": 116,
+   "item": "E15-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:24:22.215762Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each. New shot DIRECT CONTINUATION of image 2. On screen RIGHT, he has LOST the beat! Moderately high angle medium close shot of the flustered duck looking DOWN in total consternation at his two oversized feet. He has just landed the raised foot too early and the other has slid in close, pigeon-toed, his two slightly inward facing 3-toed orange webbed feet BOTH on the slick tile beside each other, at either side of one grout line. He spreads two small cinnamon wings only HALFWAY in a startled attempt to balance. His long flexible neck bends forward in a leaning S, wide small black eyes looking down with brows pitched up in the middle, embarrassed blush, bill partly agape and perplexed. One comic misstep. Image 3 ONLY for how wings unfold, NO smile, NO marching kick. At LEFT make it evident the rain has quickened: the same shiny metal basin as Image 4 cropped partly on left, a chain of DIFFERENT-SIZED droplets falling between the umbrella tip and bowl, MULTIPLE little splashes bouncing from its rippling surface onto the tiles near his feet. The camera high enough and close enough for the cream cabinet to be a sliver at top, mostly slick jade green floor and the hunching duck, with both feet and his face all in focus. The bowl on the left MUST still have the small dent to front left. Only TWO feet with THREE pale toe tips each. No footprints, extra legs or falling over. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-02-v01.png",
+    "originals/E15-02-v01.png",
+    "originals/D03-04-v01.png",
+    "originals/V15-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E15-03-v01.png",
+   "sha256": "469f308f16a7196688af33b111c3d074d6030527ddbe221fbdf70c4a360627fb",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2485643,
+   "returned_at": "2026-12-29T10:25:57Z",
+   "verified_at": "2026-12-29T10:25:57.498172Z",
+   "title": "慌乱 · 脚挤到一起",
+   "observed": "铁盆上方的水滴由一颗变成一串。长颈折下，眼珠一起往下看，双翅半张，两只三趾蹼贴在一条缝两侧。",
+   "issue": "凹口和伞尖仍在画左，砖上已经溅出三处水花。脸颊泛红，白眼露得比平时多，作为慌张特例。",
+   "revision": "469f308f16a7196688af33b111c3d074d6030527ddbe221fbdf70c4a360627fb",
+   "version": 1,
+   "target": "E15-03"
+  },
+  {
+   "no": 117,
+   "item": "E15-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:28:30.084665Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 as the precise model of the single tiny runner duckling: exaggeratedly tall slim cream neck, pale apricot fuzzy head, slightly crooked orange duck bill, black bead eyes, one swept chestnut tuft, pear-shaped cream tummy, cinnamon wings, exactly two orange legs and two large soft webbed feet with three forward toe tips each.  Match the JOYFUL POSE of image 1 exactly! Image 2 for model. Put the character in a new CINEMATIC LOW WIDE shot, back at the puddle in image 3. The final exuberant change of beat! The duck, on right, has just kicked one foot out toward left with glorious abandon in a little improvised dance, two cinnamon wings flung joyfully WIDE in an asymmetric gesture, head and bill turned left and up a bit towards his umbrella friend, long neck in a graceful curve, his eyes closed with laughter, orange beak open wide with tongue poking out. His other foot planted. THREE toe tips on each webbed foot. Leave room for his entire wings AND both his feet. A joyful small FAN of bright sunlit water beads flying in a shallow arc UP off the wet floor around the kicking foot (away from the bowl); crisp articulated pose, no blur. At screen left as in image 3 the shiny shallow steel pan with a dent left and its suspended wet closed dark teal umbrella above it are still in view. Show the rapid drops and little ripples and puddle from image 4. Image 5 for prop only. Rainy blue window on left is clearing, rays of late afternoon light graze the glistening duck down and light up the spray against the blurred cream cabinets, jade tile floor. Magical small ordinary moment. No other animals, no flying off, no extra wing or foot, no footprints. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/D03-04-v01.png",
+    "originals/D03-02-v01.png",
+    "originals/E15-02-v01.png",
+    "originals/E15-03-v01.png",
+    "originals/V15-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E15-04-v01.png",
+   "sha256": "d1724f72801c5fce4b406604ef65ed9c355f224cb0546b4742dd5dfef2cefbcf",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2353813,
+   "returned_at": "2026-12-29T10:29:23Z",
+   "verified_at": "2026-12-29T10:29:23.506680Z",
+   "title": "舞步 · 把口令交给伞",
+   "observed": "伸直的那条腿踢起一片水珠。两只翅膀一高一低，眼眯起来，三趾重现得很清楚。",
+   "issue": "低机位使后面盆口显得稍小。勾毛末梢上扬，盆边的凹口、伞头、青砖和柜门都能接回第二格。",
+   "revision": "d1724f72801c5fce4b406604ef65ed9c355f224cb0546b4742dd5dfef2cefbcf",
+   "version": 1,
+   "target": "E15-04"
   }
  ],
  "clock": {
@@ -9568,7 +10182,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 111,
+ "requests": 117,
  "limit": 160,
  "pending": [
   {
@@ -9991,8 +10605,20 @@ window.STUDIO.push({
     "id": "V15",
     "version": 1,
     "name": "接雨的盆",
-    "description": "一只浅银灰色小铁盆，卷边，左边略磕瘪。乳白反光里有一层很浅的积水。上方悬着收起的深青雨伞，伞尖正对盆底。盆口约一块砖半宽。",
-    "revision": "bca0df1d826053e99b60598be45a0e116b35e3093ed3a3eb9ae7a4274b4c344c"
+    "description": "浅银灰小铁盆，左前卷边略压瘪，盆口约一块砖半宽。水已经接到大半盆。上方悬着收起的深青雨伞，金属伞尖对着盆心。",
+    "guides": [
+     "V15-01",
+     "E15-01",
+     "E15-02"
+    ],
+    "revision": "353493689844c2a5ebe808cf9849404b798cfc936a3b4a4955784cd6afac4545"
+   },
+   {
+    "id": "V17",
+    "version": 1,
+    "name": "装着花箱的水珠",
+    "description": "木沿上一颗圆滚滚的雨滴。远处长陶花箱里有白雏菊。贴近水珠能看见花箱在里面倒了过来，白花的花心都朝下。",
+    "revision": "12acf0bfbfa6ffdfbdc05fac45d18fde9fb087e55d1730ed0d071e99237a986e"
    }
   ],
   "stories": [
@@ -10556,6 +11182,21 @@ window.STUDIO.push({
      "panel": "E11-04",
      "label": "放假一分钟",
      "direction": "气从喙里一下泄光，背往后倒，脚尖照样朝上并齐。脖子最后才松。"
+    },
+    {
+     "panel": "E15-02",
+     "label": "等拍子",
+     "direction": "先拉直脖子，再把抬脚那一侧的腿向前送。两翅贴身，报数时只开一半喙。"
+    },
+    {
+     "panel": "E15-03",
+     "label": "脚乱了",
+     "direction": "腰歪过去，勾毛跟着头往下掉，刚好在翅膀张到一半时停。双脚挨紧才显得怯。"
+    },
+    {
+     "panel": "E15-04",
+     "label": "脱开拍子",
+     "direction": "脚先踢，翅尖后打开。一边高一边低，闭上眼，嘴里的笑一直送到伞尖。"
     }
    ],
    "H06": [
