@@ -41,7 +41,8 @@
       "E06",
       "E07",
       "E08",
-      "E09"
+      "E09",
+      "E10"
     ],
     "sets": [
       "L01",
@@ -68,7 +69,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 62,
+  "count": 66,
   "attempts": [
     {
       "no": 1,
@@ -2090,6 +2091,143 @@
       "bytes": 2483177,
       "returned_at": "2026-12-29T08:59:09Z",
       "verified_at": "2026-12-29T08:59:09.516596Z"
+    },
+    {
+      "no": 63,
+      "item": "E09-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:59:32.591330Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 establishes the setup but NOT the large yawn; image 3 gives the light and rain in this pre-dawn scene. NEW beat: the poor sleepy moth just landed, wings droop with a little embarrassment. A very close 3/4 PORTRAIT at her eye level. She looks up sheepishly toward screen RIGHT with a helpless little half-smile, trying to hide one last little yawn BEHIND one small raised mitten at her mouth. One tiny clear tear glints at the corner of the nearer half-lidded eye, the involuntary tear that comes with a long yawn. Not crying or unhappy. Lower face sunken into the yellow ruff. Antennae drop softly, tips hanging down. The window beyond is a lilac purple wash of early morning light with a few blue beads of moisture on glass. Warm bounce on her right cheek. No lamp or orange dot or other figure. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E09-01-v01.png",
+        "originals/E09-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E09-05-v01.png",
+      "sha256": "ee734fce9e337f382dc6fb3ceb7460e0c1112337cdcf0f4b35a9b62ef3c13dde",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2783187,
+      "returned_at": "2026-12-29T09:01:08Z",
+      "verified_at": "2026-12-29T09:01:08.439711Z"
+    },
+    {
+      "no": 64,
+      "item": "E09-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:01:21.155116Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings.  Image 2 gives the fine tail strand and texture on wet glass, image 3 ONLY for the deep cobalt special light and window of this scene, EXCLUDE the moth entirely. Several minutes later, early dawn. The ONLY character is this little water manta. An atmospheric wide shot across the foggy inner window pane. A single perfectly readable big round clearing in dense condensation, roughly two thirds of this shot, punched through the fog like a porthole. Through it we now see a dreamy violet pink predawn sky over the dark rooftops with chimneys and leafy silhouettes of the neighborhood outside. A delicate streak of peach at the horizon but NO SUN yet. Beads of water cling to the edge of the circular clearing like pearls. On screen RIGHT at the rim of this opening the tiny transparent blue manta has just finished swimming one full circle to clear the glass and raises one fin in invitation, smiling to the lower LEFT, with the glowing orange tail slowly swishing behind, bending around the circle's upper edge. Whole small creature visible, no second ellipse or circle. Mysterious purple blue shadows, NO warm sunlight yet. No lamp, no lettering. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/F05-02-v01.png",
+        "originals/E09-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E09-06-v01.png",
+      "sha256": "58d8a39a776450b5bd6682b50261b93b9db1fbee2c23c36049aff05604c5238b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2728788,
+      "returned_at": "2026-12-29T09:02:47Z",
+      "verified_at": "2026-12-29T09:02:48.136047Z"
+    },
+    {
+      "no": 65,
+      "item": "E09-07",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:02:58.412038Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. A fresh response close-up. Image 2 gives the exact location of the prior yawn tear on the screen LEFT outer eye; image 3 shows a warm catchlight. Now the first golden sunbeam has reached her. Cut SIGNIFICANTLY CLOSER than image 2. Tight, almost frontal on her ivory face, left and right edges of face just grazing frame, antenna tops and body cropped out on purpose. BOTH amber eyes fully opened in quiet awe, eyebrows and lashes catching honey light. A clear bead still hangs under the outer corner of her eye on screen LEFT. A bright warm reflection of the small rising sun and faint dark roof line in the two eyes. A little round open mouth, jaw just lifting above the ruff. Mittens out of frame. The soft first streak of new sunshine comes up diagonally from the LOWER RIGHT across both eyes. Outer rim stays lilac; warm sunlight only now on her face, the texture of the eyelids and ivory fuzz razor sharp. Just the one moth. No other creature in the shot and no extra object, no floating light, no orange bead, no separate sun outside her eyes. Not sad, she is seeing her first sunrise. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E09-05-v01.png",
+        "originals/E09-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E09-07-v01.png",
+      "sha256": "c9dbf17e9b0e52e6dbfcb093c34de5529f1df2e41414d4b2083794c7a2b6ebbc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2774346,
+      "returned_at": "2026-12-29T09:04:07Z",
+      "verified_at": "2026-12-29T09:04:07.310594Z"
+    },
+    {
+      "no": 66,
+      "item": "E09-08",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:04:16.354353Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Climactic NEW WIDE BACK VIEW of the two friends, looking OUT of their window at sunrise. Use the EXACT back and two downward velvety dusty raspberry wings with mirrored yellow crescent pair from image 1, two curled plum feather antennae, two little brown boots, pale lemon ruff. Image 2 is the transparent water manta with dew pearls, two pointed wings, a single long hair-fine clear tail and a single tiny apricot glowing bead at its tip. Image 3 gives the exact clearing in the glass and same charming outside view including leaves at LEFT and brick chimney silhouettes, copy its sense of place. Image 4 gives relative character proportions only. CAMERA HAS PULLED FARTHER BACK. Full silhouettes in the lower part of the frame, give them air. At the LOWER LEFT the moth with her BACK TO CAMERA is standing still on the honey wood sill, only about a third frame tall including antennae. The little manta floats by her at LOWER RIGHT seen from behind with no face, swimming toward center on the glass with its tail trailing away to the right. Through the big round patch of wiped condensation (ring of sparkling water droplets) a distinct small golden SUN has just risen between two roofs near the CENTER, in the open space between them. Both looking toward that sunrise. The sunlight has transformed everything: peach and gold, clouds still mauve, cool lavender shadows and luminous fluffy edges, poignant gentle atmosphere, warm light on the wood. NO faces visible. Let the warm orange glow of that tail tip be MUCH smaller and well separated to the right from the actual sun. Don't cover the sun. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/M01-03-v01.png",
+        "originals/F05-02-v01.png",
+        "originals/E09-06-v01.png",
+        "originals/E09-04-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E09-08-v01.png",
+      "sha256": "f5a3c847eda1e859c71523f8d33dfe49cf1ab45b3c4894e0a00056b9deadf42e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2727507,
+      "returned_at": "2026-12-29T09:06:41Z",
+      "verified_at": "2026-12-29T09:06:41.382776Z"
     }
   ],
   "completed": [
@@ -2153,7 +2291,11 @@
     "E09-02",
     "E09-03",
     "E09-04",
-    "E09-04_r2"
+    "E09-04_r2",
+    "E09-05",
+    "E09-06",
+    "E09-07",
+    "E09-08"
   ],
   "plan": {
     "M01-01": {
@@ -3096,6 +3238,84 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E09-07": {
+      "refs": [
+        "M01-01",
+        "E09-05",
+        "E09-02"
+      ],
+      "input_sha256": "47c9dbfa2e6d1e54d0a55e5f331c8849c0ff7ec76ff5f392e31cbf5ad788ad9a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "H06-03": {
+      "refs": [
+        "H06-01",
+        "H06-02"
+      ],
+      "input_sha256": "ffbeae570f8731b9f1b48ec6cd538fcd728e768531e5baab6d2b31e55f3bafbe",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "N02-03": {
+      "refs": [
+        "N02-01"
+      ],
+      "input_sha256": "baf4e535c22ccd5d8903ca0534f9053f56d3f17b1e845df7e6924802088f0d8d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E09-08": {
+      "refs": [
+        "M01-03",
+        "F05-02",
+        "E09-06",
+        "E09-04_r2"
+      ],
+      "input_sha256": "e33dbd68f6bc0c8003d45d004d5f2a82164b695489e951917c463711e3901ef9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E10-01": {
+      "refs": [
+        "N02-01",
+        "H06-01",
+        "E04-01"
+      ],
+      "input_sha256": "55444bb37ded10e6cbd4f2cdb70ae0bd62837fa7ed2f8d22ce3bef051be9e93e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -3107,16 +3327,18 @@
     "E05 借过一下 · 4 格连续性复核",
     "E06 松一口 · 4 格连续性复核",
     "E07 地上那朵云 · 4 格连续性复核",
-    "E08 得再近一点 · 4 格连续性复核"
+    "E08 得再近一点 · 4 格连续性复核",
+    "E09 这盏灯会跑 · 8 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T08:59:26.025539Z",
+  "last_check": "2026-12-29T09:07:23.388634Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
     "N02-02",
-    "E09-05",
-    "E09-06"
+    "H06-03",
+    "N02-03",
+    "E10-01"
   ],
   "current": "待选下一项"
 }

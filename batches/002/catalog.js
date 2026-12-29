@@ -31,7 +31,8 @@ window.STUDIO.push({
     "E06",
     "E07",
     "E08",
-    "E09"
+    "E09",
+    "E10"
    ],
    "sets": [
     "L01",
@@ -2360,6 +2361,7 @@ window.STUDIO.push({
    "direction": "第一页从熄灯到笑话，翻到下一页再让人安静下来。飞蛾在左，水鳐在右，窗雾隔开冷暖。第六格到末格逐步去掉声音。",
    "highlight": "E09-03",
    "seconds": 34,
+   "quality": "第一页走蓝调，先见到灯孔熄灭，再见橙点。修正同框多翅后，双手位置、尾巴和视线足以讲清误会。第二页从哈欠那滴泪到眼里的日出，水珠圈和屋顶在两次玻璃全景里保持方向。翻页后天亮得快，建议让短暂停顿承担时间跳接。收翅落地、尾泡近远尺寸需在视频里补过渡。",
    "pitch": "绒灯追着一颗乱跑的橙灯喊交班。呵气拐个弯，她才看清那是一条尾巴。",
    "accent": "#187362",
    "fps": 24,
@@ -2539,7 +2541,7 @@ window.STUDIO.push({
       {
        "kind": "对白",
        "speaker": "F05",
-       "text": "你叫我尾巴？"
+       "text": "你在叫我的尾巴？"
       }
      ],
      "sound": "一声水泡，翅声戛然而止",
@@ -2564,7 +2566,7 @@ window.STUDIO.push({
       "item": "E09-04_r2",
       "sha256": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9"
      },
-     "revision": "ee3e16b7aaa3e976dc883480deaaad665ff3c9d576a5c0f662e81c5c35e827a3"
+     "revision": "5f706ce2e34bc192f7f0835504f5ca763fba0c6ad37b44b0211c05fca1e8d21e"
     },
     {
      "id": "E09-05",
@@ -2586,7 +2588,7 @@ window.STUDIO.push({
       {
        "kind": "对白",
        "speaker": "M01",
-       "text": "我……下班了。"
+       "text": "我……还是下班吧。"
       }
      ],
      "sound": "哈欠拖长，窗外一只早鸟",
@@ -2609,9 +2611,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-05",
-      "sha256": null
+      "sha256": "ee734fce9e337f382dc6fb3ceb7460e0c1112337cdcf0f4b35a9b62ef3c13dde"
      },
-     "revision": "4561fb1a850d65c822db07ca80cc4c49ba44957af2a43a61c3108fb5c3af93f4"
+     "revision": "1973aab1721cc86016fec266ce425c85211a50612fd48f6167fa436ee6518f15"
     },
     {
      "id": "E09-06",
@@ -2633,7 +2635,7 @@ window.STUDIO.push({
       {
        "kind": "对白",
        "speaker": "F05",
-       "text": "那就坐这儿。"
+       "text": "来，坐这儿。"
       }
      ],
      "sound": "鳍尖扫出一个滑音，鸟声更近",
@@ -2656,9 +2658,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-06",
-      "sha256": null
+      "sha256": "58d8a39a776450b5bd6682b50261b93b9db1fbee2c23c36049aff05604c5238b"
      },
-     "revision": "a2390de41db5f8e029cfdb8ca19e49861f4831bd50bad16928b5ed530e29b059"
+     "revision": "54d19867fe22f0bf0629e24feb07d0c3445c6e55ea604c2454346943d699cd8b"
     },
     {
      "id": "E09-07",
@@ -2697,9 +2699,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-07",
-      "sha256": null
+      "sha256": "c9dbf17e9b0e52e6dbfcb093c34de5529f1df2e41414d4b2083794c7a2b6ebbc"
      },
-     "revision": "eca0b7ae1622e34a88cca78cde91bba711a3b0d86a58571254ffa862ff07b987"
+     "revision": "a299f5930fdfd888b745dccedbf012f15571f2e13a97f1f4350c4f76586f666d"
     },
     {
      "id": "E09-08",
@@ -2745,9 +2747,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-08",
-      "sha256": null
+      "sha256": "f5a3c847eda1e859c71523f8d33dfe49cf1ab45b3c4894e0a00056b9deadf42e"
      },
-     "revision": "684b74e0a62afa02a760be194a72acfb43b603d6ed86c4d97a455475d3378430"
+     "revision": "62ad053cf9dc16688875a3826550226e1dad18aca51069152d6f51d5b3f63242"
     }
    ],
    "frames": [
@@ -2776,9 +2778,9 @@ window.STUDIO.push({
       "41b9f3262489a050f48c828ce51cbbec37cf5c9fc7155c7a8d3d7c2cd057a88d",
       "76fe8cfeaf6d1a0ed4daa59e5546579af5a2566c56d5b486b115dbf5b2f5cdea",
       "67c3b519473aab06bda88c6021cabbdd4ff81259c904edc6a1cffd8b51290241",
-      "ee3e16b7aaa3e976dc883480deaaad665ff3c9d576a5c0f662e81c5c35e827a3"
+      "5f706ce2e34bc192f7f0835504f5ca763fba0c6ad37b44b0211c05fca1e8d21e"
      ],
-     "revision": "0e0dbb789fb4cbe6f888ce43151856bf837b8de41fc2a12cf83ea6c199ecf20c"
+     "revision": "4c930097495d2aff186705bcb1912cf096d5be33156ec81218fbdc21ba996d46"
     },
     {
      "id": "E09-P02",
@@ -2792,15 +2794,506 @@ window.STUDIO.push({
       "E09-08"
      ],
      "sources": [
-      "4561fb1a850d65c822db07ca80cc4c49ba44957af2a43a61c3108fb5c3af93f4",
-      "a2390de41db5f8e029cfdb8ca19e49861f4831bd50bad16928b5ed530e29b059",
-      "eca0b7ae1622e34a88cca78cde91bba711a3b0d86a58571254ffa862ff07b987",
-      "684b74e0a62afa02a760be194a72acfb43b603d6ed86c4d97a455475d3378430"
+      "1973aab1721cc86016fec266ce425c85211a50612fd48f6167fa436ee6518f15",
+      "54d19867fe22f0bf0629e24feb07d0c3445c6e55ea604c2454346943d699cd8b",
+      "a299f5930fdfd888b745dccedbf012f15571f2e13a97f1f4350c4f76586f666d",
+      "62ad053cf9dc16688875a3826550226e1dad18aca51069152d6f51d5b3f63242"
      ],
-     "revision": "d5e18c17dcd396e2b5e20cfbde6169b90b70e807d126e4c6787f998285c5b686"
+     "revision": "eafe113bb0766d0157860a40f44b7a52062d49de8f0d1380f2564bd1a799416e"
     }
    ],
-   "revision": "ad079db0b6e261d87170bb819be847dbab97ea9c7c73b7e3dab30665d7c5007d"
+   "revision": "e59536a3d1986697fe3e2e96d74d132c7a6d9a2d748fa4689f1848defd86c484"
+  },
+  {
+   "id": "E10",
+   "title": "空车回去",
+   "version": 1,
+   "sourceStory": "S10",
+   "series": "SLOW",
+   "cast": [
+    "N02",
+    "H06"
+   ],
+   "settings": [
+    "L04"
+   ],
+   "props": [
+    "V04"
+   ],
+   "assumption": "本集把碟子当一圈就能从夜里走到早晨的路线。逗号接受南瓜子仁，不必开收据。",
+   "direction": "夜班和早班都在碟边。让仓鼠蹲下来，逗号的货架高度够她够到。前四格侧重时间，后四格看她愿意给谁留一份。",
+   "highlight": "E10-01",
+   "seconds": 34,
+   "pitch": "晚点请逗号把一颗南瓜子捎给明天的自己。寄件和收件都在同一只小碟子边。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E10-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E10-01",
+     "cast": [
+      "N02",
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 5,
+     "purpose": "让快递员先弄清收件人",
+     "composition": "夜色里，小碟在中间，仓鼠在右护住瓜子，空架蜗牛从画左看过来",
+     "scale": "双人全景",
+     "angle": "碟沿高度微俯",
+     "move": "从空货架移向双爪",
+     "action": "晚点用一根小指头指自己，逗号看着她",
+     "expression": "两只眼柄抬高，仓鼠笑得心虚",
+     "emotion": "试探",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "N02",
+       "text": "寄给谁？"
+      },
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "明天的我。"
+      }
+     ],
+     "sound": "小爪碰瓷，玻璃罐嗡一声",
+     "match": "逗号比晚点矮，三粒黄点，深耳在画右。只有一颗瓜子",
+     "entry": "蜗牛停稳",
+     "exit": "爪子移向瓜子",
+     "version": 1,
+     "story": "E10",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-01",
+      "sha256": null
+     },
+     "revision": "e7711521fd16fe9d9dbafd006bc300e3df51b5797f67ed72e74faef675be210b"
+    },
+    {
+     "id": "E10-02",
+     "cast": [
+      "N02",
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 4,
+     "purpose": "装货时才想到地址",
+     "composition": "聚焦伸来的双爪把大瓜子放平在铜架上，蜗牛回头看",
+     "scale": "近景",
+     "angle": "略俯三分侧",
+     "move": "推向铜架",
+     "action": "两手刚松开，逗号一只眼柄回望",
+     "expression": "眼皮抬高，嘴角仍翘着",
+     "emotion": "谨慎",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "N02",
+       "text": "送哪儿？"
+      }
+     ],
+     "sound": "铆钉轻响",
+     "match": "一粒绿色瓜子，不加包装。蓝绿织带从壳到架上",
+     "entry": "货物悬在架上",
+     "exit": "双爪空了",
+     "version": 1,
+     "story": "E10",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-02",
+      "sha256": null
+     },
+     "revision": "ec757ae0ad906b379acdbfc5bcc73c7a6a4f3c4da41009ae51c8026c860bd758"
+    },
+    {
+     "id": "E10-03",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 3,
+     "purpose": "她圈出的目的地就是原地",
+     "composition": "脸挨着一只空碟，粉爪按住细绿色边线",
+     "scale": "中近景",
+     "angle": "与小爪齐平",
+     "move": "定住等指示",
+     "action": "晚点敲了一下出发的碟边",
+     "expression": "偏一边门牙露出来，很肯定",
+     "emotion": "理直气壮",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "这儿。"
+      }
+     ],
+     "sound": "瓷器叮一声",
+     "match": "货和蜗牛都在画外，碟子空，两边颊囊大小不同",
+     "entry": "手指悬着",
+     "exit": "指尖碰下",
+     "version": 1,
+     "story": "E10",
+     "number": 3,
+     "start": 9,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-03",
+      "sha256": null
+     },
+     "revision": "aebe876ae6903f53325abcc8c8dfa41bc53c212ca6c835acbbf731ef313a74e0"
+    },
+    {
+     "id": "E10-04",
+     "cast": [
+      "N02",
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 5,
+     "purpose": "让一圈变成一整夜",
+     "composition": "俯视空碟占住中心，右上方是一团睡着的棕白毛，逗号载着瓜子绕至左下",
+     "scale": "俯拍全景",
+     "angle": "垂直向下",
+     "move": "缓缓绕碟心转四分之一圈",
+     "action": "晚点趴下，逗号沿外沿一步不停",
+     "expression": "仓鼠熟睡，蜗牛很专心",
+     "emotion": "笃定",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "N02",
+       "text": "认得。"
+      }
+     ],
+     "sound": "压低的鼾声和冰箱重新启动声",
+     "match": "一颗瓜子在架上，走碟外，沿途一线湿痕",
+     "entry": "敲击的回声",
+     "exit": "窗外第一线浅蓝",
+     "version": 1,
+     "story": "E10",
+     "number": 4,
+     "start": 12,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-04",
+      "sha256": null
+     },
+     "revision": "0f2619f8a6be5613a8ad289aba21d50ba14e1b5126f408ebc3dc4edf174cd4ac"
+    },
+    {
+     "id": "E10-05",
+     "cast": [
+      "N02",
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 4,
+     "purpose": "到达和出发用同一只碟子",
+     "composition": "清晨暖光裁过空碟，逗号载货从左边望向刚醒的晚点",
+     "scale": "双人中景",
+     "angle": "原来碟沿高度",
+     "move": "往前一小步",
+     "action": "货架停在她的爪子前，眼柄一齐朝上",
+     "expression": "逗号歪笑，晚点一只眼先开",
+     "emotion": "准时",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "N02",
+       "text": "早。到了。"
+      }
+     ],
+     "sound": "窗外鸟鸣，软爪擦眼",
+     "match": "颜色切暖，铜架上的瓜子仍完整。刻意接第一格的轴线",
+     "entry": "货架慢慢进画面",
+     "exit": "双爪接近货架",
+     "version": 1,
+     "story": "E10",
+     "number": 5,
+     "start": 17,
+     "page": 2,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-05",
+      "sha256": null
+     },
+     "revision": "86db56a802bdf083144915bc799ee6d04d69e0a6331f31553a4f125cac6c38ee"
+    },
+    {
+     "id": "E10-06",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 3,
+     "purpose": "她第一次主动把它掰开",
+     "composition": "仓鼠鼻尖和门牙在上，两只小手各拿半片瓜子，下方是细绿碟边",
+     "scale": "特写",
+     "angle": "正面，收窄视角",
+     "move": "跟到断口就停",
+     "action": "晚点一掰，沿着仁的中线分成两半",
+     "expression": "咬着下唇，很专心",
+     "emotion": "决心",
+     "dialogue": [
+      {
+       "kind": "拟声",
+       "speaker": "声",
+       "text": "咔。"
+      }
+     ],
+     "sound": "瓜子断开的轻脆声",
+     "match": "展示两片断口，颜色与整粒一致，没有额外整颗",
+     "entry": "双爪握在一起",
+     "exit": "两手分开",
+     "version": 1,
+     "story": "E10",
+     "number": 6,
+     "start": 21,
+     "page": 2,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-06",
+      "sha256": null
+     },
+     "revision": "4a7492ac69b62167848b40c0411ee2c7d1920969a038942445f468d7379c3ae2"
+    },
+    {
+     "id": "E10-07",
+     "cast": [
+      "N02"
+     ],
+     "set": "L04",
+     "props": [],
+     "sec": 4,
+     "purpose": "他准备空车回去",
+     "composition": "左边侧面看空架和两根眼柄，桌面暖光越过壳上白纹",
+     "scale": "近景",
+     "angle": "与眼柄同高",
+     "move": "跟走再停",
+     "action": "蜗牛朝左走，听见声音，一只眼回转",
+     "expression": "一侧眼睛睁圆",
+     "emotion": "迟疑",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "你要空着回去呀？"
+      }
+     ],
+     "sound": "壳边铜环轻响",
+     "match": "晚点在画外发问，架子确实空",
+     "entry": "背向碟子",
+     "exit": "一只眼回头",
+     "version": 1,
+     "story": "E10",
+     "number": 7,
+     "start": 24,
+     "page": 2,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-07",
+      "sha256": null
+     },
+     "revision": "6924fee6ffb32effb5ae9cb11726deb09801fdd5895a7168b46cb97fbfc91c46"
+    },
+    {
+     "id": "E10-08",
+     "cast": [
+      "N02",
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 6,
+     "purpose": "回程只有一张嘴那么远",
+     "composition": "晚点从右递出半片，逗号张嘴迎着；另一半躺在下面的碟子里",
+     "scale": "双人近景",
+     "angle": "两张脸之间的高度",
+     "move": "缓推，停在两位鼻尖前",
+     "action": "晚点把手往前送，蜗牛两眼都被同一件货吸住",
+     "expression": "一只不好意思，一只嘴角翘高",
+     "emotion": "有了饭伴",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "再捎半颗吧。"
+      },
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "送到你嘴边。"
+      }
+     ],
+     "sound": "早餐锅里第一声滋啦",
+     "match": "单手只有半片，架上空，碟中另一半。仓鼠比蜗牛高",
+     "entry": "眼柄转回来",
+     "exit": "在碰到前一瞬停画",
+     "version": 1,
+     "story": "E10",
+     "number": 8,
+     "start": 28,
+     "page": 2,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E10-08",
+      "sha256": null
+     },
+     "revision": "e7eb203a5686a73c67baf5e88f3e76f9594046defcb589c57761b077e686c397"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "pages": [
+    {
+     "id": "E10-P01",
+     "version": 1,
+     "episode": "E10",
+     "number": 1,
+     "panels": [
+      "E10-01",
+      "E10-02",
+      "E10-03",
+      "E10-04"
+     ],
+     "sources": [
+      "e7711521fd16fe9d9dbafd006bc300e3df51b5797f67ed72e74faef675be210b",
+      "ec757ae0ad906b379acdbfc5bcc73c7a6a4f3c4da41009ae51c8026c860bd758",
+      "aebe876ae6903f53325abcc8c8dfa41bc53c212ca6c835acbbf731ef313a74e0",
+      "0f2619f8a6be5613a8ad289aba21d50ba14e1b5126f408ebc3dc4edf174cd4ac"
+     ],
+     "revision": "ead2b40d765736ece81d1d71f10bbe5747b9dc14b0081a90b804f1306f7df349"
+    },
+    {
+     "id": "E10-P02",
+     "version": 1,
+     "episode": "E10",
+     "number": 2,
+     "panels": [
+      "E10-05",
+      "E10-06",
+      "E10-07",
+      "E10-08"
+     ],
+     "sources": [
+      "86db56a802bdf083144915bc799ee6d04d69e0a6331f31553a4f125cac6c38ee",
+      "4a7492ac69b62167848b40c0411ee2c7d1920969a038942445f468d7379c3ae2",
+      "6924fee6ffb32effb5ae9cb11726deb09801fdd5895a7168b46cb97fbfc91c46",
+      "e7eb203a5686a73c67baf5e88f3e76f9594046defcb589c57761b077e686c397"
+     ],
+     "revision": "df86a1c777120cba1d9dc4877db4c498fc0bb075b499ece6e9b003efe333d53c"
+    }
+   ],
+   "revision": "4423e75ab046beac4543812db4142b3416c437f8ca873c8ffdbd2ae0f88350eb"
   }
  ],
  "images": [
@@ -5162,6 +5655,167 @@ window.STUDIO.push({
    "revision": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9",
    "version": 2,
    "target": "E09-04"
+  },
+  {
+   "no": 63,
+   "item": "E09-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:59:32.591330Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 establishes the setup but NOT the large yawn; image 3 gives the light and rain in this pre-dawn scene. NEW beat: the poor sleepy moth just landed, wings droop with a little embarrassment. A very close 3/4 PORTRAIT at her eye level. She looks up sheepishly toward screen RIGHT with a helpless little half-smile, trying to hide one last little yawn BEHIND one small raised mitten at her mouth. One tiny clear tear glints at the corner of the nearer half-lidded eye, the involuntary tear that comes with a long yawn. Not crying or unhappy. Lower face sunken into the yellow ruff. Antennae drop softly, tips hanging down. The window beyond is a lilac purple wash of early morning light with a few blue beads of moisture on glass. Warm bounce on her right cheek. No lamp or orange dot or other figure. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/E09-01-v01.png",
+    "originals/E09-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-05-v01.png",
+   "sha256": "ee734fce9e337f382dc6fb3ceb7460e0c1112337cdcf0f4b35a9b62ef3c13dde",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2783187,
+   "returned_at": "2026-12-29T09:01:08Z",
+   "verified_at": "2026-12-29T09:01:08.439711Z",
+   "title": "换班的困意 · 忍住",
+   "observed": "触角向两旁沉下去，手背贴着嘴角，靠左眼角挂了一粒小水珠。背景已经从深蓝转成藕紫。",
+   "issue": "笑意很明显，容易当成忍笑。声音里保留半截哈欠，别让眼泪滚下来。",
+   "revision": "ee734fce9e337f382dc6fb3ceb7460e0c1112337cdcf0f4b35a9b62ef3c13dde",
+   "version": 1,
+   "target": "E09-05"
+  },
+  {
+   "no": 64,
+   "item": "E09-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:01:21.155116Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings.  Image 2 gives the fine tail strand and texture on wet glass, image 3 ONLY for the deep cobalt special light and window of this scene, EXCLUDE the moth entirely. Several minutes later, early dawn. The ONLY character is this little water manta. An atmospheric wide shot across the foggy inner window pane. A single perfectly readable big round clearing in dense condensation, roughly two thirds of this shot, punched through the fog like a porthole. Through it we now see a dreamy violet pink predawn sky over the dark rooftops with chimneys and leafy silhouettes of the neighborhood outside. A delicate streak of peach at the horizon but NO SUN yet. Beads of water cling to the edge of the circular clearing like pearls. On screen RIGHT at the rim of this opening the tiny transparent blue manta has just finished swimming one full circle to clear the glass and raises one fin in invitation, smiling to the lower LEFT, with the glowing orange tail slowly swishing behind, bending around the circle's upper edge. Whole small creature visible, no second ellipse or circle. Mysterious purple blue shadows, NO warm sunlight yet. No lamp, no lettering. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/F05-01-v01.png",
+    "originals/F05-02-v01.png",
+    "originals/E09-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-06-v01.png",
+   "sha256": "58d8a39a776450b5bd6682b50261b93b9db1fbee2c23c36049aff05604c5238b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2728788,
+   "returned_at": "2026-12-29T09:02:47Z",
+   "verified_at": "2026-12-29T09:02:48.136047Z",
+   "title": "邀请 · 那就坐这儿",
+   "observed": "一圈清晰的凝水珠沿着尾巴成弧，低处屋顶和树梢已经有颜色，天上还没有太阳。呵气退到画右，把空位留给绒灯。",
+   "issue": "比初见时尾须展开得更长。动画可先让尾巴从弯钩放开再划最后一段，尾泡别变成天体。",
+   "revision": "58d8a39a776450b5bd6682b50261b93b9db1fbee2c23c36049aff05604c5238b",
+   "version": 1,
+   "target": "E09-06"
+  },
+  {
+   "no": 65,
+   "item": "E09-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:02:58.412038Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. A fresh response close-up. Image 2 gives the exact location of the prior yawn tear on the screen LEFT outer eye; image 3 shows a warm catchlight. Now the first golden sunbeam has reached her. Cut SIGNIFICANTLY CLOSER than image 2. Tight, almost frontal on her ivory face, left and right edges of face just grazing frame, antenna tops and body cropped out on purpose. BOTH amber eyes fully opened in quiet awe, eyebrows and lashes catching honey light. A clear bead still hangs under the outer corner of her eye on screen LEFT. A bright warm reflection of the small rising sun and faint dark roof line in the two eyes. A little round open mouth, jaw just lifting above the ruff. Mittens out of frame. The soft first streak of new sunshine comes up diagonally from the LOWER RIGHT across both eyes. Outer rim stays lilac; warm sunlight only now on her face, the texture of the eyelids and ivory fuzz razor sharp. Just the one moth. No other creature in the shot and no extra object, no floating light, no orange bead, no separate sun outside her eyes. Not sad, she is seeing her first sunrise. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/E09-05-v01.png",
+    "originals/E09-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-07-v01.png",
+   "sha256": "c9dbf17e9b0e52e6dbfcb093c34de5529f1df2e41414d4b2083794c7a2b6ebbc",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2774346,
+   "returned_at": "2026-12-29T09:04:07Z",
+   "verified_at": "2026-12-29T09:04:07.310594Z",
+   "title": "清晨 · 她看见了",
+   "observed": "第五格外眼角的小泪珠还在原侧。两只眼睛同时映出屋脊和金色小圆，视线比刚才高，朝阳从右下缘照进来。",
+   "issue": "眼内屋脊作了轮廓简化，不宜放大重建远景。触角被大特写有意截断。",
+   "revision": "c9dbf17e9b0e52e6dbfcb093c34de5529f1df2e41414d4b2083794c7a2b6ebbc",
+   "version": 1,
+   "target": "E09-07"
+  },
+  {
+   "no": 66,
+   "item": "E09-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:04:16.354353Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Climactic NEW WIDE BACK VIEW of the two friends, looking OUT of their window at sunrise. Use the EXACT back and two downward velvety dusty raspberry wings with mirrored yellow crescent pair from image 1, two curled plum feather antennae, two little brown boots, pale lemon ruff. Image 2 is the transparent water manta with dew pearls, two pointed wings, a single long hair-fine clear tail and a single tiny apricot glowing bead at its tip. Image 3 gives the exact clearing in the glass and same charming outside view including leaves at LEFT and brick chimney silhouettes, copy its sense of place. Image 4 gives relative character proportions only. CAMERA HAS PULLED FARTHER BACK. Full silhouettes in the lower part of the frame, give them air. At the LOWER LEFT the moth with her BACK TO CAMERA is standing still on the honey wood sill, only about a third frame tall including antennae. The little manta floats by her at LOWER RIGHT seen from behind with no face, swimming toward center on the glass with its tail trailing away to the right. Through the big round patch of wiped condensation (ring of sparkling water droplets) a distinct small golden SUN has just risen between two roofs near the CENTER, in the open space between them. Both looking toward that sunrise. The sunlight has transformed everything: peach and gold, clouds still mauve, cool lavender shadows and luminous fluffy edges, poignant gentle atmosphere, warm light on the wood. NO faces visible. Let the warm orange glow of that tail tip be MUCH smaller and well separated to the right from the actual sun. Don't cover the sun. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/M01-03-v01.png",
+    "originals/F05-02-v01.png",
+    "originals/E09-06-v01.png",
+    "originals/E09-04-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-08-v01.png",
+   "sha256": "f5a3c847eda1e859c71523f8d33dfe49cf1ab45b3c4894e0a00056b9deadf42e",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2727507,
+   "returned_at": "2026-12-29T09:06:41Z",
+   "verified_at": "2026-12-29T09:06:41.382776Z",
+   "title": "两个背影 · 早啊",
+   "observed": "太阳在屋顶间，尾尖是画面右下方更小的橙点，两者保持距离。窗上水珠圈、左边树杈和烟囱回到第六格的位置。翅上月牙和两只靴跟清楚。",
+   "issue": "尾泡在远景压小，近景再按定妆比例恢复。水鳐背向镜头，透明的隆起是头部折射。",
+   "revision": "f5a3c847eda1e859c71523f8d33dfe49cf1ab45b3c4894e0a00056b9deadf42e",
+   "version": 1,
+   "target": "E09-08"
   }
  ],
  "clock": {
@@ -5173,7 +5827,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 62,
+ "requests": 66,
  "limit": 160,
  "pending": [
   {
@@ -5409,9 +6063,10 @@ window.STUDIO.push({
     "version": 1,
     "guides": [
      "E09-02",
-     "E09-04_r2"
+     "E09-06",
+     "E09-08"
     ],
-    "revision": "a8abaf032b0d257df2535dc3cdcf3f945f259cdb082da6aee95aa80eeb93a9aa"
+    "revision": "36aef7597c5d6614ad6326c95e2a579eab84e5443ba5881cf5d2df88d5c5c9e6"
    }
   ],
   "props": [
@@ -5621,10 +6276,10 @@ window.STUDIO.push({
      "H06"
     ],
     "title": "空车回去",
-    "logline": "晚点借逗号的车送回一颗没舍得吃的南瓜子，收件地址就在自己面前。",
-    "ending": "寄到明天。逗号在碟子边走了长长一圈，刚好赶上早饭。",
-    "version": 1,
-    "revision": "d51d71acf6d0083d066696caa05c942ec1825a1f524fa5dce27efde9cae59647"
+    "logline": "晚点请逗号把一颗南瓜子捎给明天的自己。寄件和收件都在同一只小碟子边。",
+    "ending": "逗号绕了一圈，正好赶上早饭。晚点把瓜子掰成两半，又给他派了个回程单。这半颗，送到你嘴边。",
+    "version": 2,
+    "revision": "ce5a775bc337fcb1d195a43cf89461731640a5770b65fe3acce33d88329a7353"
    },
    {
     "id": "S11",
@@ -5825,6 +6480,11 @@ window.STUDIO.push({
      "panel": "E09-04",
      "label": "在叫谁",
      "direction": "面对面时让亮点绕在身后。大幅摆尾，脸和鳍根只动一点，留下安静的笑。"
+    },
+    {
+     "panel": "E09-08",
+     "label": "等太阳",
+     "direction": "背过身，放平两片水翼，先把尾泡摆到一旁。用最小的动作陪同伴一起看。"
     }
    ],
    "P04": [
