@@ -5920,6 +5920,7 @@ window.STUDIO.push({
     ],
     "note": "同样是谢幕，绒灯第二次把脸转向了哪儿？看触角垂到什么高度。"
    },
+   "quality": "绒灯在左，帘脚在右。第一格有掌声时先露绳和珠，第二格托领抬脚，第三格借眼中反光与木纹找出拍手的人，第四格让卷须降到珠边。答礼一次慌、一次稳。影子与手脚大致同步，影内月牙由一弯变两弯，第二格胸前偏亮，最后一格的低影要靠走到灯区边缘衔接。",
    "pitch": "绒灯巡夜时听见几声掌声。墙上那个披着一弯月亮的巨人抬了抬手，她跟着鞠了一躬。",
    "accent": "#187362",
    "fps": 24,
@@ -5978,9 +5979,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E19-01",
-      "sha256": null
+      "sha256": "f4597a40e3215c0ad8264f2649bdaeb448dd50e0d43daf07807eddcd62614be0"
      },
-     "revision": "94552b24c605f598eef9f2b1aa3b08b9a8a9e554100e1cccc29515f73198c2ec"
+     "revision": "5483c99b11abd1a86a234affd50a7bdf924bd616cab9977381da7a6f516793f4"
     },
     {
      "id": "E19-02",
@@ -5993,11 +5994,11 @@ window.STUDIO.push({
      ],
      "sec": 4,
      "purpose": "替墙上的演员答礼",
-     "composition": "绒灯朝右浅浅弯腰，墙上的大影子也跟着垂下触角尖",
+     "composition": "绒灯转过来，朝着台前点点头，墙上的大影子跟着抬脚尖",
      "scale": "全身中景",
      "angle": "与演员同高",
      "move": "跟着触角略向下压",
-     "action": "她临时学舞台上的人行礼，脚还慌慌张张没来得及站齐",
+     "action": "她临时学舞台上的人，一手搭着领毛，一手端平，脚还慌慌张张没站齐",
      "expression": "闭眼，偷偷翘起一边嘴角",
      "emotion": "临时上台",
      "dialogue": [
@@ -6008,7 +6009,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "绒毛拂过衣领，跟着又是啪的一声",
-     "match": "剪影也向前俯，眼睑合上后才传来掌声，绝不加第二只蛾",
+     "match": "影子也抬起同一侧的脚尖。眼睑合上后才传来掌声，绝不加第二只蛾",
      "entry": "触角想收又没收",
      "exit": "听到声音，触角弹起",
      "version": 1,
@@ -6027,9 +6028,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E19-02",
-      "sha256": null
+      "sha256": "d4ac2387c8925dc81e61c5e1f07ab4c6b79f5e1355325d8e3a8f5978e539be2f"
      },
-     "revision": "ae974522de296061a2799ad89e3547bee0ee5c6fea82cca74a045f2fc18015ba"
+     "revision": "0e25fa90df28457e3471fb647cc9ed28067e58046aedbf2717a015367897b47e"
     },
     {
      "id": "E19-03",
@@ -6076,9 +6077,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E19-03",
-      "sha256": null
+      "sha256": "d106b1e0a924d776c1031c89a73409f114f4094d12e548a7fe05b97cff53b8ed"
      },
-     "revision": "0eb3c3781c7ac744e4f6d651c473c6305e2bb9dc6e82388ebe679bc95a159d79"
+     "revision": "d9cac2b2df303b5f629ebc995664c4c80e98ea92938b07f76d539f027c0d329a"
     },
     {
      "id": "E19-04",
@@ -6091,7 +6092,7 @@ window.STUDIO.push({
      ],
      "sec": 6,
      "purpose": "这一回专程给它演",
-     "composition": "浅蓝帘子在右边。绒灯对着小木珠深深鞠躬，后面的影子靠到一边",
+     "composition": "浅蓝帘子在右。绒灯向木珠深深鞠躬，低下来的影子缩在身后",
      "scale": "低机位全身景",
      "angle": "帘子下摆的高度",
      "move": "固定，末尾多留一拍",
@@ -6107,7 +6108,7 @@ window.STUDIO.push({
      ],
      "sound": "风停，绒毛抖了抖。过了整整一秒才来最后一下",
      "match": "墙上不另生人物，低头时两脚并紧。最后把注意力留给木珠。",
-     "entry": "对着帘角站好",
+     "entry": "灯前的大影退开，绒灯对着帘角站好",
      "exit": "最后一声，木珠回荡",
      "version": 1,
      "story": "E19",
@@ -6125,9 +6126,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E19-04",
-      "sha256": null
+      "sha256": "42e182dba7a312a40ad5b54f0ef811800934ba0c5f8c05964c1e26e514e5976b"
      },
-     "revision": "bdd2468adfa9cd4efa6a542914294b33f99165d3a8b2dd290dddfada971a76d0"
+     "revision": "d36a1b0cdcd00ef638c340ad0b45e01eba07338644cdc2f6facb8ad712662d8a"
     }
    ],
    "frames": [
@@ -6149,15 +6150,15 @@ window.STUDIO.push({
       "E19-04"
      ],
      "sources": [
-      "94552b24c605f598eef9f2b1aa3b08b9a8a9e554100e1cccc29515f73198c2ec",
-      "ae974522de296061a2799ad89e3547bee0ee5c6fea82cca74a045f2fc18015ba",
-      "0eb3c3781c7ac744e4f6d651c473c6305e2bb9dc6e82388ebe679bc95a159d79",
-      "bdd2468adfa9cd4efa6a542914294b33f99165d3a8b2dd290dddfada971a76d0"
+      "5483c99b11abd1a86a234affd50a7bdf924bd616cab9977381da7a6f516793f4",
+      "0e25fa90df28457e3471fb647cc9ed28067e58046aedbf2717a015367897b47e",
+      "d9cac2b2df303b5f629ebc995664c4c80e98ea92938b07f76d539f027c0d329a",
+      "d36a1b0cdcd00ef638c340ad0b45e01eba07338644cdc2f6facb8ad712662d8a"
      ],
-     "revision": "0d58d809b91ebb3d3a2434b34804f34cade179c5331b4cb5950cba8a96d783a4"
+     "revision": "ee0afd997f92df973ae9b550d13a4d47b75f5aa4f31ade8a2dd58ea901c4acd2"
     }
    ],
-   "revision": "0ddc640311e4074498dddb452832babb615ba014ce1079c3adaaa5f77daa6448"
+   "revision": "708a8422429941ea7a224249b855384b929b602f3ab5d3229b146484dfc6d4fd"
   },
   {
    "id": "E20",
@@ -11999,6 +12000,249 @@ window.STUDIO.push({
    "revision": "56e4ed121859fc943e1a3ebb0c05665006738c7a682292c8a7bf90701220d201",
    "version": 1,
    "target": "E18-04"
+  },
+  {
+   "no": 143,
+   "item": "M01-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:04:24.004241Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. One little performer taking a deep THEATRICAL BOW, facing RIGHT, clear side view. Two little brown boot feet planted neatly together. She hinges forward at the waist, both tiny brown mitts folded over her heart, little ivory head dipping well below shoulder height, both curled fern antennae sweeping forward towards the floor in a flourish. One sweet demure closed-eye SMILE. Since she is bowing, the pair of folded dusty pink downy wings, EXACTLY one pale crescent on each, tips not divided, has swung up and away from her back at an elegant LOW angle, like a long velvet train, pointing screen left. Only nearest whole wing clearly visible. Image 2 for profile, image 3 for detail and structure of folded wings. A crisp memorable silhouette on a dark blue tabletop, amber theatre light from left and cool moonlight from behind. No flight, no props, no dramatic backdrop. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/M01-02-v01.png",
+    "originals/M01-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/M01-05-v01.png",
+   "sha256": "c805c05baeb8f762926be4a2367dfc22003a7b16acee685e95888461f5d33585",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2135699,
+   "returned_at": "2026-12-29T11:05:18Z",
+   "verified_at": "2026-12-29T11:05:19.101743Z",
+   "title": "侧面 · 向右谢幕",
+   "observed": "双脚并拢，短手收在颈毛下，眉眼放平、嘴角上挑。两根羽状触角绕过面部下垂向里卷，翅膀随俯身向后升起，远翅在近翅上下各露一线。",
+   "issue": "近翅尖距左边缘很近，动画要在左右留出落下和回摆的距离。触角平时向外卷，这里随弧线向内扣，仅作俯身动作参考。",
+   "revision": "c805c05baeb8f762926be4a2367dfc22003a7b16acee685e95888461f5d33585",
+   "version": 1,
+   "target": "M01-05"
+  },
+  {
+   "no": 144,
+   "item": "V19-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:05:28.146893Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A tiny EMPTY STAGE near the far end of the honey oak windowsill at night in the two references. The light is from that lamp and from the midnight outside. REMOVE the lamp, phone, and any other object, person, animal or silhouette. Camera just over the woodsill. Create the simple setting for a miniature play: warm light projected on a cream PLASTER wall at the back like a huge soft-edged pool of AMBER light. Plenty of warm blank wall space from left edge to x=75%. Bottom quarter is horizontal golden oak windowsill under this wall. Along the far right only, a slim vertical slice of deep cobalt BLUE NIGHT WINDOW with golden bokeh dots and a pale blue cotton curtain hanging down in front of it. The BOTTOM LEFT CORNER of the curtain, with a single fine cream stitch running parallel to the hem, is still held about 2 cm above the tabletop. ONE tiny shiny round pale cream wooden bead is sewn to that very corner by a short cream loop thread, its bottom end dangles free in midair near the lit plaster at x=76%, y=64%, as if it could tap against the wall at any moment. The round bead should subtend about 7 percent of frame width. It casts a short telltale separate shadow on that golden plaster wall. Very slight cool breeze lifts the curtain hem. Meticulous weave and surface texture. Clear distinction of honey wood floor, blank warm vertical inset wall and distant cool window, restful elegant composition, empty foreground. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V01-01-v01.png",
+    "originals/V12-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V19-01-v01.png",
+   "sha256": "19f64a969d1847cecaa72a00904a27da0e1ce927fdea21fd064d505b51490199",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2376280,
+   "returned_at": "2026-12-29T11:06:12Z",
+   "verified_at": "2026-12-29T11:06:12.583231Z",
+   "title": "帘脚 · 空剧场",
+   "observed": "夜色挤在最右一缝。蓝帘压了一道暖白平针，垂下双股细线和一颗有圆形年轮的小木珠。杏黄的光池刚好空出一块放大演员的墙。",
+   "issue": "珠影偏左下，后续让绒灯挡住前面的低位主光，表演时微调珠影的位置。注意玻璃与帘子之间的暗木框只有右侧一条。",
+   "revision": "19f64a969d1847cecaa72a00904a27da0e1ce927fdea21fd064d505b51490199",
+   "version": 1,
+   "target": "V19-01"
+  },
+  {
+   "no": 145,
+   "item": "E19-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:06:32.850171Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. NEW wide shot, delightful little shadow theatre at night. Image 2 is the set, keep its composition and props exactly with the strong AMBER illuminated plaster wall, same honey wood windowsill, blue curtain with one stitched hem and single tiny cream wooden bead hanging by the corner at the RIGHT. Do NOT show the lamp; it is just outside the bottom left of frame. ONE tiny moth stands on that wood in foreground lower LEFT only a third the picture high, facing UP and right, in rear three-quarter view, wings folded like image 3, worried uplifted brows and just a sliver of face in profile. The moth has just heard applause and raises ONE tiny round mitten with bent elbow in a wave toward the wall. The subject of the scene is her enormous SHADOW, projected by the lamp onto that big golden plaster wall above and slightly to her right, a single flat elongated brown SHADOW with large feathery curled antennae, one wing train and one upraised little arm waving to the right EXACTLY matching her pose. Show the texture of plaster in the deep soft brown cast shadow. The vivid antenna silhouettes are crucial. Their tips should fall near the upper edge of the scene. One very faint translucent crescent of honey light can filter through her pink wing and softly lighten the corresponding part of its shadow. Clear separation between the tall shadow up on the wall and the much smaller physical character in foreground at left. Not a mirror, no features or eyes on shadow. Keep the right edge with the blue curtain and its bead unobstructed. Only one 3D moth present. A very simple dramatic theatrical composition, truly charming. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/V19-01-v01.png",
+    "originals/M01-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E19-01-v01.png",
+   "sha256": "f4597a40e3215c0ad8264f2649bdaeb448dd50e0d43daf07807eddcd62614be0",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2411590,
+   "returned_at": "2026-12-29T11:08:01Z",
+   "verified_at": "2026-12-29T11:08:01.691596Z",
+   "title": "远景 · 多了一位",
+   "observed": "墙上整只巨影举起右边的手，和左下绒灯的手势同向，左翅里还有一弯更浅的光。触角、手套、毛领和靴形脚在影里都读得到。蓝帘的线头与珠子尚未抢戏。",
+   "issue": "影子比前景更接近正面，两翅只透过一弯月光。影足踩在灰泥与木台的交界，前景另有接触影，动起来需统一主光投影。",
+   "revision": "f4597a40e3215c0ad8264f2649bdaeb448dd50e0d43daf07807eddcd62614be0",
+   "version": 1,
+   "target": "E19-01"
+  },
+  {
+   "no": 146,
+   "item": "E19-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:08:21.452917Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. NEW medium FULL BODY shot of the same scene of image 2, an impromptu actor's little awkward FIRST CURTSY. Camera closer now at her eye level. Turn her around so we see her FACE and front three-quarters angled only a little to screen right. Center the whole little moth in the LEFT HALF of frame, filling two thirds of the height. Knees slightly bent, one boot foot extended clumsily in front and a little lifted, one brown mitt resting on the yellow chest fluff, one held out low to side for balance. Head inclines only a tiny bit in a SHALLOW nod towards the audience. Shy pleased closed-eye smile. TWO great curly feather antennae still reaching UP and OUT as in image 1, near vertical body, pair of soft rose wings with one crescent each trailing nearly vertical down behind. The same golden amber plaster wall of image 3 has her much bigger slightly blurred cast shadow repeating that same small gesture in the upper background. It can be cut by the upper edge; shade follows her pose, no raised hand now. Thin strip of the pale blue curtain at far right, its single cream wooden bead like image 2 dangling a little out of focus. A light breeze makes the curtain sway. One lamp off-screen left. Retain the same honey oak surface. Image 4 for eyelids and folded brown mitt ONLY; do NOT copy its deep pose, the bows must be different. This time she stands nearly upright with feet apart, head tilted bashfully, antennae high. No other figure, no other props, no lamp visible. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/E19-01-v01.png",
+    "originals/V19-01-v01.png",
+    "originals/M01-05-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E19-02-v01.png",
+   "sha256": "d4ac2387c8925dc81e61c5e1f07ab4c6b79f5e1355325d8e3a8f5978e539be2f",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2296321,
+   "returned_at": "2026-12-29T11:09:30Z",
+   "verified_at": "2026-12-29T11:09:30.643621Z",
+   "title": "临时上台 · 浅礼",
+   "observed": "绒灯扭过来朝观众眯起眼，右手搭在领毛上，左脚没来得及放平。后面两支触角、抬脚和低低平伸的手都有对应的影子。",
+   "issue": "影子胸前有一小块浅色，像是搭过来的前臂也透了光；拍摄时只留翅膀透光。并非弯腰的深礼，正好与末格分开。",
+   "revision": "d4ac2387c8925dc81e61c5e1f07ab4c6b79f5e1355325d8e3a8f5978e539be2f",
+   "version": 1,
+   "target": "E19-02"
+  },
+  {
+   "no": 147,
+   "item": "E19-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:09:52.859648Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. NEW cinematic EXTREME CLOSE UP of the culprit making the tapping sound. Zoom right up to the CURTAIN CORNER of image 2. The ONLY bead, a small pale cream spherical WOODEN bead hanging by two very short cream threads from the bottom left corner of the same dusty blue cotton curtain with a single line of hem stitches. It is swaying towards the rough warm illuminated plaster wall. The bead itself in sharp focus in the upper right half (about 15% image width), showing soft round lathe marks and concentric wood grain. Its small contact shadow is just meeting the bead as it taps against the wall. Slightly curved cloth flowing in the breeze. Across a SMALL GAP of glowing golden wall see ONLY THE LEFT PORTION OF FRAME filled by a cropped moth FACE looking to the right and closely investigating this ONE bead. Ivory muzzle low left, ONE EXTRA LARGE wide open luminous AMBER eye, long dark upper lashes, raised brow, mouth a little o of genuine surprise. Show part of one burgundy feather antenna at top left and tuft of lemon ruff at bottom left. Front profile crop, tiny mouth and eyelashes almost within touching distance of bead, looking up right towards it. It is important her eye and the bead are both in focus. Image 3 for light and the shy moth, image 4 for tiny circle mouth only. A quiet beat of enchanted recognition. No visible tabletop, body, wings, hands or legs. No large moth shadow now. Crop everything else out. No face on bead. Not a pearl earring. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/V19-01-v01.png",
+    "originals/E19-02-v01.png",
+    "originals/M01-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E19-03-v01.png",
+   "sha256": "d106b1e0a924d776c1031c89a73409f114f4094d12e548a7fe05b97cff53b8ed",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2508440,
+   "returned_at": "2026-12-29T11:11:24Z",
+   "verified_at": "2026-12-29T11:11:24.775528Z",
+   "title": "特写 · 找到掌声",
+   "observed": "只看见左下绒灯睁圆的琥珀眼和卷起的一根羽须，目光移向右边的木珠。帘边白针、珠上年轮、眼里小窗都清楚，珠子抵着灰泥的那一下能看出来。",
+   "issue": "口型在侧脸最尖处，静帧中略像小鼻孔。珠下的两道软影深浅不同，动态可让较淡的那一道跟着布边摇。",
+   "revision": "d106b1e0a924d776c1031c89a73409f114f4094d12e548a7fe05b97cff53b8ed",
+   "version": 1,
+   "target": "E19-03"
+  },
+  {
+   "no": 148,
+   "item": "E19-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:11:45.556009Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. NEW FINAL SHOT. Use the EXACT tiny rosy gold moth from image 1 in that exact beautiful DEEP SIDEWAYS BOW, body bending far forward at the waist facing RIGHT. Both boots planted tight together, both dark brown mittens folded at the heart, eyes closed with black lashes, a soft smile. Lemon fluff ruff, ivory cheek, the two curved plum feather antennae splay gently down in the direction of her bow. One visible dusty rose velvet wing with its single cream crescent held back almost horizontally to the left. Image 5 for facial identity and proportions. Set her FULL BODY on the same wooden ledge in front of the golden amber plaster wall in images 2-4. A quiet, sincere grand gesture of thanks for an audience of one, the ONE tiny wooden bead of image 4. MEDIUM WIDE profile shot, stage at eye level. Entire silhouette in frame at lower left, width about 62% frame. Leave generous padding on left of wing. The blue curtain takes up the rightmost quarter of the frame like image 2, cream stitching on bottom hem. One small round pale wooden bead (5% of frame width) on its short loop thread dangles from that hem on the right at the height of the moth's bowed head. Frame a little gap between the lowered tips of her antennae and the bead. Their quiet connection is the point. Warm theatrical light from left. Since she is so close to the wall, just let a soft brown low cast shadow of her same bent-over pose fall behind her on the warm wall, mostly hidden BEHIND HER, very soft edges. No separate upright shadow, no further figures. Image 3 for set and colour continuity only. She bows as deeply as in image 1, eyes closed, both feet together. No props beyond single curtain, single bead and oak surface. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-05-v01.png",
+    "originals/V19-01-v01.png",
+    "originals/E19-02-v01.png",
+    "originals/E19-03-v01.png",
+    "originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E19-04-v01.png",
+   "sha256": "42e182dba7a312a40ad5b54f0ef811800934ba0c5f8c05964c1e26e514e5976b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2350392,
+   "returned_at": "2026-12-29T11:13:20Z",
+   "verified_at": "2026-12-29T11:13:20.373489Z",
+   "title": "加场 · 深礼",
+   "observed": "绒灯侧过身，脚跟靠齐，双手并在领口，触角尖几乎和木珠一样低，最右侧一卷和木珠之间空了一道缝。墙上大舞台退成靠着身子的小小一团影子。",
+   "issue": "翅端距左框较近，和姿势参考一致。近墙投影比先前小且低，运动时安排她走到灯的边缘，让大影先离开画面。",
+   "revision": "42e182dba7a312a40ad5b54f0ef811800934ba0c5f8c05964c1e26e514e5976b",
+   "version": 1,
+   "target": "E19-04"
   }
  ],
  "clock": {
@@ -12010,7 +12254,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 142,
+ "requests": 148,
  "limit": 160,
  "pending": [
   {
@@ -12300,7 +12544,12 @@ window.STUDIO.push({
     "name": "窗洞的小剧场",
     "description": "夜窗台转角，蜂蜜色窄木台在杏色灰泥墙前。台灯隔着演员把光投在墙上。右手边是蓝色夜窗，短帘被一线风吹动。",
     "version": 1,
-    "revision": "dc6f53f19bb1e11755e73eeb8a8ae131897af0f07e35851c6eba3dd661fecd8d"
+    "guides": [
+     "V19-01",
+     "E19-01",
+     "E19-04"
+    ],
+    "revision": "2eb643cb130d44b65c3302540dadda8501df30c3bf276445a2a0ba54e07eed02"
    }
   ],
   "props": [
@@ -12482,7 +12731,12 @@ window.STUDIO.push({
     "name": "窗帘最后一颗珠子",
     "description": "青瓷蓝薄棉窗帘，底边一道米白缝线。帘子最靠墙那角垂着一粒奶白色小木珠，一吹风就会嗒地碰在墙上。",
     "version": 1,
-    "revision": "ed28e4c28c0f0fd97008c142f13ca304fad091407607e39fa26ed974d19abf59"
+    "guides": [
+     "V19-01",
+     "E19-03",
+     "E19-04"
+    ],
+    "revision": "e8e2eaed91509688cbb1c3033b4a957553f6c60558ee10082a3f56cbfa045d12"
    },
    {
     "id": "V20",
@@ -12710,9 +12964,9 @@ window.STUDIO.push({
     ],
     "title": "五分钟",
     "logline": "人说只睡五分钟。尺半把卷尺拉到一粒扣子跟前，等窗框的影子赶上钢钩就叫醒人。",
-    "ending": "鼾声正轻。影子快到刻线了，尺半悄悄把尺带往前又送了一截。",
+    "ending": "影子从两个扣眼之间穿过，鼾声还在。尺半怕自己量紧了，把尺带悄悄放长了一倍。",
     "version": 1,
-    "revision": "deec58ad85c24e317618b6bdbd6f817684df29c9eaa641527533d5e316e68747"
+    "revision": "34fadd72211650333ac1930f1a9b918c5a6618fc5999129664b16946756839f0"
    },
    {
     "id": "S19",
@@ -13009,6 +13263,16 @@ window.STUDIO.push({
      "panel": "E12-04",
      "label": "给自己交班",
      "direction": "手贴着领毛，别鞠太深。上眼皮落到底以后，触角再弯，嘴角只翘起一点。"
+    },
+    {
+     "panel": "E19-02",
+     "label": "学个样子",
+     "direction": "翘一只脚尖，另一条腿挺得直直的。让眼睛先笑，然后把伸出去打招呼的手慢慢端平。"
+    },
+    {
+     "panel": "E19-04",
+     "label": "只给一位观众",
+     "direction": "脚跟并紧，腰折下去，触角还得往下多走一点才停。保持到最后一下掌声。"
     }
    ],
    "N02": [
