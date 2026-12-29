@@ -185,6 +185,22 @@ def exercise(browser, root):
     assert "修改第一格" in p.locator(".comment").inner_text()
     assert p.locator(".ccVariants article").count() == 2
     visit("shelf")
+    records = p.locator("#filter-record")
+    rows = p.locator("main .shelf article")
+    records.select_option("canon")
+    assert rows.count() == 2
+    expect("fact/F1", 1)
+    expect("image/A1-01", 1)
+    records.select_option("any")
+    assert rows.count() == 7
+    records.select_option("note")
+    p.locator("#filter-kind").select_option("shot")
+    p.locator("#filter-scope").select_option("B1")
+    p.locator('main [data-do="status"][data-val="0"]').click()
+    assert rows.count() == 1 and "修改第一格" in rows.inner_text()
+    assert "<script>" in rows.inner_text() and not rows.locator("script").count()
+    expect("shot/B1-01", 0)
+    # Export always retains all records, even while one pending shot is in view.
     with p.expect_download() as info:
         p.locator("main [data-do=export]").click()
     report = root / "review.json"
@@ -220,6 +236,11 @@ def exercise(browser, root):
     expect("story/B1", 2)
     expect("page/B1-P01", 3)
     expect("image/A1-01", 1)
+    p.locator("#filter-record").select_option("note")
+    mark("shot/B1-01", 0, "")
+    assert p.locator("main .shelf article").count() == 6
+    p.locator("#filter-record").select_option("any")
+    expect("shot/B1-01", 0)
     visit("world")
     assert p.locator(".ccNotes").first.locator("article").count() == 1
     mark("fact/F1", 2, "撤回")

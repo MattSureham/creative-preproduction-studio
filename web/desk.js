@@ -322,8 +322,21 @@
 
   function shelf() {
     const values = [...entries.values()];
-    const opts = (name, list) => `<select id="filter-${name}" data-filter="${name}" aria-label="${name==='kind'?'类别':'所属角色或故事'}">${list.map(([k,v])=>`<option value="${k}" ${k===filter[name]?'selected':''}>${esc(v)}</option>`).join('')}</select>`;
-    const group = values.filter(e => (!filter.kind || filter.kind === e.type) && (!filter.scope || filter.scope === e.scope));
+    const labels = {kind:'类别',scope:'所属角色或故事',record:'当前版本的审阅记录'};
+    const opts = (name, list) => `<select id="filter-${name}" data-filter="${name}" aria-label="${labels[name]}">${list.map(([k,v])=>`<option value="${k}" ${k===filter[name]?'selected':''}>${esc(v)}</option>`).join('')}</select>`;
+    const records = comics ? opts('record', [
+      ['', '不限记录'], ['any', '已留记录'], ['note', '有文字意见'], ['canon', '已指定正式']
+    ]) : '';
+    const group = values.filter(e => {
+      if (filter.kind && filter.kind !== e.type || filter.scope && filter.scope !== e.scope) return false;
+      const rec = last(e);
+      switch (filter.record) {
+        case 'any': return !!rec.uid;
+        case 'note': return !!rec.note.trim();
+        case 'canon': return rec.status === 1 && rec.canonical === true;
+        default: return true;
+      }
+    });
     const list = group.filter(e => filter.status == null || filter.status === state(e));
     const rows = list.map(e => {
       const p = ['shot', 'story', 'page'].includes(e.type) ? frame(e.preview) : reference(e.preview),
@@ -335,7 +348,7 @@
     return `${crumb('审阅单')}<div class="spread"><h1>审阅单</h1><div class="actions">${btn('import','','导入记录','outline')}${btn('export','','导出全部记录 ↓','primary')}</div></div>
  <p class="lead">${notices()}。此页只显示本批次。归档保留原件与历史，可随时重新标记。</p>
  <div class="filterbar"><div class="filters">${['全部',...statusNames].map((v,k)=>btn('status',k-1,v+' '+(k?group.filter(e=>state(e)===k-1).length:group.length),((filter.status??-1)===k-1?'chosen':'')+' filter')).join('')}</div>
- <div class="actions">${opts('kind',[['','全部类别'],...Object.entries(types)])}${opts('scope',[['','全部归属'],...data.cast.map(p=>[p.id,p.name]),...data.stories.map(s=>[s.id,s.title]),...(comics?.scopes||[])])}</div></div>
+ <div class="actions">${records}${opts('kind',[['','全部类别'],...Object.entries(types)])}${opts('scope',[['','全部归属'],...data.cast.map(p=>[p.id,p.name]),...data.stories.map(s=>[s.id,s.title]),...(comics?.scopes||[])])}</div></div>
  <div class="shelf">${rows||'<p class="empty">这个筛选条件下没有项目。</p>'}</div>
  ${old.length?`<details><summary>旧版本审阅记录（${old.length}）</summary>${old.map(r=>`<p>${esc(r.title)} · ${esc(r.uid.slice(0,22))} · ${badge(r.status)}　${esc(r.note)}</p>`).join('')}</details>`:''}`;
   }
@@ -684,7 +697,8 @@
     }
     if (el.dataset.filter) {
       filter[el.dataset.filter] = el.value;
-      render(false)
+      render(false);
+      document.getElementById(el.id)?.focus({preventScroll:true});
     }
     if (el.dataset.frameSlot) {
       const s = byId('stories', el.dataset.story),
