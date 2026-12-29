@@ -68,6 +68,9 @@ def parser():
     q = add("close", "收束并保护批次。无人工审阅动作")
     q.add_argument("result", choices=["COMPLETE", "PARTIAL", "BLOCKED"])
     q.add_argument("reason")
+    q = add("attach", "显式挂接另一封存漫画批次中由人工指定的正式资料")
+    q.add_argument("source")
+    q.add_argument("review", type=Path)
     q = add("handoff", "生成单集分镜表、节奏字幕和引用清单")
     q.add_argument("episode")
     q.add_argument("--media", action="store_true", help="带入入选画格及其上游实际参考原件")
@@ -99,7 +102,7 @@ def main(argv=None):
                 tool=row["tool"],
                 prompt=row["prompt"],
                 transparent_background=False,
-                references=[(folder / k).relative_to(ROOT).as_posix() for k in row["refs"]],
+                references=[(folder / k).resolve().relative_to(ROOT).as_posix() for k in row["refs"]],
                 called_at=row["called_at"],
                 max_wait_seconds=wait_seconds(read_json(folder / "run.json")["clock"], now()),
             )
@@ -170,6 +173,10 @@ def main(argv=None):
     elif a.cmd == "close":
         close(folder, a.result, a.reason)
         output(status(folder))
+    elif a.cmd == "attach":
+        from library import attach
+
+        output(attach(folder, directory(a.source), a.review))
     elif a.cmd == "handoff":
         from handoff import handoff
 

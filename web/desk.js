@@ -40,6 +40,7 @@
   const keyOf = (type, id) => type + '/' + id;
   const entry = (type, id) => entries.get(keyOf(type, id));
   const im = id => data.images.find(i => i.item === id);
+  const reference = id => im(id) || data.library?.assets[id];
   const alternatives = id => data.images.filter(i => (i.target || i.item) === id);
   const frame = id => im(data.project.display?.[id] || id);
   const byId = (group, id) => data[group].find(i => i.id === id);
@@ -98,7 +99,7 @@
     }
     comics = d.book ? window.makeComicDesk({
       data, base, add, entry, last, state, esc, pad, tc, textList, byId, btn, anchor, route, src, heading, crumb,
-      reviewBtn, picture, frame, alternatives, im, imageCaption, sourcePanel, castPage, shelf, proof,
+      reviewBtn, picture, frame, alternatives, im, reference, imageCaption, sourcePanel, castPage, shelf, proof,
       show: () => render(false), keys: () => parts()
     }) : null;
     storeKey = 'chaosheng.desk.v1.' + batch + '.' + d.brief + (comics ? '.' + comics.key : '');
@@ -134,6 +135,7 @@
 
   function picture(i, cls = '', eager = false) {
     if (!i) return '';
+    if (i.sourceBatch) return `<a href="${src(i)}" target="_blank" rel="noopener" class="picture ${cls}" title="${esc(i.sourceBatch+' / '+i.sourceItem)}"><img src="${src(i)}" alt="${esc(i.title)}" width="${i.width}" height="${i.height}"></a>`;
     return `<button class="picture ${cls}" data-do="zoom" data-val="${i.item}" title="放大 · ${esc(i.title)}"><img src="${src(i)}" width="${i.width}" height="${i.height}" alt="${esc(i.item+' '+i.title)}" loading="${eager?'eager':'lazy'}" decoding="async"><span class="expand">⤢</span></button>`
   }
 
@@ -205,7 +207,7 @@
     const col = (i, n) => `<div class="compareItem"><div class="spread"><span class="folio">对照 ${n?'乙':'甲'}</span>
  <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${j.item}　${esc(j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
     return `<div class="spread">${crumb('角色手册')}${tabbar('cast',ps,p.id)}</div>
- <section class="bio" style="--accent:${p.accent}">${picture(im(p.ref),'bioCover',true)}
+ <section class="bio" style="--accent:${p.accent}">${picture(reference(p.ref),'bioCover',true)}
  <div><span class="folio">${p.id}　/　${esc(p.role)}　/　${comics?esc(p.category):p.age+' 岁'}</span>
  <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,comics?'角色':'人物')}</div><blockquote>“${esc(p.quote)}”</blockquote>
  <p>${esc(p.bio)}</p><dl class="facts">${[['所求',p.want],['盲点',p.blind],['代价',p.cost],['表演',p.performance]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
@@ -214,7 +216,7 @@
  <div class="two compare">${picks.map((v,n)=>col(im(v),n)).join('')}</div>
  ${heading('02','全部造型',`<small>${pics.length} 张独立原图</small>`)}
  <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.title)}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
- `:'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
+ `:reference(p.ref)?.sourceBatch?'<p class="lead">定妆引用已挂接的正式原件，点击主图查看。</p>':'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
  ${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
   }
 
@@ -317,7 +319,7 @@
     const group = values.filter(e => (!filter.kind || filter.kind === e.type) && (!filter.scope || filter.scope === e.scope));
     const list = group.filter(e => filter.status == null || filter.status === state(e));
     const rows = list.map(e => {
-      const p = ['shot', 'story', 'page'].includes(e.type) ? frame(e.preview) : im(e.preview),
+      const p = ['shot', 'story', 'page'].includes(e.type) ? frame(e.preview) : reference(e.preview),
         rec = last(e);
       return `<article><span class="sheetID">${types[e.type]}<br>${version(e.obj.version)}</span>${p?picture(p,'tiny'):'<span class="mono">'+esc(e.id)+'</span>'}
   <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note?`<p class="comment">✎　${esc(rec.note)}</p>`:''}</div>${reviewBtn(e)}</article>`;
@@ -376,7 +378,8 @@
 
   function sourcePanel(i, open) {
     const links = related(entry('image', i.item));
-    return `<details ${open?'open':''} class="source"><summary>输入、引用与校验</summary><div class="links">${links.map(e=>e.type==='image'?btn('zoom',e.id,'参考 '+e.id,'outline'):anchor(e.path,types[e.type]+' '+e.id+' ↗','outline')).join('')}</div>
+    const previous = comics?.externalLinks(i) || '';
+    return `<details ${open?'open':''} class="source"><summary>输入、引用与校验</summary>${previous}<div class="links">${links.map(e=>e.type==='image'?btn('zoom',e.id,'参考 '+e.id,'outline'):anchor(e.path,types[e.type]+' '+e.id+' ↗','outline')).join('')}</div>
  <p>第 ${i.no} 次调用　·　${version(i.version)} 的第 ${i.attempt} 次尝试<br>${esc(i.tool)}<br>模型　${esc(i.model)}　 /　seed　${esc(i.seed)}<br>调用　${esc(i.called_at)}<br>返回　${esc(i.returned_at)}<br>${i.format} · ${i.mode} · ${i.bytes.toLocaleString()} 字节<br>${esc(src(i))}</p>
  <small class="mono">SHA-256</small><pre>${esc(i.sha256)}</pre><small>实际提示词</small><pre>${esc(i.prompt)}</pre>
  <a class="more" href="${base}inputs/${i.item}.txt" target="_blank" rel="noopener">打开提示词文件 ↗</a></details>`;

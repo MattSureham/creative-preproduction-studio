@@ -79,6 +79,7 @@ def image_name(item, suffix):
 def worklist(run):
     attempts = run["attempts"]
     done = {x["item"] for x in attempts if x["status"] == "success"}
+    done.update(run.get("library", {}).get("assets", {}))
     unknown = {x["item"] for x in attempts if x["status"] == "unknown"}
     queue = []
     blocked = []

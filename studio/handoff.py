@@ -24,6 +24,7 @@ def materials(data, eid):
     story = next((s for s in data["stories"] if s["id"] == eid), None)
     require(story and story.get("quality"), "请选择已完成目检的单集")
     images = {i["item"]: i for i in data["images"]}
+    images.update(data.get("library", {}).get("assets", {}))
     bypath = {i["file"]: i["item"] for i in images.values()}
     assets = {}
 
@@ -164,7 +165,11 @@ def handoff(folder, eid, media=False, root=ROOT):
     data = build(folder, full=True)
     require("book" in data, "只适用于漫画批次")
     spec, csv_data, subtitles = materials(data, check_id(eid))
+    from library import archive_name
+
     spec["mediaIncluded"] = media
+    if media:
+        spec["assetPaths"] = {k: archive_name(i) for k, i in spec["assets"].items()}
     spec["sourceRoot"] = "." if media else "../../../batches/" + folder.name
     entries = {
         "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
@@ -175,7 +180,8 @@ def handoff(folder, eid, media=False, root=ROOT):
     destination.mkdir(exist_ok=True, parents=True)
     key = digest(dict(spec=spec, rows=csv_data.decode("utf-8"), lines=subtitles.decode("utf-8")))
     path = destination / (eid + ("-media-" if media else "-data-") + key[:16] + ".zip")
-    expected = {v["file"]: v["sha256"] for v in spec["assets"].values()} if media else {}
+    media_files = {archive_name(v): v for v in spec["assets"].values()} if media else {}
+    expected = {n: v["sha256"] for n, v in media_files.items()}
 
     def verify(zipped):
         import hashlib
@@ -196,7 +202,7 @@ def handoff(folder, eid, media=False, root=ROOT):
             for name, raw in entries.items():
                 pack.writestr(name, raw)
             for name in expected:
-                pack.write(folder / name, name)
+                pack.write(folder / media_files[name]["file"], name)
         verify(tmp)
         tmp.replace(path)
     finally:

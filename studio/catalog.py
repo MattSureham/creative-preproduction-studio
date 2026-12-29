@@ -110,8 +110,11 @@ def build(folder, full=False, strict=False):
     else:
         stories = [story_data(p) for p in stories_on_disk]
     images = []
-    paths = set()
-    sha = set()
+    from library import validate
+
+    linked = validate(folder, run, full)
+    paths = {i["file"] for i in linked.values()}
+    sha = {i["sha256"] for i in linked.values()}
     castids = [p["id"] for p in cast]
     sids = [s["id"] for s in stories]
     for entity in cast + stories:
@@ -153,6 +156,7 @@ def build(folder, full=False, strict=False):
             seen = {
                 row["item"]: row["file"] for row in attempts[: i - 1] if row["status"] == "success"
             }
+            seen.update({k: r["file"] for k, r in linked.items()})
             require(
                 [seen[r] for r in planned["refs"]] == entry["refs"],
                 "引用清单不符 " + item,
@@ -237,7 +241,7 @@ def build(folder, full=False, strict=False):
                 for p in (folder / "originals").iterdir()
                 if p.is_file() and not p.name.startswith(".")
             }
-            == {Path(s).name for s in paths},
+            == {Path(i["file"]).name for i in images},
             "有未登记原图",
         )
     output = dict(
@@ -255,6 +259,8 @@ def build(folder, full=False, strict=False):
     )
     if comic:
         output["book"] = book
+        if run.get("library"):
+            output["library"] = run["library"]
         inspect_comic(output, run, notes, strict)
     return output
 

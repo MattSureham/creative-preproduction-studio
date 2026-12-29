@@ -125,7 +125,9 @@ def asset_context(folder, run, item, refs):
     names = sum((run["scope"].get(k, []) for k in ("cast", "stories", "sets", "props")), [])
     if names.count(owner) != 1 or not re.fullmatch("[A-Za-z0-9]+-[0-9]{2}", root_item(item)):
         raise ValueError("图号需属于当前批次的唯一角色、场景、道具或单集")
-    if any(run.get("plan", {}).get(k, {}).get("context") != context for k in refs):
+    local = run.get("plan", {})
+    linked = run.get("library", {}).get("assets", {})
+    if any(local.get(k, linked.get(k, {})).get("context") != context for k in refs):
         raise ValueError("不得跨宇宙、风格、制作配置或批次引用")
     if "_r" in item and not any(root_item(k) == root_item(item) for k in refs):
         raise ValueError("变体必须引用原画或前版")
@@ -149,7 +151,10 @@ def plan_request(folder, item, refs, kind="expand"):
                 raise ValueError("任务已经登记，修改请另建版本")
             return "已在清单"
         guard(run, now(), kind, item)
-        if any(ref not in plan for ref in refs) or len(set(refs)) != len(refs):
+        linked = run.get("library", {}).get("assets", {})
+        if any(ref not in plan and ref not in linked for ref in refs) or len(set(refs)) != len(
+            refs
+        ):
             raise ValueError("参考图须先登记且不可重复")
         if "_r" in item:
             base = root_item(item)
@@ -180,14 +185,19 @@ def reserve(batch, item, refs=None, root=ROOT):
         ):
             raise ValueError("提示词已被修改")
         lookup = {x["item"]: x for x in attempts if x["status"] == "success"}
+        from library import validate
+
+        linked = validate(folder, run)
+        lookup.update(linked)
         files = [lookup[k]["file"] for k in planned["refs"]]
         if refs is not None and list(refs) != files:
             raise ValueError("传入参考与任务清单不符")
         for key in planned["refs"]:
             source = folder / lookup[key]["file"]
+            source_dir = folder.parent / linked[key]["sourceBatch"] if key in linked else folder
             if (
                 source.is_symlink()
-                or source.resolve().parent != folder.resolve() / "originals"
+                or source.resolve().parent != source_dir / "originals"
                 or (binding and lookup[key].get("context") != binding["context"])
             ):
                 raise ValueError("非法的批次外引用")

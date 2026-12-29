@@ -154,7 +154,9 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
 def inspect_comic(data, run, notes, strict):
     book = data["book"]
     pics = {x["item"]: x for x in data["images"]}
-    byfile = {i["file"]: k for k, i in pics.items()}
+    linked = data.get("library", {}).get("assets", {})
+    sources = {**pics, **linked}
+    byfile = {i["file"]: k for k, i in sources.items()}
     owners = set(
         data["project"]["scope"]["cast"]
         + data["project"]["scope"].get("sets", [])
@@ -165,7 +167,11 @@ def inspect_comic(data, run, notes, strict):
     display = data["project"]["display"]
     ignored = set(data["project"].get("alternates", []))
     for person in data["cast"]:
-        require(person["ref"].startswith(person["id"] + "-"), "角色引用错配")
+        ref = person["ref"]
+        require(
+            linked.get(ref, {}).get("sourceItem", ref).startswith(person["id"] + "-"),
+            "角色引用错配",
+        )
     for i in pics.values():
         require(i.get("context") == run["context"], "原图上下文错误")
         parent = i["target"].split("-")[0]
@@ -183,12 +189,12 @@ def inspect_comic(data, run, notes, strict):
             if asset["item"] not in inputs:
                 inputs.add(asset["item"])
                 for ref in asset["refs"]:
-                    visit(pics[byfile[ref]])
+                    visit(sources[byfile[ref]])
 
         visit(i)
         for actor in panels[i["target"]]["cast"]:
             require(
-                any(k.startswith(actor + "-") for k in inputs),
+                any(linked.get(k, {}).get("sourceItem", k).startswith(actor + "-") for k in inputs),
                 chosen + " 缺少实际角色引用 " + actor,
             )
     for category, key in [("sets", "set"), ("props", "props")]:
@@ -212,7 +218,7 @@ def inspect_comic(data, run, notes, strict):
                 require(set(keys) <= pics.keys(), "缺少画格 " + page["id"])
     if strict:
         require(set(notes) == set(pics) and ignored <= pics.keys(), "图像观察或备查清单不符")
-        require(all(i["ref"] in pics for i in data["cast"]), "缺定妆基准")
+        require(all(i["ref"] in sources for i in data["cast"]), "缺定妆基准")
         require(all(s.get("quality", "").strip() for s in data["stories"]), "单集还未做连贯性复核")
 
 

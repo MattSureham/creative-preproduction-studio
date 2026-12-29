@@ -223,7 +223,59 @@ def exercise(browser, root):
     assert not errors, errors
     p.context.close()
     verify_seal(d)
+    reuse(browser, root, d, report)
     print("QA · 角色与单集独立、逐格批注、修订、正式库、手动归档及跨分支导入隔离通过", flush=True)
+
+
+def reuse(browser, root, source, report):
+    from library import attach
+    from workflow import refresh
+
+    context = read_json(source / "run.json")["context"]
+    brief = root / "reuse.md"
+    brief.write_text("一次隔离的续作演练")
+    create("QAnew", brief, root, context=context)
+    create("QAbad", brief, root, context=dict(context, style="incompatible"))
+    try:
+        attach(root / "batches/QAbad", source, report)
+        raise AssertionError("错误混用风格")
+    except ValueError as exc:
+        assert "不相容" in str(exc)
+    dest = root / "batches/QAnew"
+    lib = attach(dest, source, report)
+    assert lib == attach(dest, source, report)
+    assert len(lib["facts"]) == len(lib["assets"]) == 1
+    assert "指定参考" not in (dest / "run.json").read_text()
+    p = read_json(dest / "project.json")
+    p["scope"]["cast"] = ["A1"]
+    write(dest / "project.json", p)
+    actor = read_json(source / "cast/A1.json")
+    actor["ref"] = "ref0001"
+    write(dest / "cast/A1.json", actor)
+    (dest / "inputs/A1-02.txt").write_text("QA only")
+    plan_request(dest, "A1-02", ["ref0001"])
+    assert read_json(dest / "run.json")["count"] == 0
+    assert not list((dest / "originals").iterdir())
+    receipt = reserve(dest.name, "A1-02", root=root)
+    assert receipt["refs"] == ["../QACOMIC/originals/A1-01-v01.png"]
+    finish(dest, receipt["no"], source / "originals/T2-01-v01.png", now())
+    write(dest / "notes.json", {"A1-02": ["测试", "观察", "备注"]})
+    result = refresh(dest, root)
+    assert len(result["images"]) == 1
+    assert result["requests"] == 1
+    p, errors = start(browser, (root / "index.html").as_uri() + "#/QAnew/world")
+    decoded(p)
+    assert "挂接自批次 QACOMIC" in p.locator("main").inner_text()
+    goto(p, dest.name, "cast/A1")
+    assert "QACOMIC" in p.locator(".bioCover").get_attribute("href")
+    p.locator(".looks [data-do=zoom]").click()
+    p.locator("dialog[open] summary").first.click()
+    assert "ref0001" in p.locator("dialog[open] .source").inner_text()
+    assert p.evaluate("localStorage.length") == 0
+    assert not errors, errors
+    p.context.close()
+    verify_seal(source)
+    print("QA · 同分支引用只读且不重复计费，跨风格拒绝，来源与正式设定可见", flush=True)
 
 
 def inspect_real(browser, entry):

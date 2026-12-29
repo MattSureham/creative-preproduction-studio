@@ -110,7 +110,7 @@ def capture_scope(folder, run, at):
 
 
 def summary(run):
-    done = set(run["completed"])
+    done = set(run["completed"]) | set(run.get("library", {}).get("assets", {}))
     waiting = {
         key: [ref for ref in row["refs"] if ref not in done]
         for key, row in run.get("plan", {}).items()
@@ -358,7 +358,8 @@ def reviewed_versions(folder, path):
             "cast",
             c["id"],
             c,
-            [i["item"] for i in data["images"] if i["item"].startswith(c["id"] + "-")],
+            [i["item"] for i in data["images"] if i["item"].startswith(c["id"] + "-")]
+            + ([c["ref"]] if c.get("ref") in data.get("library", {}).get("assets", {}) else []),
         )
     for s in data["stories"]:
         studies = {t["study"]["item"] for t in s["shots"] if "study" in t}
@@ -409,10 +410,11 @@ def reviewed_versions(folder, path):
                 ]
                 edges = list(dict.fromkeys(edges + obj.get("guides", [])))
                 register(kind, obj["id"], obj, edges)
-    byfile = {i["file"]: i["item"] for i in data["images"]}
     imgs = {i["item"]: i for i in data["images"]}
     for k, i in imgs.items():
         register("image", k, i, [k])
+    imgs.update(data.get("library", {}).get("assets", {}))
+    byfile = {i["file"]: i["item"] for i in imgs.values()}
     return data, latest, records, links, uids, byfile, imgs
 
 
@@ -504,7 +506,9 @@ def archive(folder, path, root=ROOT):
         if ident in used:
             return
         i = imgs[ident]
-        used[ident] = i
+        from library import archive_name
+
+        used[ident] = dict(i, archiveFile=archive_name(i)) if "sourceBatch" in i else i
         for rel in i["refs"]:
             visit(byfile[rel])
 
@@ -530,7 +534,7 @@ def archive(folder, path, root=ROOT):
         with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_STORED) as z:
             z.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2))
             for im in used.values():
-                z.write(folder / im["file"], im["file"])
+                z.write(folder / im["file"], im.get("archiveFile", im["file"]))
         with zipfile.ZipFile(tmp) as z:
             require(z.testzip() is None, "打包失败")
         tmp.replace(out)

@@ -2,14 +2,17 @@
 // 漫画阅读视图复用审片室的版本号、原图、意见与导入导出机制。
 window.makeComicDesk = function (api) {
   const {data:d, base, add, entry, last, esc, pad, tc, textList, btn, anchor, route, src,
-    heading, crumb, reviewBtn, picture, frame, alternatives, im, imageCaption, sourcePanel,
+    heading, crumb, reviewBtn, picture, frame, alternatives, im, reference, imageCaption, sourcePanel,
     castPage, shelf, proof, show} = api;
   const b=d.book, w=b.universe, ctx=d.project.comic, cast=d.cast, eps=d.stories;
   const key=JSON.stringify([ctx.universe,ctx.branch,ctx.style,ctx.production]);
   const matches=x=>!!x && Object.keys(ctx).every(k=>ctx[k]===x[k]);
   const map = xs => new Map(xs.map(x=>[x.id,x]));
   const people=map(cast), series=map(b.series), episodes=map(eps), settings=map(b.sets), props=map(b.props);
-  const byfile=new Map(d.images.map(x=>[x.file,x]));
+  const imported=Object.values(d.library?.assets||{});
+  const byfile=new Map([...d.images,...imported].map(x=>[x.file,x]));
+  const external = i=>`<a class="more" href="${src(i)}" target="_blank" rel="noopener">${esc(i.item+'　来自 '+i.sourceBatch+' / '+i.sourceItem)} ↗</a>`;
+  const externalLinks = i=>i.refs.map(file=>byfile.get(file)).filter(x=>x?.sourceBatch).map(external).join('　');
   const group=id=>d.images.filter(i=>i.target.startsWith(id+'-'));
   const guide=x=>[...new Set([...group(x.id),...(x.guides||[]).map(im)])];
   const ready=s=>s.shots.every(t=>frame(t.id));
@@ -88,7 +91,7 @@ const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).j
   function actor(p,full) {
     const n=eps.filter(s=>s.cast.includes(p.id)).length;
     return `<article class="resident" style="--accent:${p.accent}">
-      ${anchor('cast/'+p.id,still(im(p.ref),p.name),'jacket')}
+      ${anchor('cast/'+p.id,still(reference(p.ref),p.name),'jacket')}
       <div class="spread"><h2>${anchor('cast/'+p.id,esc(p.name))}</h2>${flag('cast',p)}</div>
       ${label(p.role)}<p>${esc(p.logline)}</p>
       ${full?`<div class="spread tileEnd">${anchor('cast/'+p.id,group(p.id).length+' 张造型 ↗','more')}${anchor('story/'+p.id,'参演 '+n+' 集 →','lineLink')}</div>`:''}
@@ -99,7 +102,7 @@ const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).j
       <div class="links">${anchor('story/'+p.id,'按角色读漫画 ↗','outline')}${anchor('pitch/'+p.id,'相关创意 ↗','outline')}</div></section>`;
   }
   function home(){
-    const lead=finished[0]||eps[0], img=lead&&frame(lead.id+'-02')||lead&&cover(lead)||im(cast[0]?.ref);
+    const lead=finished[0]||eps[0], img=lead&&frame(lead.id+'-02')||lead&&cover(lead)||reference(cast[0]?.ref);
     const path=lead?'story/'+lead.id:'cast';
     return `<section class="sillCover">
       <div class="coverCopy">${label(d.project.edition+'　/　候选集')}
@@ -182,7 +185,7 @@ function picker(path,id){
     </div>`
   }
 function sourceSet(items) {
-    return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p></article>`),'无外部图像引用。')}</div>`;
+    return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${i.sourceBatch?external(i):btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p></article>`),'无外部图像引用。')}</div>`;
   }
   function shot(s,n) {
     const t=s.shots[Number(n)-1]||s.shots[0], i=frame(t.id), variants=alternatives(t.id);
@@ -228,6 +231,8 @@ function world(id) {
       <p>单独批准设定或原图时，勾选“同时指定为正式”才会出现在这里。角色和单集的选择互不影响。</p>
       <div class="ccNotes">${tag(canon.map(fact),'尚未指定正式设定。')}</div>
       ${assets.length?sourceSet(assets):'<p class="empty">尚未指定正式资产。</p>'}
+      ${d.library?`<h3>挂接自批次 ${esc(d.library.source)} · 人工指定的版本</h3>
+      ${textList(d.library.facts.map(x=>x.title+'　'+x.text))}${sourceSet(imported)}`:''}
       ${heading('02','分支设定',label('仅供候选作品共享'))}
       <div class="ccNotes">${tag(pending.map(fact),'没有其他设定。')}</div>
       ${heading('03','场景与道具')}<div class="ccNotes">${b.sets.map(x=>entity('place',x)).join('')}${b.props.map(x=>entity('prop',x)).join('')}</div>
@@ -264,5 +269,5 @@ function world(id) {
     control.setAttribute('aria-pressed',String(lettering));
     return true;
   }
-  return {key, matches, nav, section, scopes, profile, title, render, act, relations};
+  return {key, matches, nav, section, scopes, profile, title, render, act, relations, externalLinks};
 }
