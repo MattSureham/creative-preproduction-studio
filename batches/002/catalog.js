@@ -96,7 +96,8 @@ window.STUDIO.push({
    "E09-04": "E09-04_r2",
    "E11-02": "E11-02_r2",
    "E17-02": "E17-02_r2",
-   "E17-04": "E17-04_r2"
+   "E17-04": "E17-04_r2",
+   "E10-02": "E10-02_r2"
   },
   "alternates": [
    "G07-01",
@@ -111,7 +112,8 @@ window.STUDIO.push({
    "G07-02",
    "E11-02",
    "E17-02",
-   "E17-04"
+   "E17-04",
+   "E10-02"
   ],
   "featured": [
    "E09",
@@ -2999,7 +3001,7 @@ window.STUDIO.push({
    "direction": "夜班和早班都在碟边。让仓鼠蹲下来，逗号的货架高度够她够到。前四格侧重时间，后四格看她愿意给谁留一份。",
    "highlight": "E10-01",
    "seconds": 34,
-   "quality": "第 1、5 格由月亮换到太阳，站位、碟子和窗格能对齐。第 4 格的弧线带过一夜。逐格核过碟中一粒、装架、空碟、掰开、各半，蜗牛一直没有手。第 7 格先用一只眼回头，晚点在画外说话。宽屏和手机都能看清两半，按秒试读在第 17 秒到早晨，末两句各三秒。远近景瓜子略有缩放，装货时铜栏左角重叠。后续须统一短边，补取货和蜗牛转身。",
+   "quality": "第 1、5 格由月亮换到太阳，站位、碟子和窗格能对齐。第 4 格的弧线带过一夜。逐格核过碟中一粒、装架、空碟、掰开、各半，蜗牛一直没有手。装架特写修正了左侧多绕的铜条。第 7 格先用一只眼回头，晚点在画外说话。宽屏和手机都能看清两半，按秒试读在第 17 秒到早晨，末两句各三秒。远近景瓜子略有缩放，制作时补取货和蜗牛转身。",
    "pair": {
     "shots": [
      1,
@@ -3122,10 +3124,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E10-02",
-      "sha256": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670"
+      "item": "E10-02_r2",
+      "sha256": "50c09faf0c0f7d2118bdc26f1dd8815ca767bf292d753253665224f373c1e0ef"
      },
-     "revision": "4a308bdbef9f4f8d74b4b4496520100896c724835be20d1aa8f943a547869aa2"
+     "revision": "8da8e8be3715909484416fb2f7cc417a15632f379956149e7f4de2a857ea41ca"
     },
     {
      "id": "E10-03",
@@ -3456,11 +3458,11 @@ window.STUDIO.push({
      ],
      "sources": [
       "cdd35084d8ddaf63b762f138e71c8b5dcf037a12b00ce6adb69d71a454cba9a9",
-      "4a308bdbef9f4f8d74b4b4496520100896c724835be20d1aa8f943a547869aa2",
+      "8da8e8be3715909484416fb2f7cc417a15632f379956149e7f4de2a857ea41ca",
       "d856aec83263b549a3d56f583982a97468c909d135084c0e7e227c4c6f3e4717",
       "60ad8618fef85e3e14130d920e8eb5fcbfe987dabae3d1ab1b4279899012ff38"
      ],
-     "revision": "f600ba32e9064f9433b8f4be18ed175b2d6c284fcc7f2e2bed4874cd3a9364f2"
+     "revision": "037235ea7eee4748f250ff19991cbbc5b511b3a80a0eae465d4e2926f46045de"
     },
     {
      "id": "E10-P02",
@@ -3482,7 +3484,7 @@ window.STUDIO.push({
      "revision": "9dc06a09a6b2eaf7de099363b1b422627f20f5df258a4884e8632c83c4ce8ab2"
     }
    ],
-   "revision": "7de561eb1131f59a9862e9c6fc93776b6aa498cd6c3fee6d8504c4020f3a2985"
+   "revision": "09322ccfc48cd98552b48cd565099d39be2960361127928888ae49314f29d90c"
   },
   {
    "id": "E11",
@@ -12564,6 +12566,47 @@ window.STUDIO.push({
    "revision": "8ecfe3739d2ff15f9285a604a71b8378dc7a2da16e96c7ef89048c1979f433a9",
    "version": 1,
    "target": "E20-04"
+  },
+  {
+   "no": 156,
+   "item": "E10-02_r2",
+   "attempt": 2,
+   "called_at": "2026-12-29T11:27:54.099109Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. Fix only the shape of the miniature brass luggage rack under the green pumpkin seed at center. In image 1 the LEFT short side of the metal rectangle is bent and double-looped. REMOVE THAT DOUBLE CORNER. It must be a SINGLE, unbroken, perfectly straight short bar between the two parallel long sides. Use the PRECISE rectangular construction shown in image 2's unloaded rack, but seen from the angle and position of image 1. One simple straight-sided rectangular perimeter in a single plane with exactly FOUR rounded corners and four little brass feet, one in each corner. The left short side parallel to the hidden right short side. Shift the lone green seed slightly to the right to reveal this clean, uninterrupted straight left bar. There is only ONE oblong dark olive green pumpkin seed lying on top. The central crossbar of the rack is hidden behind the pumpkin seed. A pair of tiny soft furry cream HAMSTER PAWS (two little pink animal paws only, like image 1) still reaching onto the seed from the right. NO additional arms, no hamster face. Image 3 for hamster paw design only. Do not change the ORIGINAL snail, gaze or location from image 1. Same shell with the same wide pale spiral, same turquoise cloth band. Image 4 for snail identity details only. Keep both eye stalks, lopsided friendly smile, and exactly THREE golden yellow freckle dots in a triangle on EACH side of his mouth, just as they are in image 1. Preserve the tight cropping over the back of his shell. Do NOT show the whole snail. No new details or changes elsewhere. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+   "refs": [
+    "originals/E10-02-v01.png",
+    "originals/N02-03-v02.png",
+    "originals/H06-02-v01.png",
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-02-v02.png",
+   "sha256": "50c09faf0c0f7d2118bdc26f1dd8815ca767bf292d753253665224f373c1e0ef",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2646652,
+   "returned_at": "2026-12-29T11:29:51Z",
+   "verified_at": "2026-12-29T11:29:51.313372Z",
+   "title": "装货修订 · 闭合铜栏",
+   "observed": "左边的回弯已经变成一根连续直杆，立脚落在两个角下。瓜子仍由两爪压好，逗号两眼各看一处，两侧金点仍各有三枚。",
+   "issue": "改选这版。后侧支脚被瓜子挡住，铜架横档在瓜子下面，空车结构按 N02-03 第二版。首轮修订没有返回图像，重试成功。",
+   "revision": "50c09faf0c0f7d2118bdc26f1dd8815ca767bf292d753253665224f373c1e0ef",
+   "version": 2,
+   "target": "E10-02"
   }
  ],
  "clock": {
@@ -12575,7 +12618,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 154,
+ "requests": 156,
  "limit": 160,
  "pending": [
   {
@@ -12605,6 +12648,36 @@ window.STUDIO.push({
    },
    "reason": "08:24:02 UTC 内置生图工具在发送请求时连接失败，未返回图像。",
    "returned_at": "2026-12-29T08:26:10.492927Z"
+  },
+  {
+   "no": 155,
+   "item": "E10-02_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:23:51.838870Z",
+   "status": "failed",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. Fix only the shape of the miniature brass luggage rack under the green pumpkin seed at center. In image 1 the LEFT short side of the metal rectangle is bent and double-looped. REMOVE THAT DOUBLE CORNER. It must be a SINGLE, unbroken, perfectly straight short bar between the two parallel long sides. Use the PRECISE rectangular construction shown in image 2's unloaded rack, but seen from the angle and position of image 1. One simple straight-sided rectangular perimeter in a single plane with exactly FOUR rounded corners and four little brass feet, one in each corner. The left short side parallel to the hidden right short side. Shift the lone green seed slightly to the right to reveal this clean, uninterrupted straight left bar. There is only ONE oblong dark olive green pumpkin seed lying on top. The central crossbar of the rack is hidden behind the pumpkin seed. A pair of tiny soft furry cream HAMSTER PAWS (two little pink animal paws only, like image 1) still reaching onto the seed from the right. NO additional arms, no hamster face. Image 3 for hamster paw design only. Do not change the ORIGINAL snail, gaze or location from image 1. Same shell with the same wide pale spiral, same turquoise cloth band. Image 4 for snail identity details only. Keep both eye stalks, lopsided friendly smile, and exactly THREE golden yellow freckle dots in a triangle on EACH side of his mouth, just as they are in image 1. Preserve the tight cropping over the back of his shell. Do NOT show the whole snail. No new details or changes elsewhere. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+   "refs": [
+    "originals/E10-02-v01.png",
+    "originals/N02-03-v02.png",
+    "originals/H06-02-v01.png",
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "unknown",
+   "sha256": "unknown",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "reason": "11:24:00 UTC 内置生图工具在发送请求时连接失败，未返回图像。",
+   "returned_at": "2026-12-29T11:27:23.057631Z"
   }
  ],
  "brief": "6ef04985174e5fcc171d325a7f25b38b3c11ea1ea9a58cd31020dc4dd7f4c229",
@@ -12980,11 +13053,11 @@ window.STUDIO.push({
     "description": "椭圆、扁平、两端收尖，橄榄绿薄皮下是奶白仁。掰开以后有两片，留着不齐的浅色断面。能横放在逗号的架子上。",
     "guides": [
      "E04-04",
-     "E10-02",
+     "E10-02_r2",
      "E10-06",
      "E10-08"
     ],
-    "revision": "875c8824549bf3ede3ddb25a86095efd0e5a4400d0ac214ae6a805a693aca56b"
+    "revision": "e450167de0a74bab4b0d166fc0e2f70a3627528f598c7c444d83728a69cf42b6"
    },
    {
     "id": "V13",

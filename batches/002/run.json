@@ -92,7 +92,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 154,
+  "count": 156,
   "attempts": [
     {
       "no": 1,
@@ -5261,6 +5261,71 @@
       "bytes": 2583873,
       "returned_at": "2026-12-29T11:21:40Z",
       "verified_at": "2026-12-29T11:21:41.002959Z"
+    },
+    {
+      "no": 155,
+      "item": "E10-02_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:23:51.838870Z",
+      "status": "failed",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. Fix only the shape of the miniature brass luggage rack under the green pumpkin seed at center. In image 1 the LEFT short side of the metal rectangle is bent and double-looped. REMOVE THAT DOUBLE CORNER. It must be a SINGLE, unbroken, perfectly straight short bar between the two parallel long sides. Use the PRECISE rectangular construction shown in image 2's unloaded rack, but seen from the angle and position of image 1. One simple straight-sided rectangular perimeter in a single plane with exactly FOUR rounded corners and four little brass feet, one in each corner. The left short side parallel to the hidden right short side. Shift the lone green seed slightly to the right to reveal this clean, uninterrupted straight left bar. There is only ONE oblong dark olive green pumpkin seed lying on top. The central crossbar of the rack is hidden behind the pumpkin seed. A pair of tiny soft furry cream HAMSTER PAWS (two little pink animal paws only, like image 1) still reaching onto the seed from the right. NO additional arms, no hamster face. Image 3 for hamster paw design only. Do not change the ORIGINAL snail, gaze or location from image 1. Same shell with the same wide pale spiral, same turquoise cloth band. Image 4 for snail identity details only. Keep both eye stalks, lopsided friendly smile, and exactly THREE golden yellow freckle dots in a triangle on EACH side of his mouth, just as they are in image 1. Preserve the tight cropping over the back of his shell. Do NOT show the whole snail. No new details or changes elsewhere. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+      "refs": [
+        "originals/E10-02-v01.png",
+        "originals/N02-03-v02.png",
+        "originals/H06-02-v01.png",
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "unknown",
+      "sha256": "unknown",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "reason": "11:24:00 UTC 内置生图工具在发送请求时连接失败，未返回图像。",
+      "returned_at": "2026-12-29T11:27:23.057631Z"
+    },
+    {
+      "no": 156,
+      "item": "E10-02_r2",
+      "attempt": 2,
+      "called_at": "2026-12-29T11:27:54.099109Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. Fix only the shape of the miniature brass luggage rack under the green pumpkin seed at center. In image 1 the LEFT short side of the metal rectangle is bent and double-looped. REMOVE THAT DOUBLE CORNER. It must be a SINGLE, unbroken, perfectly straight short bar between the two parallel long sides. Use the PRECISE rectangular construction shown in image 2's unloaded rack, but seen from the angle and position of image 1. One simple straight-sided rectangular perimeter in a single plane with exactly FOUR rounded corners and four little brass feet, one in each corner. The left short side parallel to the hidden right short side. Shift the lone green seed slightly to the right to reveal this clean, uninterrupted straight left bar. There is only ONE oblong dark olive green pumpkin seed lying on top. The central crossbar of the rack is hidden behind the pumpkin seed. A pair of tiny soft furry cream HAMSTER PAWS (two little pink animal paws only, like image 1) still reaching onto the seed from the right. NO additional arms, no hamster face. Image 3 for hamster paw design only. Do not change the ORIGINAL snail, gaze or location from image 1. Same shell with the same wide pale spiral, same turquoise cloth band. Image 4 for snail identity details only. Keep both eye stalks, lopsided friendly smile, and exactly THREE golden yellow freckle dots in a triangle on EACH side of his mouth, just as they are in image 1. Preserve the tight cropping over the back of his shell. Do NOT show the whole snail. No new details or changes elsewhere. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+      "refs": [
+        "originals/E10-02-v01.png",
+        "originals/N02-03-v02.png",
+        "originals/H06-02-v01.png",
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E10-02-v02.png",
+      "sha256": "50c09faf0c0f7d2118bdc26f1dd8815ca767bf292d753253665224f373c1e0ef",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2646652,
+      "returned_at": "2026-12-29T11:29:51Z",
+      "verified_at": "2026-12-29T11:29:51.313372Z"
     }
   ],
   "completed": [
@@ -5416,7 +5481,8 @@
     "E20-01",
     "E20-02",
     "E20-03",
-    "E20-04"
+    "E20-04",
+    "E10-02_r2"
   ],
   "plan": {
     "M01-01": {
@@ -7804,6 +7870,23 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E10-02_r2": {
+      "refs": [
+        "E10-02",
+        "N02-03_r2",
+        "H06-02",
+        "N02-01"
+      ],
+      "input_sha256": "bf0df746ba368f9a728ac44fada6530932fbfb61aca5acd60a7bc454a902fb60",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -7830,7 +7913,7 @@
     "E20 请排成一列 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T11:22:09.537049Z",
+  "last_check": "2026-12-29T11:30:42.250986Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
