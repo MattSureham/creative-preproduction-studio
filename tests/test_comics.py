@@ -120,6 +120,33 @@ class Productions(unittest.TestCase):
                     picture["context"]["branch"] = "broken"
                 inspect_comic(data, self.ledger, self.notes, False)
 
+    def test_shelf_accepts_only_unique_complete_episodes(self):
+        import copy
+
+        from comics import inspect_comic
+
+        for featured in (
+            [],
+            ["E01"],
+            ["E01", "E01"],
+            ["E01-01"],
+            ["NONE"],
+            "E01",
+            ["E01", "E02", "E03", "E04", "E05", "E06"],
+        ):
+            data = copy.deepcopy(self.graph)
+            data["project"]["featured"] = featured
+            if featured in ([], ["E01"]):
+                inspect_comic(data, self.ledger, self.notes, False)
+            else:
+                with self.assertRaises(ValueError):
+                    inspect_comic(data, self.ledger, self.notes, False)
+        data = copy.deepcopy(self.graph)
+        data["project"]["featured"] = ["E01"]
+        data["project"]["display"]["E01-04"] = "E01-04_r3"
+        with self.assertRaisesRegex(ValueError, "书架推荐"):
+            inspect_comic(data, self.ledger, self.notes, False)
+
     def test_performance_requires_in_frame_actor_and_active_panel(self):
         import copy
 

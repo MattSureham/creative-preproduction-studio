@@ -371,6 +371,19 @@ def inspect_real(browser, entry):
     expected = set()
     keys = sorted(files)
 
+    featured = data["project"].get("featured", [])
+    if featured:
+        lead = next(x for x in data["stories"] if x["id"] == featured[0])
+        active = data["project"]["display"].get(lead["cover"], lead["cover"])
+        assert p.locator(".coverImage img").get_attribute("src").endswith(files[active]["file"])
+        for link in (".coverImage", ".sillCover .primary"):
+            assert p.locator(link).get_attribute("href").endswith("/story/" + lead["id"])
+        picks = p.locator(".storyTile .jacket").evaluate_all(
+            "xs=>xs.map(x=>x.href.split('/').pop())"
+        )
+        assert picks[: len(featured) - 1] == featured[1:]
+        assert lead["id"] not in picks and len(picks) == len(set(picks))
+
     def visit(path):
         goto(p, "002", path)
 

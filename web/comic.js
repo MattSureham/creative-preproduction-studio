@@ -67,7 +67,7 @@ window.makeComicDesk = function (api) {
       eps.filter(s=>s.settings.includes(o.id)||s.props.includes(o.id)).forEach(s=>link('story',s.id));
     }
   }
-const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).join(sep);
+  const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).join(sep);
   const castLinks = ids => ids.map(id=>anchor('cast/'+id,esc(people.get(id)?.name||id),'personLink')).join('　');
   const label = (text,cls='')=>`<span class="ccLabel ${cls}">${esc(text)}</span>`;
   const dl = list=>'<dl class="facts">'+list.filter(([,value])=>value).map(([name,value])=>`<dt>${name}</dt><dd>${value}</dd>`).join('')+'</dl>';
@@ -118,7 +118,9 @@ const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).j
       }).join('')}</div></section>`;
   }
   function home(){
-    const lead=finished[0]||eps[0], img=lead&&frame(lead.id+'-02')||lead&&cover(lead)||reference(cast[0]?.ref);
+    const selection=(d.project.featured||[]).map(id=>episodes.get(id)).filter(s=>s&&ready(s));
+    const ordered=[...new Set([...selection,...finished,...eps])];
+    const lead=ordered[0], img=(lead&&cover(lead))||reference(cast[0]?.ref);
     const path=lead?'story/'+lead.id:'cast';
     return `<section class="sillCover">
       <div class="coverCopy">${label(d.project.edition+'　/　候选集')}
@@ -126,13 +128,13 @@ const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).j
       <div class="actions">${lead?primary(lead):''}${anchor('world','翻开设定集 ↗','lineLink')}</div>
       <div class="ccStats">${cast.length} 位住户　/　${finished.length} 集漫画　/　${b.stories.length} 个故事</div></div>
       ${anchor(path,still(img,lead?.title||w.name,true),'coverImage')}</section>
-      ${heading('01','窗边连载',anchor('story','全部漫画　→','more'))}
-      <div class="ccGrid">${tag(eps.filter(s=>s!==lead).slice(0,4).map(s=>tile(s)), lead?'点击封面，翻开第一篇。':'本批次暂未编排单集。')}</div>
+      ${heading('01',selection.length?'窗边选读':'窗边连载',anchor('story','全部漫画　→','more'))}
+      <div class="ccGrid">${tag(ordered.slice(1,5).map(s=>tile(s)), lead?'点击封面，翻开第一篇。':'本批次暂未编排单集。')}</div>
       ${heading('02','住在这里',anchor('cast','翻看角色手册　→','more'))}
       <div class="ccGrid">${tag(cast.map(p=>actor(p)), '还没有住户。')}</div>
       <div class="reminder"><strong>${esc(w.branchName)} · 候选分支</strong>　角色、单集、画格分别审阅。只有人工明确选定的设定与原图会列入正式库。${anchor('shelf','查看审阅单 →','more')}</div>`
   }
-function picker(path,id){
+  function picker(path,id){
     return `<div class="ccSelect">
       <div class="switches">${anchor(path,'全部',id?'':'chosen')}${b.series.map(s=>anchor(path+'/'+s.id,esc(s.name),id===s.id?'chosen':'')).join('')}</div>
       <div class="actorFilter">${cast.map(p=>anchor(path+'/'+p.id,esc(p.name),id===p.id?'chosen':'')).join('')}</div></div>`

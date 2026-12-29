@@ -189,6 +189,7 @@ def inspect_comic(data, run, notes, strict):
             if asset["item"] not in inputs:
                 inputs.add(asset["item"])
                 for ref in asset["refs"]:
+                    require(ref in byfile, "缺少上游参考 " + ref)
                     visit(sources[byfile[ref]])
 
         visit(i)
@@ -197,6 +198,22 @@ def inspect_comic(data, run, notes, strict):
                 any(linked.get(k, {}).get("sourceItem", k).startswith(actor + "-") for k in inputs),
                 chosen + " 缺少实际角色引用 " + actor,
             )
+    # 书架编排仅指向已可整篇阅读的单集。它不改变故事版本、卷内顺序或审批。
+    featured = data["project"].get("featured", [])
+    require(
+        isinstance(featured, list)
+        and all(isinstance(x, str) for x in featured)
+        and len(featured) <= 5
+        and len(featured) == len(set(featured)),
+        "书架可选一篇封面和四篇推荐，不能重复",
+    )
+    episodes = by_id(data["stories"], "单集")
+    for eid in featured:
+        require(
+            eid in episodes
+            and all(display.get(t["id"], t["id"]) in pics for t in episodes[eid]["shots"]),
+            "书架推荐须有完整画格 " + eid,
+        )
     # 推荐表演只引用本分支正在展示的实际画格，不改写角色版本或增加原图数。
     for actor, picks in book.get("performances", {}).items():
         require(actor in {p["id"] for p in data["cast"]}, "表演角色未登记")
