@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "studio"))
 from dispatch import ROOT, directory, fail, plan_request, read_json, reserve
-from timing import now
+from timing import now, wait_seconds
 from workflow import (
     archive,
     build,
@@ -87,6 +87,7 @@ def main(argv=None):
                 transparent_background=False,
                 references=[(folder / k).relative_to(ROOT).as_posix() for k in row["refs"]],
                 called_at=row["called_at"],
+                max_wait_seconds=wait_seconds(read_json(folder / "run.json")["clock"], now()),
             )
         )
     elif a.cmd == "ingest":
@@ -108,6 +109,8 @@ def main(argv=None):
     elif a.cmd == "snapshot":
         if (folder / "sealed.json").exists():
             raise ValueError("已封存，请使用已有快照")
+        if a.name in {"review", "freeze"}:
+            raise ValueError("review 和 freeze 用于自动收束与冻结，手动快照请用其他名字")
         checkpoint(folder)
         print(snapshot(folder, a.name).relative_to(ROOT))
         checkpoint(folder)

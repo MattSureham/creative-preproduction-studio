@@ -80,6 +80,12 @@ def capture_scope(folder, run, at):
 
 
 def summary(run):
+    done = set(run["completed"])
+    waiting = {
+        key: [ref for ref in row["refs"] if ref not in done]
+        for key, row in run.get("plan", {}).items()
+        if key not in done and not done.issuperset(row["refs"])
+    }
     return dict(
         batch=run["batch"],
         state=run["state"],
@@ -92,12 +98,16 @@ def summary(run):
         remaining=max(0, min(100, run["limit"]) - run["count"]),
         current=run["current"],
         queue=run.get("queue", []),
+        awaiting_refs=waiting,
         blocked=run.get("blocked", []),
         cancelled=run.get("cancelled", []),
         max_wait_seconds=wait_seconds(run["clock"], now()) if run["state"] == "ACTIVE" else 0,
         checklist=run.get("checklist", []),
         gaps=run.get("gaps", []),
         image_hold=run.get("image_hold", ""),
+        last_check=run.get("last_check"),
+        ended_at=run.get("ended_at"),
+        stop_reason=run.get("stop_reason"),
         review=run.get("review", "未交付"),
     )
 
@@ -289,11 +299,13 @@ def archive(folder, path, root=ROOT):
     require(chosen, "未选择归档对象")
     records = {}
     links = {}
+    uids = {}
 
     def register(kind, ident, obj, edges):
         uid = f"{kind}/{ident}@v{obj['version']:02}@{obj['revision']}"
         records[uid] = obj
         links[uid] = edges
+        uids[(kind, ident)] = uid
 
     for c in data["cast"]:
         register(
@@ -321,6 +333,27 @@ def archive(folder, path, root=ROOT):
     for k, i in imgs.items():
         register("image", k, i, [k])
     require(all(x in records for x in chosen), "导出记录中有非当前版本，请从对应 Git 快照打包")
+
+    def relations(uid):
+        """保留文本镜头的上级版本和画面关系，不把引用对象也计为归档。"""
+        kind, item = uid.split("@", 1)[0].split("/", 1)
+        content = records[uid]
+        keys = []
+        if kind == "shot":
+            keys.append(("story", content["story"]))
+        if kind == "story":
+            keys.extend(("cast", c) for c in content["cast"])
+            keys.extend(("shot", t["id"]) for t in content["shots"])
+        if kind == "cast":
+            keys.extend(("story", s["id"]) for s in data["stories"] if item in s["cast"])
+        if kind == "image":
+            keys.append(("shot", content["target"]))
+            keys.append(("cast", item.split("-", 1)[0]))
+            keys.extend(("image", byfile[path]) for path in content["refs"])
+        else:
+            keys.extend(("image", v) for v in links[uid])
+        return [uids[k] for k in keys if k in uids]
+
     used = {}
 
     def visit(ident):
@@ -338,10 +371,11 @@ def archive(folder, path, root=ROOT):
         batch=folder.name,
         brief=data["brief"],
         archived=[
-            dict(event=ev, content=records[uid], images=links[uid]) for uid, ev in chosen.items()
+            dict(event=ev, content=records[uid], images=links[uid], related=relations(uid))
+            for uid, ev in chosen.items()
         ],
         references=used,
-        note="仅 archived 中的版本被手动归档。引用图随附，未改动其独立审阅状态。",
+        note="仅 archived 中的版本被手动归档。related 列出直接关联的版本，references 含各级引用图。关联项的审阅状态不变。",
     )
     output = root / "review-data" / folder.name
     output.mkdir(parents=True, exist_ok=True)
@@ -355,4 +389,11 @@ def archive(folder, path, root=ROOT):
         with zipfile.ZipFile(tmp) as z:
             require(z.testzip() is None, "打包失败")
         tmp.replace(out)
+    else:
+        try:
+            with zipfile.ZipFile(out) as z:
+                require(z.testzip() is None, "已有归档包损坏，原件未改动")
+                require(json.loads(z.read("manifest.json")) == manifest, "已有归档包清单不同")
+        except zipfile.BadZipFile as e:
+            raise ValueError("已有归档包无法读取，原件未改动") from e
     return out

@@ -2,6 +2,7 @@
 
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -150,6 +151,54 @@ class LocalBatch(unittest.TestCase):
     def reserve(self, k):
         return reserve("demo", k, root=self.root)
 
+    def test_cli_recovery_in_isolation(self):
+        """实际从临时副本执行命令，每次启动都是新进程。"""
+        shutil.copy2(ROOT / "run.py", self.root)
+        shutil.copytree(
+            ROOT / "studio", self.root / "studio", ignore=shutil.ignore_patterns("__pycache__")
+        )
+
+        def cli(*args, ok=True):
+            answer = subprocess.run(
+                [sys.executable, "run.py", *args],
+                cwd=self.root,
+                capture_output=True,
+                text=True,
+                timeout=10,
+            )
+            self.assertEqual(answer.returncode == 0, ok, answer.stderr)
+            return answer.stdout.strip() if ok else answer.stderr
+
+        # 独立测试委托，所有原图只作已有字节样本。
+        new = json.loads(cli("new", "cli", self.source.name))
+        folder = self.root / "batches/cli"
+        for key in ("T-01", "T-02"):
+            (folder / "inputs" / (key + ".txt")).write_text("模拟登记 " + key)
+        cli("plan", "cli", "T-01")
+        cli("plan", "cli", "T-02", "T-01")
+        self.assertEqual(json.loads(cli("status", "cli"))["awaiting_refs"], {"T-02": ["T-01"]})
+        claim = json.loads(cli("claim", "cli", "T-01"))
+        self.assertEqual(claim["request"], 1)
+        self.assertLessEqual(claim["max_wait_seconds"], 120)
+        self.assertEqual(json.loads(cli("resume", "cli"))["unresolved"], [1])
+        self.assertIn("不得盲发", cli("claim", "cli", "T-01", ok=False))
+        cli("ingest", "cli", "1", str(self.one))
+        after = json.loads(cli("new", "cli", self.source.name))
+        self.assertEqual(after["calls"], 1)
+        self.assertEqual(after["clock"], new["clock"])
+        self.assertEqual(after["queue"], ["T-02"])
+        self.assertIn("跳过", cli("claim", "cli", "T-01", ok=False))
+        self.assertIn("其他名字", cli("snapshot", "cli", "review", ok=False))
+        self.assertEqual(cli("snapshot", "cli", "before"), "snapshots/cli-before.html")
+        cli("claim", "cli", "T-02")
+        cli("failed", "cli", "2", "演练确认受限", "--hold")
+        result = json.loads(cli("close", "cli", "PARTIAL", "演练已完成"))
+        self.assertEqual(result["gaps"], ["T-02"])
+        self.assertTrue(json.loads(cli("check", "cli"))["sealed"])
+        before = checksum(folder / "run.json")
+        self.assertEqual(json.loads(cli("resume", "cli"))["calls"], 2)
+        self.assertEqual(checksum(folder / "run.json"), before)
+
     def test_repeat_and_unknown_resume(self):
         self.plan("X-01")
         self.plan("X-02", ["X-01"])
@@ -290,10 +339,17 @@ class LocalBatch(unittest.TestCase):
             man = json.loads(z.read("manifest.json"))
             self.assertEqual(len(man["archived"]), 1)
             self.assertEqual(man["archived"][0]["content"]["item"], "X-02")
+            self.assertEqual(
+                man["archived"][0]["related"], ["image/X-01@v01@" + d["images"][0]["revision"]]
+            )
             self.assertEqual(set(man["references"]), {"X-01", "X-02"})
             self.assertEqual(z.read("originals/X-01-v01.png"), self.one.read_bytes())
         self.assertEqual(checksum(self.f / "run.json"), before)
         self.assertEqual(archive(self.f, path, self.root), out)
+        out.write_bytes(b"invalid isolated archive")
+        with self.assertRaises(ValueError):
+            archive(self.f, path, self.root)
+        self.assertEqual(out.read_bytes(), b"invalid isolated archive")
         doc["events"].append(dict(doc["events"][-1], status=0, at=now()))
         write(path, doc)
         with self.assertRaises(ValueError):

@@ -20,9 +20,14 @@ from workflow import archive, create, refresh
 
 def open_page(browser, path, width=1440):
     page = browser.new_page(viewport={"width": width, "height": 925}, device_scale_factor=1)
+    page.context.set_offline(True)
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("requestfailed", lambda r: errors.append("请求失败 " + r.url.split("/")[-1]))
+    page.on(
+        "request",
+        lambda r: errors.append("发现远程请求") if r.url.startswith(("http:", "https:")) else None,
+    )
     page.set_default_timeout(8500)
     page.goto(path.resolve().as_uri())
     page.wait_for_selector(".folioHead")
@@ -352,6 +357,11 @@ def exercise(browser, root):
     with zipfile.ZipFile(package) as z:
         manifest = json.loads(z.read("manifest.json"))
         assert len(manifest["archived"]) == 1 and manifest["archived"][0]["content"]["id"] == "Z-01"
+        assert {s.split("@")[0] for s in manifest["archived"][0]["related"]} == {
+            "story/Z",
+            "image/Z-01",
+            "image/Z-01_r2",
+        }
         assert set(manifest["references"]) == {"T01-01", "Z-01", "Z-01_r2"}
     assert not errors, errors
     p.close()
