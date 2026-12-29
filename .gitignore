@@ -6,6 +6,8 @@ __pycache__/
 .tmp/
 .local/
 review-data/
+/output/pdf/
+/tmp/pdfs/
 /review*.json
 /archive-*.zip
 .ruff_cache/

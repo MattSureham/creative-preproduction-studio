@@ -49,6 +49,21 @@ python3 run.py archive 002 review.json
 
 第一条按封存内容重建人工指定的清单。第二条只打包明确归档的版本，包含那批版本所需的上游原图，引用的其他版本仍保留原状态。文件位于 Git 忽略的 `review-data/002/`。任何命令都不改写导出单和已封存的作品。审阅单是由你保管的本地记录，导入检查批次、版本与字段，不提供签名或评审人身份认证。
 
+## 可单独阅读的合订本
+
+在 macOS 上，卷一可按下面的命令重新排印和校验。合订本不依赖项目目录，可直接离线打开。点封面进入目录，点篇名翻到首格，角色索引中的头像也能跳到各自第一次出场的故事。每篇的页脚可回到目录。封底用绒灯谢幕的最后一格。
+
+```sh
+python3 -m pip install --target .local/press -r requirements-print.txt
+album=$(PYTHONPATH=.local/press python3 -B run.py album 002 --back E19-04)
+PYTHONPATH=.local/press python3 -B tests/album_checks.py "$album"
+open "$album"
+```
+
+成品存入 `output/pdf/`，按内容摘要命名，重复执行不会覆盖改动。纸张为 210 × 260 毫米，28 页包含封面、目录、24 页漫画、角色索引与封底。所有对白在图下单独排字，画面按原生尺寸编码进 PDF，内部使用 JPEG 压缩。需要无损画面、其他版本或审阅意见时请回到审阅室。PDF 只含本卷候选作品，不带审阅记录。
+
+排印使用本机宋体、黑体和 Menlo，阅读无需安装这些字体。其他系统可以直接打印[连续阅读本](batches/002/reader.html)，按 A4 一页四格。`tests/album_checks.py` 专门核对卷一的选图、封底、文字和跳转。
+
 ## 整卷制作手册
 
 `python3 run.py workbooks 002` 全量检查图像与分镜后生成一份本机手册，并输出可直接打开的 `index.html` 路径。点击任一封面查看对应角色工作册或单集图文分镜。顶部可下载全卷镜头表，每集从第 0 帧开始计时。未制作画格的纯文字提案仍在审阅室的故事库。
