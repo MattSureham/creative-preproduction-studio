@@ -22,5 +22,8 @@
       "北埠"
     ]
   },
-  "version": 1
+  "version": 1,
+  "display": {
+    "B-18": "B-18_r2"
+  }
 }

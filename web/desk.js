@@ -269,14 +269,14 @@
  <div class="actions">${anchor('script/'+s.id,'通读脚本','outline')}${controls}</div></div>
  <div class="track" aria-label="镜号索引">${s.shots.map(x=>`<a style="--sec:${x.sec}" href="${route(url(x.number))}" class="${x===t?'current ':''}${im(x.id)?'hasImage ':''}state${state(entry('shot',x.id))}" title="${esc(x.id+' '+x.scale+' '+x.sec+' 秒'+(im(x.id)?' · 有图':''))}">${pad(x.number)}<i></i></a>`).join('')}</div>
  <div class="spread smallHelp"><span>短线标出关键帧　·　← → 切镜</span><span>${tc(t.start)} – ${tc(t.start+t.sec)}　/　${tc(s.seconds)}</span></div>
- <section class="shotStage"><div>${i?picture(i,'wide',true)+`<div class="spread under"><span>${esc(i.title)}　${btn('source',i.item,'原图与输入 ↗','textBtn')}</span>${reviewBtn(entry('image',i.item),'原图')}</div><p class="issue">${esc(i.issue)}</p>`:`<div class="scriptOnly"><span class="folio">${t.id}　/　文字镜头</span><p>${esc(t.action)}</p><div>${esc(t.sound)}</div></div>
+ <section class="shotStage"><div>${i?picture(i,'wide',true)+`<div class="spread under"><span>${esc(i.title)}　${btn('source',i.item,'原图与输入 ↗','textBtn')}</span>${reviewBtn(entry('image',i.item),'原图 '+version(i.version))}</div><p class="issue">${esc(i.issue)}</p>`:`<div class="scriptOnly"><span class="folio">${t.id}　/　文字镜头</span><p>${esc(t.action)}</p><div>${esc(t.sound)}</div></div>
  <div class="bridges">${[s.shots.slice(0,n-1).reverse().find(x=>im(x.id)),s.shots.slice(n).find(x=>im(x.id))].map((v,j)=>v?anchor(url(v.number),`<img alt="${v.id}" src="${src(frame(v.id))}"><small>${j?'下一帧':'上一帧'}　${v.id}</small>`):'').join('')}</div>`}
  ${t.study && im(t.study.item)?`<div class="studyLink">${btn('zoom',t.study.item,'角色参考　'+t.study.item+' ↗','more')}<span>${esc(t.study.purpose)}</span></div>`:''}
  </div><div class="shotSheet"><div class="spread"><b class="shotNum">${t.id}</b>${reviewBtn(item,'此镜')}</div>
- <div class="mono">${t.sec} 秒　/　${t.sec*s.fps} 帧　/　${esc(t.scale)}　/　${version(t.version)}</div>
+ <div class="mono">${t.sec} 秒　/　${t.sec*s.fps} 帧　/　${esc(t.scale)}　/　分镜 ${version(t.version)}</div>
  <dl class="facts">${[['机位',t.camera],['空间',t.where],['表演',t.action],['声音',t.sound],['光线',t.light],['衔接',t.cut],['连戏',t.match]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
  <div class="spread bottomStep">${btn('jumpBlock',s.id+'|'+block[1]+'|'+block[2],'选这一段　'+pad(block[1])+'–'+pad(block[2]),'outline')}${controls}</div>
- ${alternatives(t.id).length>1?`${heading('','同镜不同版','<small>仅作对照，版本分开审阅</small>')}<section class="two variants">${alternatives(t.id).map(j=>`<div>${picture(j,'wide')}${imageCaption(j)}</div>`).join('')}</section>`:''}
+ ${alternatives(t.id).length>1?`${heading('','同镜不同版','<small>当前展示 '+version(i.version)+' · 各版分开审阅</small>')}<section class="two variants">${alternatives(t.id).map(j=>`<div>${picture(j,'wide')}${imageCaption(j)}</div>`).join('')}</section>`:''}
  ${heading('','关键帧索引',anchor('script/'+s.id,'跨镜选择 →','more'))}
  <div class="thumbs">${s.shots.filter(v=>im(v.id)).map(v=>anchor(url(v.number),`<img src="${src(frame(v.id))}" alt="${v.id}"><small>${v.id}　${tc(v.start)}</small>`,v===t?'current':'')).join('')}</div>
  <details><summary>轴线、服装与道具</summary>${textList(s.continuity)}</details>`;

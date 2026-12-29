@@ -24,7 +24,10 @@ window.STUDIO.push({
     "北埠"
    ]
   },
-  "version": 1
+  "version": 1,
+  "display": {
+   "B-18": "B-18_r2"
+  }
  },
  "cast": [
   {
@@ -3318,6 +3321,67 @@ window.STUDIO.push({
    "revision": "6b249ed70d867b0a6617e21506c7c6d77d1f19ebda7c6aef25c33648ca46aae4",
    "version": 1,
    "target": "C03-06"
+  },
+  {
+   "no": 48,
+   "item": "C03-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:35:46.612040Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. One upright 3:4 full seated figure study, a quiet off-duty costume option for the identical 29 year old Chinese female carpenter in image 1, her uncovered tight curls as in image 2. Short springy black curls, strong broad jaw, tiny split in right eyebrow, small pale mint ear stud each side, dimpling with an unguarded crooked grin. No hat or scarf. A new deep mulberry wool sweater with sleeves pushed back and oatmeal darned elbows, mustard-brown canvas work trousers lightly coated with fine shavings, cream wool socks. Sit her loosely on the end of a low weathered pine carpentry bench, one leg drawn up, one foot dangling, one loose curl of wood shaving hooked around her right index finger held near eye level as she tries to see through its spiral. The familiar worn yellow folding wooden measure closed on the bench to one side. Soft warm indirect winter light across the workroom, quiet pools of cool shadow on plaster. Intimate mature narrative gouache realism, layered strokes and pencil on cold-press paper like the references. No other people, no lettering, one single moment, no grid.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "originals/C03-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-07-v01.png",
+   "sha256": "56a804225ff4dd33586eacdda09829dde7a56e30d357c910c2e57ec38e7f67f5",
+   "format": "PNG",
+   "width": 1086,
+   "height": 1448,
+   "mode": "RGB",
+   "bytes": 3267284,
+   "returned_at": "2026-12-29T04:37:17Z",
+   "verified_at": "2026-12-29T04:37:17.763798Z",
+   "title": "休工装 · 一片刨花",
+   "observed": "坐姿肩膀松下来，一脚抱起，另一脚悬空。补过肘的梅色毛衫与米白袜呼应室外稿。短卷、右眉缺口与浅青耳钉在大笑里还认得出，右酒窝更明显。",
+   "issue": "刨花换到本人左手捏着，黄折尺被画得比口袋稿短，裤色偏黄。作为工坊内的另一套日常装，和搬家当天分开。",
+   "revision": "56a804225ff4dd33586eacdda09829dde7a56e30d357c910c2e57ec38e7f67f5",
+   "version": 1,
+   "target": "C03-07"
+  },
+  {
+   "no": 49,
+   "item": "B-18_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:37:27.040676Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Produce one NEW corrected version of this exact warm hand-painted comic epilogue still in wide 16:9. Image 1 is the image to be edited, preserve the two people, composition, brilliant sky, fish-shaped empty cutout in the large cream paper, bamboo poles, harbor visible THROUGH the fish opening, red basin, and same rich dry gouache texture. Correct a specific optical mistake. The sheet blocks sunlight but the big fish-shaped HOLE lets light pass. Replace the erroneous dark fish shadow on the ground with ONE broad DARK bluish rectangular shadow of the entire paper sheet on the ground BETWEEN the two posts, and a PALE SUNLIT fish-shaped patch of ground inside that shadow made by light passing through the opening. If only part of the ground is visible crop through this shadow naturally. Never paint a dark fish on the ground. Keep the single red sailboat at the eye location in the sea through the hole, remove the ghost pale halo ring around it so it looks like a natural distant boat. Keep this hand-cut and believable. Hair clips belong only on the hidden far side of the woman's head. Do not add copies, typography, other figures or any extra graphic marks.",
+   "refs": [
+    "originals/B-18-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/B-18-v02.png",
+   "sha256": "6437daf8f434e983565f7629f260c0312fa7c050b2b3a2d72813cd1927e59b0c",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2942506,
+   "returned_at": "2026-12-29T04:38:04Z",
+   "verified_at": "2026-12-29T04:38:05.063208Z",
+   "title": "散场 · 纸影里又游出一条鱼",
+   "observed": "和原稿相比，暗鱼改成了整块蓝影里的鱼形亮斑。红帆外多余的一圈白也已消失，船在水面上，恰好就落在眼位。纸张和两根立柱保持原位。",
+   "issue": "祝青朝右时可见侧仍有两枚红夹，应藏去远侧。地面的亮鱼与镂空的尾尖形状还有细差，正午直射角以实景试光调到能照穿为准。",
+   "revision": "6437daf8f434e983565f7629f260c0312fa7c050b2b3a2d72813cd1927e59b0c",
+   "version": 2,
+   "target": "B-18"
   }
  ],
  "clock": {
@@ -3329,22 +3393,22 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 48,
+ "requests": 50,
  "limit": 100,
  "pending": [
   {
-   "no": 48,
-   "item": "C03-07",
+   "no": 50,
+   "item": "C01-07",
    "attempt": 1,
-   "called_at": "2026-12-29T04:35:46.612040Z",
+   "called_at": "2026-12-29T04:38:22.048604Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: identity-preserve. One upright 3:4 full seated figure study, a quiet off-duty costume option for the identical 29 year old Chinese female carpenter in image 1, her uncovered tight curls as in image 2. Short springy black curls, strong broad jaw, tiny split in right eyebrow, small pale mint ear stud each side, dimpling with an unguarded crooked grin. No hat or scarf. A new deep mulberry wool sweater with sleeves pushed back and oatmeal darned elbows, mustard-brown canvas work trousers lightly coated with fine shavings, cream wool socks. Sit her loosely on the end of a low weathered pine carpentry bench, one leg drawn up, one foot dangling, one loose curl of wood shaving hooked around her right index finger held near eye level as she tries to see through its spiral. The familiar worn yellow folding wooden measure closed on the bench to one side. Soft warm indirect winter light across the workroom, quiet pools of cool shadow on plaster. Intimate mature narrative gouache realism, layered strokes and pencil on cold-press paper like the references. No other people, no lettering, one single moment, no grid.",
+   "prompt": "Use case: identity-preserve. Same Chinese woman ages 34 from images 1 and 2, exact recognisable features in a NEW alternative rainy-season touring costume, one vertical head-to-toe pose. Slim and erect, narrow shoulders thrown back, looking out toward the LEFT as if assessing a storm. Outfit VARIANT: a short, weather-beaten mustard ochre hooded oilskin rain cape OPEN in front over her familiar indigo work jacket with triangular yellow repair, cream ribbed tee, orange cord and brass key. Folded hood behind her neck, wet hair framing her angular face and short bangs. Same two red barrettes above LEFT ear, freckles and mole under left eye. Navy trouser cuffs tucked into short matte ink-black rubber boots. Holding the same round silver film can by one side low at her right thigh, she pulls the other lapel shut with her left hand. Dark harbor blue sky against warm ochre fabric, a few fine silver rain streaks falling diagonally, wet paving stones, controlled wind from the left. Full silhouette and boot soles in frame. Study the contrast of dull waxed waterproof cotton and the worn indigo beneath. Painterly gouache on warm paper, realistic adult proportions, textured broken edges. One figure, one panel, no text or extra people.",
    "refs": [
-    "originals/C03-01-v01.png",
-    "originals/C03-03-v01.png"
+    "originals/C01-01-v01.png",
+    "originals/C01-02-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",
