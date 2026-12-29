@@ -45,7 +45,8 @@
       "E10",
       "E11",
       "E12",
-      "E13"
+      "E13",
+      "E14"
     ],
     "sets": [
       "L01",
@@ -71,13 +72,14 @@
       "V08",
       "V12",
       "V10",
-      "V13"
+      "V13",
+      "V14"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 93,
+  "count": 99,
   "attempts": [
     {
       "no": 1,
@@ -3145,6 +3147,211 @@
       "bytes": 2702321,
       "returned_at": "2026-12-29T09:46:17Z",
       "verified_at": "2026-12-29T09:46:17.383180Z"
+    },
+    {
+      "no": 94,
+      "item": "V13-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:47:06.134661Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Design ONE tactile story prop in an original animation. Image 1 gives the style of a tiny mint patinated metal reading lamp at a honey-oak wood window, blurry and at the far top LEFT background only. It is early evening, warm amber pool of reading light across the wooden DESK, dark twilight blue window beyond, curve of a walnut chair at far right. The primary subject in the FOREGROUND filling most of frame is a tactile small nearly square OPEN PICTURE BOOK with a thick pile of ivory paper pages, deep teal cloth binding peeking out, perfectly clean, no written language printed anywhere. Viewed from an elevated 3/4 angle from near front edge of the desk. The RIGHT-hand page of this open book has ONE charming flat hand-printed woodcut illustration of a tiny brick-red sailboat with a single MUSTARD YELLOW triangular sail, struggling up a vast dark indigo ocean wave crested with white foam. The wave towers over the boat from the RIGHT. The ocean trails off onto the left page; no other boats. Beautiful paper fibers, deckle edge and integrated ink, strong gestural motion. Wide unprinted creamy bottom margin visible under the little boat. No words, no text, no page numbers, no diagrams, no pen, no clothespin or bookmark anywhere. No characters. The printed little woodcut scene in a real dimensional book is the only 2D object. View the whole open book resting on the desk, not a flat graphic or panel layout. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/V01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V13-01-v01.png",
+      "sha256": "a93660c5d1b52d3a32644450feceebb3d9941f061949e30406be5269ba8fb109",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2605373,
+      "returned_at": "2026-12-29T09:48:38Z",
+      "verified_at": "2026-12-29T09:48:38.544862Z"
+    },
+    {
+      "no": 95,
+      "item": "P04-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:48:47.796258Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Expression and gravity study of the same little red clothespin now lying ON HIS BACK, leaning diagonally in frame on warm polished oak. Camera looking down obliquely from near his handle ends. Face points UP toward camera, broad flat rectangular plane and recognizable chipped corner. Two longer slim splayed handles extending off towards lower RIGHT, face at upper left, exactly TWO wooden halves with silver coil. Recapture the dimensions of image 1. He is trying to listen through the wood: one eye tightly screwed shut into a curved line, the other wide open looking up at the ceiling, mouth tight and lopsided with worry, only ONE visible single arched eyebrow. Give us an intimate funny readable look at that expression. Wooden grain and cast shadows, dim blue evening with warm reading lamp grazing the cracked paint. No object held between his jaws, no clothesline, no book. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png",
+        "originals/P04-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/P04-03-v01.png",
+      "sha256": "948956c7bfab85c9f849d1730ad37fe18defeb85ce43c0179bca7f1b6bffe18c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2378562,
+      "returned_at": "2026-12-29T09:50:15Z",
+      "verified_at": "2026-12-29T09:50:15.841668Z"
+    },
+    {
+      "no": 96,
+      "item": "E13-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:51:00.007654Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Image 2 shows how he lies flat on his back and image 3 is the precise setting and BOOK with its exact ink print of the tiny red boat with mustard triangular sail facing a large indigo wave on the right hand page. Do not redesign book or any part of this print. Compose a slightly elevated medium shot looking down at this lower RIGHT hand page of this open book on the wooden desk. One small clothespin is CLAMPED onto the BOTTOM EDGE of that single page, acting as a bookmark. The peg lies on his back like image 2. The short red gripping end with his tiny face lies ON THE PAGE below the boat, looking up toward its yellow sail with one raised brow, two lazy dark eyes, small confident smirk. The flat thin sheet of paper goes between the jaws under his face. The silver spring is just outside the bottom page edge and the long red V-shaped handles project toward the lower right on the wood, NOT vertical. The peg is about half a page long. Camera is close enough to clearly read the face and still see one single tiny printed boat and huge blue wave. Warm pool of evening reading light with gentle highlights on wood, metal, page fibers and chipped paint. A calm confident bookmark. No clothesline. No printing except that wordless nautical art on the paper. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png",
+        "originals/P04-03-v01.png",
+        "originals/V13-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E13-01-v01.png",
+      "sha256": "b96fe9546784260dc36a811233db817423f7b3ec087d74da54a816aafb864875",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2728990,
+      "returned_at": "2026-12-29T09:53:46Z",
+      "verified_at": "2026-12-29T09:53:47.009798Z"
+    },
+    {
+      "no": 97,
+      "item": "E13-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:54:21.465164Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Image 2 for his lying pose. Image 3 EXACT staging to continue, image 4 for the exact tiny flat ink illustration of the single red boat with golden sail and indigo wave. NEW cinematic EXTREME CLOSE-UP from near page level of this bookmark sudden gasp as someone begins to close the book. PUSH IN HARD on the tiny face of the SAME peg, still gripping the BOTTOM EDGE of the page in the exact orientation shown in image 3, handles and spring mostly cropped out below. His normally lazy tiny dark eyes are now wide open with tiny glints, staring upwards at the sailor in danger; ONE distressed tilted brow and a very small stunned open O mouth, wearing deeply concerned expression. A sharp long triangular moving page SHADOW from the left now crosses onto the printed boat just above him. The shadow partly darkens the scene in dramatic contrast with remaining warm golden pool of yellow Lamplight on peg. The exact printed red boat with yellow sail and enormous indigo wave on yellowish rough paper surface next to his face must stay visibly printed flat in ink. No transformation into real water. A tense, tight frame filled with the paper and face. Remain on the same page. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-01-v01.png",
+        "originals/P04-03-v01.png",
+        "originals/E13-01-v01.png",
+        "originals/V13-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E13-02-v01.png",
+      "sha256": "05f87c4ad2e92b866e3c3e4dd361bb83c0e7f4d44a21e2b663344d66cd2ef4c4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2750247,
+      "returned_at": "2026-12-29T09:55:41Z",
+      "verified_at": "2026-12-29T09:55:41.720947Z"
+    },
+    {
+      "no": 98,
+      "item": "E13-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:56:01.236360Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 for this EXACT worn red wooden clothespeg, asleep on its back pose but with one single eye open and the other shut, single brow, straight worried mouth, one silver spring around waist and 2 long red handles, no hands, legs or feet. Image 2 for the precise placement on a page, image 3 for the teal clothbound picture book on the old honey wood desk. Image 4 only for the full look of this character. A NEW SHOT at midnight. The LAMP IS OFF. Extreme close up from the edge of the desk right at the book level looking INTO the narrow horizontal slit in the middle of a CLOSED BOOK, at the bottom page edge of the same cloth book. All pages now lie folded together flat except where the bookmark leaves a slim gap. EXACTLY ONE red clothespin sticks out horizontally in our direction, holding the page like a bookmark. Its head lies on its back tilted sideways partly SANDWICHED between the closed layers of thick cream paper in the book. The head is IN the gap. ALL of the peg's long V-shaped red handles point OUT toward lower right, resting on the tabletop; the silver spring just clears the pages' edges. TINY glint from ONE sleepless anxious open eye on its red wooden face JUST visible between the ivory pages in the slim horizontal dark slit, angled towards us. Eyebrow tilted with concern. Book closed over the peg. Top and bottom navy teal cloth covers, blank, nice texture. Very dark cobalt moonlight, soft rim of cool gold light along the red chipped wood. Very quiet, late in the night. Nobody's reading anymore, no boat or wave illustration visible. Clear silhouette. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/P04-03-v01.png",
+        "originals/E13-01-v01.png",
+        "originals/V13-01-v01.png",
+        "originals/P04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E13-03-v01.png",
+      "sha256": "352704e79ded570844c083c14f4ba7937a7fadb599e58ceedac41bc48f7a65f1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2069780,
+      "returned_at": "2026-12-29T09:57:17Z",
+      "verified_at": "2026-12-29T09:57:17.306308Z"
+    },
+    {
+      "no": 99,
+      "item": "E13-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:57:26.642729Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is exact scene to return to. Image 2 for this single worn red wooden clothespeg character, images 3 and 5 expression and gripping-in-place references. Image 4 for the exact ink print on this page. The one peg lying flat like image 1, two halves, one fully visible silver spring and two diverging long handles pointing to lower right like in image 1, gripping the BOTTOM EDGE of the SAME page as a bookmark, no limbs, no hands or feet. New lighting, performance and camera framing: NEXT MORNING. The book is again OPEN to this very same page. In luminous, much cooler peach-pink morning DAYLIGHT, half-close shot looking down on the familiar printed tiny red boat with a golden sail facing a great indigo wave and our clothespin still gripping the page below the tiny print. Draw the eye to his face. Look RIGHT AT US, our POV as the reader instead of at the boat this time. A single softened hopeful raised eyebrow tilted up in the middle, pleading tired sparkling deep brown eyes looking DIRECTLY UP INTO THE CAMERA as if he is breathlessly asking us an urgent question, tiny uncertain asking mouth, a little vulnerable, the relief of having someone to ask. Gentle window dapple, pastel blue shadow separates this morning from the previous night. Book fills frame. No glowing lamp or person visible. No movement in the ink drawing, no real water. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E13-01-v01.png",
+        "originals/P04-01-v01.png",
+        "originals/P04-03-v01.png",
+        "originals/V13-01-v01.png",
+        "originals/E13-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E13-04-v01.png",
+      "sha256": "16ec7c71789f25a5f22db32ab5beba7c90084e92d85cba275296c67cb287b3e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2785335,
+      "returned_at": "2026-12-29T09:58:45Z",
+      "verified_at": "2026-12-29T09:58:45.176961Z"
     }
   ],
   "completed": [
@@ -3239,7 +3446,13 @@
     "E12-01",
     "E12-02",
     "E12-03",
-    "E12-04"
+    "E12-04",
+    "V13-01",
+    "P04-03",
+    "E13-01",
+    "E13-02",
+    "E13-03",
+    "E13-04"
   ],
   "plan": {
     "M01-01": {
@@ -4653,6 +4866,103 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "V14-01": {
+      "refs": [
+        "E10-05"
+      ],
+      "input_sha256": "684923835b7bf1f3086d920fb75fef09fc6a25354a55feca97dc1bd30c9717df",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E13-01": {
+      "refs": [
+        "P04-01",
+        "P04-03",
+        "V13-01"
+      ],
+      "input_sha256": "6d5e0de5f4204ce282c6a00f30032de3de87791445ca5b0930bcb812e3e9abe3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "T08-03": {
+      "refs": [
+        "T08-01",
+        "T08-02"
+      ],
+      "input_sha256": "d7104b83041593270a65c56bff978c2d7eef84b39cb4d8f24461e80a77e38c40",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E13-02": {
+      "refs": [
+        "P04-01",
+        "P04-03",
+        "E13-01",
+        "V13-01"
+      ],
+      "input_sha256": "4b503a50ce28f5dddb5a460a99cc5e470e3ac477c5b7653ca4b0be2dd2194945",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E13-03": {
+      "refs": [
+        "P04-03",
+        "E13-01",
+        "V13-01",
+        "P04-01"
+      ],
+      "input_sha256": "60a04171f5cbe94865ab285e218f77fd09ccf078f4c63e85bc171d42a284023e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E13-04": {
+      "refs": [
+        "E13-01",
+        "P04-01",
+        "P04-03",
+        "V13-01",
+        "E13-02"
+      ],
+      "input_sha256": "b88eb371e14cfb0aac243c4c9211e0f6744619fca6ddb59873a06efabc572e39",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -4668,15 +4978,16 @@
     "E09 这盏灯会跑 · 8 格连续性复核",
     "E10 空车回去 · 8 格连续性复核",
     "E11 稍息 · 4 格连续性复核",
-    "E12 熄灯以后 · 4 格连续性复核"
+    "E12 熄灯以后 · 4 格连续性复核",
+    "E13 就停在这儿 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T09:46:50.910156Z",
+  "last_check": "2026-12-29T09:59:03.570925Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "V13-01",
-    "P04-03"
+    "V14-01",
+    "T08-03"
   ],
   "current": "待选下一项"
 }

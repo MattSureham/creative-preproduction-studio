@@ -35,7 +35,8 @@ window.STUDIO.push({
     "E10",
     "E11",
     "E12",
-    "E13"
+    "E13",
+    "E14"
    ],
    "sets": [
     "L01",
@@ -61,7 +62,8 @@ window.STUDIO.push({
     "V08",
     "V12",
     "V10",
-    "V13"
+    "V13",
+    "V14"
    ]
   },
   "comic": {
@@ -3845,12 +3847,14 @@ window.STUDIO.push({
     "L13"
    ],
    "props": [
-    "V13"
+    "V13",
+    "V01"
    ],
    "assumption": "夹生第一次接看书的活。他认定画里的小船正好也在等人来接，自己不能翻到下一页去。",
    "direction": "前三格只有纸响和夹子说话。他越怕船出事，声音越客气。最后不要给船的结果，把翻页权交给读者。",
    "highlight": "E13-01",
    "seconds": 19,
+   "quality": "按第一、四格对位看，书口弧线、帆船大小和握柄方向可互接。第二格只让页影追上船，第三格用月色和一只眼睛把一晚略过去，早晨仍然不翻页。第二格的碎浪印纹、末格的虹膜高光有微差。空景台灯在左，第一格右上，末格画外，拍视频时留出挪灯声。按一、四格的开本厚度做道具，合上后局部被木夹顶高。",
    "pitch": "夹生临时给一本图画书当书签。船遇上风浪，偏偏读到这里，主人把书合上了。",
    "accent": "#187362",
    "fps": 24,
@@ -3871,7 +3875,8 @@ window.STUDIO.push({
      ],
      "set": "L13",
      "props": [
-      "V13"
+      "V13",
+      "V01"
      ],
      "sec": 5,
      "purpose": "给夹生一份普通差事",
@@ -3890,7 +3895,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "灯丝低鸣，夹口咔嗒",
-     "match": "深青封面，黄帆红船朝浪头。红夹握柄向下伸出书外",
+     "match": "右上薄荷台灯点亮。深青封面，红船黄帆朝浪头，红夹握柄向右下伸出书外。",
      "entry": "打开到船那页",
      "exit": "书页压住下颚",
      "version": 1,
@@ -3909,9 +3914,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E13-01",
-      "sha256": null
+      "sha256": "b96fe9546784260dc36a811233db817423f7b3ec087d74da54a816aafb864875"
      },
-     "revision": "b528b72b81c703d0136c5e67b76849a0beec3151f28f1f53d04f833a008caea7"
+     "revision": "857d9f70402830e160e4f8d1f7a9a23a0561f0c757c78bbb60ccab25e689f023"
     },
     {
      "id": "E13-02",
@@ -3958,9 +3963,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E13-02",
-      "sha256": null
+      "sha256": "05f87c4ad2e92b866e3c3e4dd361bb83c0e7f4d44a21e2b663344d66cd2ef4c4"
      },
-     "revision": "69a029676f500ad962348e496762ab366215cc502cc52a027383c6002034b301"
+     "revision": "da6edfd9b5869f370966dbb954ae9b76c52d126e8f6d7328a9c67bfa967fcfda"
     },
     {
      "id": "E13-03",
@@ -3983,7 +3988,7 @@ window.STUDIO.push({
      "dialogue": [],
      "sound": "水管里的水声一阵一阵，跟着时钟滴答",
      "match": "夹生还在右页下方，书因木夹微微撑开，灯已灭",
-     "entry": "封面落到夹子背上",
+     "entry": "灯灭，封面沉下去，桌角传来台灯底座滑过的声音",
      "exit": "第一道窗光照进缝",
      "version": 1,
      "story": "E13",
@@ -4001,9 +4006,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E13-03",
-      "sha256": null
+      "sha256": "352704e79ded570844c083c14f4ba7937a7fadb599e58ceedac41bc48f7a65f1"
      },
-     "revision": "e48c083ce8f9363cd8bf2d5364d96078e1211cf56176dc2eddd5c1ec140e8cfc"
+     "revision": "228f76e7cbb6536bc732455977dc087650c562038436891a01665b1e6905ab85"
     },
     {
      "id": "E13-04",
@@ -4036,8 +4041,8 @@ window.STUDIO.push({
       }
      ],
      "sound": "远处椅子拉开声，纸轻轻抖一下",
-     "match": "同一页同一只船，灯熄着。人不入镜",
-     "entry": "床边响起脚步",
+     "match": "书口与船都回到第一格的构图，台灯已移开。保持人和下一页都在画外",
+     "entry": "脚步由远及近，书页掀起，原来台灯的地方只剩树影",
      "exit": "停在下一页还没揭开的瞬间",
      "version": 1,
      "story": "E13",
@@ -4055,9 +4060,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E13-04",
-      "sha256": null
+      "sha256": "16ec7c71789f25a5f22db32ab5beba7c90084e92d85cba275296c67cb287b3e2"
      },
-     "revision": "f759cb1b6f0d4d6ef76c593a4ac91ce462ec74d13a2d6850ed06803fed8dac36"
+     "revision": "9edbeb204eefa038c933e273900a2699acc06b5c4e594cdabf88908927a5d585"
     }
    ],
    "frames": [
@@ -4079,15 +4084,487 @@ window.STUDIO.push({
       "E13-04"
      ],
      "sources": [
-      "b528b72b81c703d0136c5e67b76849a0beec3151f28f1f53d04f833a008caea7",
-      "69a029676f500ad962348e496762ab366215cc502cc52a027383c6002034b301",
-      "e48c083ce8f9363cd8bf2d5364d96078e1211cf56176dc2eddd5c1ec140e8cfc",
-      "f759cb1b6f0d4d6ef76c593a4ac91ce462ec74d13a2d6850ed06803fed8dac36"
+      "857d9f70402830e160e4f8d1f7a9a23a0561f0c757c78bbb60ccab25e689f023",
+      "da6edfd9b5869f370966dbb954ae9b76c52d126e8f6d7328a9c67bfa967fcfda",
+      "228f76e7cbb6536bc732455977dc087650c562038436891a01665b1e6905ab85",
+      "9edbeb204eefa038c933e273900a2699acc06b5c4e594cdabf88908927a5d585"
      ],
-     "revision": "48f22a65ad98b540f3af184196c5fa16abe5197f6ab8f84e6ea01a6604fcdec2"
+     "revision": "44b762899c25fa8463cade1d5afe3ddbef25491dc950aac351d5cb5f5403f46b"
     }
    ],
-   "revision": "b574ce5eace042b30d20da42d41be961253e4c40bad4e1e0acfc7ae14c7c4ba0"
+   "revision": "7e87528698545d5261222d756339f053128302e6b1571889e780fcd56eaff53f"
+  },
+  {
+   "id": "E14",
+   "title": "一口有多大",
+   "version": 1,
+   "sourceStory": "S14",
+   "series": "LATER",
+   "cast": [
+    "H06",
+    "T08"
+   ],
+   "settings": [
+    "L04"
+   ],
+   "props": [
+    "V14"
+   ],
+   "assumption": "晚点想给明天留半块。尺半可以把饼干量到毫厘不差，可谁都没规定「一口」究竟多大。",
+   "direction": "前页的两位都像在认真做实验。翻页空隙里听到咔嚓，第二页先让读者自己数饼干。说「右边」时是晚点自己的右边，不可随意翻图。",
+   "highlight": "E14-01",
+   "seconds": 33,
+   "pitch": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E14-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E14-01",
+     "cast": [
+      "H06",
+      "T08"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "把分配任务交给两位",
+     "composition": "整块饼横放在下沿，晚点在右后方，两爪贴住饼边。尺半从左边凑过来",
+     "scale": "双人中景",
+     "angle": "略俯拍，台面上一个罐子高",
+     "move": "从饼干的中线向上移",
+     "action": "晚点比一下中间的浅槽，斜眼看看同伴",
+     "expression": "含着门牙，轻轻笑",
+     "emotion": "信心十足",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "给明天留一半。"
+      }
+     ],
+     "sound": "木砧板后面几声鸟叫",
+     "match": "一整块横放，颊囊空。尺半比直立的晚点矮约三分之一",
+     "entry": "罐子后面探出一点黄",
+     "exit": "尺半碰到饼干左端",
+     "version": 1,
+     "story": "E14",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-01",
+      "sha256": null
+     },
+     "revision": "16a3a34deb8540e77703510f16327c2373389a9bd92a297fb22169530312afe9"
+    },
+    {
+     "id": "E14-02",
+     "cast": [
+      "T08"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "工具需要一个单位",
+     "composition": "靠左的黄尺盒占大半画面，银钩先探出去摸饼干的边",
+     "scale": "近景",
+     "angle": "侧前略低",
+     "move": "跟着钩尖移",
+     "action": "尺半按一下刹车，等人报单位",
+     "expression": "两笔弧眼一高一低，嘴往左撇",
+     "emotion": "公事公办",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "用什么量？"
+      }
+     ],
+     "sound": "弹簧短短响一声",
+     "match": "尺从脸右下的槽出，饼还没有断",
+     "entry": "尺头贴着壳",
+     "exit": "钩子停在饼干边",
+     "version": 1,
+     "story": "E14",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-02",
+      "sha256": null
+     },
+     "revision": "730983e2625f6f97c631e5fae130d75249ea2a43c7cfbb899285b0044a44804b"
+    },
+    {
+     "id": "E14-03",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "给出一个现成的单位",
+     "composition": "晚点隔着一排小孔望过来，门牙露在饼干上边",
+     "scale": "脸部近景",
+     "angle": "贴着饼干边平视",
+     "move": "轻轻推近",
+     "action": "她把下巴挨到饼上，抿了抿嘴",
+     "expression": "鼻尖抽动，露出一点门牙",
+     "emotion": "跃跃欲试",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "一口，行吗？"
+      }
+     ],
+     "sound": "嗅嗅两声",
+     "match": "画右耳根深，脸还没鼓起。两只前爪贴近饼",
+     "entry": "先盯着尺半",
+     "exit": "视线落到饼干右半",
+     "version": 1,
+     "story": "E14",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-03",
+      "sha256": null
+     },
+     "revision": "51547d2cedb248f2754fff6a06f2ae712e3b8cdfd182cd5d3c7dd8786aacbe68"
+    },
+    {
+     "id": "E14-04",
+     "cast": [
+      "T08"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "订立测量办法",
+     "composition": "从上面看，尺带和饼的长边平行。左边的尺半按住刹车",
+     "scale": "俯拍特写",
+     "angle": "正上方偏正面",
+     "move": "锁定",
+     "action": "尺半对准两端，比到一半忽然停住",
+     "expression": "张口等示范",
+     "emotion": "认真请教",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "我得先看看一口。"
+      }
+     ],
+     "sound": "房间安静一拍，尾音接咔嚓",
+     "match": "整块横放且未断，尺带只一根，保持台面为空",
+     "entry": "金属钩滑过槽",
+     "exit": "硬切到下页，声音先走",
+     "version": 1,
+     "story": "E14",
+     "number": 4,
+     "start": 12,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-04",
+      "sha256": null
+     },
+     "revision": "5d5e505cc04bce81348468bf022c7ea1c625b47b22ed3612535129ff49eae074"
+    },
+    {
+     "id": "E14-05",
+     "cast": [
+      "H06",
+      "T08"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "看见消失的一半",
+     "composition": "饼干右半的位置只剩碎屑，晚点一边脸鼓得不像话，尺半还在原地",
+     "scale": "双人中景",
+     "angle": "沿用第一页第一格",
+     "move": "静止等观众数",
+     "action": "晚点的右颊又向外弹了一下。尺半的钩尖悬空",
+     "expression": "晚点眼睛眯起，尺半张着嘴",
+     "emotion": "偷快与惊讶",
+     "dialogue": [],
+     "sound": "咔嚓落完，几粒碎屑滚落",
+     "match": "画面左边的半块还在，右边浅色断茬。晚点鼓起的是画面左侧",
+     "entry": "咬合动作已完成",
+     "exit": "尺半回过神来",
+     "version": 1,
+     "story": "E14",
+     "number": 5,
+     "start": 16,
+     "page": 2,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-05",
+      "sha256": null
+     },
+     "revision": "d048e821ab4aeb9624e3ab7d3597880b6e79d0029092fc630609d552a454c956"
+    },
+    {
+     "id": "E14-06",
+     "cast": [
+      "T08"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 4,
+     "purpose": "给明天留了完整的一份",
+     "composition": "尺半量剩下的正方形，断口就在尺头旁边",
+     "scale": "斜俯近景",
+     "angle": "低过罐盖，高过尺盒",
+     "move": "从金属钩移到嘴角",
+     "action": "他收回一段尺带，咔哒报数",
+     "expression": "双弧眼舒展，嘴角上扬",
+     "emotion": "得出结论",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "还剩一口。"
+      }
+     ],
+     "sound": "回卷和锁止声",
+     "match": "只剩半块，右侧毛边。钩子不要钻进饼干",
+     "entry": "钩子在碎屑边",
+     "exit": "带子制动",
+     "version": 1,
+     "story": "E14",
+     "number": 6,
+     "start": 20,
+     "page": 2,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-06",
+      "sha256": null
+     },
+     "revision": "126bdd45750c290a007d8d34b8ddf5642891f6318e47cfb09e732fa2b290e1e6"
+    },
+    {
+     "id": "E14-07",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [],
+     "sec": 4,
+     "purpose": "提醒还有另一套标准",
+     "composition": "晚点举起画面左侧的小爪，托住快压到桌上的脸",
+     "scale": "半身近景",
+     "angle": "正面平视",
+     "move": "固定后渐推",
+     "action": "把大颊囊托高一点，尽量说清楚",
+     "expression": "一只眼睛被挤窄，嘴角紧绷",
+     "emotion": "努力解释",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "刚才，是右边的一口。"
+      }
+     ],
+     "sound": "含混的鼻音",
+     "match": "偏深的耳根仍在画右，右爪和鼓颊都在画左",
+     "entry": "一只爪子离开桌面",
+     "exit": "托住脸不动",
+     "version": 1,
+     "story": "E14",
+     "number": 7,
+     "start": 24,
+     "page": 2,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-07",
+      "sha256": null
+     },
+     "revision": "cf348d0e3a8980d1414b04e34158da485c4c635b5d5859424fe9bd99cef600d3"
+    },
+    {
+     "id": "E14-08",
+     "cast": [
+      "H06"
+     ],
+     "set": "L04",
+     "props": [
+      "V14"
+     ],
+     "sec": 5,
+     "purpose": "另一边还没有试过",
+     "composition": "同一机位拉开，另一爪点向耳斑下的空颊。那半块饼又露出来了",
+     "scale": "中近景",
+     "angle": "正面略俯",
+     "move": "慢退到能看见半块饼",
+     "action": "她点点另一边，等着领下一口。爪子停在空颊上",
+     "expression": "认真挑眼，门牙悄悄露出来",
+     "emotion": "一本正经地讨价还价",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "这边，得重测。"
+      }
+     ],
+     "sound": "尺带在画外嗖一声收了回去",
+     "match": "鼓颊仍在画左，画右小爪贴自己的空左颊。没再咬",
+     "entry": "指向对面耳斑",
+     "exit": "半块仍在，先切黑",
+     "version": 1,
+     "story": "E14",
+     "number": 8,
+     "start": 28,
+     "page": 2,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E14-08",
+      "sha256": null
+     },
+     "revision": "94725937e53991f14294bff7f534db7acb1fa6d46ded99b045077b43c93517e6"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "pages": [
+    {
+     "id": "E14-P01",
+     "version": 1,
+     "episode": "E14",
+     "number": 1,
+     "panels": [
+      "E14-01",
+      "E14-02",
+      "E14-03",
+      "E14-04"
+     ],
+     "sources": [
+      "16a3a34deb8540e77703510f16327c2373389a9bd92a297fb22169530312afe9",
+      "730983e2625f6f97c631e5fae130d75249ea2a43c7cfbb899285b0044a44804b",
+      "51547d2cedb248f2754fff6a06f2ae712e3b8cdfd182cd5d3c7dd8786aacbe68",
+      "5d5e505cc04bce81348468bf022c7ea1c625b47b22ed3612535129ff49eae074"
+     ],
+     "revision": "c793cfd8ec64194e9943fcef014cba9bbe53af33ffe96bf88e616d695690ab78"
+    },
+    {
+     "id": "E14-P02",
+     "version": 1,
+     "episode": "E14",
+     "number": 2,
+     "panels": [
+      "E14-05",
+      "E14-06",
+      "E14-07",
+      "E14-08"
+     ],
+     "sources": [
+      "d048e821ab4aeb9624e3ab7d3597880b6e79d0029092fc630609d552a454c956",
+      "126bdd45750c290a007d8d34b8ddf5642891f6318e47cfb09e732fa2b290e1e6",
+      "cf348d0e3a8980d1414b04e34158da485c4c635b5d5859424fe9bd99cef600d3",
+      "94725937e53991f14294bff7f534db7acb1fa6d46ded99b045077b43c93517e6"
+     ],
+     "revision": "dfe92a67269847faeb0718b91d87bf1214cfc0438a896faad7822512605d4d4c"
+    }
+   ],
+   "revision": "a3e663cd73c2d9b1d616f5d97ce1e0cb8bb56d6f5cbd7f454609d19161760051"
   }
  ],
  "images": [
@@ -7681,6 +8158,247 @@ window.STUDIO.push({
    "revision": "8befa1dbc0833130dc1bf041ebf495e107b689fb73a36ad35f183f332e198749",
    "version": 1,
    "target": "E12-04"
+  },
+  {
+   "no": 94,
+   "item": "V13-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:47:06.134661Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. Design ONE tactile story prop in an original animation. Image 1 gives the style of a tiny mint patinated metal reading lamp at a honey-oak wood window, blurry and at the far top LEFT background only. It is early evening, warm amber pool of reading light across the wooden DESK, dark twilight blue window beyond, curve of a walnut chair at far right. The primary subject in the FOREGROUND filling most of frame is a tactile small nearly square OPEN PICTURE BOOK with a thick pile of ivory paper pages, deep teal cloth binding peeking out, perfectly clean, no written language printed anywhere. Viewed from an elevated 3/4 angle from near front edge of the desk. The RIGHT-hand page of this open book has ONE charming flat hand-printed woodcut illustration of a tiny brick-red sailboat with a single MUSTARD YELLOW triangular sail, struggling up a vast dark indigo ocean wave crested with white foam. The wave towers over the boat from the RIGHT. The ocean trails off onto the left page; no other boats. Beautiful paper fibers, deckle edge and integrated ink, strong gestural motion. Wide unprinted creamy bottom margin visible under the little boat. No words, no text, no page numbers, no diagrams, no pen, no clothespin or bookmark anywhere. No characters. The printed little woodcut scene in a real dimensional book is the only 2D object. View the whole open book resting on the desk, not a flat graphic or panel layout. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V13-01-v01.png",
+   "sha256": "a93660c5d1b52d3a32644450feceebb3d9941f061949e30406be5269ba8fb109",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2605373,
+   "returned_at": "2026-12-29T09:48:38Z",
+   "verified_at": "2026-12-29T09:48:38.544862Z",
+   "title": "绘本 · 黄帆刚到浪前",
+   "observed": "青布硬壳下衬，米色毛边纸，右页一只红船举着黄帆，浪头自右压来。左页无字，海水线接过书脊。薄荷台灯和木椅把空间交代清楚。",
+   "issue": "图是平面纸上印刷，不能让船在下一格真的驶动。外沿可见纸层比普通绘本厚，夹口只咬一页。",
+   "revision": "a93660c5d1b52d3a32644450feceebb3d9941f061949e30406be5269ba8fb109",
+   "version": 1,
+   "target": "V13-01"
+  },
+  {
+   "no": 95,
+   "item": "P04-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:48:47.796258Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Expression and gravity study of the same little red clothespin now lying ON HIS BACK, leaning diagonally in frame on warm polished oak. Camera looking down obliquely from near his handle ends. Face points UP toward camera, broad flat rectangular plane and recognizable chipped corner. Two longer slim splayed handles extending off towards lower RIGHT, face at upper left, exactly TWO wooden halves with silver coil. Recapture the dimensions of image 1. He is trying to listen through the wood: one eye tightly screwed shut into a curved line, the other wide open looking up at the ceiling, mouth tight and lopsided with worry, only ONE visible single arched eyebrow. Give us an intimate funny readable look at that expression. Wooden grain and cast shadows, dim blue evening with warm reading lamp grazing the cracked paint. No object held between his jaws, no clothesline, no book. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/P04-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/P04-03-v01.png",
+   "sha256": "948956c7bfab85c9f849d1730ad37fe18defeb85ce43c0179bca7f1b6bffe18c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2378562,
+   "returned_at": "2026-12-29T09:50:15Z",
+   "verified_at": "2026-12-29T09:50:15.841668Z",
+   "title": "侧卧 · 一只眼不肯闭",
+   "observed": "斜躺在木面上，夹口短、握柄长，银色圈轴和掉漆位置同首张。一眼皱起，另一眼抬高，嘴角紧了一下。",
+   "issue": "睁开的眼白比定妆多，作为极度紧张时的表演参考。木夹背面在视角下遮住，侧向夹纸时要单独检查页边。",
+   "revision": "948956c7bfab85c9f849d1730ad37fe18defeb85ce43c0179bca7f1b6bffe18c",
+   "version": 1,
+   "target": "P04-03"
+  },
+  {
+   "no": 96,
+   "item": "E13-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:51:00.007654Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Image 2 shows how he lies flat on his back and image 3 is the precise setting and BOOK with its exact ink print of the tiny red boat with mustard triangular sail facing a large indigo wave on the right hand page. Do not redesign book or any part of this print. Compose a slightly elevated medium shot looking down at this lower RIGHT hand page of this open book on the wooden desk. One small clothespin is CLAMPED onto the BOTTOM EDGE of that single page, acting as a bookmark. The peg lies on his back like image 2. The short red gripping end with his tiny face lies ON THE PAGE below the boat, looking up toward its yellow sail with one raised brow, two lazy dark eyes, small confident smirk. The flat thin sheet of paper goes between the jaws under his face. The silver spring is just outside the bottom page edge and the long red V-shaped handles project toward the lower right on the wood, NOT vertical. The peg is about half a page long. Camera is close enough to clearly read the face and still see one single tiny printed boat and huge blue wave. Warm pool of evening reading light with gentle highlights on wood, metal, page fibers and chipped paint. A calm confident bookmark. No clothesline. No printing except that wordless nautical art on the paper. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/P04-03-v01.png",
+    "originals/V13-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E13-01-v01.png",
+   "sha256": "b96fe9546784260dc36a811233db817423f7b3ec087d74da54a816aafb864875",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2728990,
+   "returned_at": "2026-12-29T09:53:46Z",
+   "verified_at": "2026-12-29T09:53:47.009798Z",
+   "title": "守页 · 夹口扣在黄帆下",
+   "observed": "下颌留在纸下，侧孔和银圈刚好跨过页缘。夹生看起来没把画里的浪放在眼里，黄帆的尖角正对着浪。",
+   "issue": "握柄落在书外，右下→左上接第二格。只有眼皮边缘可见小块眼白，适合下一格醒过来。",
+   "revision": "b96fe9546784260dc36a811233db817423f7b3ec087d74da54a816aafb864875",
+   "version": 1,
+   "target": "E13-01"
+  },
+  {
+   "no": 97,
+   "item": "E13-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:54:21.465164Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. Image 2 for his lying pose. Image 3 EXACT staging to continue, image 4 for the exact tiny flat ink illustration of the single red boat with golden sail and indigo wave. NEW cinematic EXTREME CLOSE-UP from near page level of this bookmark sudden gasp as someone begins to close the book. PUSH IN HARD on the tiny face of the SAME peg, still gripping the BOTTOM EDGE of the page in the exact orientation shown in image 3, handles and spring mostly cropped out below. His normally lazy tiny dark eyes are now wide open with tiny glints, staring upwards at the sailor in danger; ONE distressed tilted brow and a very small stunned open O mouth, wearing deeply concerned expression. A sharp long triangular moving page SHADOW from the left now crosses onto the printed boat just above him. The shadow partly darkens the scene in dramatic contrast with remaining warm golden pool of yellow Lamplight on peg. The exact printed red boat with yellow sail and enormous indigo wave on yellowish rough paper surface next to his face must stay visibly printed flat in ink. No transformation into real water. A tense, tight frame filled with the paper and face. Remain on the same page. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/P04-03-v01.png",
+    "originals/E13-01-v01.png",
+    "originals/V13-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E13-02-v01.png",
+   "sha256": "05f87c4ad2e92b866e3c3e4dd361bb83c0e7f4d44a21e2b663344d66cd2ef4c4",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2750247,
+   "returned_at": "2026-12-29T09:55:41Z",
+   "verified_at": "2026-12-29T09:55:41.720947Z",
+   "title": "这页怎么了 · 危险近在头顶",
+   "observed": "页影恰好把船切成两半，夹生的眼睛盯向左上，嘴从一条线变成很小的圆孔。夹口下沿和弹簧交叠自然。",
+   "issue": "影子略呈两道，海浪的碎白点跟第一格不同。保留为书页印纹，不把它当作海水真的动了。",
+   "revision": "05f87c4ad2e92b866e3c3e4dd361bb83c0e7f4d44a21e2b663344d66cd2ef4c4",
+   "version": 1,
+   "target": "E13-02"
+  },
+  {
+   "no": 98,
+   "item": "E13-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:56:01.236360Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 for this EXACT worn red wooden clothespeg, asleep on its back pose but with one single eye open and the other shut, single brow, straight worried mouth, one silver spring around waist and 2 long red handles, no hands, legs or feet. Image 2 for the precise placement on a page, image 3 for the teal clothbound picture book on the old honey wood desk. Image 4 only for the full look of this character. A NEW SHOT at midnight. The LAMP IS OFF. Extreme close up from the edge of the desk right at the book level looking INTO the narrow horizontal slit in the middle of a CLOSED BOOK, at the bottom page edge of the same cloth book. All pages now lie folded together flat except where the bookmark leaves a slim gap. EXACTLY ONE red clothespin sticks out horizontally in our direction, holding the page like a bookmark. Its head lies on its back tilted sideways partly SANDWICHED between the closed layers of thick cream paper in the book. The head is IN the gap. ALL of the peg's long V-shaped red handles point OUT toward lower right, resting on the tabletop; the silver spring just clears the pages' edges. TINY glint from ONE sleepless anxious open eye on its red wooden face JUST visible between the ivory pages in the slim horizontal dark slit, angled towards us. Eyebrow tilted with concern. Book closed over the peg. Top and bottom navy teal cloth covers, blank, nice texture. Very dark cobalt moonlight, soft rim of cool gold light along the red chipped wood. Very quiet, late in the night. Nobody's reading anymore, no boat or wave illustration visible. Clear silhouette. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-03-v01.png",
+    "originals/E13-01-v01.png",
+    "originals/V13-01-v01.png",
+    "originals/P04-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E13-03-v01.png",
+   "sha256": "352704e79ded570844c083c14f4ba7937a7fadb599e58ceedac41bc48f7a65f1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2069780,
+   "returned_at": "2026-12-29T09:57:17Z",
+   "verified_at": "2026-12-29T09:57:17.306308Z",
+   "title": "睁一只眼 · 留在书里的人",
+   "observed": "两根红柄朝右下，侧孔、露在书外的双圈簧、压弯的纸层方向都通。月亮在右上，一只眼睛接到同样冷光。",
+   "issue": "书的厚度有一点夸张，页缝比木夹厚的地方暗。让它留在暗处，免得把压住船页的纸层误认作另一只夹子。",
+   "revision": "352704e79ded570844c083c14f4ba7937a7fadb599e58ceedac41bc48f7a65f1",
+   "version": 1,
+   "target": "E13-03"
+  },
+  {
+   "no": 99,
+   "item": "E13-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:57:26.642729Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 is exact scene to return to. Image 2 for this single worn red wooden clothespeg character, images 3 and 5 expression and gripping-in-place references. Image 4 for the exact ink print on this page. The one peg lying flat like image 1, two halves, one fully visible silver spring and two diverging long handles pointing to lower right like in image 1, gripping the BOTTOM EDGE of the SAME page as a bookmark, no limbs, no hands or feet. New lighting, performance and camera framing: NEXT MORNING. The book is again OPEN to this very same page. In luminous, much cooler peach-pink morning DAYLIGHT, half-close shot looking down on the familiar printed tiny red boat with a golden sail facing a great indigo wave and our clothespin still gripping the page below the tiny print. Draw the eye to his face. Look RIGHT AT US, our POV as the reader instead of at the boat this time. A single softened hopeful raised eyebrow tilted up in the middle, pleading tired sparkling deep brown eyes looking DIRECTLY UP INTO THE CAMERA as if he is breathlessly asking us an urgent question, tiny uncertain asking mouth, a little vulnerable, the relief of having someone to ask. Gentle window dapple, pastel blue shadow separates this morning from the previous night. Book fills frame. No glowing lamp or person visible. No movement in the ink drawing, no real water. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E13-01-v01.png",
+    "originals/P04-01-v01.png",
+    "originals/P04-03-v01.png",
+    "originals/V13-01-v01.png",
+    "originals/E13-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E13-04-v01.png",
+   "sha256": "16ec7c71789f25a5f22db32ab5beba7c90084e92d85cba275296c67cb287b3e2",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2785335,
+   "returned_at": "2026-12-29T09:58:45Z",
+   "verified_at": "2026-12-29T09:58:45.176961Z",
+   "title": "还没靠岸 · 开口求人",
+   "observed": "晨光树影拂过纸张，第一格和这一格的船头、浪尖几乎重合。夹生右边的单眉软下来，两圈簧和两根长柄都还在。",
+   "issue": "末格深褐眼睛带一圈金色反光，比第二格的单色瞳孔华丽。书角后面已看不见灯，转到晨光时先挪开台灯。",
+   "revision": "16ec7c71789f25a5f22db32ab5beba7c90084e92d85cba275296c67cb287b3e2",
+   "version": 1,
+   "target": "E13-04"
   }
  ],
  "clock": {
@@ -7692,7 +8410,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 93,
+ "requests": 99,
  "limit": 160,
  "pending": [
   {
@@ -7958,8 +8676,12 @@ window.STUDIO.push({
     "id": "L13",
     "name": "靠窗的矮桌",
     "version": 1,
-    "description": "木窗下靠墙的小书桌，木纹和窗台一色。桌边的台灯偏左，胡桃木椅背在右。看书时人留在画外。",
-    "revision": "14ffa86f29bc158aa3464fb675fb3b68299807ef01ab25c01044843e2e3522e4"
+    "description": "木窗下靠墙的小书桌，木纹和窗台一色。窗角放薄荷色台灯，后面是胡桃木椅背。灯在空景左侧，拍书页特写时挪至画右。看书人留在画外。",
+    "guides": [
+     "V13-01",
+     "E13-01"
+    ],
+    "revision": "b9e83d082af7531e6652d6c69803c80bc82e3a033b4ec331a2c0f42353796c25"
    }
   ],
   "props": [
@@ -8080,7 +8802,19 @@ window.STUDIO.push({
     "name": "风浪那一页",
     "version": 1,
     "description": "深蓝绿布面硬皮绘本，厚象牙纸，右页只有一只芥黄三角帆的红船。浪头是蓝色版画。书口外侧留有一小块空边。",
-    "revision": "4317cc6b828c3758d357053dc5a96642ad3eeff824646a5885cd9c1ded9fee0e"
+    "guides": [
+     "V13-01",
+     "E13-02",
+     "E13-03"
+    ],
+    "revision": "2f0deea121250ed35fab4a1696cb67461223fda399be4396e93537d258bb1f54"
+   },
+   {
+    "id": "V14",
+    "name": "两格黄油饼",
+    "version": 1,
+    "description": "一块长方烤饼，中间有一道浅直槽，正好分成相等的两个小方块。表面每一半有四个小孔，边缘呈小波浪。掰断后露出蜂窝状浅色内芯。",
+    "revision": "ea07e3a70cddfbdef86be055031336990f608f1791ea7207173915875d15262e"
    }
   ],
   "stories": [
@@ -8252,9 +8986,9 @@ window.STUDIO.push({
     ],
     "title": "一口有多大",
     "logline": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
-    "ending": "尺半量完缺口，宣布还剩一口。晚点换了边脸，认真地说，那是左边的标准。",
+    "ending": "她咬掉半块。尺半量过缺口，宣布还剩一口。晚点点点鼓起来的右脸，又指指空着的左脸。刚才量的是右边。这边，得重测。",
     "version": 1,
-    "revision": "0e7962166d04fec826ac3e5de445abd17e98b88571ad8b91fdc410d1b05df562"
+    "revision": "bc296f83f7cfb47e44cf3f8c6286aaa1eeede67438c57a204a02179683b3a993"
    },
    {
     "id": "S15",
@@ -8700,6 +9434,16 @@ window.STUDIO.push({
      "panel": "E06-03",
      "label": "被照顾",
      "direction": "白线碰到木头，眼皮就落下来。嘴还绷着，稍后才松。"
+    },
+    {
+     "panel": "E13-02",
+     "label": "突然看懂了",
+     "direction": "把一条线的嘴收成一个很小的圆，眼睛从眼皮底下移出来。头不要动，先让页影碰到帆。"
+    },
+    {
+     "panel": "E13-03",
+     "label": "偏不睡",
+     "direction": "合眼的一侧压到纸上，另一侧的瞳孔往亮处挪。整条长柄趴着不动，让月光替他数时间。"
     }
    ],
    "G07": [
