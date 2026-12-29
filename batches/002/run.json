@@ -89,7 +89,7 @@
       "V20"
     ]
   },
-  "state": "ACTIVE",
+  "state": "COMPLETE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
   "count": 160,
@@ -8117,15 +8117,19 @@
     "E20 请排成一列 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T11:54:13.879984Z",
+  "last_check": "2026-12-29T12:05:42.119997Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
-  "current": "待选下一项",
+  "current": "本轮结束",
   "profile_binding": {
     "sha256": "e51e9741171929127557ad6779700752080e83aeb029c61065f4d24c28a390cb",
     "bound_at": "2026-12-29T10:07:44.930764Z",
     "prior_calls": 106
   },
-  "cancelled": []
+  "cancelled": [],
+  "stop_reason": "卷一已完成 8 位角色、28 则提案中的 20 篇漫画，24 页 96 格均已逐图检查和整集试读。六组跨角色搭档、独白、无字篇和两页故事都能比较，继续增加相似题材会加重首轮挑选负担。160 次本地计划调用均有结论，16 张未选稿保留备查。其余 8 则留作文字提案，包含同一阵风的四个视角。为后续选角和定调保留余地，提前收束，所有真实版本等待人工审阅。",
+  "ended_at": "2026-12-29T12:05:42.119913Z",
+  "gaps": [],
+  "snapshot_due": false
 }

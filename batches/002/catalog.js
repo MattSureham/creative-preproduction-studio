@@ -12787,7 +12787,7 @@ window.STUDIO.push({
   "exit_target": "2026-12-30T00:44:25Z",
   "hard": "2026-12-30T00:49:25Z"
  },
- "state": "ACTIVE",
+ "state": "COMPLETE",
  "requests": 160,
  "limit": 160,
  "pending": [
