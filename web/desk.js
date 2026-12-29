@@ -141,6 +141,28 @@
   }
   const crumb = (label, extra = '') => `<div class="crumb">${anchor('home','总览')}<b>／</b>${extra}${esc(label)}</div>`;
 
+  function batches() {
+    if (sets.length===1) return `<span class="mono">批次 ${batch}</span>`;
+    const groups = new Map();
+    for (const s of sets) {
+      const id=s.project.comic?.universe||null;
+      if(!groups.has(id))groups.set(id,[]);
+      groups.get(id).push(s);
+    }
+    const html=[...groups].map(([id,volumes])=>{
+      const group=id?volumes[0].book.universe.name+' · '+id:'静帧预演';
+      const unique=new Set(volumes.map(s=>s.project.name));
+      const rows=volumes.map(s=>{
+        const c=s.project.comic;
+        const label=c && unique.size<volumes.length?s.book.universe.branchName:s.project.name;
+        const scope=c?[s.book.universe.branchName,c.style,c.production].join(' / '):s.project.medium;
+        return `<option value="${s.batch}" title="${esc(scope)}" ${s===data?'selected':''}>${s.batch} · ${esc(label)}</option>`;
+      });
+      return `<optgroup label="${esc(group)}">${rows.join('')}</optgroup>`;
+    }).join('');
+    return `<select aria-label="切换宇宙与批次" id="batch">${html}</select>`;
+  }
+
   function chrome(view) {
     const n = [...entries.values()].filter(e => state(e) > 0).length;
     const nav = comics?.nav || [
@@ -150,9 +172,9 @@
       ['shots', '逐镜'],
       ['shelf', '审阅单']
     ];
-    $('#top').innerHTML = `<div class="rail"><a class="brand" href="${route('home')}"><span class="mark">${comics?'窗':'映'}</span>${esc(data.project.name)}</a>
+    $('#top').innerHTML = `<div class="rail"><a class="brand" href="${route('home')}"><span class="mark">${comics?esc(Array.from(data.book.universe.name)[0]||'漫'):'映'}</span><span class="brandTitle">${esc(data.project.name)}</span></a>
  <nav>${nav.map(([v,label])=>anchor(v,label,(comics?.section(view)||view)===v?'active':'')).join('')}</nav>
- <div class="progress">${sets.length>1?`<select aria-label="切换宇宙与批次" id="batch">${sets.map(x=>`<option value="${x.batch}" ${x===data?'selected':''}>${x.batch} · ${esc(x.project.name)}</option>`).join('')}</select>`:`<span class="mono">批次 ${batch}</span>`}
+ <div class="progress">${batches()}
  ${anchor('shelf',`<span class="meter"><i style="width:${Math.round(n/Math.max(1,entries.size)*100)}%"></i></span>${n} / ${entries.size} 已审`,'count')}</div></div>`;
     $('#foot').innerHTML = `<span>${esc(data.project.medium)}　·　${notices()}</span><div>${anchor('proof','制作记录')}　${btn('export','','导出审阅单','textBtn')}　${btn('import','','导入','textBtn')}</div>`;
   }

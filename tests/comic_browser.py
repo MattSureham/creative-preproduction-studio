@@ -613,6 +613,17 @@ def reuse(browser, root, source, report):
     p, errors = start(browser, (root / "index.html").as_uri() + "#/QAnew/world")
     decoded(p)
     assert "挂接自批次 QACOMIC" in p.locator("main").inner_text()
+    assert p.locator("#batch optgroup").count() == 1
+    assert p.locator("#batch option").count() == 2
+    assert (
+        p.locator("#batch option:checked").get_attribute("title")
+        == "local / test-style / test-size"
+    )
+    goto(p, dest.name, "home")
+    assert p.locator(".brand .mark").inner_text() == "T"
+    assert "角色" in p.locator("nav").inner_text()
+    assert all(x not in p.locator("main").inner_text() for x in ("窗边", "住户", "住在这里"))
+    goto(p, dest.name, "world")
     assert p.locator(".ccUsage button").get_attribute("data-val") == "A1-02"
     goto(p, dest.name, "cast/A1")
     assert "QACOMIC" in p.locator(".bioCover").get_attribute("href")
@@ -913,6 +924,13 @@ def inspect_real(browser, entry):
         goto(p, "002", path)
 
     if p.locator("#batch").count():
+        assert p.locator("#batch optgroup").count() >= 2
+        assert (
+            p.locator("#batch option:checked").get_attribute("title")
+            == "等雨停 / CLOUD3D-1 / SQ4-1"
+        )
+        assert p.locator(".brand .mark").inner_text() == "窗"
+        assert "住户" in p.locator("nav").inner_text()
         p.select_option("#batch", "001")
         p.wait_for_selector(".folioHead")
         assert not p.locator(".ccPage").count()

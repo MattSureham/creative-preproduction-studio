@@ -11,6 +11,10 @@
 }
 .comicMode :is(.rail,#page,#foot) { max-width: 1240px }
 .comicMode .rail nav { gap:clamp(15px,2vw,32px) }
+.comicMode .progress select { max-width:188px }
+.comicMode .brand { min-width:0 }
+.comicMode .brandTitle { text-overflow:ellipsis; white-space:nowrap; overflow:hidden }
+.comicMode .mark { flex:none }
 .comicMode .brand { font-family:var(--sans); font-weight:750; letter-spacing:.02em }
 .comicMode .mark { background:var(--deep); box-shadow:none; border-radius:50% 50% 5px 5px; font:700 19px var(--serif); transform:none }
 .comicMode .mark::after { content:""; height:2px; width:30px; border-radius:2px; background:#eca253; position:absolute; bottom:2px }

@@ -125,7 +125,13 @@ window.STUDIO.push({
    "E13",
    "E14",
    "E11"
-  ]
+  ],
+  "shelf": {
+   "castLabel": "住户",
+   "castHeading": "住在这里",
+   "picks": "窗边选读",
+   "ongoing": "窗边连载"
+  }
  },
  "cast": [
   {

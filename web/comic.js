@@ -18,7 +18,8 @@ window.makeComicDesk = function (api) {
   const ready=s=>s.shots.every(t=>frame(t.id));
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
-  const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
+  const words=d.project.shelf||{}, actorLabel=words.castLabel||'角色';
+  const nav=[['home','书架'], ['cast',actorLabel], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
   const section=view=>({duet:'cast',shots:'story',pair:'story',script:'story',ideas:'pitch',timeline:'pitch',image:'shelf',proof:'shelf'}[view]||view);
   const title=(view,id)=>((view==='duet'&&'同框对照') || (view==='timeline'&&series.get(id)?.name) || (section(view)==='story'&&episodes.get(id)?.title) ||
     (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
@@ -208,7 +209,7 @@ window.makeComicDesk = function (api) {
         </article>`).join('')}</div></section>`;
     }
     return `<section class="ccDuet">
-      ${head('住户手册　/　'+groups.length+' 集　·　'+shared+' 格同框','同框对照',anchor('cast','← 全部住户','outline'))}
+      ${head(actorLabel+'手册　/　'+groups.length+' 集　·　'+shared+' 格同框','同框对照',anchor('cast','← 全部'+esc(actorLabel),'outline'))}
       ${presets.length?`<div class="switches">${presets.map(ids=>anchor('duet/'+ids.join('/'),names(ids,people,' × '),pair.every(p=>ids.includes(p.id))?'chosen':'')).join('')}</div>`:''}
       <div class="ccPartners">${pair.map(actorSide).join('')}</div>
       <div class="spread ccLegend">
@@ -229,12 +230,12 @@ window.makeComicDesk = function (api) {
       <div class="coverCopy">${label(d.project.edition+'　/　候选集')}
       <h1>${esc(w.name)}</h1><p>${esc(w.tagline)}</p>
       <div class="actions">${lead?primary(lead):''}${anchor('world','翻开设定集 ↗','lineLink')}</div>
-      <div class="ccStats">${cast.length} 位住户　/　${finished.length} 集漫画　/　${b.stories.length} 个故事</div></div>
+      <div class="ccStats">${cast.length} 位${esc(actorLabel)}　/　${finished.length} 集漫画　/　${b.stories.length} 个故事</div></div>
       ${anchor(path,still(img,lead?.title||w.name,true),'coverImage')}</section>
-      ${heading('01',selection.length?'窗边选读':'窗边连载',anchor('story','全部漫画　→','more'))}
+      ${heading('01',selection.length?(words.picks||'本辑选读'):(words.ongoing||'连载漫画'),anchor('story','全部漫画　→','more'))}
       <div class="ccGrid">${tag(ordered.slice(1,5).map(s=>tile(s)), lead?'点击封面，翻开第一篇。':'本批次暂未编排单集。')}</div>
-      ${heading('02','住在这里',anchor('cast','翻看角色手册　→','more'))}
-      <div class="ccGrid">${tag(cast.map(p=>actor(p)), '还没有住户。')}</div>
+      ${heading('02',words.castHeading||'出场角色',anchor('cast','翻看角色手册　→','more'))}
+      <div class="ccGrid">${tag(cast.map(p=>actor(p)), '还没有'+esc(actorLabel)+'。')}</div>
       <div class="reminder"><strong>${esc(w.branchName)} · 候选分支</strong>　角色、单集、画格分别审阅。只有人工明确选定的设定与原图会列入正式库。${anchor('shelf','查看审阅单 →','more')}</div>`
   }
   function picker(path,id){
@@ -533,7 +534,7 @@ function world(id) {
     if(view==='pitch'||view==='ideas') return pitches(id,view==='ideas');
     if(view==='duet'&&cast.length>1) return duet(id,n);
     if(view==='cast') return id ? castPage(id) :
-      head(d.project.edition,'住户手册',duetLink()+anchor('world','场景与设定 ↗','outline'))+
+      head(d.project.edition,actorLabel+'手册',duetLink()+anchor('world','场景与设定 ↗','outline'))+
       `<div class="ccGrid">${cast.map(p=>actor(p,true)).join('')}</div>`;
     const s=episodes.get(id);
     if(view==='pair'&&s&&ready(s)&&s.shots.length>1) {
