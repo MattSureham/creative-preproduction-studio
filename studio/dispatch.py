@@ -1,38 +1,121 @@
-"""在内置工具调用前锁定额度。脚本本身不连接任何生图服务。"""
+"""先在本地原子记账，再允许会话调用一次内置工具。无网络请求。"""
 from pathlib import Path
-from datetime import datetime, timezone
-import json, fcntl, sys, re, hashlib
+from contextlib import contextmanager
+import json, fcntl, sys, re, hashlib, os, tempfile
+from timing import now,tick,guard,wait_seconds,root_item,utc,iso
 
-ROOT = Path(__file__).resolve().parents[1]
-def now():
-    return datetime.now(timezone.utc).isoformat(timespec='milliseconds').replace('+00:00','Z')
+ROOT=Path(__file__).resolve().parents[1]
+TOOL='image_gen__imagegen'
+
+def check_id(value):
+    if not re.fullmatch('[A-Za-z0-9][A-Za-z0-9_-]{0,64}',value):raise ValueError('编号无效')
+    return value
+
+def directory(batch,root=ROOT):
+    folder=root/'batches'/check_id(batch)
+    if folder.resolve()!=folder.absolute(): raise ValueError('不允许重定向批次路径')
+    return folder
+
+def checksum(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def atomic_text(path,text):
+    tmp=None
+    try:
+        with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=path.parent,prefix=path.name+'.',suffix='.partial',delete=False) as f:
+            tmp=Path(f.name)
+            f.write(text)
+            f.flush();os.fsync(f.fileno())
+        tmp.chmod(0o644)
+        tmp.replace(path)
+    finally:
+        if tmp:tmp.unlink(missing_ok=True)
+
 def write(path,obj):
-    tmp = path.with_suffix('.partial')
-    tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    tmp.replace(path)
-def reserve(batch,item,refs=()):
-    if not re.fullmatch('[A-Za-z0-9_-]+',batch) or not re.fullmatch('[A-Za-z0-9_-]+',item):
-        raise ValueError('编号无效')
-    folder=ROOT/'batches'/batch
+    atomic_text(path,json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+@contextmanager
+def locked(folder):
+    if (folder/'sealed.json').exists():raise ValueError('已封存，禁止覆盖。请显式开启新批次。')
     with (folder/'.run.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
-        state=folder/'run.json'
-        run=json.loads(state.read_text())
-        at=now()
-        attempts=run['attempts']
-        prior=[x for x in attempts if x['item']==item]
-        if run['state']!='ACTIVE' or at[:19]>=run['clock']['stop'][:19] or len(attempts)>=min(100,run['limit']):
-            raise ValueError('本轮禁止派发')
-        if len(prior)>=3 or any(x['status']!='failed' for x in prior):
-            raise ValueError('请跳过已完成或状态不明项')
+        if (folder/'sealed.json').exists():raise ValueError('已封存')
+        path=folder/'run.json'
+        run=read_json(path)
+        if run['batch']!=folder.name:raise ValueError('批次不符')
+        if run.get('clock_digest') and run['clock_digest']!=clock_digest(run['clock']):raise ValueError('时钟指纹错误')
+        tick(run,now())
+        try:yield run
+        except Exception:
+            clean=read_json(path)
+            tick(clean,now());write(path,clean)
+            raise
+        tick(run,now());write(path,run)
+
+def clock_digest(clock):
+    return hashlib.sha256(json.dumps(clock,sort_keys=True).encode()).hexdigest()
+
+def plan_request(folder,item,refs,kind='expand'):
+    check_id(item)
+    for ref in refs:check_id(ref)
+    with locked(folder) as run:
+        plan=run.setdefault('plan',{})
         path=folder/'inputs'/(item+'.txt')
-        prompt=path.read_text().strip()
-        entry=dict(no=len(attempts)+1,item=item,attempt=len(prior)+1,called_at=at,status='unknown',
-                   tool='image_gen__imagegen',model='unknown',seed='unknown',prompt=prompt,
-                   refs=list(refs),transparent_background=False,file='unknown',sha256='unknown')
+        if not path.is_file() or path.is_symlink() or not path.read_text().strip():
+            raise ValueError('先保存非空提示词到 inputs/'+item+'.txt')
+        row=dict(refs=list(refs),input_sha256=checksum(path))
+        if item in plan:
+            if row!=plan[item]:raise ValueError('任务已经登记，修改请另建版本')
+            return '已在清单'
+        guard(run,now(),kind,item)
+        if any(ref not in plan for ref in refs) or len(set(refs))!=len(refs):
+            raise ValueError('参考图须先登记且不可重复')
+        if '_r' in item:
+            base=root_item(item)
+            if not re.fullmatch(re.escape(base)+'_r[23]',item) or base not in plan:
+                raise ValueError('修改项须使用原项编号加 _r2 或 _r3')
+        plan[item]=row
+    return '已登记'
+
+def reserve(batch,item,refs=None,root=ROOT):
+    folder=directory(batch,root)
+    item=check_id(item)
+    with locked(folder) as run:
+        at=now()
+        guard(run,at,'image',item)
+        attempts=run['attempts']
+        planned=run.get('plan',{}).get(item)
+        if not planned or item not in run['queue']:raise ValueError('未排入清单或参考图尚未就绪')
+        path=folder/'inputs'/(item+'.txt')
+        if checksum(path)!=planned['input_sha256']:raise ValueError('提示词已被修改')
+        lookup={x['item']:x for x in attempts if x['status']=='success'}
+        files=[lookup[k]['file'] for k in planned['refs']]
+        if refs is not None and list(refs)!=files:raise ValueError('传入参考与任务清单不符')
+        for key in planned['refs']:
+            if checksum(folder/lookup[key]['file'])!=lookup[key]['sha256']:raise ValueError('参考图被改变')
+        prior=[x for x in attempts if x['item']==item]
+        entry=dict(no=len(attempts)+1,item=item,attempt=len(prior)+1,called_at=now(),status='unknown',
+                   tool=TOOL,model='unknown',seed='unknown',prompt=path.read_text().strip(),
+                   refs=files,transparent_background=False,file='unknown',sha256='unknown')
+        guard(run,entry['called_at'],'image',item)
         attempts.append(entry)
         run.update(current=item,count=len(attempts))
-        write(state,run)
-        return entry
+    return entry
+
+def fail(folder,no,reason,hold=False):
+    if not reason.strip() or len(reason)>240 or re.search(r'(/Users/|https?://|bearer|token=|sk-)',reason,re.I):
+        raise ValueError('请用 240 字以内的脱敏短句概括失败原因')
+    with locked(folder) as run:
+        if not 0<no<=len(run['attempts']):raise ValueError('序号无效')
+        row=run['attempts'][no-1]
+        if row['status']!='unknown':raise ValueError('不可改写已完成回执')
+        guard(run,now(),'finish',row['item'])
+        row.update(status='failed',reason=reason,returned_at=now())
+        if hold:run['image_hold']=reason
+
 if __name__=='__main__':
-    print(json.dumps(reserve(*sys.argv[1:3],sys.argv[3:]),ensure_ascii=False))
+    try:print(json.dumps(reserve(*sys.argv[1:3],sys.argv[3:] or None),ensure_ascii=False))
+    except (ValueError,TimeoutError) as e:sys.exit(str(e))

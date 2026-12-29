@@ -580,7 +580,7 @@
       "item": "C02-05",
       "attempt": 1,
       "called_at": "2026-12-29T03:33:53.480Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -590,11 +590,88 @@
         "originals/C02-02-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C02-05-v01.png",
+      "sha256": "64f34db818e5c1bbbb08dfa32c6d8a1934285d712478472705a2d2cbb45348e7",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3247847,
+      "returned_at": "2026-12-29T03:35:08Z",
+      "verified_at": "2026-12-29T03:35:08.685Z"
+    },
+    {
+      "no": 25,
+      "item": "C-11",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:36:11.386614Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. A dramatic new wide 16:9 close performance painting set on the dry control balcony at midnight in image 2. Image 1 defines the exact face of the old Chinese sound artist, image 3 his right-side profile. Head and chest of the broad-shouldered old man at LEFT turning in a three-quarter view toward the RIGHT of the frame, bald dome, white bristling moustache, thin round black glasses low on his nose, pale green collar, chestnut work apron straps. He has REMOVED the short yellow carpenter pencil from his ear and now holds that ONE pencil lightly between right fingertips by the graphite end, lifting its flat end toward a gooseneck black mesh intercom microphone on the desk as if about to tap a message into the dark. Right ear empty. His mouth is a breath away from the microphone, one eye behind glasses perfectly sharp, terrified of an answer, no smile. Damp silver fringe, slanted icy cyan rain light catches hair, a single small red warning lamp reflected on one lens. Deep black teal negative space to the right, industrial trusses lost in rain out of focus. Expressive studio gouache with visible grain, tense diagonal composition, no words or signs, one person, one pencil, no other hand.",
+      "refs": [
+        "originals/C02-01-v01.png",
+        "originals/C-01-v01.png",
+        "originals/C02-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-11-v01.png",
+      "sha256": "2b28b5f2ea16f2340e6a331168ba84c50fd1559bbc2a69c1232c416f6f077e31",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2762015,
+      "returned_at": "2026-12-29T03:37:15Z",
+      "verified_at": "2026-12-29T03:37:15.650276Z"
+    },
+    {
+      "no": 26,
+      "item": "C-18",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:37:38.484257Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single intimate horizontal 16:9 thriller key painting. Use image 1 for the scarlet red worn steel cabin door in that midnight water stage, image 2 for the OLD MAN's hands and rolled pale green cuff ONLY. Camera NOW at floor level right by the rescuers on the elevated metal landing, only a narrow strip of wet steel grate at the bottom. A battered DARK RED steel door with a black gasket, wet rivets and rain streaks is just OPEN by a hand's breadth. From the jet BLACK darkness of the vertical crack at the RIGHT near floor level one soaked ocher YELLOW rubber-gloved adult worker's hand comes out, dripping, grabbing the real large weathered bare hand and strong forearm of the OLD MAN reaching in from the LEFT to grasp it. Two anatomically convincing clasping hands from opposite sides in the center, exactly ONE yellow glove and ONE bare hand. Important: no faces, no other people, no text or other objects, no porthole visible in this low crop. Harsh cool cyan rim, extremely deep teal black shadows, one streak of intense warm yellow and scarlet, painterly gouache and blue pencil texture like images 1 and 2. A small, exhausted gesture of relief, emotionally charged and legible.",
+      "refs": [
+        "originals/C-01-v01.png",
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-18-v01.png",
+      "sha256": "4fb6c1cc4f68af98701f0d05b9d249b595d79f728948f3fe7a09b49a6337c21d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2962547,
+      "returned_at": "2026-12-29T03:38:33Z",
+      "verified_at": "2026-12-29T03:38:33.597382Z"
+    },
+    {
+      "no": 27,
+      "item": "A-16",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:38:58.348882Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Paint a new 16:9 widescreen medium shot in the SAME pier cinema on the same evening as images 1 and 2. View from just behind leftmost cinema row, raking across a dark wooden ledge toward stage. In LEFT foreground, in near profile facing RIGHT and looking down, the exact woman from image 3, indigo chore jacket, ivory shirt, orange thread and brass key, one tiny black wire earbud she has just removed held between right thumb and finger, ready to drop onto wooden ledge. Quiet expression of loss but relief. She is next to a small black camcorder on a tripod in CENTER of the frame pointing at the distant screen, recording lamp a tiny glowing red point. Keep the background SOFT and impressionistic; a handful of seated silhouettes and the blurred luminous screen in the boat shed. On the screen the monochrome dancer on left and warm-lit shadow of the elderly man on right now both bow separately, AFTER the dance. No people in front of screen. Twilight cobalt outside, ocher work light fading from the screen, image focused on her face and the tiny red tally lamp. Rich traditional gouache dry brush and navy pencil. No lettering, halos or graphics. One composition, one woman in foreground.",
+      "refs": [
+        "originals/A-01-v01.png",
+        "originals/A-14-v01.png",
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C02-05",
+  "current": "A-16",
   "completed": [
     "C01-01",
     "C02-01",
@@ -618,8 +695,282 @@
     "C02-04",
     "C-01",
     "C-16",
-    "C01-05"
+    "C01-05",
+    "C02-05",
+    "C-11",
+    "C-18"
   ],
   "state": "ACTIVE",
-  "count": 24
+  "count": 27,
+  "phase": "PRODUCE",
+  "last_check": "2026-12-29T03:39:13.270200Z",
+  "unresolved": [
+    27
+  ],
+  "blocked": [
+    "A-16"
+  ],
+  "queue": [
+    "A-18",
+    "C-04",
+    "C-08",
+    "C-15",
+    "C01-06",
+    "C02-06",
+    "C-20"
+  ],
+  "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
+  "scope": {
+    "cast": [
+      "C01",
+      "C02"
+    ],
+    "stories": [
+      "A",
+      "B",
+      "C"
+    ],
+    "worlds": [
+      "潮港"
+    ]
+  },
+  "checklist": [
+    "读取委托，固定 T0 和远端",
+    "首张内置原图验收",
+    "两份角色小传及临时定妆基准",
+    "三案故事与 56 镜分镜脚本",
+    "双案本地审阅试开，桌面与移动视口"
+  ],
+  "plan": {
+    "C01-01": {
+      "refs": [],
+      "input_sha256": "955d280d8e060796a09e57d837f8d4f645b16d75eaec7197a590ad230808bdcd"
+    },
+    "C02-01": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "aac4c001dcd529d8515d56a208a0253e5fe82d734f73ab39f9be01f5a3116191"
+    },
+    "C01-02": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "fa6c95750e00fa27b6c71636d6d3d32f46d2d149982286672f30eff1811ac95e"
+    },
+    "A-01": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "2d4fb8220fc6bb8b244aa2fd5e54c32aee47f5ce1a2d320871d4fc117de3b0ee"
+    },
+    "A-04": {
+      "refs": [
+        "C02-01"
+      ],
+      "input_sha256": "d94a07321fef2101d9a30a75a2bc3618b8c6ceef68a4e984cbea9f5fb3bc6a2b"
+    },
+    "A-14": {
+      "refs": [
+        "A-01",
+        "C02-01"
+      ],
+      "input_sha256": "26f0c15e0789c5f2d7813cee4c5907cd5ed3823e4905ecc27b099dedf5f0046b"
+    },
+    "C02-02": {
+      "refs": [
+        "C02-01"
+      ],
+      "input_sha256": "b7d22c6624c87824f020e4adf6c32ee5b9cb6e6fab952963b3340f69f29c1500"
+    },
+    "B-01": {
+      "refs": [
+        "C01-02",
+        "C02-02"
+      ],
+      "input_sha256": "822093b298442aa4f1ad2d1c3bc390e87cb2bfef26f9db2e3b11eea9288e4844"
+    },
+    "A-10": {
+      "refs": [
+        "C01-01",
+        "A-01"
+      ],
+      "input_sha256": "59ed024c673d7c51573ad28fb1361f43c6b04d74a796b3c894a1a4ae552412bb"
+    },
+    "B-15": {
+      "refs": [
+        "B-01",
+        "C01-02",
+        "C02-02"
+      ],
+      "input_sha256": "73a0b7fc6703918511df28f136168a151dd845ce0171c047fb6d99a07ec823a8"
+    },
+    "B-12": {
+      "refs": [
+        "B-01",
+        "C01-01"
+      ],
+      "input_sha256": "ff5a908276d3b80d3b3979853c4a0797c3f330690735f7f6ebc9822efebd2918"
+    },
+    "C01-03": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "fbf559437ff1f131718c3eb1b91e7b9d149ab227d7a8f8c94d9b7b5c4aba77be"
+    },
+    "C02-03": {
+      "refs": [
+        "C02-01"
+      ],
+      "input_sha256": "fde70b9969dd7a6683f35c984f65495a032ab7f7feb6b33b9554a95b23ae76dd"
+    },
+    "B-05": {
+      "refs": [
+        "B-01",
+        "C02-01",
+        "C01-01"
+      ],
+      "input_sha256": "bd108b118b99a367be63a5ea9bb0e6100196a6cc6543ece81da9b5adb236491e"
+    },
+    "A-07": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "5c53d02478b7b82c9680d0004ff857d4d34cb18d55918868b1097637ddc0db7c"
+    },
+    "A-12": {
+      "refs": [
+        "C01-01",
+        "A-01",
+        "A-10"
+      ],
+      "input_sha256": "00d054f6f213a4e5ba03a21ebb6a20a559100cf23e1c3d8de4699cbd258eb5e6"
+    },
+    "B-18": {
+      "refs": [
+        "B-01",
+        "C01-02",
+        "C02-02"
+      ],
+      "input_sha256": "dc68c51c76675072660485b4e255caf3a44d369b0ca4f5e7b9e2b1ce7fbebbea"
+    },
+    "B-08": {
+      "refs": [
+        "B-01",
+        "C02-01"
+      ],
+      "input_sha256": "9fb30c51038a533554a43cbe874228c77ad6e6032765e1ccc1f241a2ddfd4921"
+    },
+    "C01-04": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "c5f43b49d4b426b7eddffee1cf94807569a74931f8d1e4550cd066ba0765b6be"
+    },
+    "C02-04": {
+      "refs": [
+        "C02-01"
+      ],
+      "input_sha256": "9809a842c55e31bfc14310480a2507ebc4256690405f521a4e976745c70b1eeb"
+    },
+    "C-01": {
+      "refs": [
+        "C01-02",
+        "C02-02"
+      ],
+      "input_sha256": "d082149c265f8c44321c7e6a3bda6c1da6bbdc05c7e426ab43f0efa122e8a868"
+    },
+    "C-16": {
+      "refs": [
+        "C-01"
+      ],
+      "input_sha256": "7d3c917369a62c90622f5fc0c1c8a16ba8cdd3533ad36c1f0cf7ee2a8daa4638"
+    },
+    "C01-05": {
+      "refs": [
+        "C01-01",
+        "C01-02"
+      ],
+      "input_sha256": "a31f1205efd824a33c09ee7087f3058533703b05ed03735801fed5ca30397363"
+    },
+    "C02-05": {
+      "refs": [
+        "C02-01",
+        "C02-02"
+      ],
+      "input_sha256": "c659369ad55c130897f2033be6a73f6b84d560d09522fd62ab510c265430dabd"
+    },
+    "C-11": {
+      "refs": [
+        "C02-01",
+        "C-01",
+        "C02-03"
+      ],
+      "input_sha256": "2356fb6e150f6ccfced93e40211c89ea0e74da632b049d05d57453c6d107bfcc"
+    },
+    "C-18": {
+      "refs": [
+        "C-01",
+        "C02-01"
+      ],
+      "input_sha256": "fa5af13d32aa5f24d8ae2b49c3d14f34a33207f3c46076dde0adae29e5f031da"
+    },
+    "A-16": {
+      "refs": [
+        "A-01",
+        "A-14",
+        "C01-01"
+      ],
+      "input_sha256": "f3deaf8a3d3c7beef7a330ba146a5be073ab09ca1164071b1defb530cb5abcd9"
+    },
+    "A-18": {
+      "refs": [
+        "C01-02",
+        "C02-02",
+        "A-01"
+      ],
+      "input_sha256": "4bb2dd1a4dec24d081409ce6f47146acd13dc8f38bf662f4db07442c32ca8dc5"
+    },
+    "C-04": {
+      "refs": [
+        "C-01"
+      ],
+      "input_sha256": "7532ddae40346f8aba8daf5f303722024605c6c163aec5cc67b749dfa829a801"
+    },
+    "C-08": {
+      "refs": [
+        "C-01",
+        "C01-01"
+      ],
+      "input_sha256": "402dcd48ab54ccec6be5d68d71181fcbf6e3a8a2fcba66e14f8ab40f92804b48"
+    },
+    "C-15": {
+      "refs": [
+        "C-01",
+        "C02-01",
+        "C01-01"
+      ],
+      "input_sha256": "550bc246141cf4fdf7aaaa6b2555d802e9371170f9818d360f35b1bb4cfc4a16"
+    },
+    "C01-06": {
+      "refs": [
+        "C01-01"
+      ],
+      "input_sha256": "c55c3a53c52ec657903f40203972f5a2650e0b305148c7a5570fd38fff3802a2"
+    },
+    "C02-06": {
+      "refs": [
+        "C02-01"
+      ],
+      "input_sha256": "b13ccab78422cd0437a198e142ba597e473719b2c0f506f93978d69056658eb0"
+    },
+    "C-20": {
+      "refs": [
+        "C02-01",
+        "C01-01",
+        "C-01"
+      ],
+      "input_sha256": "059bbec983b7161a5b9c91a6b2a0bc7438ee2ce39be88eb804ad60a64e9d6bbf"
+    }
+  }
 }

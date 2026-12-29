@@ -2,7 +2,8 @@
 from pathlib import Path
 import fcntl, json, hashlib, os, sys
 from PIL import Image
-from dispatch import ROOT,now,write
+from dispatch import ROOT,now,locked,directory
+from timing import guard,utc,iso
 
 def inspect_image(path):
     with Image.open(path) as img:
@@ -14,18 +15,19 @@ def inspect_image(path):
         return dict(format=img.format,width=img.width,height=img.height,
                     mode=img.mode,bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
 def finish(folder,no,source,returned):
-    with (folder/'.run.lock').open('a') as lock:
-        fcntl.flock(lock,fcntl.LOCK_EX)
-        path=folder/'run.json'
-        run=json.loads(path.read_text())
+    with locked(folder) as run:
         if not 1<=no<=len(run['attempts']):
             raise ValueError('请求序号无效')
         entry=run['attempts'][no-1]
+        returned=iso(returned)
+        if utc(returned)<utc(entry['called_at']).replace(microsecond=0) or utc(returned)>utc(now()):
+            raise ValueError('回执时间超出调用区间')
         info=inspect_image(source)
         if entry['status']=='success' and entry['sha256']==info['sha256']:
             return entry
         if entry['status']!='unknown':
             raise ValueError('禁止覆盖已处理请求')
+        guard(run,now(),'finish',entry['item'])
         if any(x['sha256']==info['sha256'] for x in run['attempts']):
             raise ValueError('原图已存在，不可重复登记')
         suffix={'PNG':'png','JPEG':'jpg','WEBP':'webp'}[info['format']]
@@ -42,8 +44,8 @@ def finish(folder,no,source,returned):
         entry.update(info,status='success',file=rel,returned_at=returned,verified_at=now())
         run['completed'].append(entry['item'])
         run['current']=next((x['item'] for x in run['attempts'] if x['status']=='unknown'),'待选下一项')
-        write(path,run)
+        guard(run,now(),'wrap')
         return entry
 if __name__=='__main__':
-    a=finish(ROOT/'batches'/sys.argv[1],int(sys.argv[2]),Path(sys.argv[3]),sys.argv[4] if len(sys.argv)>4 else now())
+    a=finish(directory(sys.argv[1]),int(sys.argv[2]),Path(sys.argv[3]),sys.argv[4] if len(sys.argv)>4 else now())
     print(json.dumps({k:v for k,v in a.items() if k!='prompt'},ensure_ascii=False))

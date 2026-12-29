@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""潮声放映队的离线命令行入口。默认只读校验交付批次。"""
+from pathlib import Path
+import argparse,sys,json
+sys.path.insert(0,str(Path(__file__).resolve().parent/'studio'))
+from timing import now
+from dispatch import ROOT,directory,plan_request,reserve,fail,read_json
+from workflow import (create,status,checkpoint,refresh,run_unit,snapshot,archive,
+                      close,verify_seal,build)
+
+def parser():
+    p=argparse.ArgumentParser(description=__doc__)
+    cmds=p.add_subparsers(dest='cmd')
+    def add(key,hint):
+        q=cmds.add_parser(key,help=hint)
+        if key in ('status','check','resume','publish'):
+            q.add_argument('batch',nargs='?',default='001')
+        else:q.add_argument('batch')
+        return q
+    add('new','显式创建新批次，复用同名委托不会重置').add_argument('brief',type=Path)
+    add('status','查看时钟、用量与状态')
+    add('resume','核对持久状态，刷新可审索引，不发请求')
+    add('publish','更新可审索引，封存批次只做校验')
+    add('check','解码校验全部原图、镜号、时长与已封存文件')
+    add('snapshot','保存离线只读版本').add_argument('name')
+    q=add('plan','登记一条提示词及按顺序排列的参考图编号')
+    q.add_argument('item');q.add_argument('refs',nargs='*')
+    q=add('claim','仅在会话已能立即发出一张图时记账，执行一次即占用一次额度')
+    q.add_argument('item')
+    q=add('ingest','导入内置工具返回的原始文件')
+    q.add_argument('no',type=int);q.add_argument('source',type=Path);q.add_argument('--returned')
+    q=add('failed','只处理已确认为失败的回执。工具受限须带 --hold')
+    q.add_argument('no',type=int);q.add_argument('reason');q.add_argument('--hold',action='store_true')
+    q=add('unit','登记一项最小非生图工作或完成它')
+    q.add_argument('mode',choices=['new','complete','done']);q.add_argument('key');q.add_argument('--scope')
+    q=add('close','收束并保护批次。无人工审阅动作')
+    q.add_argument('result',choices=['COMPLETE','PARTIAL','BLOCKED']);q.add_argument('reason')
+    add('archive','仅按人工导出审阅单打包已归档版本及引用').add_argument('review',type=Path)
+    return p
+
+def main(argv=None):
+    a=parser().parse_args(argv if argv is not None else sys.argv[1:] or ['check'])
+    folder=directory(a.batch)
+    def output(d):print(json.dumps(d,ensure_ascii=False,indent=2))
+    if a.cmd=='new':
+        create(a.batch,a.brief);output(status(folder))
+    elif a.cmd=='plan':print(plan_request(folder,a.item,a.refs))
+    elif a.cmd=='claim':
+        row=reserve(a.batch,a.item)
+        output(dict(request=row['no'],tool=row['tool'],prompt=row['prompt'],transparent_background=False,
+                references=[(folder/k).relative_to(ROOT).as_posix() for k in row['refs']],called_at=row['called_at']))
+    elif a.cmd=='ingest':
+        from ingest import finish
+        row=finish(folder,a.no,a.source,a.returned or now())
+        output({k:v for k,v in row.items() if k!='prompt'})
+    elif a.cmd=='failed':fail(folder,a.no,a.reason,a.hold);output(status(folder))
+    elif a.cmd=='unit':run_unit(folder,a.key,a.mode,a.scope);output(status(folder))
+    elif a.cmd=='status':output(status(folder))
+    elif a.cmd in ('resume','publish'):
+        refresh(folder);output(status(folder))
+    elif a.cmd=='snapshot':
+        if (folder/'sealed.json').exists():raise ValueError('已封存，请使用已有快照')
+        checkpoint(folder);print(snapshot(folder,a.name).relative_to(ROOT));checkpoint(folder)
+    elif a.cmd=='check':
+        sealed=(folder/'sealed.json').exists()
+        if sealed:verify_seal(folder)
+        data=build(folder,full=True,strict=read_json(folder/'run.json')['state']=='COMPLETE')
+        output(dict(batch=a.batch,sealed=sealed,cast=len(data['cast']),images=len(data['images']),
+                    shots=sum(len(s['shots']) for s in data['stories']),
+                    stories={s['title']:s['seconds'] for s in data['stories']},**{k:v for k,v in status(folder).items()
+                    if k in ('state','calls','remaining','review','unresolved','failures','gaps')}))
+    elif a.cmd=='close':close(folder,a.result,a.reason);output(status(folder))
+    elif a.cmd=='archive':print(archive(folder,a.review).relative_to(ROOT))
+
+if __name__=='__main__':
+    try:main()
+    except (ValueError,TimeoutError,OSError,KeyError,IndexError) as exc:sys.exit('未执行 · '+str(exc))

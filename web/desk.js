@@ -29,7 +29,7 @@ function notify(s){
   clearTimeout(toastTimer); toastTimer=setTimeout(()=>f.classList.remove('on'),3200);
 }
 function loadSet(d){
- data=d;batch=d.batch;base='batches/'+batch+'/';entries=new Map();
+ data=d;batch=d.batch;base=(document.documentElement.dataset.root||'')+'batches/'+batch+'/';entries=new Map();
  const add=(type,id,title,obj,path,scope,caption,preview)=>{
     const key=keyOf(type,id), uid=[key,version(obj.version),obj.revision].join('@');
     entries.set(key,{key,uid,type,id,title,obj,path,scope,caption,preview});

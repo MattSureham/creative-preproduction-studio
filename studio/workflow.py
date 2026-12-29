@@ -1,0 +1,201 @@
+"""离线批次工作流。所有写入都在显式命令中完成，不安装服务。"""
+import json,re,shutil,zipfile,tempfile
+from pathlib import Path
+from dispatch import (ROOT,check_id,directory,read_json,atomic_text,write,checksum,clock_digest,locked)
+from timing import now,utc,iso,schedule,wait_seconds,phase,tick,guard,root_item
+from catalog import build,publish,require
+
+def create(batch,brief,root=ROOT):
+    folder=directory(batch,root)
+    content=Path(brief).read_bytes()
+    require(bool(content.decode('utf-8').strip()),'委托不能为空')
+    if folder.exists():
+        require((folder/'brief.md').read_bytes()==content,'批次同名但委托不同，不能覆盖')
+        return read_json(folder/'run.json')
+    parent=folder.parent
+    parent.mkdir(parents=True,exist_ok=True)
+    clock=schedule(now())
+    run=dict(batch=batch,clock=clock,clock_digest=clock_digest(clock),state='ACTIVE',current='待选下一项',
+             limit=100,count=0,attempts=[],completed=[],plan={},checklist=[])
+    tick(run,now())
+    with tempfile.TemporaryDirectory(dir=parent) as tmp:
+        work=Path(tmp)/batch
+        for name in ('originals','inputs','cast','stories'):
+            (work/name).mkdir(parents=True)
+        (work/'brief.md').write_bytes(content)
+        write(work/'run.json',run)
+        write(work/'notes.json',{})
+        write(work/'project.json',dict(name='前期审片室',edition='批次 '+batch,intro='新一辑，待创作',
+              approach='',medium='静帧预演',palette='',scope=dict(cast=[],stories=[],worlds=[]),version=1))
+        work.rename(folder)
+    return run
+
+def capture_scope(folder,run,at):
+    nextscope=read_json(folder/'project.json')['scope']
+    stage=phase(run['clock'],at)
+    if stage=='PRODUCE' and run['state']=='ACTIVE':run['scope']=nextscope
+    else:require(nextscope==run.get('scope',{}),'已冻结的角色、世界、故事不能变更')
+
+def summary(run):
+    return dict(batch=run['batch'],state=run['state'],phase=run.get('phase'),
+        clock=run['clock'],calls=run['count'],completed=run['completed'],unresolved=run.get('unresolved',[]),
+        failures=[x['no'] for x in run['attempts'] if x['status']=='failed'],
+        remaining=max(0,min(100,run['limit'])-run['count']),current=run['current'],
+        queue=run.get('queue',[]),blocked=run.get('blocked',[]),cancelled=run.get('cancelled',[]),
+        max_wait_seconds=wait_seconds(run['clock'],now()) if run['state']=='ACTIVE' else 0,
+        checklist=run.get('checklist',[]),gaps=run.get('gaps',[]),image_hold=run.get('image_hold',''),
+        review=run.get('review','未交付'))
+
+def status(folder):
+    data=read_json(folder/'run.json')
+    if data['state']=='ACTIVE':tick(data,now())
+    return summary(data)
+
+def index_batches(root):
+    index=root/'index.html'; before=index.read_text()
+    scripts=[]
+    for path in sorted((root/'batches').glob('*/catalog.js')):
+        check_id(path.parent.name)
+        scripts.append('<script src="'+path.relative_to(root).as_posix()+'"></script>')
+    after,n=re.subn('<!-- batches -->.*?<!-- /batches -->',lambda m:'<!-- batches -->\n'+'\n'.join(scripts)+'\n<!-- /batches -->',before,flags=re.S)
+    require(n==1,'首页缺少批次定位标记')
+    if after!=before:atomic_text(index,after)
+
+def snapshot(folder,name,root=ROOT):
+    """冻结 UI、脚本和文字。所有图像保持原文件引用，拒绝覆盖旧快照。"""
+    check_id(name)
+    out=root/'snapshots'/f'{folder.name}-{name}.html'
+    if out.exists():return out
+    data=build(folder)
+    html=(root/'index.html').read_text().replace('<html lang="zh-Hans">','<html lang="zh-Hans" data-root="../">')
+    css=(root/'web/screen.css').read_text()
+    html=html.replace('<link rel="stylesheet" href="web/screen.css">','<style>'+css+'</style>')
+    payload=json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')
+    html=re.sub('<!-- batches -->.*?<!-- /batches -->',lambda m:'<script>window.STUDIO.push('+payload+')</script>',html,flags=re.S)
+    html=html.replace('<script src="web/desk.js"></script>','<script>'+(root/'web/desk.js').read_text()+'</script>')
+    out.parent.mkdir(exist_ok=True)
+    atomic_text(out,html)
+    return out
+
+def checkpoint(folder,root=ROOT):
+    if (folder/'sealed.json').exists():
+        verify_seal(folder)
+        return status(folder)
+    with locked(folder) as run:
+        capture_scope(folder,run,now())
+    return status(folder)
+
+def run_unit(folder,key,mode,scope=None):
+    """为跨工具的非生图最小工作项登记起止。"""
+    check_id(key)
+    with locked(folder) as run:
+        at=now()
+        capture_scope(folder,run,at)
+        if mode=='done':
+            require(run.get('active_unit',{}).get('id')==key,'未找到对应工作项')
+            guard(run,at,'finish',key)
+            task=run.pop('active_unit')
+            run.setdefault('units',[]).append(dict(task,ended_at=at))
+            run.setdefault('checklist',[]).append(key)
+            return
+        stage=guard(run,at,'expand' if mode=='new' else 'complete',key)
+        require(not run.get('active_unit') and not run.get('unresolved'),'先核对未结束工作')
+        if stage=='FREEZE':
+            require(scope in sum(run['scope'].values(),[]),'冻结后只能完成已选稿件')
+        run['active_unit']=dict(id=key,started_at=at,scope=scope,kind=mode)
+
+def refresh(folder,root=ROOT,full=True):
+    if (folder/'sealed.json').exists():
+        verify_seal(folder)
+        return build(folder,full=full)
+    checkpoint(folder,root)
+    data=publish(folder,root,full=full)
+    index_batches(root)
+    checkpoint(folder,root)
+    return data
+
+def inventory(folder):
+    return {p.relative_to(folder).as_posix():checksum(p) for p in sorted(folder.rglob('*')) if p.is_file() and
+            p.name!='sealed.json' and not p.name.startswith('.') and not p.name.endswith(('.partial','.lock'))}
+
+def verify_seal(folder):
+    seal=read_json(folder/'sealed.json')
+    require(seal['files']==inventory(folder),'交付版本已变动。请查明差异，从该批次 Git 版本恢复缺件。')
+    root=folder.parent.parent
+    for name,value in seal.get('snapshots',{}).items():
+        require(checksum(root/'snapshots'/name)==value,'审阅快照不符')
+    return seal
+def close(folder,result,reason,root=ROOT):
+    if (folder/'sealed.json').exists():return verify_seal(folder)
+    require(result in ('COMPLETE','PARTIAL','BLOCKED') and reason.strip(),'请记录交付状态和原因')
+    d=build(folder,full=True,strict=result=='COMPLETE')
+    with locked(folder) as r:
+        capture_scope(folder,r,now())
+        if result=='COMPLETE':
+            require(len(d['stories'])>=2 and len(d['cast'])>=2,'完整交付至少两个故事和两位角色')
+            require(not r.get('unresolved') and not r.get('active_unit'),'仍有未核实的在途项')
+            require(set(r['plan'])<=set(r['completed']),'计划存在缺口')
+            require(all(sum(i['item'].startswith(c['id']+'-') for i in d['images'])>=6 for c in d['cast']),'人物图不足六张')
+        r.update(state=result,stop_reason=reason,ended_at=now(),current='本轮结束',
+                 review='AWAITING_HUMAN_REVIEW' if d['cast'] or d['stories'] else '无候选')
+        r['gaps']=list(dict.fromkeys(r.get('gaps',[])+[k for k in r.get('plan',{}) if k not in r['completed']]))
+        r['snapshot_due']=False
+    publish(folder,root,full=True,strict=result=='COMPLETE')
+    index_batches(root)
+    snapshot(folder,'review',root)
+    r=read_json(folder/'run.json')
+    require(phase(r['clock'],now())!='HARD_STOP','已到绝对停止点')
+    snaps={p.name:checksum(p) for p in (root/'snapshots').glob(folder.name+'-*.html')}
+    seal=dict(batch=folder.name,state=r['state'],files=inventory(folder),snapshots=snaps)
+    write(folder/'sealed.json',seal)
+    return verify_seal(folder)
+
+def archive(folder,path,root=ROOT):
+    """仅打包导出记录里最后一次明确归档的对象，引用另列，不改变任何审阅状态。"""
+    if (folder/'sealed.json').exists():verify_seal(folder)
+    data=build(folder,full=True)
+    report=read_json(Path(path))
+    require(report.get('format')=='chaosheng.review.1' and report.get('batch')==folder.name
+            and report.get('brief')==data['brief'],'审阅单与批次不符')
+    chosen={}
+    for ev in sorted(report['events'],key=lambda x:utc(x['at'])):
+        require(type(ev['status']) is int and ev['status'] in range(4),'未知审阅状态')
+        if ev['status']==3:
+            require(ev.get('manualArchive') is True,'缺人工归档确认')
+            chosen[ev['uid']]=ev
+        else:chosen.pop(ev['uid'],None)
+    require(chosen,'未选择归档对象')
+    records={};links={}
+    def register(kind,ident,obj,edges):
+        uid=f"{kind}/{ident}@v{obj['version']:02}@{obj['revision']}"
+        records[uid]=obj;links[uid]=edges
+    for c in data['cast']:
+        register('cast',c['id'],c,[i['item'] for i in data['images'] if i['item'].startswith(c['id']+'-')])
+    for s in data['stories']:
+        register('story',s['id'],s,[i['item'] for i in data['images'] if root_item(i['item']).split('-')[0]==s['id']])
+        for t in s['shots']:
+            register('shot',t['id'],t,[i['item'] for i in data['images'] if root_item(i['item'])==t['id']])
+    byfile={i['file']:i['item'] for i in data['images']}
+    imgs={i['item']:i for i in data['images']}
+    for k,i in imgs.items():register('image',k,i,[k])
+    require(all(x in records for x in chosen),'导出记录中有非当前版本，请从对应 Git 快照打包')
+    used={}
+    def visit(ident):
+        if ident in used:return
+        i=imgs[ident];used[ident]=i
+        for rel in i['refs']:visit(byfile[rel])
+    for uid in chosen:
+        for item in links[uid]:visit(item)
+    manifest=dict(batch=folder.name,brief=data['brief'],archived=[dict(event=ev,content=records[uid],images=links[uid]) for uid,ev in chosen.items()],
+                  references=used,note='仅 archived 中的版本被手动归档。引用图随附，未改动其独立审阅状态。')
+    output=root/'review-data'/folder.name
+    output.mkdir(parents=True,exist_ok=True)
+    out=output/('archive-'+checksum(Path(path))[:16]+'.zip')
+    if not out.exists():
+        tmp=out.with_suffix('.partial')
+        with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_STORED) as z:
+            z.writestr('manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
+            for im in used.values():z.write(folder/im['file'],im['file'])
+        with zipfile.ZipFile(tmp) as z:require(z.testzip() is None,'打包失败')
+        tmp.replace(out)
+    return out
