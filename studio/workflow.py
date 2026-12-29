@@ -12,6 +12,7 @@ from dispatch import (
     ROOT,
     atomic_text,
     check_id,
+    check_profiles,
     checksum,
     clock_digest,
     directory,
@@ -34,14 +35,35 @@ from timing import (
 )
 
 
-def create(batch, brief, root=ROOT, *, context=None):
+def create(batch, brief, root=ROOT, *, context=None, profiles_from=None):
     folder = directory(batch, root)
     content = Path(brief).read_bytes()
     require(bool(content.decode("utf-8").strip()), "委托不能为空")
+    book = blank_book(context) if context else None
+    if profiles_from is not None:
+        source = directory(profiles_from, root)
+        require(
+            context and source != folder and (source / "sealed.json").is_file(),
+            "配置须来自另一封存漫画批次",
+        )
+        verify_seal(source)
+        origin = read_json(source / "run.json")
+        require(origin.get("context") == context, "配置来源的宇宙、分支、制作或风格不相容")
+        original = read_json(source / "book.json")
+        check_profiles(original, origin)
+        for key in ("style", "production"):
+            book[key] = original[key]
     if folder.exists():
         require((folder / "brief.md").read_bytes() == content, "批次同名但委托不同，不能覆盖")
         existing = read_json(folder / "run.json")
         require(context == existing.get("context"), "同名批次的创作上下文不符")
+        if profiles_from is not None:
+            require(
+                existing.get("profile_source") == profiles_from
+                and check_profiles(read_json(folder / "book.json"), existing)
+                == check_profiles(book, existing),
+                "同名批次的配置来源或内容不符，不能覆盖",
+            )
         return existing
     parent = folder.parent
     parent.mkdir(parents=True, exist_ok=True)
@@ -63,6 +85,9 @@ def create(batch, brief, root=ROOT, *, context=None):
     if context:
         run.update(mode="comic", context=context, limit=COMIC_LIMIT, review="AWAITING_HUMAN_REVIEW")
         run["scope"].update(worlds=[context["universe"]], sets=[], props=[])
+        if profiles_from is not None:
+            run["profile_source"] = profiles_from
+            check_profiles(book, run, bind=True)
     tick(run, now())
     with tempfile.TemporaryDirectory(dir=parent) as tmp:
         work = Path(tmp) / batch
@@ -86,7 +111,7 @@ def create(batch, brief, root=ROOT, *, context=None):
         )
         if context:
             write(work / "clock.json", clock)
-            write(work / "book.json", blank_book(context))
+            write(work / "book.json", book)
             project = read_json(work / "project.json")
             project.update(
                 comic=context,

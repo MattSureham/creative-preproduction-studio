@@ -65,6 +65,27 @@ class NewComic(unittest.TestCase):
         self.assertEqual(status(self.folder)["calls"], 0)
         self.assertEqual(status(self.folder)["queue"], ["A1-01"])
 
+    def test_profile_contents_are_frozen_on_first_plan(self):
+        self.plan()
+        path = self.folder / "book.json"
+        b = read_json(path)
+        run = read_json(self.folder / "run.json")
+        self.assertEqual(run["profile_binding"]["prior_calls"], 0)
+        for name, changed in (
+            ("style", {"principles": ["扁平剪纸"]}),
+            ("production", {"fps": 30}),
+            ("production", {"width": 2048, "height": 2048}),
+        ):
+            write(path, {**b, name: {**b[name], **changed}})
+            with self.assertRaisesRegex(ValueError, "视觉原则或制作规格"):
+                reserve("sample", "A1-01", root=self.root)
+            with self.assertRaisesRegex(ValueError, "视觉原则或制作规格"):
+                build(self.folder)
+            self.assertEqual(status(self.folder)["calls"], 0)
+        b["production"]["rationale"] = "补一句构图说明"
+        write(path, b)
+        self.assertEqual(plan_request(self.folder, "A1-01", []), "已在清单")
+
     def test_no_promotions_in_book(self):
         b = read_json(self.folder / "book.json")
         for key in ("canonicalAssets", "canonicalFacts"):

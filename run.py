@@ -43,6 +43,7 @@ def parser():
     q.add_argument("brief", type=Path)
     for field in ("universe", "branch", "style", "production"):
         q.add_argument(field)
+    q.add_argument("--profiles-from", help="显式沿用相同上下文封存批次的风格与制作配置")
     add("status", "查看时钟、用量与状态")
     add("resume", "核对持久状态，刷新可审索引，不发请求")
     add("publish", "更新可审索引，封存批次只做校验")
@@ -90,7 +91,12 @@ def main(argv=None):
         print(json.dumps(d, ensure_ascii=False, indent=2))
 
     if a.cmd == "new-comic":
-        create(a.batch, a.brief, context=new_context(a.universe, a.branch, a.style, a.production))
+        create(
+            a.batch,
+            a.brief,
+            context=new_context(a.universe, a.branch, a.style, a.production),
+            profiles_from=a.profiles_from,
+        )
         output(status(folder))
     elif a.cmd == "new":
         create(a.batch, a.brief)

@@ -3,7 +3,14 @@
 from pathlib import Path
 
 from catalog import read, require
-from dispatch import check_id, checksum, directory, locked
+from dispatch import (
+    check_id,
+    check_profiles,
+    checksum,
+    directory,
+    locked,
+    profile_digest,
+)
 from timing import guard, now
 
 
@@ -57,6 +64,11 @@ def attach(folder, source, report):
             run.get("mode") == "comic" and run["context"] == record["context"],
             "来源的宇宙、分支、制作或风格不相容",
         )
+        require(
+            check_profiles(read(folder / "book.json"), run, bind=True)
+            == profile_digest(data["book"]),
+            "编号相同，但实际视觉原则或制作规格不相容",
+        )
         require(run.get("library", record) == record, "不可替换已挂接的清单")
         run["library"] = record
         validate(folder, run, full=True)
@@ -83,6 +95,11 @@ def validate(folder, run, full=False):
     )
     origin = read(source / "run.json")
     require(origin.get("context") == run["context"], "引用库不相容")
+    book = read(source / "book.json")
+    require(
+        check_profiles(read(folder / "book.json"), run) == check_profiles(book, origin),
+        "引用库实际视觉原则或制作规格不相容",
+    )
     expected = {asset_id(x): x for x in origin["attempts"] if x["status"] == "success"}
     for key, v in lib["assets"].items():
         original = expected[key]
@@ -104,7 +121,6 @@ def validate(folder, run, full=False):
     if lib["facts"]:
         from catalog import mark
 
-        book = read(source / "book.json")
         approved = {}
         for fact in book["facts"]:
             fact.setdefault("version", 1)

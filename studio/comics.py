@@ -3,7 +3,7 @@
 import re
 
 from catalog import mark, read, require
-from dispatch import asset_context, check_id
+from dispatch import asset_context, check_id, check_profiles
 from timing import comic_schedule
 
 
@@ -32,13 +32,7 @@ def read_book(folder, project, run):
     for key in ("universe", "production", "style"):
         require(book[key]["id"] == check_id(ctx[key]), key + " 不匹配")
         mark(book[key])
-    profile = book["production"]
-    require(
-        profile["columns"] == profile["rows"] == 2
-        and profile["width"] == profile["height"] >= 1024
-        and profile["fps"] > 0,
-        "四格制作规格错误",
-    )
+    check_profiles(book, run)
     require(
         not book["canonicalAssets"] and not book["canonicalFacts"], "创作批次不能写入人工正式库"
     )
@@ -76,7 +70,7 @@ def read_book(folder, project, run):
             p["id"] + " 创意归属错误",
         )
     for item, plan in run["plan"].items():
-        binding = asset_context(folder, run, item, plan["refs"])
+        binding = asset_context(folder, run, item, plan["refs"], book=book, project=project)
         require(plan.get("context") == binding["context"], "计划上下文不符 " + item)
     return book
 

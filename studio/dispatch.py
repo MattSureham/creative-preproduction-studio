@@ -106,15 +106,49 @@ def clock_digest(clock):
     return hashlib.sha256(json.dumps(clock, sort_keys=True).encode()).hexdigest()
 
 
-def asset_context(folder, run, item, refs):
+def profile_digest(book):
+    """绑定会影响画面和交接的规格，允许润色名称和排版说明。"""
+    style, production = book["style"], book["production"]
+    keys = ("id", "version", "width", "height", "rows", "columns", "fps", "reading")
+    if not (
+        all(type(production[k]) is int for k in keys if k not in ("id", "reading"))
+        and production["rows"] == production["columns"] == 2
+        and production["width"] == production["height"] >= 1024
+        and production["fps"] > 0
+        and production["version"] > 0
+        and type(style["version"]) is int
+        and style["version"] > 0
+        and isinstance(style["principles"], list)
+        and all(isinstance(v, str) and v.strip() for v in style["principles"])
+    ):
+        raise ValueError("四格制作规格或视觉风格错误")
+    selected = {
+        "style": {k: style[k] for k in ("id", "version", "principles")},
+        "production": {k: production[k] for k in keys},
+    }
+    return hashlib.sha256(json.dumps(selected, sort_keys=True).encode()).hexdigest()
+
+
+def check_profiles(book, run, *, bind=False):
+    digest = profile_digest(book)
+    if bind and "profile_binding" not in run:
+        run["profile_binding"] = dict(sha256=digest, bound_at=now(), prior_calls=run["count"])
+    if run.get("profile_binding", {}).get("sha256", digest) != digest:
+        raise ValueError("视觉原则或制作规格与本批次不符，请恢复原配置或另开批次")
+    return digest
+
+
+def asset_context(folder, run, item, refs, *, bind=False, book=None, project=None):
     """漫画的每个计划和回执都绑定当前宇宙、候选分支、视觉与制作配置。"""
     if run.get("mode") != "comic":
         return {}
     context = run["context"]
-    project = read_json(folder / "project.json")
+    project = read_json(folder / "project.json") if project is None else project
     if project.get("comic") != context:
         raise ValueError("创作上下文已改变，必须另开批次")
-    book = read_json(folder / "book.json")
+    if book is None:
+        book = read_json(folder / "book.json")
+        check_profiles(book, run, bind=bind)
     if (
         any(book[key]["id"] != context[key] for key in ("universe", "style", "production"))
         or book["universe"]["branch"] != context["branch"]
@@ -144,7 +178,9 @@ def plan_request(folder, item, refs, kind="expand"):
         if not path.is_file() or path.is_symlink() or not path.read_text().strip():
             raise ValueError("先保存非空提示词到 inputs/" + item + ".txt")
         row = dict(
-            refs=list(refs), input_sha256=checksum(path), **asset_context(folder, run, item, refs)
+            refs=list(refs),
+            input_sha256=checksum(path),
+            **asset_context(folder, run, item, refs, bind=True),
         )
         if item in plan:
             if row != plan[item]:
@@ -174,7 +210,7 @@ def reserve(batch, item, refs=None, root=ROOT):
         planned = run.get("plan", {}).get(item)
         if not planned or item not in run["queue"]:
             raise ValueError("未排入清单或参考图尚未就绪")
-        binding = asset_context(folder, run, item, planned["refs"])
+        binding = asset_context(folder, run, item, planned["refs"], bind=True)
         if binding and planned.get("context") != binding["context"]:
             raise ValueError("请求不属于当前创作上下文")
         path = folder / "inputs" / (item + ".txt")

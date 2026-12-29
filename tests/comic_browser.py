@@ -51,6 +51,8 @@ def fixture(root):
     p["alternates"] = ["B1-01"]
     write(d / "project.json", p)
     b = read_json(d / "book.json")
+    b["style"]["principles"] = ["隔离的风格原则"]
+    b["production"]["fps"] = 30
     b.update(
         facts=[dict(id="F1", title="试验", text="没有自动确认")],
         sets=[dict(id="T1", name="室内", description="测试场景")],
@@ -236,7 +238,20 @@ def reuse(browser, root, source, report):
     context = read_json(source / "run.json")["context"]
     brief = root / "reuse.md"
     brief.write_text("一次隔离的续作演练")
-    create("QAnew", brief, root, context=context)
+    create("QAsame", brief, root, context=context)
+    try:
+        attach(root / "batches/QAsame", source, report)
+        raise AssertionError("编号相同的实际配置不相容")
+    except ValueError as exc:
+        assert "实际视觉原则或制作规格不相容" in str(exc)
+    assert "library" not in read_json(root / "batches/QAsame/run.json")
+    first = create("QAnew", brief, root, context=context, profiles_from=source.name)
+    assert first == create("QAnew", brief, root, context=context, profiles_from=source.name)
+    dst_book = read_json(root / "batches/QAnew/book.json")
+    assert dst_book["style"]["principles"] == ["隔离的风格原则"]
+    assert dst_book["production"]["fps"] == 30
+    assert not any(dst_book[k] for k in ("facts", "series", "sets", "props", "stories"))
+    assert not first["completed"] and not first["scope"]["cast"] and "library" not in first
     create("QAbad", brief, root, context=dict(context, style="incompatible"))
     try:
         attach(root / "batches/QAbad", source, report)
@@ -277,7 +292,7 @@ def reuse(browser, root, source, report):
     assert not errors, errors
     p.context.close()
     verify_seal(source)
-    print("QA · 同分支引用只读且不重复计费，跨风格拒绝，来源与正式设定可见", flush=True)
+    print("QA · 按委托复制两份配置，跨风格或同号异规均拒绝。只读挂接正式资料不重复计费", flush=True)
 
 
 def printed_pages(p):
