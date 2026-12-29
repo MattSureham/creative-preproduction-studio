@@ -25,20 +25,314 @@
     "cast": [
       "M01"
     ],
-    "stories": []
+    "stories": [
+      "E01"
+    ],
+    "sets": [
+      "L01"
+    ],
+    "props": [
+      "V01"
+    ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 0,
-  "attempts": [],
-  "completed": [],
-  "plan": {},
+  "count": 6,
+  "attempts": [
+    {
+      "no": 1,
+      "item": "M01-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T06:55:19.820320Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Create ONE exceptional original character key visual, square 1:1, a tactile cinematic animated feature still with exquisite 3D grooming and subtle acting. A tiny adult rosy moth who takes night duty VERY seriously. Entire character centered with breathing room, three quarter view at her own eye level on a smooth honey-oak window ledge, a matte blue green wall far behind her softly out of focus. Distinctive triangular silhouette, a folded pair of dusty raspberry pink velvet wings like a little triangular cape reaching the ground, each with a single bold buttercream crescent inlay. A huge ruff of feathery pale lemon down just under her cheeks, a narrower acorn shaped body. Pale ivory fuzzy face, dark brown expressive oval eyes with a warm lower iris and slightly heavy upper lids, not huge saucers. Tiny curved unamused mouth, two prominent dark plum fern-shaped antennae curling outwards. Stylized four-limb mascot: just two short brown mitten arms and two little brown boot-shaped feet. No other legs. Both feet firmly on the wood, proud little stance, curious raised brow, one mitten on her hip, the other lifted with a businesslike wave. No clothes, no props. Warm evening rim light from left makes the antennae glow against a cool teal blur, creamy soft key light, gentle contact shadow, beautifully dimensional handmade miniature realism, not a flat drawing or a doll. One figure only, no labels, absolutely no text, speech bubbles, borders, letters, watermark, logo or other subjects.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/M01-01-v01.png",
+      "sha256": "6792b16a0b1680c71b3a2942ba8e934638179fd2a17f55e066e5f3fb75cdbf2f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2380500,
+      "returned_at": "2026-12-29T06:55:57Z",
+      "verified_at": "2026-12-29T06:55:57.392810Z"
+    },
+    {
+      "no": 2,
+      "item": "V01-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:02:03.262730Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: product-mockup. One iconic recurring prop in a beautifully art-directed animated miniature kitchen at NIGHT. At insect ankle level looking straight along a honey-oak window ledge toward a matte mint-green enamel circular desk lamp BASE, occupying the right half of the frame, with a slender mint stem rising to the top edge. This is a CLOSEUP of the low round drum base ONLY, the lampshade is far above picture and the lamp is SWITCHED OFF. Its curved vertical front side has just one tiny glowing round golden-amber indicator light (a pinhead of about one tenth the height of the base), halfway up the curved wall. It casts a small pool of amber on the wood just below. NO markings, buttons, holes or switches. Floor fills bottom third, leave clean open area on the left. The out of focus blue-night window with a few distant cool bokeh lights frames the background. Indirect cool moonlight, deep atmospheric turquoise and cobalt, warm pinpoint contrast. No living subject, no eyes, no face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/V01-01-v01.png",
+      "sha256": "e4c42c7608cac1120c06ef213a384093dd8797422efbf95cf4d14df42727f4e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1750421,
+      "returned_at": "2026-12-29T07:03:29Z",
+      "verified_at": "2026-12-29T07:03:30.029521Z"
+    },
+    {
+      "no": 3,
+      "item": "E01-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:03:46.628396Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 is the night windowsill set and real scale reference: keep the same matte mint pedestal, its ONE tiny glowing yellow amber indicator on its front side, cool cobalt night glass and honey oak wood. The pedestal's side wall is about as tall as the standing moth's face. No light from lamp above. Amber light from the dot and cool blue rim light model the character.  OPENING wide shot. Compose the moth tiny on the LEFT third walking briskly to the right towards the single glowing dot. Match the framing in image 2, with only a little more space to the left. Camera at moth eye level. Moth entirely visible, including both feet, one held up mid-step, seen in 3/4 SIDE VIEW. She has just noticed the dot, suddenly stops to peer down at it in surprise with raised brows and slightly parted lips, both arms swinging. None of the poses from the portrait. Clear readable silhouette, moth including her antennae covers about 43 percent of picture height, very much smaller than lamp. The lake of warm reflection leads to her. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/V01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E01-01-v01.png",
+      "sha256": "3c330df032351e8d012baf3c0fa0e455da728b0087fed15a33324c446e8a958f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1932441,
+      "returned_at": "2026-12-29T07:04:42Z",
+      "verified_at": "2026-12-29T07:04:42.773144Z"
+    },
+    {
+      "no": 4,
+      "item": "E01-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:05:04.723683Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 is our opening wide shot. Make the NEXT moment on that exact ledge. Keep the mint lamp BASE on the right, moth on the left, and its ONLY amber light dot partway up the curved front. Maintain their relative scale and light sources. A different camera setup: medium close two-shot at the amber dot's level. Push in. She has marched right up to the glowing indicator. Moth fills left two thirds. She confidently tilts her chin up and raises ONE small mitten PALM UP just underneath the amber light. The orange glow lights her palm, eyes meeting the dot, other mitten planted on her hip, one arched brow, a proud conspiratorial half-smile. Both feet planted. Warmth reflected in her face, backlit by the blue night, tight on her attitude and the glowing spark. The stem may be out of shot. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E01-02-v01.png",
+      "sha256": "ae8208aed539ed60c84c28bf65ac2b3a12c9648b9b0b003d7ea65cfb70ce22d4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2438753,
+      "returned_at": "2026-12-29T07:06:07Z",
+      "verified_at": "2026-12-29T07:06:08.058962Z"
+    },
+    {
+      "no": 5,
+      "item": "E01-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:06:17.220502Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 is our opening wide shot. Make the NEXT moment on that exact ledge. Keep the mint lamp BASE on the right, moth on the left, and its ONLY amber light dot partway up the curved front. Maintain their relative scale and light sources. SLEEPINESS wins: extremely expressive macro CLOSEUP, a completely new framing. Her ivory face and giant lemon ruff occupy almost all the frame, tipped downward, chin has sunk into her own fur collar. Both feathery antennae are drooping with gravity on each side like wilted plants. One eyelid fully shut, the other eye a tiny stubborn slit still trying to keep watch. Tiny mouth slack. Amber light from lower camera right reflects softly up under her face. Only a blurred amber pinpoint against a mint blur in the lower right. No need to see her lower body or feet. Antenna tips visible to left and right of her face, night blue behind her. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E01-03-v01.png",
+      "sha256": "7732d3eee8fa7247ebc2db32d0a383ac50d9788f277e6faca4ae2470fc86b371",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2559313,
+      "returned_at": "2026-12-29T07:07:06Z",
+      "verified_at": "2026-12-29T07:07:06.671840Z"
+    },
+    {
+      "no": 6,
+      "item": "E01-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:07:17.211855Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 is our opening wide shot. Make the NEXT moment on that exact ledge. Keep the mint lamp BASE on the right, moth on the left, and its ONLY amber light dot partway up the curved front. Maintain their relative scale and light sources. Long after midnight. Quiet punchline. A wider, slightly higher camera, showing the blue-black window, rest of sill. The little moth is now SOUND ASLEEP sitting on her bottom on the ledge, nestled against the front of the lamp base just to the LEFT of the glowing dot. She leans her cheek into her big lemon ruff, eyes fully closed, faint peaceful smile, antennae drooping, both hands folded in lap. Her two little brown boot feet stretched out toward lower right, caught in the pool of golden light from the still glowing indicator. Folded wings drape to left like a blanket. Moth occupies lower middle-left third only. A hint of blue moonlight rims her feathers. All distant house windows outside are now dark. Only this one amber point is still on duty. Wide, tender, leave negative space. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E01-04-v01.png",
+      "sha256": "94fb386c1219cc624f11251084f54baeed93f09a3f412cf7fbad6f0165e2853c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1971887,
+      "returned_at": "2026-12-29T07:08:25Z",
+      "verified_at": "2026-12-29T07:08:26.044207Z"
+    }
+  ],
+  "completed": [
+    "M01-01",
+    "V01-01",
+    "E01-01",
+    "E01-02",
+    "E01-03",
+    "E01-04"
+  ],
+  "plan": {
+    "M01-01": {
+      "refs": [],
+      "input_sha256": "99ce4d0a6238aa2f471298f405836c3bf33b55e1dc534203ccf22f0f9f1ff6af",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "V01-01": {
+      "refs": [],
+      "input_sha256": "cc450c66ed76676e7f717ca344845b38c70a1d544ff39306a244b3c4dfc5b26d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E01-01": {
+      "refs": [
+        "M01-01",
+        "V01-01"
+      ],
+      "input_sha256": "7d77340b0238d8702964e1086dc43e75bbfda7e2e8afca85f51273fb0dae3a6d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E01-02": {
+      "refs": [
+        "M01-01",
+        "E01-01"
+      ],
+      "input_sha256": "295b5ba9a09efb69bf66c16f3c00ef6dda3416f8d8f7d0645e0c2cfca8a8df15",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E01-03": {
+      "refs": [
+        "M01-01",
+        "E01-01"
+      ],
+      "input_sha256": "d85eaff7693935e2b729c46804a02322461e97dd2e38b32e7da7bc0d9d7808e9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E01-04": {
+      "refs": [
+        "M01-01",
+        "E01-01"
+      ],
+      "input_sha256": "bffc892bb51de5bc51b3bfdcd75913a709c7cd40562dc96c696369d5c66963f8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    }
+  },
   "checklist": [
-    "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标"
+    "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标",
+    "E01 你先睡 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T06:54:04.666754Z",
+  "last_check": "2026-12-29T07:08:44.667086Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],

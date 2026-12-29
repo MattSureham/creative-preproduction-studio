@@ -1,0 +1,134 @@
+"""方格漫画的增量结构。原始图与决策存储都沿用首辑工作流。"""
+
+from pathlib import Path
+import re
+
+from catalog import mark, read, require
+from dispatch import asset_context, check_id
+from timing import comic_schedule, root_item
+
+
+def by_id(items, label):
+    lookup = {check_id(item["id"]):item for item in items}
+    require(len(lookup)==len(items), label+"编号重复")
+    return lookup
+
+
+def read_book(folder, project, run):
+    ctx = project["comic"]
+    require(run.get("context")==ctx and ctx["schema"]==1 and ctx["definition"]=="book.json", "宇宙配置与账本不符")
+    require(run["clock"]==comic_schedule(run["clock"]["t0"])==read(folder/"clock.json"), "漫画时钟不符")
+    book = read(folder/"book.json")
+    scope = project["scope"]
+    require(scope["worlds"]==[ctx["universe"]] and book["universe"]["branch"]==ctx["branch"], "宇宙或分支不符")
+    for key in ("universe","production","style"):
+        require(book[key]["id"]==check_id(ctx[key]),key+" 不匹配")
+        mark(book[key])
+    profile = book["production"]
+    require(profile["columns"]==profile["rows"]==2 and profile["width"]==profile["height"]>=1024 and profile["fps"]>0,"四格制作规格错误")
+    require(not book["canonicalAssets"] and not book["canonicalFacts"],"创作批次不能写入人工正式库")
+    for key in ("series","facts","sets","props","stories"):
+        by_id(book[key],key)
+        for record in book[key]:
+            record.setdefault("version",1)
+            require(record["version"]>0, "资料版本号有误")
+            mark(record)
+    for key in ("sets","props"):
+        require(set(by_id(book[key],key))==set(scope.get(key,[])),"场景或道具范围不符")
+    owners=sum((scope.get(k,[]) for k in ("sets","props","cast","stories")),[])
+    require(len(set(owners))==len(owners) and all(re.fullmatch("[a-zA-Z0-9]+",k) for k in owners),"图号空间冲突")
+    for p in book["stories"]:
+        require(p["series"] in by_id(book["series"],"系列") and set(p["cast"])<=set(scope["cast"]),p["id"]+" 创意归属错误")
+    for item,plan in run["plan"].items():
+        binding=asset_context(folder,run,item,plan["refs"])
+        require(plan.get("context")==binding["context"],"计划上下文不符 "+item)
+    return book
+
+
+def episode_data(path, book, ctx):
+    data=read(path)
+    eid=check_id(data["id"])
+    require(path.stem==eid,"单集编号不符")
+    pitches=by_id(book["stories"],"梗概")
+    source=pitches[data["sourceStory"]]
+    require(data["series"]==source["series"] and data["cast"]==source["cast"],"单集与故事不符 "+eid)
+    data["pitch"]=source["logline"]
+    data["accent"]=data.get("accent","#187362")
+    data["fps"]=book["production"]["fps"]
+    data["cover"]=data["highlight"]
+    data["context"]=ctx
+    require(set(data["settings"])<=set(by_id(book["sets"],"场景")) and set(data["props"])<=set(by_id(book["props"],"道具")), "单集缺场景或道具 "+eid)
+    require(data["assumption"].strip() and data["direction"].strip(),"缺少临时假设或导演提示")
+    shots=data.pop("panels")
+    require(shots and len(shots)%4==0,"每页需要四个独立画格")
+    duration=0
+    for n,t in enumerate(shots,1):
+        key=f"{eid}-{n:02}"
+        require(t["id"]==key and type(t["sec"]) is int and t["sec"]>0,"画格顺序或时长有误 "+key)
+        require(t["set"] in data["settings"] and set(t["props"])<=set(data["props"]) and set(t["cast"])<=set(data["cast"]),"画格资产越界 "+key)
+        require(all(t[f].strip() for f in "purpose composition scale angle move action expression emotion sound match entry exit".split()),"缺少视频分镜字段 "+key)
+        for line in t["dialogue"]:
+            require(line["speaker"] in data["cast"]+["旁白","声"] and line["kind"] in ("旁白","对白","独白","拟声") and line["text"].strip(),"台词有误 "+key)
+        t.update(version=t.get("version",data["version"]),story=eid,number=n,start=duration,page=(n-1)//4+1,cell=(n-1)%4+1,context=ctx)
+        mark(t)
+        duration+=t["sec"]
+    require(duration==data["seconds"] and data["cover"] in {t["id"] for t in shots},"总时长或封面不匹配 "+eid)
+    require(set(sum((t["cast"] for t in shots),[]))==set(data["cast"]),"有角色未出场 "+eid)
+    data["shots"]=shots
+    data["frames"]=list(range(1,len(shots)+1))
+    data["pages"]=[mark(dict(id=f"{eid}-P{i//4+1:02}",version=data["version"],episode=eid,number=i//4+1,panels=[t["id"] for t in shots[i:i+4]],sources=[t["revision"] for t in shots[i:i+4]])) for i in range(0,len(shots),4)]
+    return mark(data)
+def inspect_comic(data, run, notes, strict):
+    book=data["book"]
+    pics={x["item"]:x for x in data["images"]}
+    byfile={i["file"]:k for k,i in pics.items()}
+    owners=set(data["project"]["scope"]["cast"]+data["project"]["scope"].get("sets",[])+data["project"]["scope"].get("props",[]))
+    panels={t["id"]:t for s in data["stories"] for t in s["shots"]}
+    profile=book["production"]
+    display=data["project"]["display"]
+    ignored=set(data["project"].get("alternates",[]))
+    for person in data["cast"]:
+        require(person["ref"].startswith(person["id"]+"-"),"角色引用错配")
+    for i in pics.values():
+        require(i.get("context")==run["context"],"原图上下文错误")
+        parent=i["target"].split("-")[0]
+        if parent in owners:
+            continue
+        require(i["target"] in panels, "画格没有对应的分镜 "+i["item"])
+        chosen=display.get(i["target"],i["target"])
+        if chosen!=i["item"]:
+            continue
+        require(chosen not in ignored,"展示版不能标记为备查")
+        require(i["width"]==i["height"]>=profile["width"],"画格须为足尺正方形 "+chosen)
+        inputs=set()
+        def visit(asset):
+            if asset["item"] not in inputs:
+                inputs.add(asset["item"])
+                for ref in asset["refs"]:
+                    visit(pics[byfile[ref]])
+        visit(i)
+        for actor in panels[i["target"]]["cast"]:
+            require(any(k.startswith(actor+"-") for k in inputs),chosen+" 缺少实际角色引用 "+actor)
+    for s in data["stories"]:
+        for page in s["pages"]:
+            keys=[display.get(k,k) for k in page["panels"]]
+            require(len(set(keys))==4,"页面不得复用同一张图")
+            if strict:
+                require(set(keys)<=pics.keys(),"缺少画格 "+page["id"])
+    if strict:
+        require(set(notes)==set(pics) and ignored <= pics.keys(),"图像观察或备查清单不符")
+        require(all(i["ref"] in pics for i in data["cast"]),"缺定妆基准")
+        require(all(s.get("quality","").strip() for s in data["stories"]),"单集还未做连贯性复核")
+
+
+def stats(data):
+    panels=[t for s in data["stories"] for t in s["shots"]]
+    targets={i["target"] for i in data["images"]}
+    ids={p["id"] for p in panels}
+    return dict(universe=data["book"]["universe"]["id"],production=data["book"]["production"]["id"],
+        style=data["book"]["style"]["id"],ideas=len(data["book"]["stories"]),
+        episodes=len(data["stories"]),complete_episodes=sum(all(t["id"] in targets for t in s["shots"]) for s in data["stories"]),
+        pages=sum(all(k in targets for k in p["panels"]) for s in data["stories"] for p in s["pages"]),
+        panels=len(ids & targets),planned_panels=len(panels),panel_files=sum(i["target"] in ids for i in data["images"]),
+        references=sum(len(i["refs"]) for i in data["images"]),
+        seconds=sum(s["seconds"] for s in data["stories"]),canonical_assets=0,canonical_facts=0)

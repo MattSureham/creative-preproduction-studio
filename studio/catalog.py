@@ -96,7 +96,14 @@ def build(folder, full=False, strict=False):
     if "scope" in run and run.get("phase") != "PRODUCE":
         require(scope == run["scope"], "冻结范围变动")
     cast = [mark(read(p)) for p in sorted((folder / "cast").glob("*.json"))]
-    stories = [story_data(p) for p in sorted((folder / "stories").glob("*.json"))]
+    comic = run.get("mode")=="comic"
+    stories_on_disk=sorted((folder/"stories").glob("*.json"))
+    if comic:
+        from comics import read_book, episode_data, inspect_comic
+        book=read_book(folder,project,run)
+        stories=[episode_data(p,book,project["comic"]) for p in stories_on_disk]
+    else:
+        stories=[story_data(p) for p in stories_on_disk]
     images = []
     paths = set()
     sha = set()
@@ -182,7 +189,7 @@ def build(folder, full=False, strict=False):
         if strict:
             require(item in notes and len(desc) == 3 and all(desc), "缺逐图观察 " + item)
             require(
-                root_item(item) in shotids or item.rsplit("-", 1)[0] in castids,
+                comic or root_item(item) in shotids or item.rsplit("-", 1)[0] in castids,
                 "未关联原图 " + item,
             )
         images.append(
@@ -208,7 +215,7 @@ def build(folder, full=False, strict=False):
             set(scope["cast"]) == set(castids) and set(scope["stories"]) == set(sids),
             "范围未完成",
         )
-        for p in cast:
+        for p in ([] if comic else cast):
             require({p["ref"], p["costumeRef"]} <= imageids, "缺角色基准")
         for s in stories:
             require(
@@ -228,7 +235,7 @@ def build(folder, full=False, strict=False):
             == {Path(s).name for s in paths},
             "有未登记原图",
         )
-    return dict(
+    output=dict(
         batch=run["batch"],
         project=project,
         cast=cast,
@@ -241,6 +248,10 @@ def build(folder, full=False, strict=False):
         pending=[r for r in attempts if r["status"] != "success"],
         brief=hashlib.sha256((folder / "brief.md").read_bytes()).hexdigest(),
     )
+    if comic:
+        output["book"]=book
+        inspect_comic(output,run,notes,strict)
+    return output
 
 
 def serialized(data):
