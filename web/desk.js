@@ -203,6 +203,10 @@
     if (!p) return '还没有角色。';
     const e = entry('cast', p.id),
       pics = data.images.filter(i => i.item.startsWith(p.id + '-')).sort((a, b) => a.item.localeCompare(b.item));
+    if (comics) {
+      const rank = i=>i.item===p.ref ? -1 : Number(data.project.alternates?.includes(i.item) || false);
+      pics.sort((a,b)=>rank(a)-rank(b));
+    }
     const picks = compare[p.id] || (compare[p.id] = pics.slice(0, 2).map(i => i.item));
     const col = (i, n) => `<div class="compareItem"><div class="spread"><span class="folio">对照 ${n?'乙':'甲'}</span>
  <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${j.item}　${esc(j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
@@ -215,9 +219,9 @@
  ${pics.length ? `${heading('01','逐图对照','<small>临时参考　'+esc(p.ref)+'　·　换图不会改变审阅状态</small>')}
  <div class="two compare">${picks.map((v,n)=>col(im(v),n)).join('')}</div>
  ${heading('02','全部造型',`<small>${pics.length} 张独立原图</small>`)}
- <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.title)}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
+ <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.title)}${comics&&data.project.alternates?.includes(i.item)?' <small class="ccLabel">备查</small>':''}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
  `:reference(p.ref)?.sourceBatch?'<p class="lead">定妆引用已挂接的正式原件，点击主图查看。</p>':'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
- ${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
+ ${comics?comics.performances(p):''}${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
   }
 
   function storyMenu() {

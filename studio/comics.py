@@ -197,6 +197,20 @@ def inspect_comic(data, run, notes, strict):
                 any(linked.get(k, {}).get("sourceItem", k).startswith(actor + "-") for k in inputs),
                 chosen + " 缺少实际角色引用 " + actor,
             )
+    # 推荐表演只引用本分支正在展示的实际画格，不改写角色版本或增加原图数。
+    for actor, picks in book.get("performances", {}).items():
+        require(actor in {p["id"] for p in data["cast"]}, "表演角色未登记")
+        require(len(set(p["panel"] for p in picks)) == len(picks), "表演选段重复")
+        for pick in picks:
+            panel = pick["panel"]
+            require(
+                panel in panels
+                and actor in panels[panel]["cast"]
+                and display.get(panel, panel) in pics
+                and pick["label"].strip()
+                and pick["direction"].strip(),
+                "表演选段缺原图、角色或演出说明 " + panel,
+            )
     for category, key in [("sets", "set"), ("props", "props")]:
         for row in book[category]:
             for guide in row.get("guides", []):
@@ -247,6 +261,7 @@ def stats(data):
         alternates=len(data["project"].get("alternates", [])),
         locations=len(data["book"]["sets"]),
         props=len(data["book"]["props"]),
+        acting_examples=sum(len(v) for v in data["book"].get("performances", {}).values()),
         reviewed_by_agent=sum(bool(s.get("quality")) for s in data["stories"]),
         canonical_assets=0,
         canonical_facts=0,

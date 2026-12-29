@@ -214,3 +214,7 @@
   .reading.fit .actions { gap:12px }
   .reading.fit .outline { padding:6px 13px }
 }
+.comicMode .ccActing { margin:24px 0 }
+.ccActing h3 { font-size:18px; margin:12px 0 2px; line-height:1.4 }
+.ccActing .picture { border-radius:8px }
+.ccActing .more { font-size:13px }

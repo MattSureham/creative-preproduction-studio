@@ -101,6 +101,22 @@ const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).j
     return `<section class="productionInfo">${dl([['比例',esc(p.scale)],['习惯',esc(p.habit)],['声音',esc(p.voice)],['能拍什么',esc(p.engine)]])}
       <div class="links">${anchor('story/'+p.id,'按角色读漫画 ↗','outline')}${anchor('pitch/'+p.id,'相关创意 ↗','outline')}</div></section>`;
   }
+  function performances(p) {
+    const picks = b.performances?.[p.id];
+    if (!picks?.length) return '';
+    const shots = map(eps.flatMap(s=>s.shots));
+    return `<section class="ccActing">
+      ${heading('','表演选段',label('取自漫画　·　沿用画格原图'))}
+      <div class="ccGrid">${picks.map(x=>{
+        const t=shots.get(x.panel), s=episodes.get(t.story);
+        return `<article>
+          ${picture(frame(x.panel),'ccPanel')}
+          <h3>${esc(x.label)}</h3>
+          <p>${esc(x.direction)}</p>
+          <div class="tileEnd">${anchor('shots/'+s.id+'/'+t.number,esc(s.title)+'　·　'+pad(t.number)+' ↗','more')}</div>
+        </article>`;
+      }).join('')}</div></section>`;
+  }
   function home(){
     const lead=finished[0]||eps[0], img=lead&&frame(lead.id+'-02')||lead&&cover(lead)||reference(cast[0]?.ref);
     const path=lead?'story/'+lead.id:'cast';
@@ -279,5 +295,5 @@ function world(id) {
     control.setAttribute('aria-pressed',String(lettering));
     return true;
   }
-  return {key, matches, nav, section, scopes, profile, title, render, act, relations, externalLinks};
+  return {key, matches, nav, section, scopes, profile, performances, title, render, act, relations, externalLinks};
 }

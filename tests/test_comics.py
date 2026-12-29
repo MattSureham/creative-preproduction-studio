@@ -120,6 +120,28 @@ class Productions(unittest.TestCase):
                     picture["context"]["branch"] = "broken"
                 inspect_comic(data, self.ledger, self.notes, False)
 
+    def test_performance_requires_in_frame_actor_and_active_panel(self):
+        import copy
+
+        from comics import inspect_comic
+
+        for actor, picks in (
+            ("M01", ["E01-01"]),
+            ("D03", ["E01-01"]),
+            ("M01", ["E01-01", "E01-01"]),
+            ("M01", ["M01-01"]),
+            ("M01", ["NONE"]),
+        ):
+            data = copy.deepcopy(self.graph)
+            data["book"]["performances"] = {
+                actor: [dict(panel=key, label="姿势", direction="动作") for key in picks]
+            }
+            if actor == "M01" and picks == ["E01-01"]:
+                inspect_comic(data, self.ledger, self.notes, False)
+            else:
+                with self.assertRaises(ValueError):
+                    inspect_comic(data, self.ledger, self.notes, False)
+
     def test_change_to_active_image_versions_all_parents(self):
         from comics import episode_data
 

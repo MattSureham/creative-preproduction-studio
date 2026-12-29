@@ -341,6 +341,19 @@ def inspect_real(browser, entry):
         amount = len([k for k in keys if k.startswith(person["id"] + "-")])
         assert p.locator(".looks article").count() == amount
         assert p.locator(".bioCover").get_attribute("data-val") == person["ref"]
+        if amount and person["ref"] in files:
+            assert p.locator(".comparePic").first.get_attribute("data-val") == person["ref"]
+        selected = data["book"].get("performances", {}).get(person["id"], [])
+        track = p.locator(".ccActing article")
+        assert track.count() == len(selected)
+        for idx, item in enumerate(selected):
+            panel = item["panel"]
+            expected_item = data["project"]["display"].get(panel, panel)
+            tile = track.nth(idx)
+            assert tile.locator("button").get_attribute("data-val") == expected_item
+            ep, number = panel.split("-")
+            assert tile.locator("a").get_attribute("href").endswith(f"/shots/{ep}/{int(number)}")
+            assert item["direction"] in tile.inner_text()
     for s in data["stories"]:
         eid = s["id"]
         done = True
