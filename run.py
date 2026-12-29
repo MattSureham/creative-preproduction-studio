@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "studio"))
-from catalog import index_current
+from catalog import index_current, reader_current
 from comics import new_context, stats
 from dispatch import ROOT, directory, fail, plan_request, read_json, reserve
 from timing import now, wait_seconds
@@ -153,6 +153,9 @@ def main(argv=None):
         current = index_current(folder, data)
         if sealed and not current:
             raise ValueError("交付索引与原始数据不一致")
+        detail = {}
+        if "book" in data:
+            detail = dict(comic=stats(data), reader_current=reader_current(folder, data))
         image_ids = {i["target"] for i in data["images"]}
         cast_counts = {
             c["id"]: sum(i["item"].startswith(c["id"] + "-") for i in data["images"])
@@ -165,7 +168,7 @@ def main(argv=None):
             dict(
                 batch=a.batch,
                 sealed=sealed,
-                **(dict(comic=stats(data)) if "book" in data else {}),
+                **detail,
                 index_current=current,
                 cast=len(data["cast"]),
                 images=len(data["images"]),

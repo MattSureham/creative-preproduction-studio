@@ -250,6 +250,42 @@ class Productions(unittest.TestCase):
         self.assertEqual(counts["direct_all"] - 1, changed["direct_all"])
         self.assertEqual(counts["indirect_needed"] + 1, changed["indirect_needed"])
 
+    def test_reader_check_detects_an_earlier_edition_without_updating_it(self):
+        from catalog import reader_current
+        from reader import reader
+
+        with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+            folder = Path(tmp)
+            p = folder / "reader.html"
+            self.assertFalse(reader_current(folder, self.graph))
+            self.assertFalse(p.exists())
+            text = reader(self.graph)
+            p.write_text(text)
+            self.assertTrue(reader_current(folder, self.graph))
+            previous = text.replace("E03-01-v02.png", "E03-01-v01.png")
+            self.assertNotEqual(previous, text)
+            p.write_text(previous)
+            self.assertFalse(reader_current(folder, self.graph))
+            self.assertEqual(p.read_text(), previous)
+
+    def test_missing_selected_revision_does_not_count_the_old_panel(self):
+        import copy
+
+        from comics import stats
+
+        data = copy.deepcopy(self.graph)
+        complete = stats(data)
+        # 模拟组装中的第三版。前两版仍在，可能还被后续画格用作参考。
+        story = next(s for s in data["stories"] if s["id"] == "E03")
+        data["project"]["display"]["E03-01"] = "E03-01_r3"
+        story["shots"][0]["art"] = {"item": "E03-01_r3", "sha256": None}
+        part = stats(data)
+        for key in ("complete_episodes", "pages", "panels"):
+            self.assertEqual(part[key], complete[key] - 1)
+        self.assertEqual(part["panel_files"], complete["panel_files"])
+        self.assertEqual(sum(part["panel_resolutions"].values()), part["panels"])
+        self.assertEqual(complete["planned_panels"], part["planned_panels"])
+
     def test_reader_has_four_independent_targets_per_page(self):
         from reader import reader
 

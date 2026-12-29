@@ -274,6 +274,14 @@ def index_current(folder, data):
     return out.is_file() and out.read_text(encoding="utf-8") == serialized(data)
 
 
+def reader_current(folder, data):
+    """连续阅读本独立于审阅索引，检查时不尝试重建。"""
+    from reader import reader
+
+    pages = folder / "reader.html"
+    return pages.is_file() and pages.read_text(encoding="utf-8") == reader(data)
+
+
 def publish(folder, root=ROOT, **kwargs):
     data = build(folder, **kwargs)
     out = folder / "catalog.js"

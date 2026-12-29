@@ -337,25 +337,36 @@ def reference_usage(data):
 
 def stats(data):
     panels = [t for s in data["stories"] for t in s["shots"]]
-    targets = {i["target"] for i in data["images"]}
     ids = {p["id"] for p in panels}
+    originals = {i["item"]: i for i in data["images"]}
+    # 仅计入当前选用的画格。未完成的单集和未选用的修订仍保留单独计数。
+    selected = {
+        t["id"]: originals[t["art"]["item"]] for t in panels if t["art"]["item"] in originals
+    }
+    sizes = {}
+    for image in selected.values():
+        dimensions = f"{image['width']}x{image['height']}"
+        sizes[dimensions] = sizes.get(dimensions, 0) + 1
     return dict(
         universe=data["book"]["universe"]["id"],
         production=data["book"]["production"]["id"],
         style=data["book"]["style"]["id"],
         ideas=len(data["book"]["stories"]),
         episodes=len(data["stories"]),
-        complete_episodes=sum(all(t["id"] in targets for t in s["shots"]) for s in data["stories"]),
-        pages=sum(
-            all(k in targets for k in p["panels"]) for s in data["stories"] for p in s["pages"]
+        complete_episodes=sum(
+            all(t["id"] in selected for t in s["shots"]) for s in data["stories"]
         ),
-        panels=len(ids & targets),
+        pages=sum(
+            all(k in selected for k in p["panels"]) for s in data["stories"] for p in s["pages"]
+        ),
+        panels=len(selected),
+        panel_resolutions=sizes,
         planned_panels=len(panels),
         panel_files=sum(i["target"] in ids for i in data["images"]),
         references=sum(len(i["refs"]) for i in data["images"]),
         reference_usage=reference_usage(data),
         seconds=sum(
-            s["seconds"] for s in data["stories"] if all(t["id"] in targets for t in s["shots"])
+            s["seconds"] for s in data["stories"] if all(t["id"] in selected for t in s["shots"])
         ),
         planned_seconds=sum(s["seconds"] for s in data["stories"]),
         alternates=len(data["project"].get("alternates", [])),
