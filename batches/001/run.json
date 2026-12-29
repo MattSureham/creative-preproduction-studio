@@ -1415,6 +1415,80 @@
       "bytes": 2479355,
       "returned_at": "2026-12-29T05:07:17Z",
       "verified_at": "2026-12-29T05:07:17.410866Z"
+    },
+    {
+      "no": 58,
+      "item": "D-12_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T05:07:46.048245Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Image 1 is a single beautiful wide 16:9 painting to edit. Image 2 is ONLY the close-up reference for the simple little strokes on its central wooden measuring strip. Produce one precise continuity correction to image 1 keeping every other pixel visually unchanged. In the extremely NARROW vertical light wood strip EXACTLY between the two heads, erase the three colored lines. In that SAME THIN SPACE, just below the upper screw and just around the tops of their heads, paint the same two rows of little freehand crayon marks as image 2: small BLUE horizontal dashes on the RIGHT half of the strip near its very TOP, FAINTER at the top, darkest at the bottom of this short cluster. Small RED horizontal dashes on the LEFT half running DOWNWARDS from where the lowest blue meets the highest red, gradually lighter down the strip and ending behind their shoulders. Only ONE of the red strokes at the very top of the red group joins the blue group. No red above blue, no other marks. The wood stays exactly the same narrow width. No text, diagrams, numbers, no added hands. Do NOT zoom in. Preserve especially their exact profiles, positions, expressions, pencil, costumes, the near-level heads, the horizontal stripe of light, negative space and the natural pink gouache texture from image 1. Deliver the original wide film shot with only that tiny continuity detail improved.",
+      "refs": [
+        "originals/D-12-v01.png",
+        "originals/D-06-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-12-v02.png",
+      "sha256": "52c2b0caf639e62dcd84b301e63d017cc0e02831f52b7616d4453ca3d8e68733",
+      "format": "PNG",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2509026,
+      "returned_at": "2026-12-29T05:10:31Z",
+      "verified_at": "2026-12-29T05:10:31.166830Z"
+    },
+    {
+      "no": 59,
+      "item": "D-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T05:10:37.237869Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Edit the original wide 16:9 winter film frame in image 1 in exactly two small places for continuity. Keep it a full wide shot, never a close-up. A. The slim light pine strip on the LEFT jamb of the central doorway needs the same height marks as the detail in image 2, scaled down to fit. Replace the old markings on image 1. All blue pencil dashes are on the RIGHT half at the very TOP of the strip. A longer group of little short red dashes descends below them on the LEFT half. The lowest blue meets the highest red. All the other lines are half the width of that thin wood strip, not across it. No numbers. Do not change its width, no added hands. B. The pine toolbox on the floor at lower left is too short. Make the same box LONGER horizontally by about one third, reaching further LEFT to the wall and further RIGHT by her boots. Keep two dark brass clasps, and keep her fingers around its single brown leather handle. Same HEIGHT, just longer by one third. Keep everything else EXACTLY as image 1: identical faces, clothes, her stance and reaching arm, the old man's red basin, snow truck in the window, open door, hanging coat, light and shadows, full room perspective and warm natural dry gouache brushwork. No labels, extra objects or figures.",
+      "refs": [
+        "originals/D-01-v01.png",
+        "originals/D-06-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-01-v02.png",
+      "sha256": "e638ac2225b96d1968573fb31f57eebe86ab0606927117a27db44cfa5ed018b4",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2687232,
+      "returned_at": "2026-12-29T05:12:11Z",
+      "verified_at": "2026-12-29T05:12:11.811701Z"
+    },
+    {
+      "no": 60,
+      "item": "C01-07_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T05:12:17.233401Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Correct a single tiny wardrobe detail in this exact vertical full-body gouache character painting. Erase the ONE small yellow triangular patch that is currently visible on the blue breast pocket on the LEFT side of the PICTURE. Restore just that postage-stamp sized area with ordinary dark indigo pocket fabric, same seams, same wet flecks, blue denim texture. This detail belongs on the far side and would be completely covered by her gripping hand and rain cape in this pose. NO visible yellow triangle anywhere. The mustard yellow rain cape must stay in full exactly as it is. Keep her exact face, LEFT eye mole, two red clips, freckles, necklace and brass key, grip, film canister, whole body, boot soles, framing, colors, rain-streaked storm sky and warm paper border unchanged. Do not flip, crop, move or redesign anything else. No lettering.",
+      "refs": [
+        "originals/C01-07-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-07-v02.png",
+      "sha256": "0faa8825559b554046c525c59793495ca5405992249bd38b8f9d4858141b1d73",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 2614584,
+      "returned_at": "2026-12-29T05:14:37Z",
+      "verified_at": "2026-12-29T05:14:37.801985Z"
     }
   ],
   "current": "待选下一项",
@@ -1475,19 +1549,18 @@
     "A-04_r2",
     "B-15_r2",
     "B-01_r2",
-    "B-18_r3"
-  ],
-  "state": "ACTIVE",
-  "count": 57,
-  "phase": "PRODUCE",
-  "last_check": "2026-12-29T05:07:39.795706Z",
-  "unresolved": [],
-  "blocked": [],
-  "queue": [
+    "B-18_r3",
     "D-12_r2",
     "D-01_r2",
     "C01-07_r2"
   ],
+  "state": "ACTIVE",
+  "count": 60,
+  "phase": "PRODUCE",
+  "last_check": "2026-12-29T05:14:56.766713Z",
+  "unresolved": [],
+  "blocked": [],
+  "queue": [],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
     "cast": [
@@ -1518,7 +1591,10 @@
     "隔离测试验证审阅持久化、归档、恢复和模拟超时",
     "A/B/C/D 四案共 29 个独立关键镜号，建立、选择与后果均有图",
     "三人各有定妆、全身、侧脸、表情、动作与道具六张原图",
-    "首页、逐镜与两镜对照在断网环境通过 Chrome 核验"
+    "首页、逐镜与两镜对照在断网环境通过 Chrome 核验",
+    "每人七种用途，雨季巡演及工坊休装已齐",
+    "逐张目检并完整解码 60 张原图，9 个图号共追加 10 版，逐图写入改进与连戏注意",
+    "B-18 三级版本按实际输入追溯，单镜与单人归档、改稿回溯及批次隔离用临时样本通过"
   ],
   "plan": {
     "C01-01": {

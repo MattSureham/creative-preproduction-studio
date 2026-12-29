@@ -31,7 +31,9 @@ window.STUDIO.push({
    "A-01": "A-01_r2",
    "A-04": "A-04_r2",
    "B-15": "B-15_r2",
-   "B-01": "B-01_r2"
+   "B-01": "B-01_r2",
+   "D-12": "D-12_r2",
+   "D-01": "D-01_r2"
   }
  },
  "cast": [
@@ -3632,6 +3634,98 @@ window.STUDIO.push({
    "revision": "c6bb22b125b799816dde497f8132065058db6cf2c911fef9022e8da275f33aff",
    "version": 3,
    "target": "B-18"
+  },
+  {
+   "no": 58,
+   "item": "D-12_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T05:07:46.048245Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Image 1 is a single beautiful wide 16:9 painting to edit. Image 2 is ONLY the close-up reference for the simple little strokes on its central wooden measuring strip. Produce one precise continuity correction to image 1 keeping every other pixel visually unchanged. In the extremely NARROW vertical light wood strip EXACTLY between the two heads, erase the three colored lines. In that SAME THIN SPACE, just below the upper screw and just around the tops of their heads, paint the same two rows of little freehand crayon marks as image 2: small BLUE horizontal dashes on the RIGHT half of the strip near its very TOP, FAINTER at the top, darkest at the bottom of this short cluster. Small RED horizontal dashes on the LEFT half running DOWNWARDS from where the lowest blue meets the highest red, gradually lighter down the strip and ending behind their shoulders. Only ONE of the red strokes at the very top of the red group joins the blue group. No red above blue, no other marks. The wood stays exactly the same narrow width. No text, diagrams, numbers, no added hands. Do NOT zoom in. Preserve especially their exact profiles, positions, expressions, pencil, costumes, the near-level heads, the horizontal stripe of light, negative space and the natural pink gouache texture from image 1. Deliver the original wide film shot with only that tiny continuity detail improved.",
+   "refs": [
+    "originals/D-12-v01.png",
+    "originals/D-06-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-12-v02.png",
+   "sha256": "52c2b0caf639e62dcd84b301e63d017cc0e02831f52b7616d4453ca3d8e68733",
+   "format": "PNG",
+   "width": 1671,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2509026,
+   "returned_at": "2026-12-29T05:10:31Z",
+   "verified_at": "2026-12-29T05:10:31.166830Z",
+   "title": "比高 · 红蓝接成一笔",
+   "observed": "第一版横贯木条的三道线改成了左红右蓝，最深的两笔刚好接上。小寒左、父亲右，横光停在眉间。肩背靠拢，两双眼睛却越看越远。",
+   "issue": "蓝杠少了一道，红蓝交点偏低。实物照 D-06 留四笔蓝，交点应与女儿压平卷发后的头顶齐。肩高处的圆点作旧孔，固定钉仍在两端。",
+   "revision": "52c2b0caf639e62dcd84b301e63d017cc0e02831f52b7616d4453ca3d8e68733",
+   "version": 2,
+   "target": "D-12"
+  },
+  {
+   "no": 59,
+   "item": "D-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T05:10:37.237869Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Edit the original wide 16:9 winter film frame in image 1 in exactly two small places for continuity. Keep it a full wide shot, never a close-up. A. The slim light pine strip on the LEFT jamb of the central doorway needs the same height marks as the detail in image 2, scaled down to fit. Replace the old markings on image 1. All blue pencil dashes are on the RIGHT half at the very TOP of the strip. A longer group of little short red dashes descends below them on the LEFT half. The lowest blue meets the highest red. All the other lines are half the width of that thin wood strip, not across it. No numbers. Do not change its width, no added hands. B. The pine toolbox on the floor at lower left is too short. Make the same box LONGER horizontally by about one third, reaching further LEFT to the wall and further RIGHT by her boots. Keep two dark brass clasps, and keep her fingers around its single brown leather handle. Same HEIGHT, just longer by one third. Keep everything else EXACTLY as image 1: identical faces, clothes, her stance and reaching arm, the old man's red basin, snow truck in the window, open door, hanging coat, light and shadows, full room perspective and warm natural dry gouache brushwork. No labels, extra objects or figures.",
+   "refs": [
+    "originals/D-01-v01.png",
+    "originals/D-06-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-01-v02.png",
+   "sha256": "e638ac2225b96d1968573fb31f57eebe86ab0606927117a27db44cfa5ed018b4",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2687232,
+   "returned_at": "2026-12-29T05:12:11Z",
+   "verified_at": "2026-12-29T05:12:11.811701Z",
+   "title": "空间 · 木箱伸到靴边",
+   "observed": "相比初版，地上的长箱明显加长，双搭扣、皮提手和父亲让路的手势都在。粉墙空印与窗外红车交代搬家。门框左柱出现了左红右蓝两组短线。",
+   "issue": "最上方的红线仍比最下方的蓝线矮一格。远景只看分列，刻度对齐看 D-06。箱把手稍微偏右，实物按净长九十二厘米、提手居中准备。",
+   "revision": "e638ac2225b96d1968573fb31f57eebe86ab0606927117a27db44cfa5ed018b4",
+   "version": 2,
+   "target": "D-01"
+  },
+  {
+   "no": 60,
+   "item": "C01-07_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T05:12:17.233401Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Correct a single tiny wardrobe detail in this exact vertical full-body gouache character painting. Erase the ONE small yellow triangular patch that is currently visible on the blue breast pocket on the LEFT side of the PICTURE. Restore just that postage-stamp sized area with ordinary dark indigo pocket fabric, same seams, same wet flecks, blue denim texture. This detail belongs on the far side and would be completely covered by her gripping hand and rain cape in this pose. NO visible yellow triangle anywhere. The mustard yellow rain cape must stay in full exactly as it is. Keep her exact face, LEFT eye mole, two red clips, freckles, necklace and brass key, grip, film canister, whole body, boot soles, framing, colors, rain-streaked storm sky and warm paper border unchanged. Do not flip, crop, move or redesign anything else. No lettering.",
+   "refs": [
+    "originals/C01-07-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C01-07-v02.png",
+   "sha256": "0faa8825559b554046c525c59793495ca5405992249bd38b8f9d4858141b1d73",
+   "format": "PNG",
+   "width": 1024,
+   "height": 1536,
+   "mode": "RGB",
+   "bytes": 2614584,
+   "returned_at": "2026-12-29T05:14:37Z",
+   "verified_at": "2026-12-29T05:14:37.801985Z",
+   "title": "雨季巡演 · 斗篷下的胸袋",
+   "observed": "本人右胸袋恢复为一整块靛蓝布，左袋被手和斗篷挡住。双夹、眼下痣、铜钥匙都还在。手里的旧片盒沉，油布下沿轻，和全身工装稿能看出同一个人的重心。",
+   "issue": "脸和颈侧的雨点比初版密，眉头更紧。披风扣合时别让钥匙压在扣缝里。保留这版的衣袋位置，人物身高仍依全身定妆。",
+   "revision": "0faa8825559b554046c525c59793495ca5405992249bd38b8f9d4858141b1d73",
+   "version": 2,
+   "target": "C01-07"
   }
  ],
  "clock": {
@@ -3643,7 +3737,7 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 57,
+ "requests": 60,
  "limit": 100,
  "pending": [],
  "brief": "d9ac1ec0a45003e6a2a286b4aa016191a101c900f13b87c917e0c4a8082bd6cd"
