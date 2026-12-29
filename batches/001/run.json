@@ -258,7 +258,7 @@
       "item": "B-12",
       "attempt": 1,
       "called_at": "2026-12-29T03:10:01.723Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -268,11 +268,85 @@
         "originals/C01-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/B-12-v01.png",
+      "sha256": "223f7652e91cf201f0417a9298eae0e73493e6fc40d9e7e04f8fb9615fe0b0ab",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3087499,
+      "returned_at": "2026-12-29T03:11:09Z",
+      "verified_at": "2026-12-29T03:11:09.530Z"
+    },
+    {
+      "no": 12,
+      "item": "C01-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:11:22.006Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Character continuity study. Image 1 is exact character and paint reference. A new tight portrait in strict SIDE PROFILE, nose pointing to the LEFT of the page. Camera sees only her left cheek, left ear, one eye, no far eyebrow. Chin level, lips together, listening. Preserve that specific recognisable angular cheekbone, jaw, slightly hooded eye, freckles, mole below left eye, two parallel red barrettes just above her visible left ear, the short uneven fringe and asymmetric flared inky blunt bob. Show the whole bob silhouette against a pale sunlit sea-green wall, top of indigo work collar, cream ribbed tee, narrow orange lanyard. Focus on individual wisps, planes of the nose and tension in neck. Maintain Image 1's velvety warm dry-brush gouache on toothy paper, restrained dark contour, layered amber light and blue shadow. Vertical, one person, no typography, no borders or graphic layout.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-03-v01.png",
+      "sha256": "64908e251effe5b4edb449ea70ddc4981c073a1b7baf4d95068ef176d35c38a9",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3001447,
+      "returned_at": "2026-12-29T03:12:16Z",
+      "verified_at": "2026-12-29T03:12:16.445Z"
+    },
+    {
+      "no": 13,
+      "item": "C02-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:13:01.858Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Image 1 is exact identity and style. New painted strict right-side profile study, close portrait of head and shoulders of this same 63-year-old stocky sound artist, facing RIGHT of image with only his right ear and ONE eye visible. Chin tucks slightly as he peers over his low black wire round glasses, eyes narrowed in concentration, lips forming a silent count. Keep the high bald dome, cropped silver horseshoe fringe, yellow carpenter pencil over the visible ear, white dense moustache projecting over the lip, wide red-tipped nose and deep laugh lines, jowls. A glimpse of his signature green shirt and buckled apron. No basin in this crop. Pale lime wall with a slash of marine blue shadow, warm bounce from below. Same compelling analog gouache realism, dry brush, granular surface, single person only. No text.",
+      "refs": [
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-03-v01.png",
+      "sha256": "31e18470217b2e4a75b51353c9c89c4ee54f2300369069d73dc961139844a5df",
+      "format": "PNG",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "bytes": 3057080,
+      "returned_at": "2026-12-29T03:13:50Z",
+      "verified_at": "2026-12-29T03:13:50.181Z"
+    },
+    {
+      "no": 14,
+      "item": "B-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:14:15.492Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. One exhilarating 16:9 horizontal comedy still. Same white sunlit cinema rooftop by a brilliant turquoise Chinese harbor as image 1, same large red carp ink drawing on ivory paper in lower right, same camera side. Now frame tighter on the stout elderly Foley man from image 2 in the LEFT foreground, round glasses, moustache, yellow pencil over right ear, brown apron, he leans back in comic disbelief, one drumstick frozen above the chipped RED enamel basin upside down on the little table. Above this table floats ONE absurdly tiny, plush dark cobalt thundercloud like a real miniature storm about the width of his shoulders, well separated from the background on a cloudless turquoise sky. A narrow shaft of glistening rain from that little cloud splashes ONLY on his bald dome, spectacles and basin while the rest of the world is baking bright dry sunshine. The exact indigo-jacketed woman from image 3 can be seen kneeling a little further back in surprise, her paintbrush suspended just over the huge STILL FLAT red brush painting of a fish on the paper. Keep the entire fish flat, eye patch ivory blank. Restrained deadpan humour. Ultramarine geometric shadows, sparkling droplets, summer heat, saturated opaque hand-painted gouache and visible bristle texture. No lightning, no rain elsewhere, no marks to show sound, no text, no borders.",
+      "refs": [
+        "originals/B-01-v01.png",
+        "originals/C02-01-v01.png",
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "B-12",
+  "current": "B-05",
   "completed": [
     "C01-01",
     "C02-01",
@@ -283,8 +357,11 @@
     "C02-02",
     "B-01",
     "A-10",
-    "B-15"
+    "B-15",
+    "B-12",
+    "C01-03",
+    "C02-03"
   ],
   "state": "ACTIVE",
-  "count": 11
+  "count": 14
 }
