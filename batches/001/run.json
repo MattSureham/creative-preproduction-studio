@@ -31,12 +31,130 @@
       "bytes": 3107152,
       "returned_at": "2026-12-29T02:54:13Z",
       "verified_at": "2026-12-29T02:55:00.866Z"
+    },
+    {
+      "no": 2,
+      "item": "C02-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T02:55:39.813Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. One single new ORIGINAL male character for the same hand-painted coastal cinema drama. Image 1 is a reference ONLY for painterly gouache texture, dark blue pencil edges, restrained palette and character portrait framing. Replace the subject completely. No girl, no hairpins, no key, no jacket. Vertical waist-up portrait of a stocky 63-year-old Chinese sound effects artist Lu Manchao, huge barrel chest, rounded shoulders, wide squarish jowly face, broad flat nose with a warm red tip, thick white bristly crescent moustache, silver horseshoe of close cropped hair around a bald dome, deep laughing crow's feet but a guarded closed-mouth expression. A pair of perfectly round thin ink-black wire reading glasses riding low, a single carpenter's yellow pencil parked behind his RIGHT ear. Soft faded celadon pale green cotton band collar shirt sleeves rolled up to elbows under a heavy chestnut brown waxed canvas bib apron with wide straps, one horizontal off-white darn on bib. A big worn crimson enamel washbasin with a cream interior and chipped midnight blue rim tucked under one thick forearm at lower right, clearly visible. He angles his head and listens as if the basin is humming. Looks a little off to screen right over the glasses. Spare warm limewashed wall with the shadow of a round window; low angled warm sunlight from left, petrol-blue shadow. Compelling precise analog painting, visible brushwork, strong graphic silhouette, adult proportions, emphatically a charismatic working elder, not caricature. No text, no watermark, no famous person or existing IP. Single composition, one person only.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-01-v01.png",
+      "sha256": "0cb95fe77daa636c696d7dbd7e4bcb8a210481062f15df610be99a753ec3eb79",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3166695,
+      "returned_at": "2026-12-29T02:56:37Z",
+      "verified_at": "2026-12-29T02:56:37.245Z"
+    },
+    {
+      "no": 3,
+      "item": "C01-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T02:57:10.279Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Image 1 is the exact design and painting reference of Zhu Qing, age 34. Paint a new genuinely different pose. Vertical head-to-foot production costume study in a single natural stance with both shoes completely visible, large paper margins at top and bottom. She stands on an empty plaster quay facing slightly toward frame left, testing the weight of a heavy circular silver-grey film can held vertically under her right arm against her hip, left arm hanging loose, knuckles nicked. Head turned slightly left, heels apart, weight on one foot. Lean, long neck, square shoulders, straight-backed. Same freckles, mole below anatomical left eye, two parallel red slides above left ear, short jagged bangs and jaw length bob. Same indigo work jacket with one inverted triangular mustard patch stitched to outer edge of her left breast pocket, ivory ribbed tee, orange cord with a small round-headed brass door key. Define high-waisted loose navy cotton trousers with turned up cuffs, cream socks, ink-blue flat canvas work shoes with white rubber toe caps. Keep the wall almost blank with one diagonal wedge of blue shadow and long shadow on ground. Same warm analog dry-brush gouache, rich textured paper, adult proportions. No other people or lettering, no watermark. Do not crop feet.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-02-v01.png",
+      "sha256": "668c33859560f56fa4c581ce8bef31b02d60df655ba936315a93fb7c7b5a5651",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3040914,
+      "returned_at": "2026-12-29T02:58:07Z",
+      "verified_at": "2026-12-29T02:58:07.926Z"
+    },
+    {
+      "no": 4,
+      "item": "A-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T02:58:17.861Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Create ONE very wide landscape cinematic storyboard key painting, 16:9 horizontal edge to edge, no borders no lettering. Use image 1 for the woman, costume and analog gouache style. A dusk last performance in a disused OPEN-SIDED timber boat shed on a Chinese sea wall, blue water, red buoys and a few boats visible through the posts on the left. Seen from just behind and above the back row looking straight toward the stage, a delicate luminous composition full of depth and dusty sea air. The focus is a wide rectangular, slightly wrinkled, ivory translucent fabric screen stretched in a simple black wood frame, perfectly front-on across the far wall. On its LEFT HALF is a flickering silver black-and-white projected full-body image of one anonymous bob-haired 1920s tap dancer in a knee-length dark skirt, dancing alone on a pale wharf, leaving the entire right half pale and EMPTY. NO shadow or person on the right of screen yet. Lower left close foreground: the indigo-jacket woman in image 1 seen small from behind, short black bob with two red clips, standing by a whirring twin reel projector whose beam lights screen. At the center aisle behind two rows of a few seated anonymous silhouettes a small black camcorder with a tiny red tally light on tripod points at the stage. Clear narrow aisle on right leading behind curtain. Rafters and ropes, a few dim amber work bulbs, blue sea wind, indigo shadows, powder blue and rust. Tonal restraint, warm dry-brush gouache on toothy paper, slender sharp dark pencil lines and evocative painterly granulation. Single frame of a film, human scale, no lettering or signage.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-01-v01.png",
+      "sha256": "936cff1fd8262076ca4aeafd49061765c1fe110d12aa78a04ecf522e39526859",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3037470,
+      "returned_at": "2026-12-29T02:59:59Z",
+      "verified_at": "2026-12-29T02:59:59.889Z"
+    },
+    {
+      "no": 5,
+      "item": "A-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:00:05.948Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is the exact face and clothing reference of Lu Manchao. Scene is a few steps BEHIND a luminous film screen inside a dark timber pier shed. Single dramatic horizontal cinematic 16:9 medium close view. The elderly stocky man occupies the RIGHT of the painting crouched at a low wooden bench, concentrating down and to his left with a pencil at his right ear, round glasses, white mustache, patched brown apron and rolled-up celadon sleeves. Story secret in the center foreground: his TWO large adult hands are slipped, fingers first, into a PAIR of tiny burgundy low block heel women's tap shoes so he can make them walk on a wooden plank laid across a single overturned red chipped enamel basin. We can see each shoe opening beneath each wrist, one shoe heel lifted, the other planted, toes pointing left. NO HUMAN LEGS in the shoes. Far left background a pale cool glowing muslin cloth with a vague cropped monochrome projection of a dancer's feet on it as a separate plane. View obliquely side-on at table level, soft warm rim on hands and red shoes, cyan sheen on glasses, deep petrol negative space. Same dry grain gouache illustration on paper, confident broken edges. Emotion of discovering a hidden hand-made trick. No typography, no pages or panels, no duplicate man.",
+      "refs": [
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-04-v01.png",
+      "sha256": "11b6e49a48383d7d998375aa892e0ab86113557d0c69078cabae20c3abeb32b6",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2518364,
+      "returned_at": "2026-12-29T03:00:57Z",
+      "verified_at": "2026-12-29T03:00:57.919Z"
+    },
+    {
+      "no": 6,
+      "item": "A-14",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:02:21.412Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Create the emotional CLIMAX of this film in ONE wide 16:9 horizontal composition, no panels. Image 1 establishes the stage, screen and dancer. Image 2 establishes ONLY the elderly man's silhouette profile with a bald dome, moustache, round spectacles, broad stocky shoulders and thick forearms. Move the camera CLOSER until the cream cloth screen fills almost the whole canvas. Frontal symmetric view of it, slight crinkles and visible grommets, narrow rim of dark timber shed, a few small out of focus audience heads along bottom edge, twilight cobalt sea outside. On the LEFT half of that screen, the same black and white projected bob-haired adult woman in dark knee-length dress from image 1 turns in her dance toward the RIGHT, reaching out. On the RIGHT half, a warm amber BACKLIGHT reveals ONLY the opaque flat dark indigo shadow cast ONTO THE CLOTH by the elderly stocky man standing behind it, stooping into a courteous little bow in profile, facing LEFT and offering one empty hand. NO features, no flesh or clothing colors visible in his shadow, just the unmistakable silhouette including glasses and a white hair fringe in outline. Most important: their ONE extended hand each JUST TOUCHES AT THE FINGERTIPS at the center seam. Their hands meet in profile and their bodies are roughly the same scale. The exquisite illusion of a filmed person in silver light touching a real person's shadow in amber light. No live people on the stage, no woman in foreground. Expressive cinematic gouache, dry brushed paper, midnight blue and candle gold. Tender, surprising, understated, no text.",
+      "refs": [
+        "originals/A-01-v01.png",
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "unknown",
+      "sha256": "unknown"
     }
   ],
-  "current": "待选下一项",
+  "current": "A-14",
   "completed": [
-    "C01-01"
+    "C01-01",
+    "C02-01",
+    "C01-02",
+    "A-01",
+    "A-04"
   ],
   "state": "ACTIVE",
-  "count": 1
+  "count": 6
 }
