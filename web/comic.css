@@ -373,3 +373,22 @@
  .eventCards h2 { font-size:22px }
  .eventIntro { font-size:14px; margin-bottom:16px }
 }
+/* 定位点只存在于审阅面板。尺寸以原始像素为准。 */
+.ccLocation { margin:16px 0; min-width:0; align-self:start }
+.ccLocation summary { font:600 14px/1.65 var(--sans); color:var(--deep); margin-bottom:10px }
+.ccLocation .pinPad { display:block; position:relative; width:100%; overflow:hidden; cursor:crosshair; border-radius:6px; background:#e6e4df }
+.ccLocation img { display:block; width:100%; height:auto; user-select:none }
+.ccLocation .pinPad i { position:absolute; width:26px; height:26px; border:2px solid white; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; box-shadow:0 0 0 2px #af3b15,0 1px 6px #4b2019 }
+.ccLocation .pinPad i::after { content:''; position:absolute; inset:8px; background:#b63411; border:1px solid white; border-radius:50% }
+.ccLocation .spread { margin:10px 0 4px; font:13px/1.7 var(--mono) }
+.ccLocation .textBtn { font-family:var(--sans); font-size:13px }
+.ccLocation button:disabled { color:var(--muted); opacity:.65; cursor:default }
+.ccLocation #pinGuide { margin:0; color:var(--muted) }
+@media(min-width:900px) {
+  #review:has(.ccLocation[open]) { width:min(1080px,94vw) }
+  .reviewLayout:has(.ccLocation[open]) { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(380px,1fr); gap:34px }
+}
+@media(max-width:379px) {
+  #review .reviewFields fieldset { min-width:0; gap:4px }
+  #review .reviewFields fieldset span { padding:8px 3px }
+}

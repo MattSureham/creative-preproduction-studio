@@ -201,6 +201,96 @@ def check_workbooks(browser, root, folder):
     print("QA · 整卷手册可交叉查阅、按版本汇总并保留已有改动", flush=True)
 
 
+def check_pins(browser, root, d):
+    """坐标绑定到审阅时的单一原件。缩放、修订、历史、导入都不能把点挪到别的图上。"""
+    from workflow import reviewed_versions
+
+    uri = (root / "index.html").as_uri() + "#/QACOMIC/"
+    data = build(d)
+    by = {x["item"]: x for x in data["images"]}
+    p, errors = start(browser, uri + "story/B1", 1240)
+    p.locator('main [data-do=review][data-val="shot/B1-01"]').click()
+    dialog = p.locator("#review[open]")
+    pad = dialog.locator(".pinPad")
+    pic = by["B1-01_r2"]
+    assert pad.locator("img").get_attribute("src").endswith(pic["file"])
+    decoded(p)
+    pad.click()
+    pad.press("ArrowUp")
+    pad.press("Shift+ArrowRight")
+    assert dialog.locator("i").is_visible()
+    position = dialog.locator("#pinCoords").inner_text()
+    assert position.startswith("X ")
+    dialog.locator("#note").fill("检查带子")
+    dialog.locator("#saveReview").click()
+    dialog.wait_for(state="detached")
+    goto(p, "QACOMIC", "shots/B1/1")
+    assert p.locator(".ccScript .comment").count() == 1
+    p.locator(".comment [data-do=review]").click()
+    assert position == dialog.locator("#pinCoords").inner_text()
+    p.keyboard.press("Escape")
+    goto(p, "QACOMIC", "shelf")
+    p.locator("#filter-record").select_option("pin")
+    assert p.locator("main .shelf article").count() == 1
+    assert "已定位" in p.locator("main .shelf").inner_text()
+    p.locator("#filter-record").select_option("")
+    p.locator('main [data-val="image/B1-01"]').click()
+    assert pad.locator("img").get_attribute("src").endswith(by["B1-01"]["file"])
+    pad.press("Enter")
+    pad.press("Shift+ArrowLeft")
+    pad.press("Shift+ArrowDown")
+    dialog.locator("#saveReview").click()
+    dialog.wait_for(state="detached")
+    with p.expect_download() as info:
+        p.locator("main [data-do=export]").click()
+    report = root / "points.json"
+    info.value.save_as(report)
+    doc = read_json(report)
+    assert len(doc["events"]) == 2
+    point, old = [e["pin"] for e in doc["events"]]
+    assert point["item"] == "B1-01_r2" and point["sha256"] == pic["sha256"]
+    assert abs(point["x"] - pic["width"] / 2 - 10) <= 3
+    assert abs(point["y"] - pic["height"] / 2 + 1) <= 3
+    assert old["item"] == "B1-01" and old["sha256"] == by["B1-01"]["sha256"]
+    reviewed_versions(d, report)
+    assert not errors, errors
+    p.context.close()
+    p, errors = start(browser, uri + "shelf", 320)
+    p.on("dialog", lambda msg: msg.accept())
+    wrong = root / "point-other-version.json"
+    doc["events"][0]["pin"] = old
+    write(wrong, doc)
+    try:
+        reviewed_versions(d, wrong)
+        raise AssertionError("不可借用旧版坐标")
+    except ValueError as exc:
+        assert "画面定位" in str(exc)
+    p.locator("#restore").set_input_files(str(wrong))
+    p.wait_for_function("document.getElementById('flash').textContent.includes('画面定位')")
+    assert p.evaluate("localStorage.length") == 0
+    p.locator("#restore").set_input_files(str(report))
+    p.wait_for_function("document.getElementById('flash').textContent.includes('已合并')")
+    p.reload()
+    p.locator("#filter-record").select_option("pin")
+    assert p.locator("main .shelf article").count() == 2
+    p.locator('main [data-val="shot/B1-01"]').click()
+    dialog = p.locator("#review[open]")
+    assert dialog.evaluate("d=>d.scrollWidth<=d.clientWidth")
+    assert position == dialog.locator("#pinCoords").inner_text()
+    dialog.locator(".pinClear").click()
+    assert not dialog.locator(".pinPad i").is_visible()
+    dialog.locator("#saveReview").click()
+    dialog.wait_for(state="detached")
+    assert p.locator("main .shelf article").count() == 1
+    assert p.locator('main [data-val="image/B1-01"]').count() == 1
+    events = p.evaluate("JSON.parse(localStorage.getItem(localStorage.key(0)))")
+    assert events[0]["pin"] == point and events[1]["pin"] == old and "pin" not in events[2]
+    assert not errors, errors
+    p.context.close()
+    verify_seal(d)
+    print("QA · 画格定位、原图另版、跨尺寸恢复、错版拦截与撤回通过", flush=True)
+
+
 def check_shared_review(browser, root):
     """两个标签页独立修改、同项修改、导出和重载都不能抹掉另一方的意见。"""
     uri = (root / "index.html").as_uri() + "#/QACOMIC/story/B1"
@@ -291,6 +381,7 @@ def check_shared_review(browser, root):
 def exercise(browser, root):
     d = fixture(root)
     check_shared_review(browser, root)
+    check_pins(browser, root, d)
     check_boards(browser, root, d)
     check_workbooks(browser, root, d)
     uri = (root / "index.html").as_uri() + "#/QACOMIC/"

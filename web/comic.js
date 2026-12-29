@@ -405,9 +405,70 @@ window.makeComicDesk = function (api) {
 function sourceSet(items) {
     return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${i.sourceBatch?external(i):btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p>${i.sourceBatch?usage(i):''}</article>`),'无外部图像引用。')}</div>`;
   }
+  // 画面坐标跟随这次审阅时的原件。以左上像素为 (0,0)，不在图片上落笔。
+  function noteSource(e) {
+    return e.type==='image'?im(e.id):e.type==='shot'?frame(e.id):null;
+  }
+  function readPin(uid,pin) {
+    const [type,id]=uid.split('@')[0].split('/');
+    if(!['image','shot'].includes(type)||!pin||typeof pin.item!=='string'||typeof pin.sha256!=='string'||
+       !/^[a-f0-9]{64}$/.test(pin.sha256)||![pin.x,pin.y].every(v=>Number.isSafeInteger(v)&&v>=0)) return null;
+    const record=entry(type,id);
+    if(record?.uid===uid) {
+      const i=noteSource(record);
+      if(!i||pin.item!==i.item||pin.sha256!==i.sha256||pin.x>=i.width||pin.y>=i.height) return null;
+    }
+    return {item:pin.item,sha256:pin.sha256,x:pin.x,y:pin.y};
+  }
+  function pointEditor(e,initial) {
+    const i=noteSource(e);
+    if(!i)return null;
+    let pin=initial&&readPin(e.uid,initial);
+    const markup=`<details class="ccLocation" ${pin||matchMedia('(min-width:900px)').matches?'open':''}>
+      <summary>画面定位　·　${esc(i.item)}</summary>
+      <button type="button" class="pinPad" aria-label="在这张原图标一个位置" aria-describedby="pinGuide">
+        <img src="${src(i)}" alt="${esc(i.title)}" width="${i.width}" height="${i.height}" draggable="false"><i hidden></i>
+      </button>
+      <div class="spread"><output id="pinCoords" aria-live="polite"></output>
+        <button type="button" class="textBtn pinClear">清除定位</button></div>
+      <p id="pinGuide" class="subdued">点图标出一处，也可以用方向键微调，按住 Shift 每次移十个像素。位置随本条意见保存，原图不变。</p>
+    </details>`;
+    function connect(form) {
+      const pad=form.querySelector('.pinPad'), cross=pad.querySelector('i');
+      const remove=form.querySelector('.pinClear'), text=form.querySelector('#pinCoords');
+      function paint() {
+        cross.hidden=!pin;
+        remove.disabled=!pin;
+        text.textContent=pin?'X '+pin.x+'　Y '+pin.y+'　px':'尚未定位';
+        if(!pin)return;
+        cross.style.left=(pin.x+.5)*100/i.width+'%';
+        cross.style.top=(pin.y+.5)*100/i.height+'%';
+      }
+      const limit=(n,size)=>Math.max(0,Math.min(size-1,Math.floor(n)));
+      function point(x,y){
+        pin={item:i.item,sha256:i.sha256,x:limit(x,i.width),y:limit(y,i.height)};
+        paint();
+      }
+      remove.onclick=()=>{pin=null;paint();pad.focus({preventScroll:true})};
+      pad.onclick=ev=>{
+        if(!ev.detail)return point(pin?.x??i.width/2,pin?.y??i.height/2);
+        const r=pad.querySelector('img').getBoundingClientRect();
+        if(r.width&&r.height)point((ev.clientX-r.left)*i.width/r.width,(ev.clientY-r.top)*i.height/r.height);
+      };
+      pad.onkeydown=ev=>{
+        const shift={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[ev.key];
+        if(!shift)return;
+        ev.preventDefault();
+        const step=ev.shiftKey?10:1;
+        point((pin?.x??i.width/2)+step*shift[0],(pin?.y??i.height/2)+step*shift[1]);
+      };
+      paint();
+    }
+    return {markup,connect,get value(){return pin}};
+  }
   function shot(s,n) {
     const t=s.shots[Number(n)-1]||s.shots[0], i=frame(t.id), variants=alternatives(t.id);
-    const note=last(entry('shot',t.id)).note;
+    const {note,pin}=last(entry('shot',t.id));
     const where=t=> 'shots/'+s.id+'/'+t.number;
     const frames=`${tc(t.start)} – ${tc(t.start+t.sec)}　·　${t.sec} 秒　/　${t.sec*s.fps} 帧`;
     return `<section class="ccShot">
@@ -420,7 +481,7 @@ function sourceSet(items) {
         <div class="ccTrack">${s.shots.map(x=>anchor(where(x),pad(x.number),x===t?'current':'')).join('')}</div>
         ${i?`<div class="spread">${btn('source',i.item,'实际输入与原图 ↗','more')}${reviewBtn(entry('image',i.item),'原图')}</div>`:''}</div>
         <div class="ccScript">
-        ${label(frames)}${lines(t)}${note?`<p class="comment">修改意见　${esc(note)}</p>`:''}
+        ${label(frames)}${lines(t)}${note||pin?`<p class="comment">修改意见　${esc(note)} ${pin?btn('review','shot/'+t.id,'查看标记位置 ↗','more'):''}</p>`:''}
         ${dl([['角色',castLinks(t.cast)||'空镜'],['场景',anchor('world/'+t.set,esc(settings.get(t.set).name),'lineLink')],['道具',t.props.map(p=>anchor('world/'+p,esc(props.get(p).name),'lineLink')).join('、')||'无'],
           ['构图',esc(t.composition)],['机位',esc(t.scale+' · '+t.angle)],['运镜',esc(t.move)],['表演',esc(t.action)],['神态',esc(t.expression+' · '+t.emotion)],['环境声',esc(t.sound)],['连戏',esc(t.match)],['起帧',esc(t.entry)],['尾帧',esc(t.exit)]])}
         </div></div>
@@ -648,5 +709,5 @@ function world(id) {
     control.setAttribute('aria-pressed',String(lettering));
     return true;
   }
-  return {key, matches, nav, section, scopes, profile, performances, title, render, act, relations, externalLinks, usage};
+  return {key, matches, nav, section, scopes, readPin, pointEditor, profile, performances, title, render, act, relations, externalLinks, usage};
 }

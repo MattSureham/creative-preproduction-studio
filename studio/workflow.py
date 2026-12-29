@@ -440,6 +440,33 @@ def reviewed_versions(folder, path):
         register("image", k, i, [k])
     imgs.update(data.get("library", {}).get("assets", {}))
     byfile = {i["file"]: i["item"] for i in imgs.values()}
+    for event in report["events"]:
+        if "pin" not in event:
+            continue
+        pin = event["pin"]
+        uid = event["uid"]
+        require(
+            "book" in data
+            and isinstance(pin, dict)
+            and uid.startswith(("shot/", "image/"))
+            and isinstance(pin.get("item"), str)
+            and isinstance(pin.get("sha256"), str)
+            and re.fullmatch("[a-f0-9]{64}", pin["sha256"])
+            and all(type(pin.get(k)) is int and pin[k] >= 0 for k in ("x", "y")),
+            "画面定位格式不符",
+        )
+        if uid not in records:
+            continue  # 其他版本只作为历史留存，不能用在本版。
+        obj = records[uid]
+        original = imgs.get(obj["art"]["item"] if uid.startswith("shot/") else obj["item"])
+        require(
+            original
+            and original["item"] == pin["item"]
+            and original["sha256"] == pin["sha256"]
+            and pin["x"] < original["width"]
+            and pin["y"] < original["height"],
+            "画面定位与版本不符",
+        )
     return data, latest, records, links, uids, byfile, imgs
 
 

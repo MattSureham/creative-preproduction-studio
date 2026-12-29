@@ -127,7 +127,7 @@
 
   function reviewBtn(e, label = '') {
     const n = last(e);
-    return `<button class="reviewBtn state${n.status}" data-do="review" data-val="${e.key}" aria-label="审阅${esc(e.title)}，${statusNames[n.status]}"><i></i>${label?label+' · ':''}${statusNames[n.status]}${n.note?' <b>✎</b>':''}</button>`;
+    return `<button class="reviewBtn state${n.status}" data-do="review" data-val="${e.key}" aria-label="审阅${esc(e.title)}，${statusNames[n.status]}"><i></i>${label?label+' · ':''}${statusNames[n.status]}${n.note||n.pin?' <b>✎</b>':''}</button>`;
   }
 
   function picture(i, cls = '', eager = false) {
@@ -322,7 +322,7 @@
     const labels = {kind:'类别',scope:'所属角色或故事',record:'当前版本的审阅记录'};
     const opts = (name, list) => `<select id="filter-${name}" data-filter="${name}" aria-label="${labels[name]}">${list.map(([k,v])=>`<option value="${k}" ${k===filter[name]?'selected':''}>${esc(v)}</option>`).join('')}</select>`;
     const records = comics ? opts('record', [
-      ['', '不限记录'], ['any', '已留记录'], ['note', '有文字意见'], ['canon', '已指定正式']
+      ['', '不限记录'], ['any', '已留记录'], ['note', '有文字意见'], ['pin', '有画面定位'], ['canon', '已指定正式']
     ]) : '';
     const group = values.filter(e => {
       if (filter.kind && filter.kind !== e.type || filter.scope && filter.scope !== e.scope) return false;
@@ -330,6 +330,7 @@
       switch (filter.record) {
         case 'any': return !!rec.uid;
         case 'note': return !!rec.note.trim();
+        case 'pin': return !!rec.pin;
         case 'canon': return rec.status === 1 && rec.canonical === true;
         default: return true;
       }
@@ -339,7 +340,7 @@
       const p = ['shot', 'story', 'page'].includes(e.type) ? frame(e.preview) : reference(e.preview),
         rec = last(e);
       return `<article><span class="sheetID">${types[e.type]}<br>${version(e.obj.version)}</span>${p?picture(p,'tiny'):'<span class="mono">'+esc(e.id)+'</span>'}
-  <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note?`<p class="comment">✎　${esc(rec.note)}</p>`:''}</div>${reviewBtn(e)}</article>`;
+  <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note||rec.pin?`<p class="comment">✎　${esc(rec.note)}${rec.pin?'　·　已定位':''}</p>`:''}</div>${reviewBtn(e)}</article>`;
     }).join('');
     const old = history.filter(r => !values.some(e => e.uid === r.uid));
     return `${crumb('审阅单')}<div class="spread"><h1>审阅单</h1><div class="actions">${btn('import','','导入记录','outline')}${btn('export','','导出全部记录 ↓','primary')}</div></div>
@@ -449,8 +450,10 @@
         note: ''
       };
     const initial = items.map(x => JSON.stringify(last(x)));
+    const locationEditor=single?comics?.pointEditor(e,cur.pin):null;
     const events = single ? history.filter(v => v.uid === e.uid).slice().reverse() : [];
     review.innerHTML = `<form id="reviewForm"><div class="spread"><span class="folio">${single?types[e.type]+'　/　'+e.id+'　/　'+version(e.obj.version):'跨镜审阅'}</span>${btn('dismiss','','关闭 ×','textBtn')}</div>
+ <div class="reviewLayout">${locationEditor?.markup||''}<div class="reviewFields">
  <h2>${single?esc(e.title):'选中的 '+items.length+' 镜'}</h2>
  <p class="subdued">${single?esc(e.caption):items.map(t=>esc(t.id)).join('、')}</p>
  <fieldset>${statusNames.map((st,n)=>`<label class="state${n}"><input type="radio" name="decision" required value="${n}" ${cur.status===n?'checked':''}><span>${st}</span></label>`).join('')}</fieldset>
@@ -460,10 +463,11 @@
  <p class="subdued">${single?'这次选择只作用于当前'+types[e.type]+'版本。':'每镜单独记一条。意见留空时保留每镜最近的文字。'}历史可追溯。</p>
  <label class="archiveCheck" hidden><input type="checkbox" id="confirmArchive"> 确认手动归档所选版本，保留原件与引用，关联项状态不变。</label>
  <div class="spread"><span class="subdued" id="reviewHint">${notices()}</span><button class="primary" id="saveReview" type="submit">保存决定</button></div>
- ${events.length?`<details><summary>历史记录 · ${events.length}</summary>${events.map(r=>`<p>${badge(r.status)}${r.canonical?' · 正式':''}　${esc(dateFmt(r.at))}<br>${esc(r.note)}</p>`).join('')}</details>`:''}
- ${single?`<details><summary>版本与引用</summary><pre>${esc(e.uid)}</pre><p>${related(e).map(x=>types[x.type]+' '+esc(x.id)).join('　·　')||'无外部引用'}</p></details>`:''}</form>`;
+ ${events.length?`<details><summary>历史记录 · ${events.length}</summary>${events.map(r=>`<p>${badge(r.status)}${r.canonical?' · 正式':''}　${esc(dateFmt(r.at))}${r.pin?'　·　X '+esc(r.pin.x)+'　Y '+esc(r.pin.y):''}<br>${esc(r.note)}</p>`).join('')}</details>`:''}
+ ${single?`<details><summary>版本与引用</summary><pre>${esc(e.uid)}</pre><p>${related(e).map(x=>types[x.type]+' '+esc(x.id)).join('　·　')||'无外部引用'}</p></details>`:''}</div></div></form>`;
     const form = $('#reviewForm'),
       check = $('#confirmArchive');
+    locationEditor?.connect(form);
     const mode = () => {
       const archive = form.elements.decision.value === '3';
       const canon = $('#canon', form);
@@ -499,6 +503,7 @@
             status: choice,
             note: !single && !note ? last(x).note : note,
             manualArchive: choice === 3,
+            ...(locationEditor?.value ? {pin:locationEditor.value} : {}),
             ...((choice === 1 && $('#canon', form)?.checked) ? {canonical:true} : {})
           }));
         save([...history, ...itemsSaved], canWrite);
@@ -509,6 +514,7 @@
       });
     };
     review.showModal();
+    review.scrollTop=0;
   }
 
   function merged(existing, next) {
@@ -591,6 +597,8 @@
         if (typeof x.uid !== 'string' || !Number.isInteger(x.status) || x.status < 0 || x.status > 3 || typeof x.note !== 'string' || typeof x.title !== 'string' ||
           typeof x.at !== 'string' || !Number.isFinite(Date.parse(x.at)) || (x.status === 3 && x.manualArchive !== true)) throw Error('审阅记录格式有误');
         if (x.canonical && (!comics || x.status!==1 || !/^(fact|image)\//.test(x.uid) || x.canonical!==true)) throw Error('正式版本需要单独批准');
+        const pin='pin' in x && comics?.readPin(x.uid,x.pin);
+        if ('pin' in x && !pin) throw Error('画面定位与版本不符');
         return {
           uid: x.uid,
           title: x.title,
@@ -598,6 +606,7 @@
           status: x.status,
           note: x.note,
           manualArchive: x.status === 3,
+          ...(pin?{pin}:{}),
           ...(x.canonical? {canonical:true} : {})
         };
       }).filter(x => {
