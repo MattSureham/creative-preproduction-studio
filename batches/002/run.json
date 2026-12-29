@@ -47,7 +47,8 @@
       "E12",
       "E13",
       "E14",
-      "E15"
+      "E15",
+      "E16"
     ],
     "sets": [
       "L01",
@@ -60,7 +61,8 @@
       "L08",
       "L09",
       "L11",
-      "L13"
+      "L13",
+      "L16"
     ],
     "props": [
       "V01",
@@ -81,7 +83,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 105,
+  "count": 111,
   "attempts": [
     {
       "no": 1,
@@ -3558,6 +3560,211 @@
       "bytes": 2446987,
       "returned_at": "2026-12-29T10:06:02Z",
       "verified_at": "2026-12-29T10:06:02.816851Z"
+    },
+    {
+      "no": 106,
+      "item": "V14-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:06:27.515376Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A continuity state prop reference of the SAME cookie after somebody broke it across the middle and removed its entire RIGHT HALF. Keep camera, background, light and lens IDENTICAL to the reference. Leave the left half of the biscuit in the EXACT SAME PLACE. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. It should be obvious the entire right half went missing. No bite marks on the intact outer crust. A single simple clean product macro view on that same softly lit speckled counter. Nothing else on the countertop and no creatures. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/V14-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V14-02-v01.png",
+      "sha256": "d6ce7ea58c5191f86e050d71a2063fda511450a9da09c11ef16678f13eddb624",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1946525,
+      "returned_at": "2026-12-29T10:07:36Z",
+      "verified_at": "2026-12-29T10:07:36.615521Z"
+    },
+    {
+      "no": 107,
+      "item": "H06-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:07:44.933046Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 for the back stripes, shape of her hands and tiny nub tail. A brand new full-length ACTING REFERENCE: off balance from the weight of storing things in one cheek pouch. No food, pumpkin seed or props in the shot. She is taking a teetering sideways step toward us, facing camera turned only a touch to look toward the viewer's LEFT. The single enormous full cheek on screen LEFT hangs comically low. She scoops it UP from below with her tiny paw on THAT SIDE, the paw and arm physically connected, fur bunched where it presses into the pouch. The OTHER empty paw on screen RIGHT thrown wide to balance, her small rear foot on that side lifted off the table, gravity pulling her to the bulging side. Brows quite intent, one tiny eye squeezed shut by the bulging cheek, slightly visible one crooked tooth, no tongue. Screen RIGHT ear surrounded by a darker brown patch. This is a front-facing reference of the WHOLE body. Keep her EXACT face and tiny hands with short salmon-pink digits. One cheek round and enormous, the other slim and empty, the difference is the heart of the pose. On softly lit light neutral warm stone, very simple backdrop giving a clear outline. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/H06-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/H06-04-v01.png",
+      "sha256": "63d47ab78a4795a160d30614e7b90c56ded9baf9a23887756d16bad4089ebef5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2239844,
+      "returned_at": "2026-12-29T10:09:35Z",
+      "verified_at": "2026-12-29T10:09:35.258493Z"
+    },
+    {
+      "no": 108,
+      "item": "E14-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:09:59.104063Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. The hamster now has EMPTY PAWS and absolutely no seed. Image 2: A miniature yellow rounded-square measuring tape with navy bumper standing upright, dark blue brake on top, two simple navy arc eyes with NO pupils and a little smile on the LEFT. No limbs. A single metal hook at the end of an ivory ruler tape with fine black ticks without numbers emerging only from one slot low on the RIGHT of his yellow face. Image 3 is the precise new state of the biscuit on the same counter. Image 4 establishes the two characters' scale, staging, camera and kitchen light ONLY; REPLACE the entire biscuit from Image 4 with ONLY THE LEFT HALF as in Image 3, NO long biscuit anymore. Image 5 shows the fully extended tape ruler position from the previous shot. Compose a mid wide two shot as Image 4. At screen RIGHT the hamster is standing up with feet planted and paws off the cookie. One of her cheek pouches on screen LEFT has INSTANTLY inflated to a HUGE size like Image 1, nudging her eye half closed. Her other cheek still small. Very pleased with herself, a few tiny golden crumbs on her whiskers, both paws innocently clasped at her tummy. At screen LEFT a smaller yellow and navy measuring tape with curved arc eyes and tiny open O mouth of surprise. The single pale measuring ruler is still extended LENGTHWISE across the foreground all the way into empty space to where the missing half of the cookie USED TO BE. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. The half biscuit is only as wide as the tape housing. Clear empty space right of the very obvious broken edge, with the ruler continuing in front of it for ANOTHER CASE WIDTH. Single steel hook at END of ruler as image 5. Bright early sun through the kitchen window from behind left, glass jars left, wood cutting board to right. No other food anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/T08-03-v01.png",
+        "originals/V14-02-v01.png",
+        "originals/E14-01-v01.png",
+        "originals/E14-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E14-05-v01.png",
+      "sha256": "2332b659b9ddf33e3ba608790a29d9e75b5f83b2eaca9a4ada7d521f1f1073af",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2376477,
+      "returned_at": "2026-12-29T10:11:17Z",
+      "verified_at": "2026-12-29T10:11:18.035596Z"
+    },
+    {
+      "no": 109,
+      "item": "E14-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:11:38.986210Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Reference 2 for precise piece of shortbread LEFT on the counter after the other half of it disappeared. This is like image 3 but SHORTER. The original long cookie is no longer there. An intimate STEEP overhead three quarter view, camera pushed in close to this little tale of a measurement. The little tape measure stands upright on screen LEFT. Looking satisfied with his analysis, crescent eyes bouncing high, a neat matter of fact smile as he announces the result. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. To his immediate right, that exact SQUARE piece of biscuit as wide as the case, lying flat. In front of the biscuit he has NOW REELED IN half the ruler, so that the SHORT straight ivory measuring tape in front of the biscuit ends with the metal hook JUST LEVEL with the ragged right edge of the biscuit where it was broken. Ruler stays parallel to front edge of biscuit. Both metal hook AND rough edge exist around the same vertical line on screen right. A few tiny crumbs around the break. Ruler with ticks but no numbers, only one silver hook. Exact punchy warm early morning light from back left on speckled oatmeal stone counter of image 4. Framing tightly around tape and remaining square biscuit. No hamster or other objects visible. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-03-v01.png",
+        "originals/V14-02-v01.png",
+        "originals/E14-04-v01.png",
+        "originals/E14-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E14-06-v01.png",
+      "sha256": "a18ac170bd8f2845d4948e2824731c3c7e12f2e71093db2fe5b24ecf722580b9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2425421,
+      "returned_at": "2026-12-29T10:13:36Z",
+      "verified_at": "2026-12-29T10:13:37.048779Z"
+    },
+    {
+      "no": 110,
+      "item": "E14-07",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:13:48.371843Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact gesture for the paw scooping up the swollen, heavy cheek from underneath, remember the little fur folds. Image 3 for the specific crumbs on whiskers, proportions and morning light in the scene. Her two paws are not carrying anything. A new straight-on VERY TIGHT FACE CLOSE-UP of this one hamster. She is giving an explanation with mouth full. One cheek pouch on SCREEN LEFT is enormous, squashing the eye right above it to a slit. Her paw on SCREEN LEFT is pressed into this FULL bulging cheek from below; you must see the paw doing this clearly, like a comically cumbersome burden. OTHER ARM lowered, relaxed and down in front of tummy, not touching the face. Other cheek on screen RIGHT is small and empty. One eye is open, looking toward screen left, trying very seriously to get the words out through a tight crooked smile while showing the weight of this one side. A few tiny golden biscuit crumbs stuck in her whiskers. No objects or food in shot except whisker crumbs. Soft morning light through window on left, softly focused cream jar in background. Crop tightly about head and shoulders, camera perfectly straight. Absolutely no seeds or tape measure in this shot. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/H06-04-v01.png",
+        "originals/E14-05-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E14-07-v01.png",
+      "sha256": "327e65c791dc53f7e59427698cbb90bd3d97058c200c97da9d5170729e8acbcb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2665500,
+      "returned_at": "2026-12-29T10:15:38Z",
+      "verified_at": "2026-12-29T10:15:39.046518Z"
+    },
+    {
+      "no": 111,
+      "item": "E14-08",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:15:57.241364Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact previous shot: REVERSE THE GESTURE but do not mirror her! A softer expression and a new medium shot of the hamster alone standing up behind the counter. Her plump cheek is STILL on screen LEFT with the light ear, eye squeezed shut on that side, crumbs still stuck in her whiskers. Now the small pink paw on screen RIGHT is lifted and its fingertip is poking her SMALL EMPTY cheek directly below her one DARK EAR on screen RIGHT. Pointing out that there's still room on her other side. This is the joke. Her opposite paw on the viewer's LEFT now down at her tummy, NOT holding the big cheek anymore. Her mood changed now: brows tilted UP, looking up to our left as innocently as possible, big hopeful pleading smile with a crooked tooth, irresistible. Make the gesture of her screen RIGHT paw against the SMALL cheek and asymmetry completely legible. Image 3: Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. This remnant sits flat at the bottom left, separated from her, about HALF HER WIDTH. Image 4 shows scale and morning light, crop out the tape measure and tape completely. Soft kitchen with sunlight through window on left, softly focused cream jar in background. Absolutely no tape measure or seeds in frame. Just the pleading hamster and the square of biscuit. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/E14-07-v01.png",
+        "originals/V14-02-v01.png",
+        "originals/E14-05-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E14-08-v01.png",
+      "sha256": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2350582,
+      "returned_at": "2026-12-29T10:17:59Z",
+      "verified_at": "2026-12-29T10:18:00.024167Z"
     }
   ],
   "completed": [
@@ -3664,7 +3871,13 @@
     "E14-01",
     "E14-02",
     "E14-03",
-    "E14-04"
+    "E14-04",
+    "V14-02",
+    "H06-04",
+    "E14-05",
+    "E14-06",
+    "E14-07",
+    "E14-08"
   ],
   "plan": {
     "M01-01": {
@@ -5301,6 +5514,121 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E14-05": {
+      "refs": [
+        "H06-01",
+        "T08-03",
+        "V14-02",
+        "E14-01",
+        "E14-04"
+      ],
+      "input_sha256": "85f0df7315e2bfb940274631c3a2d34fb8d95064a0613185738db37d4c70d91f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E14-06": {
+      "refs": [
+        "T08-03",
+        "V14-02",
+        "E14-04",
+        "E14-02"
+      ],
+      "input_sha256": "3769680bcfdf740933e6c4db7de95747057d260266afae0c82b26ccb8f0792b9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E14-07": {
+      "refs": [
+        "H06-01",
+        "H06-04",
+        "E14-05"
+      ],
+      "input_sha256": "6e2e954a0bc1d2af81e21e5fbc963b9209bc527902d566cd98f87221e2ac94f2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "L16-01": {
+      "refs": [
+        "F05-02",
+        "F05-01"
+      ],
+      "input_sha256": "e504d11539c7fb4acab11faf421e445b670bd17de6dd67f877aafbf41c3782ff",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E14-08": {
+      "refs": [
+        "H06-01",
+        "E14-07",
+        "V14-02",
+        "E14-05"
+      ],
+      "input_sha256": "0bdebbd5ec568626e3be079a73c3a7bd4041417794b3456a91294dd20feb6773",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "G07-03": {
+      "refs": [
+        "G07-01_r2",
+        "G07-02_r2",
+        "L16-01"
+      ],
+      "input_sha256": "25fa02508e2c6c391ffd6600615a3ae48fbb0d27536730d697815a73828fd60c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "F05-03": {
+      "refs": [
+        "F05-01",
+        "F05-02",
+        "L16-01"
+      ],
+      "input_sha256": "afe3cc63522097981d041b25ddac4d39a65ddbf0c884ac5a702b1d510a34f3e4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -5317,17 +5645,22 @@
     "E10 空车回去 · 8 格连续性复核",
     "E11 稍息 · 4 格连续性复核",
     "E12 熄灯以后 · 4 格连续性复核",
-    "E13 就停在这儿 · 4 格连续性复核"
+    "E13 就停在这儿 · 4 格连续性复核",
+    "E14 一口有多大 · 8 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T10:06:22.824842Z",
+  "last_check": "2026-12-29T10:18:20.721491Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "H06-04",
     "V15-01",
     "D03-04",
-    "V14-02"
+    "L16-01"
   ],
-  "current": "待选下一项"
+  "current": "待选下一项",
+  "profile_binding": {
+    "sha256": "e51e9741171929127557ad6779700752080e83aeb029c61065f4d24c28a390cb",
+    "bound_at": "2026-12-29T10:07:44.930764Z",
+    "prior_calls": 106
+  }
 }

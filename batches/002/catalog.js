@@ -37,7 +37,8 @@ window.STUDIO.push({
     "E12",
     "E13",
     "E14",
-    "E15"
+    "E15",
+    "E16"
    ],
    "sets": [
     "L01",
@@ -50,7 +51,8 @@ window.STUDIO.push({
     "L08",
     "L09",
     "L11",
-    "L13"
+    "L13",
+    "L16"
    ],
    "props": [
     "V01",
@@ -1615,7 +1617,7 @@ window.STUDIO.push({
     "V06"
    ],
    "assumption": "这条晾绳归夹生一个人值守。方巾没有嘴，动作既可以是好意，也可以只是风。",
-   "direction": "前两格让绳子当水平尺。第三格把视点转到夹生这边，让观众正着看他被擦脸；最后回到院子的重力方向。",
+   "direction": "前两格让绳子当水平尺。第三格把视点转到夹生这边，让观众正着看他被擦脸。最后回到院子的重力方向。",
    "highlight": "E06-02",
    "seconds": 16,
    "quality": "逐格确认风从左向右、夹口朝下、布只被一只红夹固定。2、3 格换用修订图，前者消除穿布的绳头，后者补回孔内绳子。第三格转正脸靠白缝线接动作，回到末格才让他笑。要拍运动镜头，先给侧面画出绳子、布和后夹片的遮挡，保持木片刚性。",
@@ -1750,7 +1752,7 @@ window.STUDIO.push({
      "emotion": "错愕",
      "dialogue": [],
      "sound": "一声轻轻的啪，风声退下",
-     "match": "切换后轴头在画面左，额角在上；不出现手",
+     "match": "切换后轴头在画面左，额角在上。不出现手",
      "entry": "布扫过镜头",
      "exit": "眼睛迟半拍睁开",
      "version": 1,
@@ -1771,7 +1773,7 @@ window.STUDIO.push({
       "item": "E06-03_r2",
       "sha256": "9b20d185b7883862fb3c52d9deab30cfd54abc29556cb2609fc49841c084bda2"
      },
-     "revision": "03c304b5a31631d1f51d8b963b1b8fabb4d77f1fe02595cff3d14748e859353a"
+     "revision": "1572c729d9e0cbb1ed7d7d8283d7ab927851e918c5c8f384362d784ece8c454d"
     },
     {
      "id": "E06-04",
@@ -1799,7 +1801,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "树梢滴一滴水，拍球声又传过来",
-     "match": "脸再次倒置，右边是银轴；手帕还在",
+     "match": "脸再次倒置，右边是银轴。手帕还在",
      "entry": "蓝角滑离额头",
      "exit": "帕子安静晃一次",
      "version": 1,
@@ -1820,7 +1822,7 @@ window.STUDIO.push({
       "item": "E06-04",
       "sha256": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f"
      },
-     "revision": "ce30c4752831744b0f1a69169045266e2aa1b169f4ba374030ac0a4a5a56795c"
+     "revision": "7688a6678b41faddf54e11da5df88af01c4800e87649f3eec256be1c30ad1bc3"
     }
    ],
    "frames": [
@@ -1844,13 +1846,13 @@ window.STUDIO.push({
      "sources": [
       "71a9f854bdb6109a92254828b06b99a541b797a1a2373934297dbedb05bbfac7",
       "309344557410a190096002891974645f93bc750ccd8457e848fcf339daa9429a",
-      "03c304b5a31631d1f51d8b963b1b8fabb4d77f1fe02595cff3d14748e859353a",
-      "ce30c4752831744b0f1a69169045266e2aa1b169f4ba374030ac0a4a5a56795c"
+      "1572c729d9e0cbb1ed7d7d8283d7ab927851e918c5c8f384362d784ece8c454d",
+      "7688a6678b41faddf54e11da5df88af01c4800e87649f3eec256be1c30ad1bc3"
      ],
-     "revision": "04f52b1d03abe09c2ff3c242172e7066acabcee34ef8a2da4ebb6d0151765cf9"
+     "revision": "77bbeb08cf88e2a821f0df6958ab28896481f07d70d5618a95495ddb1b8e7907"
     }
    ],
-   "revision": "6da24c4edba4b6e184cd6f0390514b2768df3ba2ef0d6af11a138c06cc646bfe"
+   "revision": "1275848462aaad2c9d3b547ea5eda16e58bf155ebe1d9ae186623e63edab51f3"
   },
   {
    "id": "E07",
@@ -1960,7 +1962,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "一声气音，极近的泡裂声",
-     "match": "云往画右走；不加发光粒子或风线",
+     "match": "云往画右走。不加发光粒子或风线",
      "entry": "泡团颤动",
      "exit": "云与近处的脸拉开",
      "version": 1,
@@ -1981,7 +1983,7 @@ window.STUDIO.push({
       "item": "E07-02",
       "sha256": "1ef6e3aee5c776f6831a829f4f31402344fa2a7ff8efd123904c201174397fc6"
      },
-     "revision": "fdc6ae100dd1a1198f949fdefc7033b2fc517bed39d744697b883d39bffbefb8"
+     "revision": "2aec75d81e09f1a43f4ed2af36ece577fc4f5561012e5cbb4f3e66f5db6a6d29"
     },
     {
      "id": "E07-03",
@@ -2099,14 +2101,14 @@ window.STUDIO.push({
      ],
      "sources": [
       "4373a1b0a97978914c773e4b50382d7c31462666c83e41f9e361f11bf4e58508",
-      "fdc6ae100dd1a1198f949fdefc7033b2fc517bed39d744697b883d39bffbefb8",
+      "2aec75d81e09f1a43f4ed2af36ece577fc4f5561012e5cbb4f3e66f5db6a6d29",
       "9c2a7234ca066ffe766c829df6d3028c593a699c692ba26c74021dcc8875e39d",
       "5a3569b5e0a5125eff4a42bb335bffff94343690774845a303829079ea0892cb"
      ],
-     "revision": "cd00568117cee54e8b39f3c1ba83608ca3b75eadd80383ffcafa3387deefca76"
+     "revision": "10f7cab653179f4aa622927f5f83df984daa0caf65589c88fd354477911f7fe0"
     }
    ],
-   "revision": "1e6a454caa45ca797b07cef3f83cb0a653f8f62dd3e710091bdef859378dc7f7"
+   "revision": "68daeba182f963d479211d52152149a03f92dbd65d3d0cf835278487d52cdad0"
   },
   {
    "id": "E08",
@@ -2572,7 +2574,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "一声水泡，翅声戛然而止",
-     "match": "尾泡归呵气，不能浮在两人中间；绒灯伸手不接触",
+     "match": "尾泡归呵气，不能浮在两人中间。绒灯伸手不接触",
      "entry": "水鳐的脸探进来",
      "exit": "飞蛾的手落下去",
      "version": 1,
@@ -2593,7 +2595,7 @@ window.STUDIO.push({
       "item": "E09-04_r2",
       "sha256": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9"
      },
-     "revision": "5f706ce2e34bc192f7f0835504f5ca763fba0c6ad37b44b0211c05fca1e8d21e"
+     "revision": "bce3269e14fab44b10f0012888a83dd70b0eaec0e11884edc0fc0694b360af74"
     },
     {
      "id": "E09-05",
@@ -2619,7 +2621,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "哈欠拖长，窗外一只早鸟",
-     "match": "尾泡在画外，眼边只有一抹暖色反光；冷色开始转紫",
+     "match": "尾泡在画外，眼边只有一抹暖色反光。冷色开始转紫",
      "entry": "低头收翅",
      "exit": "目光抬向画右",
      "version": 1,
@@ -2640,7 +2642,7 @@ window.STUDIO.push({
       "item": "E09-05",
       "sha256": "ee734fce9e337f382dc6fb3ceb7460e0c1112337cdcf0f4b35a9b62ef3c13dde"
      },
-     "revision": "1973aab1721cc86016fec266ce425c85211a50612fd48f6167fa436ee6518f15"
+     "revision": "d97697667ad9ad7d22f2eabaf1e9f9cf00d15b444c226089cc9d1054183f8e25"
     },
     {
      "id": "E09-06",
@@ -2805,9 +2807,9 @@ window.STUDIO.push({
       "41b9f3262489a050f48c828ce51cbbec37cf5c9fc7155c7a8d3d7c2cd057a88d",
       "76fe8cfeaf6d1a0ed4daa59e5546579af5a2566c56d5b486b115dbf5b2f5cdea",
       "67c3b519473aab06bda88c6021cabbdd4ff81259c904edc6a1cffd8b51290241",
-      "5f706ce2e34bc192f7f0835504f5ca763fba0c6ad37b44b0211c05fca1e8d21e"
+      "bce3269e14fab44b10f0012888a83dd70b0eaec0e11884edc0fc0694b360af74"
      ],
-     "revision": "4c930097495d2aff186705bcb1912cf096d5be33156ec81218fbdc21ba996d46"
+     "revision": "f07cede61502fced8f9bf7ea94422a9659d02d45c4c348384c66e96997217e4e"
     },
     {
      "id": "E09-P02",
@@ -2821,15 +2823,15 @@ window.STUDIO.push({
       "E09-08"
      ],
      "sources": [
-      "1973aab1721cc86016fec266ce425c85211a50612fd48f6167fa436ee6518f15",
+      "d97697667ad9ad7d22f2eabaf1e9f9cf00d15b444c226089cc9d1054183f8e25",
       "54d19867fe22f0bf0629e24feb07d0c3445c6e55ea604c2454346943d699cd8b",
       "a299f5930fdfd888b745dccedbf012f15571f2e13a97f1f4350c4f76586f666d",
       "62ad053cf9dc16688875a3826550226e1dad18aca51069152d6f51d5b3f63242"
      ],
-     "revision": "eafe113bb0766d0157860a40f44b7a52062d49de8f0d1380f2564bd1a799416e"
+     "revision": "1c8a508d77002dbc2bc6891987236c6068f925e49221804bfd2f6dffeae33b25"
     }
    ],
-   "revision": "e59536a3d1986697fe3e2e96d74d132c7a6d9a2d748fa4689f1848defd86c484"
+   "revision": "02ac9c749f9decd6a50a0570c39048f46deecead5807c574fef7f86b10ac6a79"
   },
   {
    "id": "E10",
@@ -3233,7 +3235,7 @@ window.STUDIO.push({
      ],
      "sec": 6,
      "purpose": "回程只有一张嘴那么远",
-     "composition": "晚点从右递出半片，逗号张嘴迎着；另一半躺在下面的碟子里",
+     "composition": "晚点从右递出半片，逗号张嘴迎着。另一半躺在下面的碟子里",
      "scale": "双人近景",
      "angle": "两张脸之间的高度",
      "move": "缓推，停在两位鼻尖前",
@@ -3274,7 +3276,7 @@ window.STUDIO.push({
       "item": "E10-08",
       "sha256": "e111213c5dc840ebe1d141505481647c4143054144e18d6451eac1c5bd71b863"
      },
-     "revision": "67107be369ff6a05058407fcf88ae6f48031f0f8cfc8ea886f28b97e5b4628eb"
+     "revision": "fdd8a36bb3068050e4d8f2acaa656da444e9e0b9f08b69c77f614d226db5d1ff"
     }
    ],
    "frames": [
@@ -3322,12 +3324,12 @@ window.STUDIO.push({
       "100aeea901ce5748ab4e4f048b5875a977c42059841830b0b52ecab3af9ef7a3",
       "bc038a18af6f9850639013e5799e2ed5e45ae64657c2f590db8e50a3acfa769b",
       "90a3cb54794646e3146ea4d3b2d3a27568238c78f79210b13fefb2814ca5cb3e",
-      "67107be369ff6a05058407fcf88ae6f48031f0f8cfc8ea886f28b97e5b4628eb"
+      "fdd8a36bb3068050e4d8f2acaa656da444e9e0b9f08b69c77f614d226db5d1ff"
      ],
-     "revision": "d1b172292e9ea43d91d4fc819bd03c6c575c21a045f060935870fe600e1fbad5"
+     "revision": "9dc06a09a6b2eaf7de099363b1b422627f20f5df258a4884e8632c83c4ce8ab2"
     }
    ],
-   "revision": "aa208b6259e6cdfb1564fc4922d1f6b2a407c4ad2890698afffd0f868e82de3c"
+   "revision": "5f50d221d108fe013fca9d29eaf1bdf5b1371f712c76fa189d196721b66c25b7"
   },
   {
    "id": "E11",
@@ -3347,7 +3349,7 @@ window.STUDIO.push({
    "direction": "前两格各认一面为地，各自站得端端正正。第三格揭露真实的直角，第四格等脚跟都放稳以后，才一起松口气。",
    "highlight": "E11-01",
    "seconds": 18,
-   "quality": "第一格青砖在下，第二格转到壁虎的脚底，青砖在左；修订版去掉了仍直立的远处橱柜。第三格无字，第四格两位共用一句口令。四格连起来时，脚的方向和砖色能解释两套站法。三趾蹼、黄掌五垫和三道橙纹均有依据。壁虎试脚的前臂略长，落座时需补一下爬低动作。",
+   "quality": "第一格青砖在下，第二格转到壁虎的脚底，青砖在左。修订版去掉了仍直立的远处橱柜。第三格无字，第四格两位共用一句口令。四格连起来时，脚的方向和砖色能解释两套站法。三趾蹼、黄掌五垫和三道橙纹均有依据。壁虎试脚的前臂略长，落座时需补一下爬低动作。",
    "pitch": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
    "accent": "#187362",
    "fps": 24,
@@ -3385,7 +3387,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "脚蹼并拢两声啪",
-     "match": "站在绿色砖上，窗光从左侧打来；杏墙留在右边",
+     "match": "站在绿色砖上，窗光从左侧打来。杏墙留在右边",
      "entry": "脚尖刚并拢",
      "exit": "眼神偏向墙上",
      "version": 1,
@@ -3406,7 +3408,7 @@ window.STUDIO.push({
       "item": "E11-01",
       "sha256": "1c1baf2fd299b32c1c5828643367b6e7f183bf8db1c8f761f8ffa43577cfe30d"
      },
-     "revision": "9ade0c53c553d72b0f263c5036604b5e645f1c5a2d4627f410d4407f7c9dffc3"
+     "revision": "4b4e78225b82cdc47b9e09c200db81a977892f33ec495f9074a5b5a5fef52ec6"
     },
     {
      "id": "E11-02",
@@ -3570,15 +3572,15 @@ window.STUDIO.push({
       "E11-04"
      ],
      "sources": [
-      "9ade0c53c553d72b0f263c5036604b5e645f1c5a2d4627f410d4407f7c9dffc3",
+      "4b4e78225b82cdc47b9e09c200db81a977892f33ec495f9074a5b5a5fef52ec6",
       "8ee74dfca4eb75053816e8644970d9edb68f40927b6a15dc1a135126b5b49fbe",
       "637f46486a4b38e2003c240901aa2acd87eb522c6d6aa9320d36e00001b9d7c1",
       "6c3cade27767c6537e0682b68ba2295c973bdd6866c666e8ceb2bc1b47b527c4"
      ],
-     "revision": "57b327fa2f5e3a7c011fe65ca4bc47115faf339bea9ecf5f04c7b4e6bd268692"
+     "revision": "d0259f75a406fd423a4f586dc25e0b6df28b452df423ac2564041144811a54f2"
     }
    ],
-   "revision": "ca2a692b81b9ff3d624e714bec72163fa93aad2438f4e47c3dfc61167875c263"
+   "revision": "5f0d9e69c5550e5ebeaafb223c60420750708986af550d83ef4e3f1d73d36348"
   },
   {
    "id": "E12",
@@ -4116,6 +4118,7 @@ window.STUDIO.push({
    "direction": "前页的两位都像在认真做实验。翻页空隙里听到咔嚓，第二页先让读者自己数饼干。说「右边」时是晚点自己的右边，不可随意翻图。",
    "highlight": "E14-01",
    "seconds": 33,
+   "quality": "上页把八个孔看清楚，翻到第二页先静四秒，半块四孔，右边碎屑，再拉回钢钩。晚点的右颊始终在画左，额纹和深耳斑没反过来。两次抬爪要隔一拍才好笑。第二格背景罐子偏右，第五格尺盒略小，银钩过冲，刻度不能逐条接。末格指尖稍长。制作时以整饼两倍尺盒宽、断口一盒宽和腰侧条纹为准。",
    "pitch": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
    "accent": "#187362",
    "fps": 24,
@@ -4299,7 +4302,7 @@ window.STUDIO.push({
       {
        "kind": "对白",
        "speaker": "T08",
-       "text": "我得先看看一口。"
+       "text": "请示范一口。"
       }
      ],
      "sound": "房间安静一拍，尾音接咔嚓",
@@ -4324,7 +4327,7 @@ window.STUDIO.push({
       "item": "E14-04",
       "sha256": "ac7af6451bed70a055f5418fcfc4805133149b97d8312d77e48bfef08f2a0cbd"
      },
-     "revision": "5a5a2ea7da137640d257e497c5013642e39c0ad21641a1660a3f9ed69b6e91b2"
+     "revision": "cf520b0956c7f153e3b6851bc8f00bf1570787fdfddfc5f42b120a245548b832"
     },
     {
      "id": "E14-05",
@@ -4342,12 +4345,12 @@ window.STUDIO.push({
      "scale": "双人中景",
      "angle": "沿用第一页第一格",
      "move": "静止等观众数",
-     "action": "晚点的右颊又向外弹了一下。尺半的钩尖悬空",
+     "action": "晚点的右颊又弹了一下。尺半一惊松了刹车，钩尖滑过原先饼干的右端",
      "expression": "晚点眼睛眯起，尺半张着嘴",
      "emotion": "偷快与惊讶",
      "dialogue": [],
-     "sound": "咔嚓落完，几粒碎屑滚落",
-     "match": "画面左边的半块还在，右边浅色断茬。晚点鼓起的是画面左侧",
+     "sound": "咔嚓，几粒饼屑滚落，刹车哒一声，尺带向前滑了一小截",
+     "match": "画面左半饼还在，四孔，右边浅色断茬。晚点鼓起的是画左的右颊，尺半移到近处。",
      "entry": "咬合动作已完成",
      "exit": "尺半回过神来",
      "version": 1,
@@ -4366,9 +4369,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-05",
-      "sha256": null
+      "sha256": "2332b659b9ddf33e3ba608790a29d9e75b5f83b2eaca9a4ada7d521f1f1073af"
      },
-     "revision": "d048e821ab4aeb9624e3ab7d3597880b6e79d0029092fc630609d552a454c956"
+     "revision": "90b0b74a549062e884931a14d4d44b54287d71d721794a9d8f0bc0a779f27e3f"
     },
     {
      "id": "E14-06",
@@ -4397,7 +4400,7 @@ window.STUDIO.push({
      ],
      "sound": "回卷和锁止声",
      "match": "只剩半块，右侧毛边。钩子不要钻进饼干",
-     "entry": "钩子在碎屑边",
+     "entry": "钩子从空处滑过碎屑",
      "exit": "带子制动",
      "version": 1,
      "story": "E14",
@@ -4415,9 +4418,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-06",
-      "sha256": null
+      "sha256": "a18ac170bd8f2845d4948e2824731c3c7e12f2e71093db2fe5b24ecf722580b9"
      },
-     "revision": "126bdd45750c290a007d8d34b8ddf5642891f6318e47cfb09e732fa2b290e1e6"
+     "revision": "4345eb454cd9e6ea3ebc1fb81538cbd1ba67d3ce1f78a432512d088cee3baf7c"
     },
     {
      "id": "E14-07",
@@ -4462,9 +4465,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-07",
-      "sha256": null
+      "sha256": "327e65c791dc53f7e59427698cbb90bd3d97058c200c97da9d5170729e8acbcb"
      },
-     "revision": "cf348d0e3a8980d1414b04e34158da485c4c635b5d5859424fe9bd99cef600d3"
+     "revision": "444cd1652c1773472a839c3fb1dff587864a500c7b3079dca49ca56b0a8ea93d"
     },
     {
      "id": "E14-08",
@@ -4511,9 +4514,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-08",
-      "sha256": null
+      "sha256": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d"
      },
-     "revision": "94725937e53991f14294bff7f534db7acb1fa6d46ded99b045077b43c93517e6"
+     "revision": "2ae5eaac618de241b78d7c747c52421cd9ac221bf0fa072c76c6b63fcad8466a"
     }
    ],
    "frames": [
@@ -4542,9 +4545,9 @@ window.STUDIO.push({
       "ace502e1a7312bc82e90c1546c3cdf72c3ab1b5a4a0ac9f499e6f9d9d370ec70",
       "b32cdd7f4a2139eb836dff70d19ab7a7bd89c3dbf02bb84ea7c7717ffd415c82",
       "47fcffc3b0f996d204e5c7e49b443cc6a2478626e9000c23a25ffd1223b006cc",
-      "5a5a2ea7da137640d257e497c5013642e39c0ad21641a1660a3f9ed69b6e91b2"
+      "cf520b0956c7f153e3b6851bc8f00bf1570787fdfddfc5f42b120a245548b832"
      ],
-     "revision": "1713e8cf0cde5c45a38fe5969738e90ba87bef894013ddaf7bd7bc345edf44a2"
+     "revision": "732b9b996247825dc5a9ceb1ad9b5c55ce630800efdaa4b44741b57ba7f3ed6c"
     },
     {
      "id": "E14-P02",
@@ -4558,15 +4561,15 @@ window.STUDIO.push({
       "E14-08"
      ],
      "sources": [
-      "d048e821ab4aeb9624e3ab7d3597880b6e79d0029092fc630609d552a454c956",
-      "126bdd45750c290a007d8d34b8ddf5642891f6318e47cfb09e732fa2b290e1e6",
-      "cf348d0e3a8980d1414b04e34158da485c4c635b5d5859424fe9bd99cef600d3",
-      "94725937e53991f14294bff7f534db7acb1fa6d46ded99b045077b43c93517e6"
+      "90b0b74a549062e884931a14d4d44b54287d71d721794a9d8f0bc0a779f27e3f",
+      "4345eb454cd9e6ea3ebc1fb81538cbd1ba67d3ce1f78a432512d088cee3baf7c",
+      "444cd1652c1773472a839c3fb1dff587864a500c7b3079dca49ca56b0a8ea93d",
+      "2ae5eaac618de241b78d7c747c52421cd9ac221bf0fa072c76c6b63fcad8466a"
      ],
-     "revision": "dfe92a67269847faeb0718b91d87bf1214cfc0438a896faad7822512605d4d4c"
+     "revision": "3db197312348144c0a42eb616b6b3478934cf96c673e939ce58816cd1040cac4"
     }
    ],
-   "revision": "19ff12a4773b7a453400a9bc6121d30f4632127de5d408706e77082b8af09274"
+   "revision": "0ff8b2a8898aa3404e229860245787d717240df3cd712cda86fcfec8f9f0cb12"
   },
   {
    "id": "E15",
@@ -4825,6 +4828,420 @@ window.STUDIO.push({
     }
    ],
    "revision": "f306ed9dbc07791ee92045cb7bad95b575e1e0f0fb7c5ca2170b9b48717a6007"
+  },
+  {
+   "id": "E16",
+   "title": "隔着一毫米",
+   "version": 1,
+   "sourceStory": "S16",
+   "series": "MIST",
+   "cast": [
+    "F05",
+    "G07"
+   ],
+   "settings": [
+    "L16"
+   ],
+   "props": [],
+   "assumption": "一层玻璃隔住了反面和呵气。雾里哪怕只被鳍尖擦出一个比脚趾还小的圆，也能清楚地保留几秒钟。",
+   "direction": "全篇无字。镜头一直在厨房内，反面隔一层雾，呵气的水膜清亮。第一面让五枚黄色趾垫里最靠近她的那一枚落在画心。第二面盯住同一个小圆，观众先看到它空下来，再等对面把它填上。",
+   "highlight": "E16-03",
+   "seconds": 35,
+   "pitch": "反面把五枚趾垫按在起雾的玻璃外面。呵气在里面挑了个最小的圆，拿鳍尖碰了一下。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E16-03",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E16-01",
+     "cast": [
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 5,
+     "purpose": "交代谁在外头",
+     "composition": "雾窗右上滑下一只向下看的壁虎，头比尾清楚，左边大半幅留给窗外的天光",
+     "scale": "中远景",
+     "angle": "屋内平视，正对玻璃",
+     "move": "顺着他的眼神向下移",
+     "action": "反面倒着爬过来，半开的眼在玻璃内面发现了什么",
+     "expression": "一边眼皮抬高一点",
+     "emotion": "有点意思",
+     "dialogue": [],
+     "sound": "雨棚上的水稀稀落落，风吹动盆里的叶子",
+     "match": "壁虎在玻璃外，皮肤略雾，眼瞳仍是竖的。上方掉落的雨滴照常向下",
+     "entry": "先看到雨痕，后看到脑袋",
+     "exit": "近侧前掌抬起",
+     "version": 1,
+     "story": "E16",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-01",
+      "sha256": null
+     },
+     "revision": "a9dc9a89007e9da6c779b6a27e83ce75ed99937ee20d9f0a0ba5ad665d074181"
+    },
+    {
+     "id": "E16-02",
+     "cast": [
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 4,
+     "purpose": "一声很轻的招呼",
+     "composition": "从画右伸来一只淡紫前掌，五枚小圆垫贴到玻璃上，最靠左下那一枚略小",
+     "scale": "掌心大特写",
+     "angle": "沿玻璃法线看掌底",
+     "move": "缓推近，停住",
+     "action": "五个趾头从右到左依次铺开，末端抵住雾面背后",
+     "expression": "仅脚掌入画，末趾最犹豫",
+     "emotion": "试着打招呼",
+     "dialogue": [],
+     "sound": "四下轻响，停半拍，又一下",
+     "match": "黄垫在远侧，手腕从画右来，下方半透明栏杆不横穿掌心",
+     "entry": "指端还拢着",
+     "exit": "小垫刚按住",
+     "version": 1,
+     "story": "E16",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-02",
+      "sha256": null
+     },
+     "revision": "76f82a8eb941c496f67ed27300fa7e400acdbcb98d54ca39cd40930e507ec6b0"
+    },
+    {
+     "id": "E16-03",
+     "cast": [
+      "F05",
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 4,
+     "purpose": "来人比一个巴掌还小",
+     "composition": "五趾旁边，画左出现一张水蓝小脸，橙色尾泡拖在后面",
+     "scale": "双人近景",
+     "angle": "贴着玻璃朝外看",
+     "move": "从尾端跟到鼻尖",
+     "action": "呵气急停，身子往后收，尾巴却向前荡了半圈",
+     "expression": "眼弧一高一低，嘴微张",
+     "emotion": "惊讶、好奇",
+     "dialogue": [],
+     "sound": "一声贴近的水泡，屋外有鸟飞远",
+     "match": "水鳐在内，掌在外。呵气前缘离最小那枚垫还有一点空隙",
+     "entry": "一线清光从左游来",
+     "exit": "鳍缘找准一枚圆",
+     "version": 1,
+     "story": "E16",
+     "number": 3,
+     "start": 9,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-03",
+      "sha256": null
+     },
+     "revision": "0cd50874bce000997090599f35ddc5efee34eace2cf206229198072ab9ad80b0"
+    },
+    {
+     "id": "E16-04",
+     "cast": [
+      "F05",
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 5,
+     "purpose": "两边只隔一毫米",
+     "composition": "鳍从左边伸到最小圆垫，鳍尖下头擦出一枚清亮的圆",
+     "scale": "微距特写",
+     "angle": "贴玻璃，略偏一点看接触层",
+     "move": "慢慢靠近直到两处高光重合",
+     "action": "一侧水鳍伸展开，轻轻点一下玻璃，雾化成一圈小露珠",
+     "expression": "只露鳍和脚趾，压平一点就停下",
+     "emotion": "屏住呼吸",
+     "dialogue": [],
+     "sound": "极轻的啪声，像雨点落在空杯里",
+     "match": "紫趾和蓝鳍之间保留玻璃高光。不能穿过去，靠接触处的露珠记住位置",
+     "entry": "两个尖儿还没重合",
+     "exit": "雾开的第一瞬间翻页",
+     "version": 1,
+     "story": "E16",
+     "number": 4,
+     "start": 13,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-04",
+      "sha256": null
+     },
+     "revision": "4f4bf18bb3b081e23faf60a0f203cf86b04f23fea15bc309b6b26b4ad96e0c64"
+    },
+    {
+     "id": "E16-05",
+     "cast": [
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 4,
+     "purpose": "看看在另一头等她的脸",
+     "composition": "镜头抬高，雾里露出壁虎的一只金眼和弯起的嘴角，眼前映着一道蓝光",
+     "scale": "脸部特写",
+     "angle": "低于倒悬的鼻尖，隔着雾",
+     "move": "顺着脚腕上移",
+     "action": "反面把眼睛贴近一瞬，慢慢眯起来",
+     "expression": "眼皮落下一点，嘴角朝眼睛挪",
+     "emotion": "收到回应的欢喜",
+     "dialogue": [],
+     "sound": "细雨声停了半秒，室内水壶轻轻咕嘟",
+     "match": "眼睛在玻璃后方，橙色尾泡不搬进瞳孔",
+     "entry": "雾上透出一点金色",
+     "exit": "弯起嘴角",
+     "version": 1,
+     "story": "E16",
+     "number": 5,
+     "start": 18,
+     "page": 2,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-05",
+      "sha256": null
+     },
+     "revision": "50788bc196ba767e6e98bf4596011c429e3c141197ac0c161e1ace4817e96e8d"
+    },
+    {
+     "id": "E16-06",
+     "cast": [
+      "F05"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 4,
+     "purpose": "两边都准备走",
+     "composition": "回到接触处，黄垫已松开。呵气向左游开，小透孔留在画心",
+     "scale": "近景",
+     "angle": "仍在室内平视",
+     "move": "跟着尾泡退半步又停",
+     "action": "她回头看一眼再甩动尾巴，最后离开的是橙色光点",
+     "expression": "弧眼柔和，嘴角上扬",
+     "emotion": "有点舍不得",
+     "dialogue": [],
+     "sound": "一声轻轻的水响，从近到远",
+     "match": "圆孔比水鳐头小很多，窗上的雾短时没有重新合拢",
+     "entry": "半透明的小圆空出来",
+     "exit": "尾泡游出画左",
+     "version": 1,
+     "story": "E16",
+     "number": 6,
+     "start": 22,
+     "page": 2,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-06",
+      "sha256": null
+     },
+     "revision": "b27a510c614b5db628adaf4cb71d7cd6ac023f36212714d576ffc4a88cb74ff4"
+    },
+    {
+     "id": "E16-07",
+     "cast": [
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 4,
+     "purpose": "别忙着走",
+     "composition": "小圆里只有窗外的叶色，右上角只剩一截正在离开的紫尾尖",
+     "scale": "静物特写",
+     "angle": "回到第四格的视点",
+     "move": "锁住机位",
+     "action": "尾尖滑着滑着停了，在雾后打了个小钩",
+     "expression": "只见尾尖，勾回了一点",
+     "emotion": "迟疑",
+     "dialogue": [],
+     "sound": "连续两下远去的脚步声。等一拍，落水声也停了",
+     "match": "擦亮的圆斑靠画中，沿上残留几颗露珠。尾尖在外侧，天光没变",
+     "entry": "尾尖向右上滑",
+     "exit": "尾钩收紧，往回一顿",
+     "version": 1,
+     "story": "E16",
+     "number": 7,
+     "start": 26,
+     "page": 2,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-07",
+      "sha256": null
+     },
+     "revision": "c1a269b4e01ad5ec40ad556369fd55533811b3766e79aad91f9323443349558e"
+    },
+    {
+     "id": "E16-08",
+     "cast": [
+      "G07"
+     ],
+     "set": "L16",
+     "props": [],
+     "sec": 5,
+     "purpose": "他回来把那一毫米补上",
+     "composition": "还是那个圆，刚好又被一枚黄色的脚趾垫填满。其余趾尖退在雾里",
+     "scale": "大特写",
+     "angle": "沿上格视线",
+     "move": "按住不动，最后一秒才松焦",
+     "action": "反面折回来，只用刚才那一根小趾把玻璃外侧轻轻按了一下",
+     "expression": "掌垫受力稍扁，没有脸",
+     "emotion": "眷恋，像无声的再见",
+     "dialogue": [],
+     "sound": "和第四格相同的轻响，等两拍，树叶上落一滴水",
+     "match": "同一个小圆、同一枚黄垫。呵气不再入镜，不加文字解释",
+     "entry": "外面一截紫色开始靠近",
+     "exit": "小圆边缘的雾慢慢合拢",
+     "version": 1,
+     "story": "E16",
+     "number": 8,
+     "start": 30,
+     "page": 2,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E16-08",
+      "sha256": null
+     },
+     "revision": "b95208dd1af6cc3317474a50af2ea834cd8d2a93a6729778cea16ad7dd3ae04b"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "pages": [
+    {
+     "id": "E16-P01",
+     "version": 1,
+     "episode": "E16",
+     "number": 1,
+     "panels": [
+      "E16-01",
+      "E16-02",
+      "E16-03",
+      "E16-04"
+     ],
+     "sources": [
+      "a9dc9a89007e9da6c779b6a27e83ce75ed99937ee20d9f0a0ba5ad665d074181",
+      "76f82a8eb941c496f67ed27300fa7e400acdbcb98d54ca39cd40930e507ec6b0",
+      "0cd50874bce000997090599f35ddc5efee34eace2cf206229198072ab9ad80b0",
+      "4f4bf18bb3b081e23faf60a0f203cf86b04f23fea15bc309b6b26b4ad96e0c64"
+     ],
+     "revision": "96f3e4442488ba540700bc1a6cbc3ab58199aad4aa951353a2070b17f2cb3d9f"
+    },
+    {
+     "id": "E16-P02",
+     "version": 1,
+     "episode": "E16",
+     "number": 2,
+     "panels": [
+      "E16-05",
+      "E16-06",
+      "E16-07",
+      "E16-08"
+     ],
+     "sources": [
+      "50788bc196ba767e6e98bf4596011c429e3c141197ac0c161e1ace4817e96e8d",
+      "b27a510c614b5db628adaf4cb71d7cd6ac023f36212714d576ffc4a88cb74ff4",
+      "c1a269b4e01ad5ec40ad556369fd55533811b3766e79aad91f9323443349558e",
+      "b95208dd1af6cc3317474a50af2ea834cd8d2a93a6729778cea16ad7dd3ae04b"
+     ],
+     "revision": "22c9f88fbc5f7f49022db9490aa7a7fb002fd152623e5970fa9ca7b7011b4350"
+    }
+   ],
+   "revision": "7f561c28fcb7b13d40e17ba39ae84b8a7bf7fbc355b16357b11cd7c8d14acc7c"
   }
  ],
  "images": [
@@ -6243,7 +6660,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T08:18:02.182894Z",
    "title": "工作姿势 · 倒挂",
    "observed": "长柄朝上，夹口在下，单眉随木片翻转。绳子从两片木头间的圆孔穿出，重心、磨损和轴心位置都能读清。",
-   "issue": "镜头从他右侧看见弹簧眼；绳头和绳尾不要穿进表面，嘴和夹口分开。",
+   "issue": "镜头从他右侧看见弹簧眼。绳头和绳尾不要穿进表面，嘴和夹口分开。",
    "revision": "83eae54f9aa31b350b158912c0789d027a531f2c919dfe65b543201c06b25ffe",
    "version": 1,
    "target": "P04-02"
@@ -6357,7 +6774,7 @@ window.STUDIO.push({
    "returned_at": "2026-12-29T08:23:41Z",
    "verified_at": "2026-12-29T08:23:41.224778Z",
    "title": "阵风 · 全身使劲",
-   "observed": "两片叶子顺着缝边往右飞，长柄逆风，倒挂的单眉压成一横；与开场相比力道清楚。",
+   "observed": "两片叶子顺着缝边往右飞，长柄逆风，倒挂的单眉压成一横。与开场相比力道清楚。",
    "issue": "画右绳子到布褶中央消失，像是穿了布。长柄也在弹簧处略有弯折感。",
    "revision": "67a67d77355bc7ca47e1800696917429be20dffecafc9187e0ee215f80347f4c",
    "version": 1,
@@ -6746,7 +7163,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T08:43:07.997054Z",
    "title": "反侧面 · 没活了",
    "observed": "另一侧的三分之四角度，出带口仍在正面右下，铆钉紧靠外壳。眼弧和嘴角一起向下，刹车没动。",
-   "issue": "针线篮和窗户随视点换了边。此图只引用忧虑表情和收尺结构；工作场景以正面图为准。",
+   "issue": "针线篮和窗户随视点换了边。此图只引用忧虑表情和收尺结构。工作场景以正面图为准。",
    "revision": "c8379523f0d6083d669b7268b82042ee5f8d7eb0793ed3d4c3b8116b2694b921",
    "version": 1,
    "target": "T08-02"
@@ -7537,7 +7954,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T09:16:29.192056Z",
    "title": "收件人 · 指自己",
    "observed": "两位都在台面上，逗号仰起眼柄，晚点歪着嘴笑，粉爪一只点胸口，一只压着盘沿。碟上整粒瓜子约等于蜗牛身长的一半，架上空。",
-   "issue": "建立本集体量、轴线和深夜光比。牙尖有浅沟像两枚并在一起；货架的内撑被前边挡住了。",
+   "issue": "建立本集体量、轴线和深夜光比。牙尖有浅沟像两枚并在一起。货架的内撑被前边挡住了。",
    "revision": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347",
    "version": 1,
    "target": "E10-01"
@@ -7658,7 +8075,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T09:20:49.714842Z",
    "title": "夜班 · 绕着碟子走",
    "observed": "碟心接近整幅中心，留下盘里的空白。右上晚点缩成一团，左下逗号的湿痕弯过小半圆，架上只有一粒瓜子。",
-   "issue": "用碟子代替表盘，足以停五秒。瓜子相对碟子比首格小，蜗牛也稍短，睡鼠仍由侧上方看；后续制片要统一透视和比例。",
+   "issue": "用碟子代替表盘，足以停五秒。瓜子相对碟子比首格小，蜗牛也稍短，仍从侧上方看熟睡的晚点。后续制片要统一透视和比例。",
    "revision": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526",
    "version": 1,
    "target": "E10-04"
@@ -7740,7 +8157,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T09:23:26.473603Z",
    "title": "分一半 · 咔",
    "observed": "两枚浅色断口隔着一线晨光，拼起来是一整粒。晚点两眼看着自己的两只爪子，歪门牙没有碰到瓜子。",
-   "issue": "这格的瓜子相对脸宽比前格略大。可用作断面与双爪动作参考；从取件到掰开的视频需补拿取动作。",
+   "issue": "这格的瓜子相对脸宽比前格略大。可用作断面与双爪动作参考。从取件到掰开的视频需补拿取动作。",
    "revision": "db7f4eeb3473702cf8a895e5f9d0731db2ac8ac977901a27e86ed2a12e53a222",
    "version": 1,
    "target": "E10-06"
@@ -8899,6 +9316,247 @@ window.STUDIO.push({
    "revision": "ac7af6451bed70a055f5418fcfc4805133149b97d8312d77e48bfef08f2a0cbd",
    "version": 1,
    "target": "E14-04"
+  },
+  {
+   "no": 106,
+   "item": "V14-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:06:27.515376Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A continuity state prop reference of the SAME cookie after somebody broke it across the middle and removed its entire RIGHT HALF. Keep camera, background, light and lens IDENTICAL to the reference. Leave the left half of the biscuit in the EXACT SAME PLACE. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. It should be obvious the entire right half went missing. No bite marks on the intact outer crust. A single simple clean product macro view on that same softly lit speckled counter. Nothing else on the countertop and no creatures. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V14-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V14-02-v01.png",
+   "sha256": "d6ce7ea58c5191f86e050d71a2063fda511450a9da09c11ef16678f13eddb624",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1946525,
+   "returned_at": "2026-12-29T10:07:36Z",
+   "verified_at": "2026-12-29T10:07:36.615521Z",
+   "title": "黄油饼 · 咬去右半块",
+   "observed": "原位还剩四个孔，右边是新露出来的浅色酥层，有一点碎渣，后面的窗和罐子没有动。",
+   "issue": "断口很平，像沿浅槽掰开的。下页用一声脆响交代门牙对准槽，另半块直接进颊囊。",
+   "revision": "d6ce7ea58c5191f86e050d71a2063fda511450a9da09c11ef16678f13eddb624",
+   "version": 1,
+   "target": "V14-02"
+  },
+  {
+   "no": 107,
+   "item": "H06-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:07:44.933046Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 for the back stripes, shape of her hands and tiny nub tail. A brand new full-length ACTING REFERENCE: off balance from the weight of storing things in one cheek pouch. No food, pumpkin seed or props in the shot. She is taking a teetering sideways step toward us, facing camera turned only a touch to look toward the viewer's LEFT. The single enormous full cheek on screen LEFT hangs comically low. She scoops it UP from below with her tiny paw on THAT SIDE, the paw and arm physically connected, fur bunched where it presses into the pouch. The OTHER empty paw on screen RIGHT thrown wide to balance, her small rear foot on that side lifted off the table, gravity pulling her to the bulging side. Brows quite intent, one tiny eye squeezed shut by the bulging cheek, slightly visible one crooked tooth, no tongue. Screen RIGHT ear surrounded by a darker brown patch. This is a front-facing reference of the WHOLE body. Keep her EXACT face and tiny hands with short salmon-pink digits. One cheek round and enormous, the other slim and empty, the difference is the heart of the pose. On softly lit light neutral warm stone, very simple backdrop giving a clear outline. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/H06-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/H06-04-v01.png",
+   "sha256": "63d47ab78a4795a160d30614e7b90c56ded9baf9a23887756d16bad4089ebef5",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2239844,
+   "returned_at": "2026-12-29T10:09:35Z",
+   "verified_at": "2026-12-29T10:09:35.258493Z",
+   "title": "拿脸保管 · 托颊找平衡",
+   "observed": "画左脚撑地，同边爪子整个陷进鼓得沉甸甸的颊囊里。对侧小爪张开找平衡。露一颗门牙，深耳斑仍在画右。",
+   "issue": "托住脸的小臂被颊囊遮掉，能数到三枚露在外面的短指，抬脚露出肉垫。只借受力和抬爪姿势，表情按镜头收放。",
+   "revision": "63d47ab78a4795a160d30614e7b90c56ded9baf9a23887756d16bad4089ebef5",
+   "version": 1,
+   "target": "H06-04"
+  },
+  {
+   "no": 108,
+   "item": "E14-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:09:59.104063Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. The hamster now has EMPTY PAWS and absolutely no seed. Image 2: A miniature yellow rounded-square measuring tape with navy bumper standing upright, dark blue brake on top, two simple navy arc eyes with NO pupils and a little smile on the LEFT. No limbs. A single metal hook at the end of an ivory ruler tape with fine black ticks without numbers emerging only from one slot low on the RIGHT of his yellow face. Image 3 is the precise new state of the biscuit on the same counter. Image 4 establishes the two characters' scale, staging, camera and kitchen light ONLY; REPLACE the entire biscuit from Image 4 with ONLY THE LEFT HALF as in Image 3, NO long biscuit anymore. Image 5 shows the fully extended tape ruler position from the previous shot. Compose a mid wide two shot as Image 4. At screen RIGHT the hamster is standing up with feet planted and paws off the cookie. One of her cheek pouches on screen LEFT has INSTANTLY inflated to a HUGE size like Image 1, nudging her eye half closed. Her other cheek still small. Very pleased with herself, a few tiny golden crumbs on her whiskers, both paws innocently clasped at her tummy. At screen LEFT a smaller yellow and navy measuring tape with curved arc eyes and tiny open O mouth of surprise. The single pale measuring ruler is still extended LENGTHWISE across the foreground all the way into empty space to where the missing half of the cookie USED TO BE. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. The half biscuit is only as wide as the tape housing. Clear empty space right of the very obvious broken edge, with the ruler continuing in front of it for ANOTHER CASE WIDTH. Single steel hook at END of ruler as image 5. Bright early sun through the kitchen window from behind left, glass jars left, wood cutting board to right. No other food anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/T08-03-v01.png",
+    "originals/V14-02-v01.png",
+    "originals/E14-01-v01.png",
+    "originals/E14-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-05-v01.png",
+   "sha256": "2332b659b9ddf33e3ba608790a29d9e75b5f83b2eaca9a4ada7d521f1f1073af",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2376477,
+   "returned_at": "2026-12-29T10:11:17Z",
+   "verified_at": "2026-12-29T10:11:18.035596Z",
+   "title": "示范完了 · 多跑一截尺",
+   "observed": "右半的饼消失了，左半四孔断茬在右。晚点画左的脸鼓得压住眼角，画右有深耳斑，胡须挂饼屑。尺半张圆了嘴。",
+   "issue": "尺盒相对晚点比首格略矮，前移到桌前。银钩超出原来的饼干长度，翻页后多跑出一截，用松刹车的声音交代，下一格回收。",
+   "revision": "2332b659b9ddf33e3ba608790a29d9e75b5f83b2eaca9a4ada7d521f1f1073af",
+   "version": 1,
+   "target": "E14-05"
+  },
+  {
+   "no": 109,
+   "item": "E14-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:11:38.986210Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Reference 2 for precise piece of shortbread LEFT on the counter after the other half of it disappeared. This is like image 3 but SHORTER. The original long cookie is no longer there. An intimate STEEP overhead three quarter view, camera pushed in close to this little tale of a measurement. The little tape measure stands upright on screen LEFT. Looking satisfied with his analysis, crescent eyes bouncing high, a neat matter of fact smile as he announces the result. Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. To his immediate right, that exact SQUARE piece of biscuit as wide as the case, lying flat. In front of the biscuit he has NOW REELED IN half the ruler, so that the SHORT straight ivory measuring tape in front of the biscuit ends with the metal hook JUST LEVEL with the ragged right edge of the biscuit where it was broken. Ruler stays parallel to front edge of biscuit. Both metal hook AND rough edge exist around the same vertical line on screen right. A few tiny crumbs around the break. Ruler with ticks but no numbers, only one silver hook. Exact punchy warm early morning light from back left on speckled oatmeal stone counter of image 4. Framing tightly around tape and remaining square biscuit. No hamster or other objects visible. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/V14-02-v01.png",
+    "originals/E14-04-v01.png",
+    "originals/E14-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-06-v01.png",
+   "sha256": "a18ac170bd8f2845d4948e2824731c3c7e12f2e71093db2fe5b24ecf722580b9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2425421,
+   "returned_at": "2026-12-29T10:13:36Z",
+   "verified_at": "2026-12-29T10:13:37.048779Z",
+   "title": "还剩一口 · 正好卡在断口",
+   "observed": "尺盒弧眼上提，钩子停在断面的垂线上。右边有碎屑，剩下四个小孔。折角、刹车和带槽位置与上页俯拍相符。",
+   "issue": "尺上长刻线比第五格稍疏，按断口的位置接动作。左端缩在带槽内，不能把这一格当成精密读数。",
+   "revision": "a18ac170bd8f2845d4948e2824731c3c7e12f2e71093db2fe5b24ecf722580b9",
+   "version": 1,
+   "target": "E14-06"
+  },
+  {
+   "no": 110,
+   "item": "E14-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:13:48.371843Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact gesture for the paw scooping up the swollen, heavy cheek from underneath, remember the little fur folds. Image 3 for the specific crumbs on whiskers, proportions and morning light in the scene. Her two paws are not carrying anything. A new straight-on VERY TIGHT FACE CLOSE-UP of this one hamster. She is giving an explanation with mouth full. One cheek pouch on SCREEN LEFT is enormous, squashing the eye right above it to a slit. Her paw on SCREEN LEFT is pressed into this FULL bulging cheek from below; you must see the paw doing this clearly, like a comically cumbersome burden. OTHER ARM lowered, relaxed and down in front of tummy, not touching the face. Other cheek on screen RIGHT is small and empty. One eye is open, looking toward screen left, trying very seriously to get the words out through a tight crooked smile while showing the weight of this one side. A few tiny golden biscuit crumbs stuck in her whiskers. No objects or food in shot except whisker crumbs. Soft morning light through window on left, softly focused cream jar in background. Crop tightly about head and shoulders, camera perfectly straight. Absolutely no seeds or tape measure in this shot. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/H06-04-v01.png",
+    "originals/E14-05-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-07-v01.png",
+   "sha256": "327e65c791dc53f7e59427698cbb90bd3d97058c200c97da9d5170729e8acbcb",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2665500,
+   "returned_at": "2026-12-29T10:15:38Z",
+   "verified_at": "2026-12-29T10:15:39.046518Z",
+   "title": "是这边的 · 托住右颊",
+   "observed": "画左的爪子托起鼓囊，分出三撮受力的毛。同侧眼睛眯紧，画右的爪子仍垂着。胡须沾的碎屑、耳斑和腰侧条纹接得上。",
+   "issue": "眉头收紧有点像在发狠。把力气都放在托脸的那一下，留下时间让她在下格装回无辜。",
+   "revision": "327e65c791dc53f7e59427698cbb90bd3d97058c200c97da9d5170729e8acbcb",
+   "version": 1,
+   "target": "E14-07"
+  },
+  {
+   "no": 111,
+   "item": "E14-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:15:57.241364Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact previous shot: REVERSE THE GESTURE but do not mirror her! A softer expression and a new medium shot of the hamster alone standing up behind the counter. Her plump cheek is STILL on screen LEFT with the light ear, eye squeezed shut on that side, crumbs still stuck in her whiskers. Now the small pink paw on screen RIGHT is lifted and its fingertip is poking her SMALL EMPTY cheek directly below her one DARK EAR on screen RIGHT. Pointing out that there's still room on her other side. This is the joke. Her opposite paw on the viewer's LEFT now down at her tummy, NOT holding the big cheek anymore. Her mood changed now: brows tilted UP, looking up to our left as innocently as possible, big hopeful pleading smile with a crooked tooth, irresistible. Make the gesture of her screen RIGHT paw against the SMALL cheek and asymmetry completely legible. Image 3: Only the left HALF of the biscuit sits on the counter. A SQUARE piece of golden buttery shortbread with FOUR pinholes, arranged two by two. Gently scalloped crust on the top, bottom and LEFT. Its RIGHT side now has a straight rough broken edge of lighter beige crumb, no seam. A little cluster of stray crumbs just to the right, no second piece of biscuit. This remnant sits flat at the bottom left, separated from her, about HALF HER WIDTH. Image 4 shows scale and morning light, crop out the tape measure and tape completely. Soft kitchen with sunlight through window on left, softly focused cream jar in background. Absolutely no tape measure or seeds in frame. Just the pleading hamster and the square of biscuit. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/E14-07-v01.png",
+    "originals/V14-02-v01.png",
+    "originals/E14-05-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-08-v01.png",
+   "sha256": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2350582,
+   "returned_at": "2026-12-29T10:17:59Z",
+   "verified_at": "2026-12-29T10:18:00.024167Z",
+   "title": "再量一边 · 指到空处",
+   "observed": "左边鼓囊没动，右边小爪准确指向深耳斑底下的空颊。眉毛抬起来，眼神向上飘，剩下的四孔饼朝右露出断口。",
+   "issue": "指着脸的那根小指比平日细长，更接近人的手势。小爪其他短指仍蜷着，做动作时避免把掌拉长。碎屑数量减少了几粒。",
+   "revision": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d",
+   "version": 1,
+   "target": "E14-08"
   }
  ],
  "clock": {
@@ -8910,7 +9568,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 105,
+ "requests": 111,
  "limit": 160,
  "pending": [
   {
@@ -9182,6 +9840,13 @@ window.STUDIO.push({
      "E13-01"
     ],
     "revision": "b9e83d082af7531e6652d6c69803c80bc82e3a033b4ec331a2c0f42353796c25"
+   },
+   {
+    "id": "L16",
+    "name": "雨后的小窗",
+    "version": 1,
+    "description": "厨房雾窗靠右的那一小面。室外隔着雨棚，反面可以倒挂在玻璃外。内面有呵气住的水膜。向外看，下方是湿青色的花箱栏杆，左高处透进一小斑粉杏色夕阳。",
+    "revision": "9f1c9d49904f3a920723e0253d257987a302ae56a9f3b6e468d9335c3a20a8e0"
    }
   ],
   "props": [
@@ -9316,9 +9981,11 @@ window.STUDIO.push({
     "description": "一块长方烤饼，中间有一道浅直槽，正好分成相等的两个小方块。表面每一半有四个小孔，边缘呈小波浪。掰断后露出蜂窝状浅色内芯。",
     "guides": [
      "V14-01",
-     "E14-01"
+     "V14-02",
+     "E14-04",
+     "E14-05"
     ],
-    "revision": "e4c6ae5c8e9dd9835ef165480e5580781e9199fb27c431cfc88d4b0f8ce87738"
+    "revision": "7442c1c42a803b398a0e24a8343ada5f9be3042b372e8296a46a2203bd007ec1"
    },
    {
     "id": "V15",
@@ -9916,6 +10583,11 @@ window.STUDIO.push({
      "panel": "E14-03",
      "label": "先商量",
      "direction": "下巴压住一小撮毛，门牙停好别动。眼睛先找人，再悄悄转向食物。"
+    },
+    {
+     "panel": "E14-08",
+     "label": "还有一边",
+     "direction": "举起空颊那边的爪子，抬眉问人。另一边的眼睛仍被储粮顶住，不能跟着睁开。"
     }
    ],
    "F05": [
