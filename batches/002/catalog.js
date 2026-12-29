@@ -32,7 +32,8 @@ window.STUDIO.push({
     "E07",
     "E08",
     "E09",
-    "E10"
+    "E10",
+    "E11"
    ],
    "sets": [
     "L01",
@@ -43,7 +44,8 @@ window.STUDIO.push({
     "L06",
     "L07",
     "L08",
-    "L09"
+    "L09",
+    "L11"
    ],
    "props": [
     "V01",
@@ -80,7 +82,15 @@ window.STUDIO.push({
    "E06-02",
    "E06-03",
    "E07-03",
-   "E09-04"
+   "E09-04",
+   "N02-03"
+  ],
+  "featured": [
+   "E09",
+   "E02",
+   "E06",
+   "E04",
+   "E03"
   ]
  },
  "cast": [
@@ -2888,9 +2898,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-01",
-      "sha256": null
+      "sha256": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347"
      },
-     "revision": "e7711521fd16fe9d9dbafd006bc300e3df51b5797f67ed72e74faef675be210b"
+     "revision": "64b8784d348c27da7671983db0ecfb605db063ae00c6d15fc4a4507fe2b64fcf"
     },
     {
      "id": "E10-02",
@@ -2938,9 +2948,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-02",
-      "sha256": null
+      "sha256": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670"
      },
-     "revision": "ec757ae0ad906b379acdbfc5bcc73c7a6a4f3c4da41009ae51c8026c860bd758"
+     "revision": "d4e0d37eb498ebff184d2b1a59a773c9606fa816e6aa706ad5b1ac5782750355"
     },
     {
      "id": "E10-03",
@@ -2987,9 +2997,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-03",
-      "sha256": null
+      "sha256": "5273bdb2cda600e6715e1eb1f8b001134b92100510f43829a84e0d3e2bc15cb6"
      },
-     "revision": "aebe876ae6903f53325abcc8c8dfa41bc53c212ca6c835acbbf731ef313a74e0"
+     "revision": "d856aec83263b549a3d56f583982a97468c909d135084c0e7e227c4c6f3e4717"
     },
     {
      "id": "E10-04",
@@ -3037,9 +3047,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E10-04",
-      "sha256": null
+      "sha256": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526"
      },
-     "revision": "0f2619f8a6be5613a8ad289aba21d50ba14e1b5126f408ebc3dc4edf174cd4ac"
+     "revision": "cbf094e0c71f5bfd6db0bcc9676c749d19dc12f49e446e1479ebd9a05f312fb8"
     },
     {
      "id": "E10-05",
@@ -3266,12 +3276,12 @@ window.STUDIO.push({
       "E10-04"
      ],
      "sources": [
-      "e7711521fd16fe9d9dbafd006bc300e3df51b5797f67ed72e74faef675be210b",
-      "ec757ae0ad906b379acdbfc5bcc73c7a6a4f3c4da41009ae51c8026c860bd758",
-      "aebe876ae6903f53325abcc8c8dfa41bc53c212ca6c835acbbf731ef313a74e0",
-      "0f2619f8a6be5613a8ad289aba21d50ba14e1b5126f408ebc3dc4edf174cd4ac"
+      "64b8784d348c27da7671983db0ecfb605db063ae00c6d15fc4a4507fe2b64fcf",
+      "d4e0d37eb498ebff184d2b1a59a773c9606fa816e6aa706ad5b1ac5782750355",
+      "d856aec83263b549a3d56f583982a97468c909d135084c0e7e227c4c6f3e4717",
+      "cbf094e0c71f5bfd6db0bcc9676c749d19dc12f49e446e1479ebd9a05f312fb8"
      ],
-     "revision": "ead2b40d765736ece81d1d71f10bbe5747b9dc14b0081a90b804f1306f7df349"
+     "revision": "a6e10ec20540e4a35b712e39aa94e53b5bb9c832241cb8b5399776ae36482a53"
     },
     {
      "id": "E10-P02",
@@ -3293,7 +3303,257 @@ window.STUDIO.push({
      "revision": "df86a1c777120cba1d9dc4877db4c498fc0bb075b499ece6e9b003efe333d53c"
     }
    ],
-   "revision": "4423e75ab046beac4543812db4142b3416c437f8ca873c8ffdbd2ae0f88350eb"
+   "revision": "6d8653a15a44ca9be2c819bcffef953faf64f8e5c138c3d4e3d0ee6188ecdd7a"
+  },
+  {
+   "id": "E11",
+   "title": "稍息",
+   "version": 1,
+   "sourceStory": "S11",
+   "series": "FLOOR",
+   "cast": [
+    "D03",
+    "G07"
+   ],
+   "settings": [
+    "L11"
+   ],
+   "props": [],
+   "assumption": "反面把杏色的墙叫地板。两个口令只在墙根这块地方有效。",
+   "direction": "前两格各认一面为地，各自站得端端正正。第三格揭露真实的直角，第四格等脚跟都放稳以后，才一起松口气。",
+   "highlight": "E11-01",
+   "seconds": 18,
+   "pitch": "地板上的踏踏和墙上的反面都说自己站得最直，谁也说服不了谁。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E11-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E11-01",
+     "cast": [
+      "D03"
+     ],
+     "set": "L11",
+     "props": [],
+     "sec": 4,
+     "purpose": "领队示范，向画外发号施令",
+     "composition": "青瓷砖横铺，长颈与远处橱柜的门缝平行，鸭子偏左望向右方",
+     "scale": "单人全景",
+     "angle": "与胸口同高",
+     "move": "从并拢的蹼上摇",
+     "action": "踏踏抻直脖子，双翼紧贴裤缝般夹紧",
+     "expression": "喙张开，顶毛挺得高",
+     "emotion": "神气",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "向我看齐！"
+      }
+     ],
+     "sound": "脚蹼并拢两声啪",
+     "match": "站在绿色砖上，窗光从左侧打来；杏墙留在右边",
+     "entry": "脚尖刚并拢",
+     "exit": "眼神偏向墙上",
+     "version": 1,
+     "story": "E11",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E11-01",
+      "sha256": null
+     },
+     "revision": "c1b54c896497832e6b6a467f43a17ac3499520b4f18076967c7f8bb32378e0d1"
+    },
+    {
+     "id": "E11-02",
+     "cast": [
+      "G07"
+     ],
+     "set": "L11",
+     "props": [],
+     "sec": 4,
+     "purpose": "让对方有同样理直气壮的一面",
+     "composition": "画面转九十度，杏砖平铺在下，反面像撑俯卧撑一样把头抬到最高",
+     "scale": "单人中景",
+     "angle": "按反面的脚底找平",
+     "move": "贴着墙的一条缝移近",
+     "action": "四掌撑起前胸，尾尖翘，朝画外慢悠悠看一眼",
+     "expression": "眼皮垂低，一边嘴角抬起",
+     "emotion": "不服",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "G07",
+       "text": "你先站直。"
+      }
+     ],
+     "sound": "一声吸盘嘬响",
+     "match": "杏砖是墙，把青砖转到画面左侧，三道橙纹清晰",
+     "entry": "掌心贴着杏砖",
+     "exit": "眼皮轻抬",
+     "version": 1,
+     "story": "E11",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E11-02",
+      "sha256": null
+     },
+     "revision": "75cc48feff99b1986273366c76da9bf718be827730b6ff373e8c88f0f05535a0"
+    },
+    {
+     "id": "E11-03",
+     "cast": [
+      "D03",
+      "G07"
+     ],
+     "set": "L11",
+     "props": [],
+     "sec": 4,
+     "purpose": "第一次看清两面地的关系",
+     "composition": "只看接缝，鸭蹼从左下伸来往墙上试，黄趾垫从右边往地上探",
+     "scale": "脚部特写",
+     "angle": "回到原来方向，墙地各占半幅",
+     "move": "沿折缝往前挪",
+     "action": "双方都伸出一只脚，想踩在对方脚下那一面",
+     "expression": "不见脸，脚尖都犹犹豫豫",
+     "emotion": "别扭",
+     "dialogue": [],
+     "sound": "爪垫轻啵，鸭蹼摩擦一下",
+     "match": "下方绿砖，右墙浅杏。脚不穿插。鸭蹼三前趾，壁虎五趾垫",
+     "entry": "地面先探出橙色扇面",
+     "exit": "两边都踩实",
+     "version": 1,
+     "story": "E11",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E11-03",
+      "sha256": null
+     },
+     "revision": "b846e4b9d040538e5dc2665f96a9af2d5a8c7abadd763a4ae265370716af9eb5"
+    },
+    {
+     "id": "E11-04",
+     "cast": [
+      "D03",
+      "G07"
+     ],
+     "set": "L11",
+     "props": [],
+     "sec": 6,
+     "purpose": "终于有一个双方都能执行的口令",
+     "composition": "地上坐着一只鸭，脚掌蹬墙。墙边卧着一只壁虎，前掌落到地上。脸贴得近",
+     "scale": "双人全景",
+     "angle": "地砖上方略俯",
+     "move": "拉远一点，留出折角",
+     "action": "鸭子落座，壁虎贴到墙根，两边都松下来",
+     "expression": "鸭眼眯起，壁虎眼皮掉下来",
+     "emotion": "舒服",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "全体……"
+      },
+      {
+       "kind": "对白",
+       "speaker": "G07",
+       "text": "稍息。"
+      }
+     ],
+     "sound": "两声叹气，一长一短",
+     "match": "墙仍在右，鸭子朝右，壁虎由墙朝左探，鸭喙高于壁虎",
+     "entry": "膝盖先松",
+     "exit": "尾梢勾回来，勾毛落下",
+     "version": 1,
+     "story": "E11",
+     "number": 4,
+     "start": 12,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E11-04",
+      "sha256": null
+     },
+     "revision": "0b6b5effec8cae475521cf63c0ec9394e2b0c1aa2cba7f993d70287808bf4ebb"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E11-P01",
+     "version": 1,
+     "episode": "E11",
+     "number": 1,
+     "panels": [
+      "E11-01",
+      "E11-02",
+      "E11-03",
+      "E11-04"
+     ],
+     "sources": [
+      "c1b54c896497832e6b6a467f43a17ac3499520b4f18076967c7f8bb32378e0d1",
+      "75cc48feff99b1986273366c76da9bf718be827730b6ff373e8c88f0f05535a0",
+      "b846e4b9d040538e5dc2665f96a9af2d5a8c7abadd763a4ae265370716af9eb5",
+      "0b6b5effec8cae475521cf63c0ec9394e2b0c1aa2cba7f993d70287808bf4ebb"
+     ],
+     "revision": "a70c0727326c42c57e4d1158ad320cf6d805a08992a24fa37f53c38585aa7144"
+    }
+   ],
+   "revision": "14a076c2da454fbc030dd4b8f8cb4f55f22d7577f34a466c6ba7b85ce810eb15"
   }
  ],
  "images": [
@@ -5816,6 +6076,321 @@ window.STUDIO.push({
    "revision": "f5a3c847eda1e859c71523f8d33dfe49cf1ab45b3c4894e0a00056b9deadf42e",
    "version": 1,
    "target": "E09-08"
+  },
+  {
+   "no": 67,
+   "item": "N02-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:07:31.983163Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. A head-on FULL FRONTAL study of the courier facing directly into camera, at the height of his smiling face. He's placing the tips of BOTH eyes together; lean the two eye stalks inwards above the face so their eyeballs gently touch at the center. His smiling mouth is slightly askew as usual but his two tiny pupils are staring AT EACH OTHER crosseyed with extreme concentration. His foot broadens in one flat oval against the warm honey-oak countertop. Behind his head we see both ends of the EMPTY brass rack, not the side of his shell. No freight, no plant or accessories. Soft diffuse rainy morning in muted sea green and gold. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/N02-02-v01.png",
+   "sha256": "f59b0f57b9beaf688c523f00255da326a9abf445a3af252aa2e5bf9e8ebd06b9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2228848,
+   "returned_at": "2026-12-29T09:09:04Z",
+   "verified_at": "2026-12-29T09:09:05.011285Z",
+   "title": "正面表情 · 两眼商量",
+   "observed": "两根眼柄向中间碰拢，瞳仁对上，两边各三点，歪嘴没有跟着紧张起来。适合拍他眼睛各有主张。",
+   "issue": "正面壳、足都显得过宽，两侧同时出现旋线和织带。只选取眼柄、雀斑和歪笑的表演，身体结构不照这张建模。",
+   "revision": "f59b0f57b9beaf688c523f00255da326a9abf445a3af252aa2e5bf9e8ebd06b9",
+   "version": 1,
+   "target": "N02-02"
+  },
+  {
+   "no": 68,
+   "item": "N02-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:09:17.119927Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Sculptural rear three-quarter turnaround of the SAME limbless snail from BEHIND. Camera up high, looking down at his back at 60 degrees. He is slowly gliding away up and to the right, so his long foot and single soft tapered tail are toward us at the bottom left, his eyestalks at far upper right. The nearer eye is looking backward at his own brass rack with one curious raised eyelid, far eye pointing forward. Focus in particular on how the teal strap hugs the shell and the horizontal low rectangular brass luggage platform lies across the top as in the reference, empty of cargo. Smooth pearl green foot leaves a faint moist line on a pale oatmeal stone surface by daylight. No arms, no legs, no feelers beyond his two eyes. No objects. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/N02-03-v01.png",
+   "sha256": "efc732241f5da2031b3dde4de4c9f6f1f3e30a48e1b6531ee0c04fac65c9b43b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2428423,
+   "returned_at": "2026-12-29T09:10:19Z",
+   "verified_at": "2026-12-29T09:10:19.180421Z",
+   "title": "后上方 · 一眼查货",
+   "observed": "腹足和水痕连在一起，一只眼睛顾路，一只转回去看架子，适合示范回看动作。",
+   "issue": "灰青带在壳顶拐了直角，铜架中间两道杆没有接牢。旋线偏到壳后面。不能把这个角度直接交给建模。",
+   "revision": "efc732241f5da2031b3dde4de4c9f6f1f3e30a48e1b6531ee0c04fac65c9b43b",
+   "version": 1,
+   "target": "N02-03"
+  },
+  {
+   "no": 69,
+   "item": "H06-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:10:32.398029Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  NEW POSE from a high angle for acting reference. Wonderful little SLEEPING pose like a warm croissant curled on one side, both eyes closed and the enormous cheek resting flat against the bare oatmeal-speckled kitchen countertop as a pillow. Front paws curled inward together up under her chin, tiny feet and a tiny pom tail tucked in. Let us see the dark patch at her left ear, faint tiny tooth and the dark brown stripes wrapping around her cream back as in image 2. Show her 3/4 from directly overhead as she sleeps. Quiet blue night, soft warm rim light to the right. No plate, no seed or food, nothing held and no blanket. Use a diffuse gentle palette. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/H06-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/H06-03-v01.png",
+   "sha256": "397e622860113eeb883315269a5b4bf81dcd88fd8fd6c4662f033b5b2702e32d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2387556,
+   "returned_at": "2026-12-29T09:11:36Z",
+   "verified_at": "2026-12-29T09:11:36.683207Z",
+   "title": "睡姿 · 靠在自己颊囊上",
+   "observed": "蜷成小团，左边的鼓腮被压成枕头，深色耳斑与单齿都在。双前爪轻扣胸口，后爪收紧，脊背棕纹转到尾端。",
+   "issue": "可用作夜戏的蜷睡和呼吸参考。略偏俯视，尾尖可见。若换到全顶视机位需把鼻尖朝下转，不能把两只脚当成前爪。",
+   "revision": "397e622860113eeb883315269a5b4bf81dcd88fd8fd6c4662f033b5b2702e32d",
+   "version": 1,
+   "target": "H06-03"
+  },
+  {
+   "no": 70,
+   "item": "N02-03_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:13:42.060539Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Keep image 1, with this exact lovable limbless snail courier looking back, one eye watching the cargo rack, nose pointing to top right. Correct construction of the rack and its strap to match the real physical design on his shell from image 2. Round off that strange SHARP ANGLE on the teal woven strap on top of the shell; a smooth straight band should run in one continuous simple arch UP AND OVER the crown of the shell at the midway point (perpendicular to the direction of travel), between the four brass support feet of the luggage rack, down the other side, lying flat throughout. Cream spiral on the LEFT FLANK like image 2. The small brass rack itself is a very simple fully joined flat horizontal rectangle of round brass tubing on four posts. Inside that rectangular rim place ONE sturdy horizontal crossbar attached firmly at BOTH ends to opposite sides of the rim. NO loose ends inside. Make its construction clear and physically plausible. Preserve the beautiful elevated rear three-quarter view, foot, smile, empty rack, two eye stalks, three golden cheek freckles, light and woodsy color of his shell and cream stone background of image 1. No new objects, no hands or limbs. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-03-v01.png",
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/N02-03-v02.png",
+   "sha256": "c2e3cc9564edf37647110993fca946b9f5f6d1f2cad18c0f692b7f9c3896ad42",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2321042,
+   "returned_at": "2026-12-29T09:14:50Z",
+   "verified_at": "2026-12-29T09:14:50.507458Z",
+   "title": "装货视角 · 眼柄分工",
+   "observed": "一只眼朝右探路，一只回头向下看。带子已压平，铜架中只剩一根两端相接的完整撑杆，能看清壳纹和三点雀斑。",
+   "issue": "选这张作俯视动作与空架参考。壳的旋线偏向尾端，撑杆朝向与定妆图有差异，侧面仍以首张为准。",
+   "revision": "c2e3cc9564edf37647110993fca946b9f5f6d1f2cad18c0f692b7f9c3896ad42",
+   "version": 2,
+   "target": "N02-03"
+  },
+  {
+   "no": 71,
+   "item": "E10-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:14:57.466833Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  Image 3 is the exact night setting on the pale oatmeal speckled kitchen counter with jars and a wooden board, use the same shallow little cream colored ceramic saucer with ONE thin teal rim but leave OUT the clock for this episode. An intimate WIDE first meeting. Full silhouettes, both on countertop level. The significantly smaller snail at LEFT glides toward the right, rack EMPTY above his shell, raising both eyestalks to look up into his customer's face. The fluffy hamster at RIGHT crouches, much taller (his eye tips at the height of her cheek), looking DOWN toward her visitor with a slightly sheepish smile. She touches her own chest with ONE pink paw and the edge of the saucer with the other. ONE SINGLE whole slightly oversized olive-green pumpkin seed (as in image 3) rests on that small saucer, in the center between both characters in the foreground. No seed in paws, no seed on rack. Moonlit bokeh through window on far left, gentle warm key on them, blue night and amber shadows. No clocks, no pots or flowers, no mail, no accessories. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E04-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-01-v01.png",
+   "sha256": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2307677,
+   "returned_at": "2026-12-29T09:16:29Z",
+   "verified_at": "2026-12-29T09:16:29.192056Z",
+   "title": "收件人 · 指自己",
+   "observed": "两位都在台面上，逗号仰起眼柄，晚点歪着嘴笑，粉爪一只点胸口，一只压着盘沿。碟上整粒瓜子约等于蜗牛身长的一半，架上空。",
+   "issue": "建立本集体量、轴线和深夜光比。牙尖有浅沟像两枚并在一起；货架的内撑被前边挡住了。",
+   "revision": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347",
+   "version": 1,
+   "target": "E10-01"
+  },
+  {
+   "no": 72,
+   "item": "E10-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:16:44.828441Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  Image 3 is the PRECEDING wide scene and balances their scales and night light. Make a cinematic MACRO INSERT shot showing the exact moment of loading, much closer and higher. Use the physical construction of the rack and the wonderful asymmetric gaze of the snail in image 4, camera above his left rear shoulder, he faces towards upper right. Compose the shell and brass tray diagonally across the bottom 2/3 of the frame. At the RIGHT edge we see JUST the pink forepaws and cream fluffy arms of the larger hamster extending with fingertips touching either end of ONE flat olive-green pumpkin kernel, just laid on top of the small brass luggage rack on the shell. This big long kernel, same as in image 3 and about half the length of the snail, lies HORIZONTALLY, nearly covering the rack from end to end, projecting on either side. Emphasize fingertip contact and weight. Snail smiling; one eye curving back towards the cargo, one eye watching her. The hamster's HEAD and body are OFF FRAME to the upper right. No other food, no leaves or flowers. Saucer outside frame. Same pale speckled kitchen counter from image 3, pool of warm lamplight on right with cool blue moonlight coming from left, shallow focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/H06-01-v01.png",
+    "originals/E10-01-v01.png",
+    "originals/N02-03-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-02-v01.png",
+   "sha256": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2771390,
+   "returned_at": "2026-12-29T09:17:45Z",
+   "verified_at": "2026-12-29T09:17:45.950613Z",
+   "title": "装货 · 刚好一架",
+   "observed": "铜架上只有一粒橄榄绿瓜子，两爪轻压住它。逗号一眼看货一眼看人，雀斑和铜脚细节清楚。",
+   "issue": "从壳尾推近，暂时反打到蜗牛另一侧，下一格用碟沿动作接回。左侧短边有重叠回弯，铜架比定妆略大，建模应按 N02-03 第二版。",
+   "revision": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670",
+   "version": 1,
+   "target": "E10-02"
+  },
+  {
+   "no": 73,
+   "item": "E10-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:17:51.445246Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 defines the exact scene. New framing at the SAUCER'S HEIGHT, new acting, crop tight on the hamster alone. She has flattened down like a little fluffy pancake, her chubby right cheek on the speckled counter right behind her saucer. Tilting her face toward screen left, gives a very confident small crooked grin, eyebrows raised, eyes serious looking to the left OFF CAMERA. With the tip of ONE extended tiny pink finger from her left paw on the right of this picture she very decisively taps the thin teal rim of this SAME cream ceramic saucer. Focus on that little pink tap and her expression. The shallow dish in the foreground fills half the frame width and is now totally EMPTY. Outside the pool of warm overhead light on the counter, blue night kitchen bokeh through the window at left. No clock. No kernel, crumbs or food. The snail courier from image 2 has moved out of frame and is NOT visible. Only the hamster and the dish. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/E10-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-03-v01.png",
+   "sha256": "5273bdb2cda600e6715e1eb1f8b001134b92100510f43829a84e0d3e2bc15cb6",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2288864,
+   "returned_at": "2026-12-29T09:19:43Z",
+   "verified_at": "2026-12-29T09:19:43.885587Z",
+   "title": "报地址 · 这儿",
+   "observed": "压扁的右颊，耳斑在另一侧，门牙和两只爪子都清楚。一指落到绿线，目光朝左，前景空碟占足画面。",
+   "issue": "小指伸得较长且有指甲细节，表演可用。下一格回到俯视，保留空碟，避免又在碟里出现瓜子。",
+   "revision": "5273bdb2cda600e6715e1eb1f8b001134b92100510f43829a84e0d3e2bc15cb6",
+   "version": 1,
+   "target": "E10-03"
+  },
+  {
+   "no": 74,
+   "item": "E10-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:19:49.733581Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 is the precise limbless pale pear-green snail courier with two leafy green eyestalks, three yellow cheek spots, orange cinnamon shell, cream spiral on flank, teal strap and rectangular brass rack. Image 2 is the precise cream hamster with one huge cheek, dark ear patch, tiny crooked tooth, cocoa back stripes CURLING UP FAST ASLEEP, eyes closed in exactly that pose. Image 3 defines their relative size in the same space, with the same shallow cream porcelain saucer with hairline dark teal edge on pale speckled kitchen counter. Image 4 defines the cargo: one large elongated flat oval pumpkin seed resting on the shell-top rack. Now CAMERA VERY HIGH DIRECTLY OVERHEAD as if through the ceiling; 90 degree TOP DOWN, a wide shot like a still life. The round, completely EMPTY small saucer, exact circle, is at CENTER, diameter 33% of frame. The sleeping curled fluffy hamster a little wider than the saucer is BESIDE IT on the upper right. The much smaller snail glides around OUTSIDE it, diagonally toward the upper left at the 7 o'clock position lower left. He has that one olive-green pumpkin kernel on top of his rack, no other food anywhere. The snail is about as long as the saucer is wide. A fine single silver glistening curved trail BEHIND the snail, following the curve of the saucer, suggests his slow orbit around this small moon. Tint of pale moonblue throughout, kiss of amber rim light on fur and shell, deep night. Very simple field of speckled terrazzo with only these three forms, lovely negative space. Full bodies. No jars, sky, clock, moon or kitchen furniture visible, no dish beyond the single saucer. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/N02-03-v02.png",
+    "originals/H06-03-v01.png",
+    "originals/E10-01-v01.png",
+    "originals/E10-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E10-04-v01.png",
+   "sha256": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2538445,
+   "returned_at": "2026-12-29T09:20:49Z",
+   "verified_at": "2026-12-29T09:20:49.714842Z",
+   "title": "夜班 · 绕着碟子走",
+   "observed": "碟心接近整幅中心，留下盘里的空白。右上晚点缩成一团，左下逗号的湿痕弯过小半圆，架上只有一粒瓜子。",
+   "issue": "用碟子代替表盘，足以停五秒。瓜子相对碟子比首格小，蜗牛也稍短，睡鼠仍由侧上方看；后续制片要统一透视和比例。",
+   "revision": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526",
+   "version": 1,
+   "target": "E10-04"
   }
  ],
  "clock": {
@@ -5827,7 +6402,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 66,
+ "requests": 74,
  "limit": 160,
  "pending": [
   {
@@ -6009,9 +6584,10 @@ window.STUDIO.push({
     "description": "燕麦色斑点台面，左后方是玻璃储物罐和小窗，右边立着砧板和奶油白瓷罐。夜里蓝色月光从左侧进来。",
     "version": 1,
     "guides": [
-     "V03-01"
+     "V03-01",
+     "E10-01"
     ],
-    "revision": "a9f0394a1cf0a403f18df5f6720b441bff3530cc1e0906e16fcbd3c28b5f4119"
+    "revision": "b37a04750bc0c1898b748522367911c7dd5951e02e198a780663d0a7a4904c37"
    },
    {
     "id": "L05",
@@ -6067,6 +6643,13 @@ window.STUDIO.push({
      "E09-08"
     ],
     "revision": "36aef7597c5d6614ad6326c95e2a579eab84e5443ba5881cf5d2df88d5c5c9e6"
+   },
+   {
+    "id": "L11",
+    "name": "两块地板",
+    "version": 1,
+    "description": "厨房尽头一道直角。右手墙贴奶油杏色方砖，下方是踩过脚印的青瓷方砖。墙脚没有踢脚线。窗格的影子从地面一直折到墙上。",
+    "revision": "8a884c70072618dca5a272822951e57bc74a172e49406c86c3ac7e0091b7ef5e"
    }
   ],
   "props": [
@@ -6110,9 +6693,10 @@ window.STUDIO.push({
     "version": 1,
     "guides": [
      "V03-01",
-     "H06-01"
+     "H06-01",
+     "E10-01"
     ],
-    "revision": "b7605575023f949eed655cda78910a112583bf7a5a9e969d0325cb7af46f54df"
+    "revision": "102997cb2f902b091d8b6e2e1bce92894d12116e243ec4f4e978b946f968b538"
    },
    {
     "id": "V05",
@@ -6439,6 +7023,11 @@ window.STUDIO.push({
      "panel": "E02-03",
      "label": "吃了一小惊",
      "direction": "先睁一边眼，再让嘴角掉下去变成小圈。另一只眼仍半眯着。"
+    },
+    {
+     "panel": "E10-02",
+     "label": "分头看",
+     "direction": "上眼皮先别动。一眼看顾客，一眼看她手下的货，让小心思迟半拍才露出来。"
     }
    ],
    "D03": [
@@ -6463,6 +7052,11 @@ window.STUDIO.push({
      "panel": "E04-04",
      "label": "两只手都不够",
      "direction": "手掌合拢，把一粒瓜子当成抱枕。单牙碰到壳之前先闭眼。"
+    },
+    {
+     "panel": "E10-03",
+     "label": "送到这儿",
+     "direction": "大脸先贴住台面。笑只留在门牙那边，指尖比视线晚到，声音从牙缝里挤出来。"
     }
    ],
    "F05": [

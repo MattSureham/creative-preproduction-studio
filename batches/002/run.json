@@ -42,7 +42,8 @@
       "E07",
       "E08",
       "E09",
-      "E10"
+      "E10",
+      "E11"
     ],
     "sets": [
       "L01",
@@ -53,7 +54,8 @@
       "L06",
       "L07",
       "L08",
-      "L09"
+      "L09",
+      "L11"
     ],
     "props": [
       "V01",
@@ -69,7 +71,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 66,
+  "count": 74,
   "attempts": [
     {
       "no": 1,
@@ -2228,6 +2230,273 @@
       "bytes": 2727507,
       "returned_at": "2026-12-29T09:06:41Z",
       "verified_at": "2026-12-29T09:06:41.382776Z"
+    },
+    {
+      "no": 67,
+      "item": "N02-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:07:31.983163Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. A head-on FULL FRONTAL study of the courier facing directly into camera, at the height of his smiling face. He's placing the tips of BOTH eyes together; lean the two eye stalks inwards above the face so their eyeballs gently touch at the center. His smiling mouth is slightly askew as usual but his two tiny pupils are staring AT EACH OTHER crosseyed with extreme concentration. His foot broadens in one flat oval against the warm honey-oak countertop. Behind his head we see both ends of the EMPTY brass rack, not the side of his shell. No freight, no plant or accessories. Soft diffuse rainy morning in muted sea green and gold. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/N02-02-v01.png",
+      "sha256": "f59b0f57b9beaf688c523f00255da326a9abf445a3af252aa2e5bf9e8ebd06b9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2228848,
+      "returned_at": "2026-12-29T09:09:04Z",
+      "verified_at": "2026-12-29T09:09:05.011285Z"
+    },
+    {
+      "no": 68,
+      "item": "N02-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:09:17.119927Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Sculptural rear three-quarter turnaround of the SAME limbless snail from BEHIND. Camera up high, looking down at his back at 60 degrees. He is slowly gliding away up and to the right, so his long foot and single soft tapered tail are toward us at the bottom left, his eyestalks at far upper right. The nearer eye is looking backward at his own brass rack with one curious raised eyelid, far eye pointing forward. Focus in particular on how the teal strap hugs the shell and the horizontal low rectangular brass luggage platform lies across the top as in the reference, empty of cargo. Smooth pearl green foot leaves a faint moist line on a pale oatmeal stone surface by daylight. No arms, no legs, no feelers beyond his two eyes. No objects. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/N02-03-v01.png",
+      "sha256": "efc732241f5da2031b3dde4de4c9f6f1f3e30a48e1b6531ee0c04fac65c9b43b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2428423,
+      "returned_at": "2026-12-29T09:10:19Z",
+      "verified_at": "2026-12-29T09:10:19.180421Z"
+    },
+    {
+      "no": 69,
+      "item": "H06-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:10:32.398029Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  NEW POSE from a high angle for acting reference. Wonderful little SLEEPING pose like a warm croissant curled on one side, both eyes closed and the enormous cheek resting flat against the bare oatmeal-speckled kitchen countertop as a pillow. Front paws curled inward together up under her chin, tiny feet and a tiny pom tail tucked in. Let us see the dark patch at her left ear, faint tiny tooth and the dark brown stripes wrapping around her cream back as in image 2. Show her 3/4 from directly overhead as she sleeps. Quiet blue night, soft warm rim light to the right. No plate, no seed or food, nothing held and no blanket. Use a diffuse gentle palette. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/H06-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/H06-03-v01.png",
+      "sha256": "397e622860113eeb883315269a5b4bf81dcd88fd8fd6c4662f033b5b2702e32d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2387556,
+      "returned_at": "2026-12-29T09:11:36Z",
+      "verified_at": "2026-12-29T09:11:36.683207Z"
+    },
+    {
+      "no": 70,
+      "item": "N02-03_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:13:42.060539Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Keep image 1, with this exact lovable limbless snail courier looking back, one eye watching the cargo rack, nose pointing to top right. Correct construction of the rack and its strap to match the real physical design on his shell from image 2. Round off that strange SHARP ANGLE on the teal woven strap on top of the shell; a smooth straight band should run in one continuous simple arch UP AND OVER the crown of the shell at the midway point (perpendicular to the direction of travel), between the four brass support feet of the luggage rack, down the other side, lying flat throughout. Cream spiral on the LEFT FLANK like image 2. The small brass rack itself is a very simple fully joined flat horizontal rectangle of round brass tubing on four posts. Inside that rectangular rim place ONE sturdy horizontal crossbar attached firmly at BOTH ends to opposite sides of the rim. NO loose ends inside. Make its construction clear and physically plausible. Preserve the beautiful elevated rear three-quarter view, foot, smile, empty rack, two eye stalks, three golden cheek freckles, light and woodsy color of his shell and cream stone background of image 1. No new objects, no hands or limbs. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-03-v01.png",
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/N02-03-v02.png",
+      "sha256": "c2e3cc9564edf37647110993fca946b9f5f6d1f2cad18c0f692b7f9c3896ad42",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2321042,
+      "returned_at": "2026-12-29T09:14:50Z",
+      "verified_at": "2026-12-29T09:14:50.507458Z"
+    },
+    {
+      "no": 71,
+      "item": "E10-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:14:57.466833Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  Image 3 is the exact night setting on the pale oatmeal speckled kitchen counter with jars and a wooden board, use the same shallow little cream colored ceramic saucer with ONE thin teal rim but leave OUT the clock for this episode. An intimate WIDE first meeting. Full silhouettes, both on countertop level. The significantly smaller snail at LEFT glides toward the right, rack EMPTY above his shell, raising both eyestalks to look up into his customer's face. The fluffy hamster at RIGHT crouches, much taller (his eye tips at the height of her cheek), looking DOWN toward her visitor with a slightly sheepish smile. She touches her own chest with ONE pink paw and the edge of the saucer with the other. ONE SINGLE whole slightly oversized olive-green pumpkin seed (as in image 3) rests on that small saucer, in the center between both characters in the foreground. No seed in paws, no seed on rack. Moonlit bokeh through window on far left, gentle warm key on them, blue night and amber shadows. No clocks, no pots or flowers, no mail, no accessories. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/H06-01-v01.png",
+        "originals/E04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E10-01-v01.png",
+      "sha256": "66656314bcdb9e4229e47d9280e034e324e12970782d8c2760f3f0ba49e99347",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2307677,
+      "returned_at": "2026-12-29T09:16:29Z",
+      "verified_at": "2026-12-29T09:16:29.192056Z"
+    },
+    {
+      "no": 72,
+      "item": "E10-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:16:44.828441Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack.  Image 2 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet.  Image 3 is the PRECEDING wide scene and balances their scales and night light. Make a cinematic MACRO INSERT shot showing the exact moment of loading, much closer and higher. Use the physical construction of the rack and the wonderful asymmetric gaze of the snail in image 4, camera above his left rear shoulder, he faces towards upper right. Compose the shell and brass tray diagonally across the bottom 2/3 of the frame. At the RIGHT edge we see JUST the pink forepaws and cream fluffy arms of the larger hamster extending with fingertips touching either end of ONE flat olive-green pumpkin kernel, just laid on top of the small brass luggage rack on the shell. This big long kernel, same as in image 3 and about half the length of the snail, lies HORIZONTALLY, nearly covering the rack from end to end, projecting on either side. Emphasize fingertip contact and weight. Snail smiling; one eye curving back towards the cargo, one eye watching her. The hamster's HEAD and body are OFF FRAME to the upper right. No other food, no leaves or flowers. Saucer outside frame. Same pale speckled kitchen counter from image 3, pool of warm lamplight on right with cool blue moonlight coming from left, shallow focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/H06-01-v01.png",
+        "originals/E10-01-v01.png",
+        "originals/N02-03-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E10-02-v01.png",
+      "sha256": "0a0de2e963e6580f10a6bdaf2ccc6a77232f172876e6dba61d753de422a83670",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2771390,
+      "returned_at": "2026-12-29T09:17:45Z",
+      "verified_at": "2026-12-29T09:17:45.950613Z"
+    },
+    {
+      "no": 73,
+      "item": "E10-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:17:51.445246Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 defines the exact scene. New framing at the SAUCER'S HEIGHT, new acting, crop tight on the hamster alone. She has flattened down like a little fluffy pancake, her chubby right cheek on the speckled counter right behind her saucer. Tilting her face toward screen left, gives a very confident small crooked grin, eyebrows raised, eyes serious looking to the left OFF CAMERA. With the tip of ONE extended tiny pink finger from her left paw on the right of this picture she very decisively taps the thin teal rim of this SAME cream ceramic saucer. Focus on that little pink tap and her expression. The shallow dish in the foreground fills half the frame width and is now totally EMPTY. Outside the pool of warm overhead light on the counter, blue night kitchen bokeh through the window at left. No clock. No kernel, crumbs or food. The snail courier from image 2 has moved out of frame and is NOT visible. Only the hamster and the dish. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/E10-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E10-03-v01.png",
+      "sha256": "5273bdb2cda600e6715e1eb1f8b001134b92100510f43829a84e0d3e2bc15cb6",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2288864,
+      "returned_at": "2026-12-29T09:19:43Z",
+      "verified_at": "2026-12-29T09:19:43.885587Z"
+    },
+    {
+      "no": 74,
+      "item": "E10-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:19:49.733581Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Image 1 is the precise limbless pale pear-green snail courier with two leafy green eyestalks, three yellow cheek spots, orange cinnamon shell, cream spiral on flank, teal strap and rectangular brass rack. Image 2 is the precise cream hamster with one huge cheek, dark ear patch, tiny crooked tooth, cocoa back stripes CURLING UP FAST ASLEEP, eyes closed in exactly that pose. Image 3 defines their relative size in the same space, with the same shallow cream porcelain saucer with hairline dark teal edge on pale speckled kitchen counter. Image 4 defines the cargo: one large elongated flat oval pumpkin seed resting on the shell-top rack. Now CAMERA VERY HIGH DIRECTLY OVERHEAD as if through the ceiling; 90 degree TOP DOWN, a wide shot like a still life. The round, completely EMPTY small saucer, exact circle, is at CENTER, diameter 33% of frame. The sleeping curled fluffy hamster a little wider than the saucer is BESIDE IT on the upper right. The much smaller snail glides around OUTSIDE it, diagonally toward the upper left at the 7 o'clock position lower left. He has that one olive-green pumpkin kernel on top of his rack, no other food anywhere. The snail is about as long as the saucer is wide. A fine single silver glistening curved trail BEHIND the snail, following the curve of the saucer, suggests his slow orbit around this small moon. Tint of pale moonblue throughout, kiss of amber rim light on fur and shell, deep night. Very simple field of speckled terrazzo with only these three forms, lovely negative space. Full bodies. No jars, sky, clock, moon or kitchen furniture visible, no dish beyond the single saucer. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+      "refs": [
+        "originals/N02-03-v02.png",
+        "originals/H06-03-v01.png",
+        "originals/E10-01-v01.png",
+        "originals/E10-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E10-04-v01.png",
+      "sha256": "986149bdeb54a1460694ab0027264248907da2269c6ca51878cba129b0508526",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2538445,
+      "returned_at": "2026-12-29T09:20:49Z",
+      "verified_at": "2026-12-29T09:20:49.714842Z"
     }
   ],
   "completed": [
@@ -2295,7 +2564,15 @@
     "E09-05",
     "E09-06",
     "E09-07",
-    "E09-08"
+    "E09-08",
+    "N02-02",
+    "N02-03",
+    "H06-03",
+    "N02-03_r2",
+    "E10-01",
+    "E10-02",
+    "E10-03",
+    "E10-04"
   ],
   "plan": {
     "M01-01": {
@@ -3316,6 +3593,116 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "N02-03_r2": {
+      "refs": [
+        "N02-03",
+        "N02-01"
+      ],
+      "input_sha256": "97cddfd189735d1ca7490fa5ff738f6ec9b2e069e9be6ec1b9079360a93cfb14",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E10-02": {
+      "refs": [
+        "N02-01",
+        "H06-01",
+        "E10-01",
+        "N02-03_r2"
+      ],
+      "input_sha256": "ff8794070d723a68d115951441a71431714b28240ba14e3851ed1fcf13316d55",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E10-03": {
+      "refs": [
+        "H06-01",
+        "E10-01"
+      ],
+      "input_sha256": "8c5ee494a9862648ccd5aa610534f932487f669bd96a9cbcb78d0870f4c45ba4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E10-04": {
+      "refs": [
+        "N02-03_r2",
+        "H06-03",
+        "E10-01",
+        "E10-02"
+      ],
+      "input_sha256": "a3ef11a8ba1a77fb1ea40b55436eaf35283003ba2f963c6c7c5184b28da5e029",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "L11-01": {
+      "refs": [
+        "D03-02"
+      ],
+      "input_sha256": "9fa0e239d5fca607c078063679a7d02626f26b5657567f2e33873054e7e5d95f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "D03-03": {
+      "refs": [
+        "D03-02"
+      ],
+      "input_sha256": "e204b9c0983e5c339c3e819af9d3156e4b25466a707e5907b81dbc326a0fd384",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E10-05": {
+      "refs": [
+        "N02-01",
+        "H06-01",
+        "E10-01",
+        "E10-02",
+        "H06-03"
+      ],
+      "input_sha256": "220475cc98d2f8fc2d827b964bfd5d91cde5f5355deed71708e76d7a3cafefbc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -3331,14 +3718,13 @@
     "E09 这盏灯会跑 · 8 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T09:07:23.388634Z",
+  "last_check": "2026-12-29T09:21:00.194719Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "N02-02",
-    "H06-03",
-    "N02-03",
-    "E10-01"
+    "L11-01",
+    "D03-03",
+    "E10-05"
   ],
   "current": "待选下一项"
 }
