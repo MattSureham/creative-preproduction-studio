@@ -274,3 +274,9 @@
 @media screen and (min-width: 760px) {
  .ccCompare { max-width:clamp(680px, 200dvh - 640px,1050px) }
 }
+.ccUsage { margin:0; text-align:left }
+.ccUsage p,.ccNone { margin:14px 0; color:var(--muted); font:13px/1.65 var(--sans) }
+.ccUsage .links { gap:6px; justify-content:flex-start }
+.ccUsage .outline { font-size:12px; padding:6px 8px; min-height:32px; white-space:normal; overflow-wrap:anywhere }
+.ccWhere { border-top:1px dotted var(--rule); padding:10px 0 }
+.ccWhere b { display:block; margin-bottom:6px; font:600 15px var(--serif) }

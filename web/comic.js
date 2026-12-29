@@ -36,6 +36,48 @@ window.makeComicDesk = function (api) {
     add('page',pg.id,s.title+' · 第 '+pg.number+' 页',pg,'story/'+s.id+'/'+pg.number,s.id,pg.panels.join(' / '),pg.panels[0]);
   }
 
+  // 实际派发顺序是拓扑序。保留所有成功文件的引用，作品列表则仅列当前排版。
+  function usage(source) {
+    const chains=new Map([[source.file,[]]]), direct=[];
+    for(const i of d.images){
+      const parents=i.refs.filter(file=>chains.has(file));
+      if(!parents.length) continue;
+      const prev=parents.sort((a,b)=>chains.get(a).length-chains.get(b).length)[0];
+      if(prev===source.file) direct.push(i);
+      chains.set(i.file, [...chains.get(prev),i.item]);
+    }
+    if(!direct.length) return '<p class="ccNone">本批次没有其他原图使用这一版作参考。</p>';
+    chains.delete(source.file);
+    const rows=[[],[]], counts=[0,0];
+    for(const story of eps){
+      const links=[[],[]];
+      for(const t of story.shots){
+        const chain=chains.get(frame(t.id)?.file);
+        if(!chain) continue;
+        const group=chain.length===1?0:1;
+        const title=esc([source.item,...chain].join(' → '));
+        const text=pad(t.number)+(group?'　间接':'　直接');
+        links[group].push(`<a class="outline" title="${title}" href="${route('shots/'+story.id+'/'+t.number)}">${text}</a>`);
+        counts[group]++;
+      }
+      links.forEach((a,n)=>{
+        if(a.length) rows[n].push(`<div class="ccWhere"><b>${esc(story.title)}</b><div class="links">${a.join('')}</div></div>`);
+      });
+    }
+    const actor=people.get((source.sourceItem||source.item).split('-')[0]);
+    const castLink=actor?anchor('story/'+actor.id,'查看'+esc(actor.name)+'参演的漫画 ↗','more'):'';
+    const backup=new Set(d.project.alternates||[]);
+    return `<details class="ccUsage">
+      <summary>哪些图用过这一版　·　${direct.length} 张直接引用</summary>
+      <div class="links">${direct.map(i=>btn('zoom',i.item,esc(i.item)+(backup.has(i.item)?' 备查':''),'outline')).join('')}</div>
+      <p>按实际传入的文件统计，含光色、场景等参考。${castLink}</p>
+      <p>当前排版中有 ${counts[0]} 格直接使用这一版。</p>
+      ${rows[0].join('')}
+      ${counts[1]?`<details><summary>另有 ${counts[1]} 格经其他图间接引用</summary>
+        <p>鼠标停在格号上可看最短引用路径。每格只列一次。</p>${rows[1].join('')}</details>`:''}
+    </details>`;
+  }
+
   function relations(e,link) {
     const o=e.obj;
     if(e.type==='world') b.facts.forEach(x=>link('fact',x.id));
@@ -220,7 +262,7 @@ window.makeComicDesk = function (api) {
     </div>`
   }
 function sourceSet(items) {
-    return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${i.sourceBatch?external(i):btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p></article>`),'无外部图像引用。')}</div>`;
+    return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${i.sourceBatch?external(i):btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p>${i.sourceBatch?usage(i):''}</article>`),'无外部图像引用。')}</div>`;
   }
   function shot(s,n) {
     const t=s.shots[Number(n)-1]||s.shots[0], i=frame(t.id), variants=alternatives(t.id);
@@ -459,5 +501,5 @@ function world(id) {
     control.setAttribute('aria-pressed',String(lettering));
     return true;
   }
-  return {key, matches, nav, section, scopes, profile, performances, title, render, act, relations, externalLinks};
+  return {key, matches, nav, section, scopes, profile, performances, title, render, act, relations, externalLinks, usage};
 }

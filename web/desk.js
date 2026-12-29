@@ -415,7 +415,7 @@
  <div class="spread"><div class="actions">${btn('photoStep',-1,'←','darkBtn')}<b>${k+1} / ${group.length}</b>${btn('photoStep',1,'→','darkBtn')}</div><span>${i.item}　·　${i.width} × ${i.height}</span>${btn('size','','原尺寸','darkBtn')}</div>
  <div class="canvas" data-do="size"><img alt="${esc(i.title)}" src="${src(i)}"></div></div>
  <aside class="lightText"><div class="spread"><a href="${src(i)}" target="_blank" rel="noopener" class="more">单独打开原图 ↗</a>${btn('close','','关闭 ×','outline')}</div>
- ${imageCaption(i)}${sourcePanel(i,open)}</aside></section>`;
+ ${imageCaption(i)}${sourcePanel(i,open)}${comics?.usage(i)||''}</aside></section>`;
     modal.dataset.group = group.map(v => v.item).join(',');
     if (!modal.open) modal.showModal();
     modal.scrollTop = 0;

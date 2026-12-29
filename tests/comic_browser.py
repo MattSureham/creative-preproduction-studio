@@ -122,6 +122,8 @@ def fixture(root):
     for n, item in enumerate(ids):
         (d / "inputs" / (item + ".txt")).write_text("QA only. No generation.")
         refs = [] if n < 2 else ["A1-01", "T2-01"]
+        if item == "B1-03":
+            refs = ["B1-02", "T2-01"]
         if n == 6:
             refs.append("B1-01")
         plan_request(d, item, refs)
@@ -239,6 +241,32 @@ def exercise(browser, root):
     visit("cast/A1")
     expect("cast/A1", 0)
     expect("image/A1-01", 0)
+    p.locator(".bioCover").click()
+    usage = p.locator("#modal[open] .ccUsage")
+    usage.locator("summary").first.click()
+    assert usage.locator("button").evaluate_all("nodes=>nodes.map(x=>x.dataset.val)") == [
+        "B1-01",
+        "B1-02",
+        "B1-04",
+        "B1-01_r2",
+    ]
+    assert "备查" in usage.locator("button").first.inner_text()
+    assert usage.locator(".ccWhere a").count() == 4
+    assert usage.locator(".ccWhere a").all_text_contents() == [
+        "01　直接",
+        "02　直接",
+        "04　直接",
+        "03　间接",
+    ]
+    assert p.locator("#modal").evaluate("el=>el.scrollWidth<=el.clientWidth")
+    usage.locator("details summary").click()
+    third = usage.locator(".ccWhere a").last
+    assert third.get_attribute("title") == "A1-01 → B1-02 → B1-03"
+    third.click()
+    p.wait_for_selector("main[data-view='shots/B1/3']")
+    assert not p.locator("#modal[open]").count()
+    decoded(p)
+    visit("cast/A1")
     mark("cast/A1", 1, "保留角色")
     expect("image/A1-01", 0)
     mark("image/A1-01", 1, "指定参考", True)
@@ -374,6 +402,7 @@ def reuse(browser, root, source, report):
     p, errors = start(browser, (root / "index.html").as_uri() + "#/QAnew/world")
     decoded(p)
     assert "挂接自批次 QACOMIC" in p.locator("main").inner_text()
+    assert p.locator(".ccUsage button").get_attribute("data-val") == "A1-02"
     goto(p, dest.name, "cast/A1")
     assert "QACOMIC" in p.locator(".bioCover").get_attribute("href")
     p.locator(".looks [data-do=zoom]").click()
@@ -626,6 +655,13 @@ def inspect_real(browser, entry):
                 assert (
                     zoom.locator(".canvas img").get_attribute("src").endswith(files[actual]["file"])
                 )
+                dependents = [
+                    key for key, row in files.items() if files[actual]["file"] in row["refs"]
+                ]
+                buttons = zoom.locator(".ccUsage button").evaluate_all(
+                    "els=>els.map(x=>x.dataset.val)"
+                )
+                assert dependents == buttons, actual
                 zoom.locator(".source summary").click()
                 assert files[actual]["prompt"] in zoom.locator(".source").inner_text()
                 zoom.locator("button[data-do=size]").click()
