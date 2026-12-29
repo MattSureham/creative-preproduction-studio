@@ -165,6 +165,22 @@ class Productions(unittest.TestCase):
         self.assertNotEqual(a["pages"][0]["revision"], b["pages"][0]["revision"])
         self.assertNotEqual(a["revision"], b["revision"])
 
+    def test_count_direct_actors_separately_from_insert_and_revision(self):
+        import copy
+
+        from comics import reference_usage
+
+        data = copy.deepcopy(self.graph)
+        counts = reference_usage(data)
+        self.assertGreaterEqual(counts["no_cast"], 1)
+        self.assertGreaterEqual(counts["by_actor"]["M01"]["direct"], 1)
+        self.assertGreaterEqual(counts["by_actor"]["D03"]["panels"], 4)
+        img = next(i for i in data["images"] if i["item"] == "E01-01")
+        img["refs"] = []
+        changed = reference_usage(data)
+        self.assertEqual(counts["direct_all"] - 1, changed["direct_all"])
+        self.assertEqual(counts["indirect_needed"] + 1, changed["indirect_needed"])
+
     def test_reader_has_four_independent_targets_per_page(self):
         from comics import stats
         from reader import reader

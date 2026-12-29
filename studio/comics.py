@@ -236,6 +236,35 @@ def inspect_comic(data, run, notes, strict):
         require(all(s.get("quality", "").strip() for s in data["stories"]), "单集还未做连贯性复核")
 
 
+def reference_usage(data):
+    """只数当前排版实际用到的图。间接引用是否能追到角色由 inspect_comic 另行校验。"""
+    originals = {x["item"]: x for x in data["images"]}
+    sources = list(originals.values()) + list(data.get("library", {}).get("assets", {}).values())
+    owners = {i["file"]: i.get("sourceItem", i["item"]).split("-")[0] for i in sources}
+    per_actor = {p["id"]: dict(episodes=[], panels=0, direct=0) for p in data["cast"]}
+    inserts = direct = via = 0
+    for s in data["stories"]:
+        for panel in s["shots"]:
+            image = originals.get(panel["art"]["item"])
+            if image is None:
+                continue
+            if not panel["cast"]:
+                inserts += 1
+                continue
+            actors = {owners[k] for k in image["refs"]}
+            if set(panel["cast"]) <= actors:
+                direct += 1
+            else:
+                via += 1
+            for key in panel["cast"]:
+                counts = per_actor[key]
+                counts["panels"] += 1
+                counts["direct"] += key in actors
+                if s["id"] not in counts["episodes"]:
+                    counts["episodes"].append(s["id"])
+    return dict(no_cast=inserts, direct_all=direct, indirect_needed=via, by_actor=per_actor)
+
+
 def stats(data):
     panels = [t for s in data["stories"] for t in s["shots"]]
     targets = {i["target"] for i in data["images"]}
@@ -254,6 +283,7 @@ def stats(data):
         planned_panels=len(panels),
         panel_files=sum(i["target"] in ids for i in data["images"]),
         references=sum(len(i["refs"]) for i in data["images"]),
+        reference_usage=reference_usage(data),
         seconds=sum(
             s["seconds"] for s in data["stories"] if all(t["id"] in targets for t in s["shots"])
         ),
