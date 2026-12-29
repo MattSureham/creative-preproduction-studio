@@ -39,7 +39,8 @@
       "E04",
       "E05",
       "E06",
-      "E07"
+      "E07",
+      "E08"
     ],
     "sets": [
       "L01",
@@ -48,7 +49,8 @@
       "L04",
       "L05",
       "L06",
-      "L07"
+      "L07",
+      "L08"
     ],
     "props": [
       "V01",
@@ -57,13 +59,14 @@
       "V04",
       "V05",
       "V06",
-      "V07"
+      "V07",
+      "V08"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 45,
+  "count": 50,
   "attempts": [
     {
       "no": 1,
@@ -1519,6 +1522,170 @@
       "bytes": 2025251,
       "returned_at": "2026-12-29T08:33:32Z",
       "verified_at": "2026-12-29T08:33:32.891653Z"
+    },
+    {
+      "no": 46,
+      "item": "E07-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:33:51.423449Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. New composition and moment. Macro floor-level shot looking ALONG a highly polished pale mint tile surface, one thin ivory grout seam in the distance. A funny strange encounter. Gecko's upper body and head enter from the LEFT, facing RIGHT, head on the left half at the level of a dollop of dish soap foam sitting directly on the tile on the RIGHT, about half the size of his head. Get low at eyelid height. His chin almost touches the tile, one eyebrow lifting slightly, both golden eyes studying just this little foam cloud with sleepy curiosity. Show one nearest front foot with five small yellow pads flat on the tile near his chin. Rest of body can extend out the left edge. The suds mound has a whimsical fluffy cloud shape, made of densely packed pearly micro bubbles with a few larger iridescent translucent bubbles. Soft late afternoon light, warm gold rim from upper left, soft reflections of both subjects on mint glaze, background dissolves into pale aqua and dreamy warm whites. No visible horizon clues such as a sink, tap or furniture. No real cloud. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E07-01-v01.png",
+      "sha256": "c5afa608a687b86c530aeccb660d13df4bd4652792d8349ab247b67fe64b8381",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1938384,
+      "returned_at": "2026-12-29T08:34:31Z",
+      "verified_at": "2026-12-29T08:34:32.132706Z"
+    },
+    {
+      "no": 47,
+      "item": "E07-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:34:56.208824Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 defines this exact light on mint glaze and exact little tuft of white suds with larger iridescent bubbles. A different very close reaction shot in perfect side profile. This time CROP IN VERY TIGHTLY on only his face from left edge and little suds cloud on the right. One sleepy amber eye nearly squeezed shut, cheeks VERY puffed up, lips puckered into a tiny round O, gently blowing out air directly toward the right. Feet and body fully out of shot. The foam is no longer on the surface: a single tuft of white microbubbles floats by itself on the right at eye level with a gap of several centimeters of clean air under it, two tiny stray soap bubbles trailing. NO foam or liquid coming out of his mouth. Keep left-to-right motion, tactile animation, sunlight, creamy mint tile bokeh. No stylised wind lines. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png",
+        "originals/E07-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E07-02-v01.png",
+      "sha256": "1ef6e3aee5c776f6831a829f4f31402344fa2a7ff8efd123904c201174397fc6",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1812624,
+      "returned_at": "2026-12-29T08:36:38Z",
+      "verified_at": "2026-12-29T08:36:38.687488Z"
+    },
+    {
+      "no": 48,
+      "item": "E07-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:36:47.083205Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. A NEW wide spatial reveal, real-world camera UPRIGHT. Move back and look ACROSS a vertical mint ceramic backsplash just above a simple white porcelain kitchen sink. Use image 2 for the tiny softly sparkling soap foam cloud. Important: gecko is sticking with his belly flat on the vertical tile on the LEFT side of frame, completely HEAD DOWN, head facing the bottom edge, tail curving upward. Let us see his long lavender back and three orange stripes, his broad face peering DOWN with golden eyes wide, his feet clinging to vertical wall; each visible foot exactly five lemon tips. One little tuft of airy soap suds half the size of his head now falling freely in the bright negative space between his nose and the still water inside the white basin below. Single steel faucet curved out of focus at far right. Warm left-side light from a high open window, luminous sun ripples in water visible at bottom third. No other clumps of soap, no reflections of gecko needed. Scale: length of gecko about one square wall tile. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png",
+        "originals/E07-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E07-03-v01.png",
+      "sha256": "50cb2f580a2d053ff48e6e9a6004bfbcef0b325520252bfb221a86f61ef8464e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2056470,
+      "returned_at": "2026-12-29T08:38:05Z",
+      "verified_at": "2026-12-29T08:38:05.762072Z"
+    },
+    {
+      "no": 49,
+      "item": "E07-03_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:38:17.629422Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Edit image 1 only. Fix the two LOWER feet on the wall (beside the gecko's head, just below the horizontal grout). Each of those feet is missing one yellow pad. Add exactly ONE small matching splayed finger ending in a YELLOW disc to EACH of the two lower feet on the tile, to make FIVE distinctly spaced yellow pads on each of these two lower feet. Use image 2 only as reference for what the fanned feet should look like. Both UPPER feet are perfect as they are, leave them alone. 4 feet, 5 yellow toes each. Preserve image 1 exactly otherwise, including composition, window, sink, faucet, number and placement of tiles, sunlight, single tiny clump of bubbles, facial expression, entire silhouette, exactly three orange stripes, purple curled tail, downward orientation. Single square tactile 3D animated movie still, no text.",
+      "refs": [
+        "originals/E07-03-v01.png",
+        "originals/G07-01-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E07-03-v02.png",
+      "sha256": "aba88b6e9b6002b5f27513f68e135535c183e04ff864e79d7df935d98ef519a3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1868510,
+      "returned_at": "2026-12-29T08:39:13Z",
+      "verified_at": "2026-12-29T08:39:13.743127Z"
+    },
+    {
+      "no": 50,
+      "item": "E07-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:39:28.996022Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 is the immediately preceding beat, shows sink, lighting and positions. NEW VIEW, LOOKING DOWN close past the back of the gecko's head into the water of that same white sink. Over shoulder shot, foreground on upper LEFT: show ONLY a partial rear three-quarter close-up of the cute pebbly lavender gecko's head, golden rim of his near eye and neck with one orange band. His head tilts toward the water, a little puzzled. Body and feet off frame. Geckos don't have protruding outer ears. Most of the shot is WATER. Important beat: no more bubbles in the air or on the water. In the clear shallow pool inside the white ceramic basin there is a distinct flat, slightly rippled mirror REFLECTION of a single beautiful fluffy white cumulus cloud against blue sky and edge of the window. A little concentric ripple lapping at its edge, warm sparkles of yellow light. An everyday optical reflection, NOT a physical cloud or foam. Keep it uncluttered. One gecko, one cloud reflection only. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/G07-01-v02.png",
+        "originals/E07-03-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E07-04-v01.png",
+      "sha256": "3ad4bb3f0ba9961c4680ea59e2944dffe1f66f9e22567c3b81d93c9212c762c7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1752605,
+      "returned_at": "2026-12-29T08:41:24Z",
+      "verified_at": "2026-12-29T08:41:24.264916Z"
     }
   ],
   "completed": [
@@ -1565,7 +1732,12 @@
     "E06-03",
     "E06-02_r2",
     "E06-03_r2",
-    "E06-04"
+    "E06-04",
+    "E07-01",
+    "E07-02",
+    "E07-03",
+    "E07-03_r2",
+    "E07-04"
   ],
   "plan": {
     "M01-01": {
@@ -2216,6 +2388,80 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E07-02": {
+      "refs": [
+        "G07-01_r2",
+        "E07-01"
+      ],
+      "input_sha256": "f4131b36ccb5c62967ec8e39a65630abb7f49aa6c24851ee15e66347784e795b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E07-03": {
+      "refs": [
+        "G07-01_r2",
+        "E07-01"
+      ],
+      "input_sha256": "16afc524f418ee419717342625f9e8d89efcbbdef7ae71cf02a02f9992789445",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "T08-02": {
+      "refs": [
+        "T08-01"
+      ],
+      "input_sha256": "e54e6c61cc6bbf1e8a81d6744846bcbe973fadd271afcc2f743a48933c562605",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E07-03_r2": {
+      "refs": [
+        "E07-03",
+        "G07-01_r2"
+      ],
+      "input_sha256": "ba05d4f07e75b462877b902d77393e8d660abaa357f1bd8760e819b95ba2cd30",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E07-04": {
+      "refs": [
+        "G07-01_r2",
+        "E07-03_r2"
+      ],
+      "input_sha256": "95248cc6f97f16fb9bbcc77dd913002ece5eef34fcd6aad000c1c2397189850f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -2225,14 +2471,15 @@
     "E03 最后那位 · 4 格连续性复核",
     "E04 明天那份 · 4 格连续性复核",
     "E05 借过一下 · 4 格连续性复核",
-    "E06 松一口 · 4 格连续性复核"
+    "E06 松一口 · 4 格连续性复核",
+    "E07 地上那朵云 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T08:33:47.479475Z",
+  "last_check": "2026-12-29T08:41:36.394219Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "E07-01"
+    "T08-02"
   ],
   "current": "待选下一项"
 }

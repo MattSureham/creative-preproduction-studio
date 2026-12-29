@@ -29,7 +29,8 @@ window.STUDIO.push({
     "E04",
     "E05",
     "E06",
-    "E07"
+    "E07",
+    "E08"
    ],
    "sets": [
     "L01",
@@ -38,7 +39,8 @@ window.STUDIO.push({
     "L04",
     "L05",
     "L06",
-    "L07"
+    "L07",
+    "L08"
    ],
    "props": [
     "V01",
@@ -47,7 +49,8 @@ window.STUDIO.push({
     "V04",
     "V05",
     "V06",
-    "V07"
+    "V07",
+    "V08"
    ]
   },
   "comic": {
@@ -62,7 +65,8 @@ window.STUDIO.push({
    "E03-01": "E03-01_r2",
    "E03-04": "E03-04_r2",
    "E06-02": "E06-02_r2",
-   "E06-03": "E06-03_r2"
+   "E06-03": "E06-03_r2",
+   "E07-03": "E07-03_r2"
   },
   "alternates": [
    "G07-01",
@@ -70,7 +74,8 @@ window.STUDIO.push({
    "E03-01",
    "E03-04",
    "E06-02",
-   "E06-03"
+   "E06-03",
+   "E07-03"
   ]
  },
  "cast": [
@@ -1834,6 +1839,7 @@ window.STUDIO.push({
    "direction": "把第一格的砖缝当成地图。反面朝右趴，右边实际通向水面。第三格转回人类的竖直方向。第四格留一拍等倒影显出来。",
    "highlight": "E07-01",
    "seconds": 17,
+   "quality": "按从左到右、从鼻尖到水面的路线读，开始以为是地面，第三格水龙头和白池把位置翻回来。第三格修正两只前脚，保留微距第一格掌后趾尖的遮挡。末格的窗格和云之间天空稍亮，运动时可加一道破开倒影的波纹，再听他说学游泳。",
    "pitch": "反面盯上青砖上一小片白云。他得把它送回天上。",
    "accent": "#187362",
    "fps": 24,
@@ -1892,9 +1898,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E07-01",
-      "sha256": null
+      "sha256": "c5afa608a687b86c530aeccb660d13df4bd4652792d8349ab247b67fe64b8381"
      },
-     "revision": "d4c0d8bd3f07d49e9d10d41884e23588cfe0988043553476c69bb36893fb96f4"
+     "revision": "4373a1b0a97978914c773e4b50382d7c31462666c83e41f9e361f11bf4e58508"
     },
     {
      "id": "E07-02",
@@ -1941,9 +1947,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E07-02",
-      "sha256": null
+      "sha256": "1ef6e3aee5c776f6831a829f4f31402344fa2a7ff8efd123904c201174397fc6"
      },
-     "revision": "e5714c0b6134dbe382a0d4c5eca16531f1e3fd4ce48ca71a885fd0239be0612a"
+     "revision": "fdc6ae100dd1a1198f949fdefc7033b2fc517bed39d744697b883d39bffbefb8"
     },
     {
      "id": "E07-03",
@@ -1983,10 +1989,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E07-03",
-      "sha256": null
+      "item": "E07-03_r2",
+      "sha256": "aba88b6e9b6002b5f27513f68e135535c183e04ff864e79d7df935d98ef519a3"
      },
-     "revision": "7e7a5b7c0b8c81f6e1da3d0e984a023cb24cb3d96dc2bb92e26f74e7c80a0051"
+     "revision": "9c2a7234ca066ffe766c829df6d3028c593a699c692ba26c74021dcc8875e39d"
     },
     {
      "id": "E07-04",
@@ -2036,9 +2042,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E07-04",
-      "sha256": null
+      "sha256": "3ad4bb3f0ba9961c4680ea59e2944dffe1f66f9e22567c3b81d93c9212c762c7"
      },
-     "revision": "ddf3c99336909647efd93ef7c204f643da455b23d9c10acc6c2a0d6a27c9a619"
+     "revision": "5a3569b5e0a5125eff4a42bb335bffff94343690774845a303829079ea0892cb"
     }
    ],
    "frames": [
@@ -2060,15 +2066,273 @@ window.STUDIO.push({
       "E07-04"
      ],
      "sources": [
-      "d4c0d8bd3f07d49e9d10d41884e23588cfe0988043553476c69bb36893fb96f4",
-      "e5714c0b6134dbe382a0d4c5eca16531f1e3fd4ce48ca71a885fd0239be0612a",
-      "7e7a5b7c0b8c81f6e1da3d0e984a023cb24cb3d96dc2bb92e26f74e7c80a0051",
-      "ddf3c99336909647efd93ef7c204f643da455b23d9c10acc6c2a0d6a27c9a619"
+      "4373a1b0a97978914c773e4b50382d7c31462666c83e41f9e361f11bf4e58508",
+      "fdc6ae100dd1a1198f949fdefc7033b2fc517bed39d744697b883d39bffbefb8",
+      "9c2a7234ca066ffe766c829df6d3028c593a699c692ba26c74021dcc8875e39d",
+      "5a3569b5e0a5125eff4a42bb335bffff94343690774845a303829079ea0892cb"
      ],
-     "revision": "c03aed7f43fec119cee8a335512464b55705fcd35d32ff74d9e5eed504cab5ce"
+     "revision": "cd00568117cee54e8b39f3c1ba83608ca3b75eadd80383ffcafa3387deefca76"
     }
    ],
-   "revision": "8b2bc35c22b7ac3dfa8f5f3461d8612679f66e05cc28ac1fe65ae29c539092f3"
+   "revision": "1e6a454caa45ca797b07cef3f83cb0a653f8f62dd3e710091bdef859378dc7f7"
+  },
+  {
+   "id": "E08",
+   "title": "得再近一点",
+   "version": 1,
+   "sourceStory": "S08",
+   "series": "TOOLS",
+   "cast": [
+    "T08"
+   ],
+   "settings": [
+    "L08"
+   ],
+   "props": [
+    "V08"
+   ],
+   "assumption": "两位客户在尺半听来只说了「近一点」。它们自己并不会走。",
+   "direction": "隔着桌上一条木纹看两轴的距离。直到第一声咔哒以前，全靠钩子的路线告诉观众尺半在做什么。",
+   "highlight": "E08-01",
+   "seconds": 16,
+   "pitch": "两只木线轴隔着一段木纹站着，尺半伸尺帮它们挑一个合适的间距。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E08-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E08-01",
+     "cast": [
+      "T08"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 4,
+     "purpose": "先问需求",
+     "composition": "桌上左绿右红，尺半贴在绿轴后面，二者之间露出一大块木台",
+     "scale": "全景",
+     "angle": "正面微俯",
+     "move": "沿桌面滑入空隙",
+     "action": "尺半瞄一眼两侧，小钩往右探",
+     "expression": "眼弧抬高，张嘴笑",
+     "emotion": "很有把握",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "想挨多近？"
+      }
+     ],
+     "sound": "篮里的毛线针滑一下",
+     "match": "窗在右后，左轴湖绿右轴珊瑚红。出带口在盒子正面右下",
+     "entry": "先有两个线轴",
+     "exit": "钩子碰上木纹",
+     "version": 1,
+     "story": "E08",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E08-01",
+      "sha256": null
+     },
+     "revision": "3f6ae243f60a444838516f9188bcd1aa35bb50eca78632ddbd5995dde602d624"
+    },
+    {
+     "id": "E08-02",
+     "cast": [
+      "T08"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 4,
+     "purpose": "认真对待沉默的客户",
+     "composition": "珊瑚轴的木边和银钩在焦点，尺带由左向右接进来",
+     "scale": "局部特写",
+     "angle": "轴脚平齐",
+     "move": "跟银钩折向外缘",
+     "action": "尺头绕到珊瑚轴的外侧咬住木沿",
+     "expression": "只有工具末端入画，停一下再收紧",
+     "emotion": "等回答",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "嗯。再近一点。"
+      }
+     ],
+     "sound": "金属在木头上划了两下",
+     "match": "单带无数字，银钩必须能挂住木边",
+     "entry": "软尺滑过来",
+     "exit": "带面绷紧",
+     "version": 1,
+     "story": "E08",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E08-02",
+      "sha256": null
+     },
+     "revision": "8e78bc0b777695bc2f8d0d3547fa5f1ca6a09cf3cb016f9ba3add06bafcb5bde"
+    },
+    {
+     "id": "E08-03",
+     "cast": [
+      "T08"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 3,
+     "purpose": "距离突然不由他说了算",
+     "composition": "刹车和一张紧张的脸，右边出画的带子拉直",
+     "scale": "近景",
+     "angle": "微仰",
+     "move": "轻微后撤",
+     "action": "刹车松开，外壳往右抢了半步",
+     "expression": "眼弧骤然压低，嘴张圆",
+     "emotion": "吃惊",
+     "dialogue": [
+      {
+       "kind": "拟声",
+       "speaker": "声",
+       "text": "咔哒！"
+      }
+     ],
+     "sound": "弹片高速回卷，木轴滑动",
+     "match": "尺带从盒子正面低处出，绿色在近处挡一角",
+     "entry": "带子绷成直线",
+     "exit": "绿轴和外壳碰到一起",
+     "version": 1,
+     "story": "E08",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E08-03",
+      "sha256": null
+     },
+     "revision": "2d603eb15df5ac537d9ffa063be9340a7dda7e4e8bd1e44c71519bb40c8115a6"
+    },
+    {
+     "id": "E08-04",
+     "cast": [
+      "T08"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 5,
+     "purpose": "给刚刚好报一个数",
+     "composition": "红绿并肩贴紧，两轴中间后方的黄脸探出来",
+     "scale": "中景",
+     "angle": "正面贴台",
+     "move": "从木边接触点微微上摇",
+     "action": "两个线轴都停住，尺半也把自己挤进合影",
+     "expression": "两弧眼笑眯起，重新露出偏一边的大嘴",
+     "emotion": "满意",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "T08",
+       "text": "零。"
+      }
+     ],
+     "sound": "两声木头碰响，余下安静",
+     "match": "两只木边相切，线色不调换。银钩随带缩到遮挡处",
+     "entry": "晃一下",
+     "exit": "三个一起停稳",
+     "version": 1,
+     "story": "E08",
+     "number": 4,
+     "start": 11,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E08-04",
+      "sha256": null
+     },
+     "revision": "49863d7ad56315574ef1549fec9e8ed3e3f1d4cefeb4d9b2204d72292eda11c1"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E08-P01",
+     "version": 1,
+     "episode": "E08",
+     "number": 1,
+     "panels": [
+      "E08-01",
+      "E08-02",
+      "E08-03",
+      "E08-04"
+     ],
+     "sources": [
+      "3f6ae243f60a444838516f9188bcd1aa35bb50eca78632ddbd5995dde602d624",
+      "8e78bc0b777695bc2f8d0d3547fa5f1ca6a09cf3cb016f9ba3add06bafcb5bde",
+      "2d603eb15df5ac537d9ffa063be9340a7dda7e4e8bd1e44c71519bb40c8115a6",
+      "49863d7ad56315574ef1549fec9e8ed3e3f1d4cefeb4d9b2204d72292eda11c1"
+     ],
+     "revision": "83c42b47f424bd570f0fb9809cf3edaec18a421ff3f83d8f07c1785eee97b441"
+    }
+   ],
+   "revision": "d1fae9ea78a19d3890b6782d3b1f91a9ef1d9d7884697ce7c321999468eea724"
   }
  ],
  "images": [
@@ -3762,6 +4026,200 @@ window.STUDIO.push({
    "revision": "77fd0bd4f24d9e91313e4890a00b8234025b4b143eeebd0dcd88f40340b2128f",
    "version": 1,
    "target": "E06-04"
+  },
+  {
+   "no": 46,
+   "item": "E07-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:33:51.423449Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. New composition and moment. Macro floor-level shot looking ALONG a highly polished pale mint tile surface, one thin ivory grout seam in the distance. A funny strange encounter. Gecko's upper body and head enter from the LEFT, facing RIGHT, head on the left half at the level of a dollop of dish soap foam sitting directly on the tile on the RIGHT, about half the size of his head. Get low at eyelid height. His chin almost touches the tile, one eyebrow lifting slightly, both golden eyes studying just this little foam cloud with sleepy curiosity. Show one nearest front foot with five small yellow pads flat on the tile near his chin. Rest of body can extend out the left edge. The suds mound has a whimsical fluffy cloud shape, made of densely packed pearly micro bubbles with a few larger iridescent translucent bubbles. Soft late afternoon light, warm gold rim from upper left, soft reflections of both subjects on mint glaze, background dissolves into pale aqua and dreamy warm whites. No visible horizon clues such as a sink, tap or furniture. No real cloud. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-01-v01.png",
+   "sha256": "c5afa608a687b86c530aeccb660d13df4bd4652792d8349ab247b67fe64b8381",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1938384,
+   "returned_at": "2026-12-29T08:34:31Z",
+   "verified_at": "2026-12-29T08:34:32.132706Z",
+   "title": "疑问 · 谁的云",
+   "observed": "颏贴着砖面，金色竖瞳向白泡聚拢，边缘有虹光。画面底部的釉面倒影先提了一次「倒」。",
+   "issue": "近手能直数四枚完整趾尖，掌后仅一小块淡黄色。做造型参考仍以展开五趾的 G07-01 修订图为准。",
+   "revision": "c5afa608a687b86c530aeccb660d13df4bd4652792d8349ab247b67fe64b8381",
+   "version": 1,
+   "target": "E07-01"
+  },
+  {
+   "no": 47,
+   "item": "E07-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:34:56.208824Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 defines this exact light on mint glaze and exact little tuft of white suds with larger iridescent bubbles. A different very close reaction shot in perfect side profile. This time CROP IN VERY TIGHTLY on only his face from left edge and little suds cloud on the right. One sleepy amber eye nearly squeezed shut, cheeks VERY puffed up, lips puckered into a tiny round O, gently blowing out air directly toward the right. Feet and body fully out of shot. The foam is no longer on the surface: a single tuft of white microbubbles floats by itself on the right at eye level with a gap of several centimeters of clean air under it, two tiny stray soap bubbles trailing. NO foam or liquid coming out of his mouth. Keep left-to-right motion, tactile animation, sunlight, creamy mint tile bokeh. No stylised wind lines. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-01-v02.png",
+    "originals/E07-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-02-v01.png",
+   "sha256": "1ef6e3aee5c776f6831a829f4f31402344fa2a7ff8efd123904c201174397fc6",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1812624,
+   "returned_at": "2026-12-29T08:36:38Z",
+   "verified_at": "2026-12-29T08:36:38.687488Z",
+   "title": "侧脸 · 吹",
+   "observed": "半眯的眼睛、鼓起的腮与小圆嘴连成了清楚的动作。三四个大泡还留在同一边，白团离开了砖面。",
+   "issue": "吹气的嘴是一次夸张变形，回到平常要收回薄薄一线。",
+   "revision": "1ef6e3aee5c776f6831a829f4f31402344fa2a7ff8efd123904c201174397fc6",
+   "version": 1,
+   "target": "E07-02"
+  },
+  {
+   "no": 48,
+   "item": "E07-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:36:47.083205Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. A NEW wide spatial reveal, real-world camera UPRIGHT. Move back and look ACROSS a vertical mint ceramic backsplash just above a simple white porcelain kitchen sink. Use image 2 for the tiny softly sparkling soap foam cloud. Important: gecko is sticking with his belly flat on the vertical tile on the LEFT side of frame, completely HEAD DOWN, head facing the bottom edge, tail curving upward. Let us see his long lavender back and three orange stripes, his broad face peering DOWN with golden eyes wide, his feet clinging to vertical wall; each visible foot exactly five lemon tips. One little tuft of airy soap suds half the size of his head now falling freely in the bright negative space between his nose and the still water inside the white basin below. Single steel faucet curved out of focus at far right. Warm left-side light from a high open window, luminous sun ripples in water visible at bottom third. No other clumps of soap, no reflections of gecko needed. Scale: length of gecko about one square wall tile. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-01-v02.png",
+    "originals/E07-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-03-v01.png",
+   "sha256": "50cb2f580a2d053ff48e6e9a6004bfbcef0b325520252bfb221a86f61ef8464e",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2056470,
+   "returned_at": "2026-12-29T08:38:05Z",
+   "verified_at": "2026-12-29T08:38:05.762072Z",
+   "title": "转正 · 落空",
+   "observed": "位置揭示清楚，水龙头在右，窗光从左来，三条橙纹和弯尾正确。泡团正落向白瓷水槽。",
+   "issue": "上方两只各有五趾，贴近脸的两只脚各只有四趾，展开在平面上不能解释为遮挡。",
+   "revision": "50cb2f580a2d053ff48e6e9a6004bfbcef0b325520252bfb221a86f61ef8464e",
+   "version": 1,
+   "target": "E07-03"
+  },
+  {
+   "no": 49,
+   "item": "E07-03_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:38:17.629422Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Edit image 1 only. Fix the two LOWER feet on the wall (beside the gecko's head, just below the horizontal grout). Each of those feet is missing one yellow pad. Add exactly ONE small matching splayed finger ending in a YELLOW disc to EACH of the two lower feet on the tile, to make FIVE distinctly spaced yellow pads on each of these two lower feet. Use image 2 only as reference for what the fanned feet should look like. Both UPPER feet are perfect as they are, leave them alone. 4 feet, 5 yellow toes each. Preserve image 1 exactly otherwise, including composition, window, sink, faucet, number and placement of tiles, sunlight, single tiny clump of bubbles, facial expression, entire silhouette, exactly three orange stripes, purple curled tail, downward orientation. Single square tactile 3D animated movie still, no text.",
+   "refs": [
+    "originals/E07-03-v01.png",
+    "originals/G07-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-03-v02.png",
+   "sha256": "aba88b6e9b6002b5f27513f68e135535c183e04ff864e79d7df935d98ef519a3",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1868510,
+   "returned_at": "2026-12-29T08:39:13Z",
+   "verified_at": "2026-12-29T08:39:13.743127Z",
+   "title": "转正 · 伸趾",
+   "observed": "镜头第一次带出水龙头和窗台，四只脚现在各有五枚黄趾垫，眼睛和小泡团有下落方向的联系。",
+   "issue": "全身稍长于一块砖，仍可以用作倒挂背面的比例参考。",
+   "revision": "aba88b6e9b6002b5f27513f68e135535c183e04ff864e79d7df935d98ef519a3",
+   "version": 2,
+   "target": "E07-03"
+  },
+  {
+   "no": 50,
+   "item": "E07-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:39:28.996022Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact identity of this small original gecko, mist-lilac pebbled skin, broad flat triangular face with drowsy golden almond eyes, slit vertical pupils, soft cream underside, exactly THREE strong tangerine bands on his back, one long gently hooked lilac tail. Only four limbs, each foot has precisely FIVE yellow discs at tip of five separate digits. Feet naturally occluded by body or foreground are fine. Image 2 is the immediately preceding beat, shows sink, lighting and positions. NEW VIEW, LOOKING DOWN close past the back of the gecko's head into the water of that same white sink. Over shoulder shot, foreground on upper LEFT: show ONLY a partial rear three-quarter close-up of the cute pebbly lavender gecko's head, golden rim of his near eye and neck with one orange band. His head tilts toward the water, a little puzzled. Body and feet off frame. Geckos don't have protruding outer ears. Most of the shot is WATER. Important beat: no more bubbles in the air or on the water. In the clear shallow pool inside the white ceramic basin there is a distinct flat, slightly rippled mirror REFLECTION of a single beautiful fluffy white cumulus cloud against blue sky and edge of the window. A little concentric ripple lapping at its edge, warm sparkles of yellow light. An everyday optical reflection, NOT a physical cloud or foam. Keep it uncluttered. One gecko, one cloud reflection only. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-01-v02.png",
+    "originals/E07-03-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-04-v01.png",
+   "sha256": "3ad4bb3f0ba9961c4680ea59e2944dffe1f66f9e22567c3b81d93c9212c762c7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1752605,
+   "returned_at": "2026-12-29T08:41:24Z",
+   "verified_at": "2026-12-29T08:41:24.264916Z",
+   "title": "池底一片天",
+   "observed": "左边金色眼睛沿着水纹看向整朵白云，右侧窗格的倒影和瓷盆边缘说明了云在哪里。",
+   "issue": "云比窗格反光亮得多，像落进水里的实物。若拍视频，让波纹经过云心来说明是倒影。",
+   "revision": "3ad4bb3f0ba9961c4680ea59e2944dffe1f66f9e22567c3b81d93c9212c762c7",
+   "version": 1,
+   "target": "E07-04"
   }
  ],
  "clock": {
@@ -3773,7 +4231,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 45,
+ "requests": 50,
  "limit": 160,
  "pending": [
   {
@@ -3986,7 +4444,21 @@ window.STUDIO.push({
     "name": "水槽上空",
     "description": "窗边的青瓷小方砖一直铺到白色陶瓷水槽边。水龙头在右，左侧窗光投进水里。",
     "version": 1,
-    "revision": "3ea22ed2dc4e1d59f369445bed6502397dcc2a6e6937a50e5e3cee494dc2dee6"
+    "guides": [
+     "G07-01_r2",
+     "E07-03_r2"
+    ],
+    "revision": "5eb17e7a7e04483ec4d4a25e3149a30817555fe73aae04c432b0972e50f4b8ae"
+   },
+   {
+    "id": "L08",
+    "name": "针线篮前",
+    "description": "厨房临窗的蜂蜜色木台。左后是针线篮，右后是木窗，桌面能看见光斑和窗格阴影。",
+    "version": 1,
+    "guides": [
+     "T08-01"
+    ],
+    "revision": "ea9cc2823d6f2652ff66d97b7fe955e81731d7042a6ef7773eba3719a442203e"
    }
   ],
   "props": [
@@ -4060,7 +4532,18 @@ window.STUDIO.push({
     "name": "一朵泡泡",
     "description": "白色洗碗泡沫。细泡密，外缘三四个大泡反出虹光，巴掌从底下一托就会散。",
     "version": 1,
-    "revision": "aef47802144fd18c3e2facc864733c1793b46dfca0e9c0262970010c3b9beec5"
+    "guides": [
+     "E07-01",
+     "E07-02"
+    ],
+    "revision": "f10231679ad54ba76abcd28311e301247cd77d4b493fde3c2a984eac2408473e"
+   },
+   {
+    "id": "V08",
+    "name": "两只线轴",
+    "description": "两只原木色小线轴，高度约为尺盒的一半。左边绕深湖绿棉线，右边是浅珊瑚红。",
+    "version": 1,
+    "revision": "080713e8a9b64609a0aae017eae332eaf69ca2c6e3b0571a503b934c241e3867"
    }
   ],
   "stories": [
@@ -4210,7 +4693,192 @@ window.STUDIO.push({
     "ending": "原来是背上的两弯月牙映在玻璃里。今天得给自己签退。",
     "version": 1,
     "revision": "d428962ebfec0516a0b163757abf1821b8424b9134378ec355f0f16832db8c86"
+   },
+   {
+    "id": "S13",
+    "series": "TOOLS",
+    "cast": [
+     "P04"
+    ],
+    "title": "就停在这儿",
+    "logline": "夹生临时给一本图画书当书签。船遇上风浪，偏偏读到这里，主人把书合上了。",
+    "ending": "夹口留在船头那一页。等小读者第二天回来，夹生先开了口。你快看看，他上岸没有？",
+    "version": 1,
+    "revision": "5ae62194a8fbc7f773f792e46106bce491c76d7cc961268229f49c8b9b983a9c"
+   },
+   {
+    "id": "S14",
+    "series": "LATER",
+    "cast": [
+     "H06",
+     "T08"
+    ],
+    "title": "一口有多大",
+    "logline": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
+    "ending": "尺半量完缺口，宣布还剩一口。晚点换了边脸，认真地说，那是左边的标准。",
+    "version": 1,
+    "revision": "0e7962166d04fec826ac3e5de445abd17e98b88571ad8b91fdc410d1b05df562"
+   },
+   {
+    "id": "S15",
+    "series": "FLOOR",
+    "cast": [
+     "D03"
+    ],
+    "title": "乱了拍子",
+    "logline": "滴答，滴答。水从伞尖往铁盆里落，踏踏觉得终于有谁能跟上自己的脚步了。",
+    "ending": "雨点越落越密。踏踏红着脸抢了两拍，索性把翅膀甩开，踩起一段没人教过的舞。",
+    "version": 1,
+    "revision": "be27b90b51663b3757cfce22715497cd0abc407ee3efe7683d3719d143f7aba0"
+   },
+   {
+    "id": "S16",
+    "series": "MIST",
+    "cast": [
+     "F05",
+     "G07"
+    ],
+    "title": "隔着一毫米",
+    "logline": "反面把五枚趾垫按在起雾的玻璃外面。呵气在里面挑了个最小的圆，拿鳍尖碰了一下。",
+    "ending": "呵气游走，留下一枚透亮的指印。反面走了两步又回来，把最小的那根脚趾单独放回去。",
+    "version": 1,
+    "revision": "7d0edb697efc6872d9a41e648ad3c03604e557d552a580f757c94acee908c8c9"
+   },
+   {
+    "id": "S17",
+    "series": "SLOW",
+    "cast": [
+     "N02"
+    ],
+    "title": "分头行动",
+    "logline": "逗号让两只眼睛分头认路。左眼想看对面花箱，右眼惦记路边那一小滴水。",
+    "ending": "两只眼吵到快打结，忽然在水珠里看清一整座倒着的花箱。逗号停下来，先让路过的风过去。",
+    "version": 1,
+    "revision": "a06f50bfbc4d026cc19a4d73fc299230525a0e9aa62042155a2689a4e0f0c125"
+   },
+   {
+    "id": "S18",
+    "series": "TOOLS",
+    "cast": [
+     "T08"
+    ],
+    "title": "五分钟",
+    "logline": "人说只睡五分钟。尺半去量窗框的影子，等它走满一格就叫醒人。",
+    "ending": "鼾声正轻。影子快到刻线了，尺半悄悄把尺带往前又送了一截。",
+    "version": 1,
+    "revision": "4da035f8dd178501d16f6035fc3eb9380db5a1004ae0f0ca64bf577a7e0f70d3"
+   },
+   {
+    "id": "S19",
+    "series": "NITE",
+    "cast": [
+     "M01"
+    ],
+    "title": "下来谢幕",
+    "logline": "绒灯巡夜时听见几声掌声。墙上那个披着一弯月亮的巨人抬了抬手，她跟着鞠了一躬。",
+    "ending": "每次鞠躬，就传来一声。靠近一看，是窗帘下摆敲在墙上。她又演了一遍。这回是专门演给窗帘的。",
+    "version": 1,
+    "revision": "23a13d8f4f9f32a85369bc76dc43343a01461db73ff4126fb53921e2797a7294"
+   },
+   {
+    "id": "S20",
+    "series": "FLOOR",
+    "cast": [
+     "D03",
+     "H06"
+    ],
+    "title": "请排成一列",
+    "logline": "踏踏把掉出来的燕麦排成一列，让晚点从队尾领起。等他转过身，整支队伍不见了。",
+    "ending": "鼓着一边脸的晚点往旁边挪一步。踏踏也挪一步，对着那张脸小声发令。都坐稳了？",
+    "version": 1,
+    "revision": "b7b2766352066110b0e8ea8aabf6d12dc6304e2ed6f32b07814bef7b8181cbc2"
    }
-  ]
+  ],
+  "performances": {
+   "M01": [
+    {
+     "panel": "E01-02",
+     "label": "接班",
+     "direction": "小手先抬到光点下面，眉毛才跟上，留出一拍让人看见她有多认真。"
+    },
+    {
+     "panel": "E01-03",
+     "label": "硬撑",
+     "direction": "一边眼皮先合，触角随之松下来。把下巴藏进领毛，保持另一只眼睛还在工作。"
+    }
+   ],
+   "N02": [
+    {
+     "panel": "E02-01",
+     "label": "一心两用",
+     "direction": "眼柄往两个方向走，嘴角稳住。看货的那根晚一拍再回头。"
+    },
+    {
+     "panel": "E02-03",
+     "label": "吃了一小惊",
+     "direction": "先睁一边眼，再让嘴角掉下去变成小圈。另一只眼仍半眯着。"
+    }
+   ],
+   "D03": [
+    {
+     "panel": "E03-01",
+     "label": "开步",
+     "direction": "颈伸直，脚蹼抬得几乎能和眼睛打照面。落脚从蹼后跟滚向三枚趾尖。"
+    },
+    {
+     "panel": "E03-03",
+     "label": "我听不见",
+     "direction": "把整段脖子折下来，先碰到地的是喙尖，担心到最后才让眉毛松下来。"
+    }
+   ],
+   "H06": [
+    {
+     "panel": "E04-02",
+     "label": "等到脸扁",
+     "direction": "一边的颊囊在桌上摊开。鼻子不离开碟边，用眼白量离零点还差多少。"
+    },
+    {
+     "panel": "E04-04",
+     "label": "两只手都不够",
+     "direction": "手掌合拢，把一粒瓜子当成抱枕。单牙碰到壳之前先闭眼。"
+    }
+   ],
+   "F05": [
+    {
+     "panel": "E05-02",
+     "label": "留一道弧线",
+     "direction": "头先拐弯，水翼向内收，尾泡最后被甩出去。身后只有擦过的地方变清楚。"
+    },
+    {
+     "panel": "E05-03",
+     "label": "偷看",
+     "direction": "把头摆到透明窗的边上，张开近侧的眼弧，尾巴尽量藏在自己身后。"
+    }
+   ],
+   "P04": [
+    {
+     "panel": "E06-02",
+     "label": "迎风",
+     "direction": "斜身顶住，压平那道眉。风有多大由布面交代，木夹不必弯。"
+    },
+    {
+     "panel": "E06-03",
+     "label": "被照顾",
+     "direction": "白线碰到木头，眼皮就落下来。嘴还绷着，稍后才松。"
+    }
+   ],
+   "G07": [
+    {
+     "panel": "E07-01",
+     "label": "贴地偷瞧",
+     "direction": "下巴几乎蹭到釉面，只抬远侧的眼睑。用到轮廓时另查完全展开的五趾。"
+    },
+    {
+     "panel": "E07-02",
+     "label": "一口气",
+     "direction": "鼓起腮，收小嘴，金色瞳孔挤成细线。吹完要把脸收回原来那片扁三角。"
+    }
+   ]
+  }
  }
 });
