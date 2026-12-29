@@ -115,9 +115,9 @@ window.STUDIO.push({
   ],
   "featured": [
    "E09",
-   "E02",
-   "E06",
-   "E10",
+   "E17",
+   "E13",
+   "E14",
    "E11"
   ]
  },
@@ -5643,7 +5643,7 @@ window.STUDIO.push({
    "props": [
     "V18"
    ],
-   "assumption": "尺半刚听见有人说再睡五分钟。他觉得窗棂的影子从这里走到扣子那里，刚好够尺上一个大格。",
+   "assumption": "尺半听见有人说再睡五分钟。他觉得窗棂的影子从这里走到红扣那里，刚好就是五分钟。",
    "direction": "针线篮退到画左后面。尺盒始终在左，尺带朝右。窗影垂直穿过尺面，越过红扣子的瞬间，银钩要在更远的地方等它。鼾声要轻到需要观众跟尺半一起屏息。",
    "highlight": "E18-02",
    "seconds": 18,
@@ -5654,7 +5654,8 @@ window.STUDIO.push({
     ],
     "note": "盯着扣子和小钢钩。到结尾，两样东西是不是还排在一起？"
    },
-   "pitch": "人说只睡五分钟。尺半去量窗框的影子，等它走满一格就叫醒人。",
+   "quality": "第二格铆钉对着两孔，第三格窗影刚好切开两个扣眼，末格多出几乎一样长的一段尺带。只靠三处位置就能看见他反悔了。桌子、蓝毛线和篮子始终同侧。拉远时扣子相对放大，带上长短刻线数与间隔有出入，动画要按同一条尺带铺纹。",
+   "pitch": "人说只睡五分钟。尺半把卷尺拉到一粒扣子跟前，等窗框的影子赶上钢钩就叫醒人。",
    "accent": "#187362",
    "fps": 24,
    "cover": "E18-02",
@@ -5712,9 +5713,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E18-01",
-      "sha256": null
+      "sha256": "7e561a3c64122290fd28fdb1a7dfc9331d540e3c452e9e395c22e370e91bebc5"
      },
-     "revision": "160cb14d7c52ad91d0e99e5fccf3b3c35cd4b25370b95ef7172f809494937f7d"
+     "revision": "8cdf112f8f627b305bebccdcad597bdeb91dd450b39fcabec9a3f1c5d63785d0"
     },
     {
      "id": "E18-02",
@@ -5727,9 +5728,9 @@ window.STUDIO.push({
      ],
      "sec": 5,
      "purpose": "把五分钟拦在桌上",
-     "composition": "一条浅色软尺横穿窗影。小钢钩和红扣子排齐，影子的前缘离它还差一小段",
-     "scale": "俯拍全景",
-     "angle": "从针线篮正前方俯身",
+     "composition": "一条浅色软尺横穿窗影。小钢钩和红扣子中心排齐，影子的前缘离它还差一小段。",
+     "scale": "全景",
+     "angle": "从针线篮前方稍微俯看",
      "move": "顺着伸出的尺带向右移",
      "action": "他把尺带放到扣子跟前，把终点对正了",
      "expression": "嘴向一边抿，像要吹哨",
@@ -5761,9 +5762,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E18-02",
-      "sha256": null
+      "sha256": "a43682101ccaec05d950685b7336f60bea4a84643d7b54ff666f13a5dcbf83e8"
      },
-     "revision": "aba2422f7d92bb7d66cdf6083fa7915963d31a67a3771d36d3467f3307be85ed"
+     "revision": "5d918c6c9a09c2852d856088646c86eccdf5020411021dc7dea5430a4faadcbe"
     },
     {
      "id": "E18-03",
@@ -5810,9 +5811,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E18-03",
-      "sha256": null
+      "sha256": "1a3038132bf7e8ae81de6ff935afb0a7e57ee214a0fd8d2bd611709327ef200f"
      },
-     "revision": "6084303d7fa060f1f3a2b838df871e1c9eb53ef0fbcb61a0d40592a2c201dadc"
+     "revision": "e87f9d8251c602bea88542414a6814dcafee3f218443802842132e380a6e50cf"
     },
     {
      "id": "E18-04",
@@ -5830,7 +5831,7 @@ window.STUDIO.push({
      "angle": "比第二格低一点的斜上方",
      "move": "先拉开再停一拍",
      "action": "尺半放松顶上的刹车，没出声就把尺头又送出一大截",
-     "expression": "眼弧弯下来，嘴角一抿，像是跟人说悄悄话",
+     "expression": "两道眼弧拱起，抿住的嘴角悄悄舒开",
      "emotion": "包庇",
      "dialogue": [
       {
@@ -5840,7 +5841,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "很细的布带轻滑声，下一口长长的呼吸",
-     "match": "尺盒、扣子相对位置不变。钩过了扣子，没动的是人",
+     "match": "尺盒在左，扣子仍挡着窗影，钢钩越过了扣子。拉远时以红扣定位，不必让刻度变成读数。",
      "entry": "银钩悄悄越过红扣",
      "exit": "影子走了半天没追上钩子",
      "version": 1,
@@ -5859,9 +5860,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E18-04",
-      "sha256": null
+      "sha256": "56e4ed121859fc943e1a3ebb0c05665006738c7a682292c8a7bf90701220d201"
      },
-     "revision": "b9de2b049215e9719cc7438309ba3178c642eed7bbaeaf5bbc9ac8c5186a86b7"
+     "revision": "95b5f14004a102d1a78052bd70d74f62ff09904e44b53aba27a03963cbab718f"
     }
    ],
    "frames": [
@@ -5883,15 +5884,15 @@ window.STUDIO.push({
       "E18-04"
      ],
      "sources": [
-      "160cb14d7c52ad91d0e99e5fccf3b3c35cd4b25370b95ef7172f809494937f7d",
-      "aba2422f7d92bb7d66cdf6083fa7915963d31a67a3771d36d3467f3307be85ed",
-      "6084303d7fa060f1f3a2b838df871e1c9eb53ef0fbcb61a0d40592a2c201dadc",
-      "b9de2b049215e9719cc7438309ba3178c642eed7bbaeaf5bbc9ac8c5186a86b7"
+      "8cdf112f8f627b305bebccdcad597bdeb91dd450b39fcabec9a3f1c5d63785d0",
+      "5d918c6c9a09c2852d856088646c86eccdf5020411021dc7dea5430a4faadcbe",
+      "e87f9d8251c602bea88542414a6814dcafee3f218443802842132e380a6e50cf",
+      "95b5f14004a102d1a78052bd70d74f62ff09904e44b53aba27a03963cbab718f"
      ],
-     "revision": "cf00215357274cdf617e7adcff7fb9b1b3bad46b2dc663986be09c8f5adc4ff9"
+     "revision": "98cad47be337698a85e810a0d40d21e8ebdb1f68575ec53738ffe5223bb093c9"
     }
    ],
-   "revision": "2fbc077473784d9adc7cdee880e9c7b2dba0d1cb1edfc1d60376b7a68d6f598e"
+   "revision": "55a2843113aa058e6d4ad7d02ba1cbe3ea9d12c327b0eafe2e8bb5f92a692ec9"
   },
   {
    "id": "E19",
@@ -11797,6 +11798,207 @@ window.STUDIO.push({
    "revision": "30ade682dccf48a399df3bd2983a1d6a470064dbf7dce4baf52d0e640cf057d0",
    "version": 2,
    "target": "E17-04"
+  },
+  {
+   "no": 138,
+   "item": "V18-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:56:27.922233Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A macro set and light study for the sewing table in this room. Empty of characters. Retain JUST the honey-coloured wooden tabletop and distant out of focus sewing basket with teal yarn of the two references. REMOVE the tape character, ruler, tools and spools. Main prop is one single small round two-hole cherry RED sewing button lying flat on the table, centered slightly right of center at x=66%, y=63%, diameter 11% of entire image width. It is polished red bakelite with a thin raised circular rim, two round holes, empty, no thread. A large window opposite the camera casts a single DISTINCTIVE DARK LONG STRAIGHT BAND OF SHADOW of a vertical wooden window muntin from back to front through the center of the SQUARE composition, dark band 11 percent of the frame width, perpendicular to the table edge like a racing stripe. BRILLIANT LATE AFTERNOON SUN LIGHTS UP THE WOOD ON BOTH SIDES OF THIS SINGLE SHADOW. The button itself is in bright light to the RIGHT of that shadow. About 1 button width of sunny wood between the button and the right border of that band of shadow. Strong contrast between light and dark. Faint wood grain runs horizontally. Three-quarter view slightly high, no other objects in focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png",
+    "originals/E08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V18-01-v01.png",
+   "sha256": "9e79a071d4caf2ec2dcc4d964a7345f6a10bb522cb7099bd9a736e911bd0149d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2072301,
+   "returned_at": "2026-12-29T10:57:06Z",
+   "verified_at": "2026-12-29T10:57:06.795835Z",
+   "title": "扣子与影子 · 计时起点",
+   "observed": "一颗樱桃红两眼扣在右边的亮处，竖直的窗棂投下一条暗影，左后的篮子里能认出蓝绿色线团。",
+   "issue": "道具近景里，纽扣大于预想，阴影已经靠得很近。上场时按盒宽约三分之一，把起点往左留一小段路。",
+   "revision": "9e79a071d4caf2ec2dcc4d964a7345f6a10bb522cb7099bd9a736e911bd0149d",
+   "version": 1,
+   "target": "V18-01"
+  },
+  {
+   "no": 139,
+   "item": "E18-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:57:25.768526Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae.  The precise little tape character answers someone off screen, looking UP and slightly LEFT, arcs of eyes high and mouth a little open and pleased like he has an idea. The silver hook is JUST peeping neatly out of its separate slot, less than one short black tick of tape exposed as in Image 2. The case deep and chunky with scuffs. NO arms legs or actual eyeballs. A new WIDE scene in the lighting of IMAGE 3, a low point of view on that golden wood table. The full tape measure stands LEFT of frame, nearest the camera, in the sunlight with the blurry sewing basket far behind it in the top left. Mid-frame on the table, a single LONG DARK STRAIGHT vertical stripe, THE SHADOW cast by the window frame in image 3. On the OTHER SIDE of this shadow, on the right, in the light, ONE small glossy round cherry red two-hole button lying flat on the wood. The button is about one THIRD of the WIDTH of the yellow case, no thread, two holes like in image 3, with about its own diameter of SUNNY WOOD between button and the shadow's edge. Both the tape character and button are IN SUNLIGHT on the opposite sides of this straight dark stripe. Clean composition, golden flecks in the air, movie-like amber backlight through the window. No spools, no marks or signs on button or tape. NO people. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png",
+    "originals/T08-02-v01.png",
+    "originals/V18-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E18-01-v01.png",
+   "sha256": "7e561a3c64122290fd28fdb1a7dfc9331d540e3c452e9e395c22e370e91bebc5",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2210618,
+   "returned_at": "2026-12-29T10:58:09Z",
+   "verified_at": "2026-12-29T10:58:09.316114Z",
+   "title": "答应 · 时间可以量",
+   "observed": "尺盒在左、圆扣在右，一道沉色窗影正好把两边隔开。刹车抬起，出尺口只露钢钩，深蓝眼弧和笑嘴都张得很开。",
+   "issue": "两眼扣宽度约盒宽三分之一，空间干净。钢钩收回时形似方扣，下一格要看清右下角的出带位置。",
+   "revision": "7e561a3c64122290fd28fdb1a7dfc9331d540e3c452e9e395c22e370e91bebc5",
+   "version": 1,
+   "target": "E18-01"
+  },
+  {
+   "no": 140,
+   "item": "E18-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:58:34.542203Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 1 for his newly EXTENDED measuring tape and counting pose, NOT the background. Return to the precise set in image 2, with light and shadow as image 3. A new HIGH ANGLE three-quarter view from above, framed slightly wider than image 2. The tape character is on the left, button on the RIGHT, no other objects. He is taking his first proper measurement. His narrow measuring ribbon sticks out straight horizontally to the RIGHT from the LOW right corner of yellow panel like image 1. A single dark shadow from the rear window muntin like in image 2 falls PERPENDICULAR ACROSS THIS RIBBON at its midpoint. To the RIGHT of the shadow is a handspan of sun and one shiny TWO HOLE round RED button lying just behind the silver L-shaped hook on the wood. The measuring tape ends PRECISELY at the button, so the single silver end hook closest to camera is aligned exactly with the center of the red button horizontally. (Button center x=76%, y=61%. Silver hook center x=76%, y=74%.) It is still in sunshine. The button is ONE THIRD THE WIDTH OF THE CASE. Two holes horizontal. No object obscures the measuring tape, which remains in front of the button on the table. Little dark ridged brake slightly lowered, his face pursed thoughtfully, one navy arch eye raised higher like image 1, professional and very exact. Keep his deep blue thickness and his entire case AND THE STEEL HOOK BOTH in frame. Rich honey wood, strong contrast of a long vertical shaft of darkness between the two bright sunlit pools on wood. Distant blurred teal sewing basket at upper left. Absolutely NO numbers, no letters or extra marks other than plain long and short black ruler ticks. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/E18-01-v01.png",
+    "originals/V18-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E18-02-v01.png",
+   "sha256": "a43682101ccaec05d950685b7336f60bea4a84643d7b54ff666f13a5dcbf83e8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2232440,
+   "returned_at": "2026-12-29T10:59:12Z",
+   "verified_at": "2026-12-29T10:59:12.624544Z",
+   "title": "定终点 · 到扣子这里",
+   "observed": "收起笑脸，右高左低两道眼弧。软尺从黄面板右下角出来，横过窗影正好抵住红扣，折角银钩正对两眼中缝。",
+   "issue": "扣子宽约三成盒宽，背景篮和针的位置没变。窗影前缘到钢钩距离有两段长刻线，不以格数表示时间。",
+   "revision": "a43682101ccaec05d950685b7336f60bea4a84643d7b54ff666f13a5dcbf83e8",
+   "version": 1,
+   "target": "E18-02"
+  },
+  {
+   "no": 141,
+   "item": "E18-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:59:49.300571Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 is a character model of an original measuring tape, here we see ONLY THE LAST FEW MARKINGS of his measuring tape with his silver steel L-shaped hook, not his case or face. MACRO INSERT. New shot. ZOOM VERY CLOSE on the red two-hole button and the silver riveted hook exactly as seen in image 2: rule from left parallel to bottom of image, red button behind, hook right in front of center of red button, the same two holes side by side horizontally. Crop just around this little arrangement on the glowing honey-colored wood. The case has been cropped OUT at screen left. The only thing that has CHANGED in this shot: time has passed, and the BAND OF DARK VERTICAL SHADOW HAS NOW REACHED THE BUTTON and is shading just the LEFT HALF OF THE RED BUTTON AND HALF THE METAL HOOK. The right-hand EDGE of the vertical window frame shadow falls across the very center of the red button BETWEEN ITS TWO HOLES, and directly onto the rivet in front of it. Make a straight dark band of shade so the left hole is in cool shade but the right hole and right side of the button are still in vivid warm sunlight. Beautiful close up, the amber sunlight and shadows on the wood of image 3. No extra objects. Keep the hook forepart bent down into an L, with only a narrow sliver of light where the steel leaves the wood. The last 4 ticks on the warm ivory woven ribbon come in from the left as in image 2. NO NUMBERS or letters. No other parts of measuring tape character, no faces. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/E18-02-v01.png",
+    "originals/V18-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E18-03-v01.png",
+   "sha256": "1a3038132bf7e8ae81de6ff935afb0a7e57ee214a0fd8d2bd611709327ef200f",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2359829,
+   "returned_at": "2026-12-29T11:02:15Z",
+   "verified_at": "2026-12-29T11:02:15.352081Z",
+   "title": "刻度 · 鼾声",
+   "observed": "窗影正好一半盖住扣面，左孔暗、右孔亮，影子还沿着钢钩铆钉的中线往下走，时间到了。",
+   "issue": "钢钩下缘贴着木头，动势靠下一格拉回景别和轻响交代。钩端带面的最后一道刻线略向左偏，以铆钉为比对点。",
+   "revision": "1a3038132bf7e8ae81de6ff935afb0a7e57ee214a0fd8d2bd611709327ef200f",
+   "version": 1,
+   "target": "E18-03"
+  },
+  {
+   "no": 142,
+   "item": "E18-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:02:46.422249Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Create a NEW WIDER final shot of the sewing table from image 2, preserving the same scene lighting and little character identity. The story change is a much LONGER ruler. Frame the following composition precisely. The entire little tape measure case is in the left THIRD of the frame (his face about 30% of the width of the image). The END of the extended ivory measuring tape, with the one steel L hook, is ALL THE WAY OUT at the FAR RIGHT of the frame, at 92% across, in the sunlight. Between the two is one single straight horizontal run of ribbon as in image 2 but TWICE AS LONG. Black alternating long and short marks. The loose red two-hole button now sits at the MIDDLE OF THIS LONG RIBBON, behind the ribbon, at x=58% of the image, FAR FROM THE HOOK. Both holes should be visible just above the ribbon. Let the tape GO RIGHT PAST the button for a substantial length before ending at the single hook on the extreme right. One narrow window frame shadow crosses vertically over the center of the button and the middle of the tape as in image 3. The hook has moved far to the right of this shadow. Keep the honey wood and golden background with blurred blue wool in a little basket at the back left of images 2 and 4. The character's eyes are two arched navy strokes and he has a sly tiny gentle closed smile on the left of his face (smile as in image 5), pleased with himself for letting someone sleep a little longer. A wider establishing shot from slightly above, enough room to read this simple wordless visual joke. The red button must be HALFWAY ALONG THE EXTENDED MEASURING TAPE, with MANY MARKS AFTER IT. Only one button and only one hook. No digits anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/E18-02-v01.png",
+    "originals/E18-03-v01.png",
+    "originals/V18-01-v01.png",
+    "originals/T08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E18-04-v01.png",
+   "sha256": "56e4ed121859fc943e1a3ebb0c05665006738c7a682292c8a7bf90701220d201",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2218307,
+   "returned_at": "2026-12-29T11:03:51Z",
+   "verified_at": "2026-12-29T11:03:51.308827Z",
+   "title": "轻放 · 多给五分钟",
+   "observed": "左半的圆弧嘴由紧抿变成浅笑。带子沿原来的方向从扣眼下穿过，正中纽扣仍被窗影罩着，小钢钩却已经到了整张桌子的另一头。",
+   "issue": "拉远时扣子相对尺壳略变大，长短刻线间隔也没按实物比例缩小。动画以扣眼和带头追逐为准，重画尺纹。",
+   "revision": "56e4ed121859fc943e1a3ebb0c05665006738c7a682292c8a7bf90701220d201",
+   "version": 1,
+   "target": "E18-04"
   }
  ],
  "clock": {
@@ -11808,7 +12010,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 137,
+ "requests": 142,
  "limit": 160,
  "pending": [
   {
@@ -12267,7 +12469,13 @@ window.STUDIO.push({
     "name": "五分钟的终点",
     "version": 1,
     "description": "一粒扁平的樱桃红两眼扣子，比尺带略宽。搁在针线篮前，窗格的长影会慢慢滑过它。它在木桌上始终没有移动。",
-    "revision": "e2ef1e0cd4507f2606f7b24fc8cb52d8932ffc75065db223ec1f63ed12c00448"
+    "guides": [
+     "V18-01",
+     "E18-02",
+     "E18-03",
+     "E18-04"
+    ],
+    "revision": "2203a8460634a04ae31d494d6f13a9678f245206a264cc74ebed8c610b051f14"
    },
    {
     "id": "V19",
@@ -12501,10 +12709,10 @@ window.STUDIO.push({
      "T08"
     ],
     "title": "五分钟",
-    "logline": "人说只睡五分钟。尺半去量窗框的影子，等它走满一格就叫醒人。",
+    "logline": "人说只睡五分钟。尺半把卷尺拉到一粒扣子跟前，等窗框的影子赶上钢钩就叫醒人。",
     "ending": "鼾声正轻。影子快到刻线了，尺半悄悄把尺带往前又送了一截。",
     "version": 1,
-    "revision": "4da035f8dd178501d16f6035fc3eb9380db5a1004ae0f0ca64bf577a7e0f70d3"
+    "revision": "deec58ad85c24e317618b6bdbd6f817684df29c9eaa641527533d5e316e68747"
    },
    {
     "id": "S19",
@@ -13005,6 +13213,11 @@ window.STUDIO.push({
      "panel": "E14-04",
      "label": "摊尺",
      "direction": "露出顶端刹车，带子跟着长边拉直。钩子落在右端以后才开口。"
+    },
+    {
+     "panel": "E18-04",
+     "label": "多放一点",
+     "direction": "先让钩头溜出去，嘴角最后才弯。别让尺壳也跟着走，那一点克制才像在替人保密。"
     }
    ]
   }

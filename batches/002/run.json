@@ -92,7 +92,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 137,
+  "count": 142,
   "attempts": [
     {
       "no": 1,
@@ -4673,6 +4673,177 @@
       "bytes": 2225492,
       "returned_at": "2026-12-29T10:55:59Z",
       "verified_at": "2026-12-29T10:55:59.848947Z"
+    },
+    {
+      "no": 138,
+      "item": "V18-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:56:27.922233Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A macro set and light study for the sewing table in this room. Empty of characters. Retain JUST the honey-coloured wooden tabletop and distant out of focus sewing basket with teal yarn of the two references. REMOVE the tape character, ruler, tools and spools. Main prop is one single small round two-hole cherry RED sewing button lying flat on the table, centered slightly right of center at x=66%, y=63%, diameter 11% of entire image width. It is polished red bakelite with a thin raised circular rim, two round holes, empty, no thread. A large window opposite the camera casts a single DISTINCTIVE DARK LONG STRAIGHT BAND OF SHADOW of a vertical wooden window muntin from back to front through the center of the SQUARE composition, dark band 11 percent of the frame width, perpendicular to the table edge like a racing stripe. BRILLIANT LATE AFTERNOON SUN LIGHTS UP THE WOOD ON BOTH SIDES OF THIS SINGLE SHADOW. The button itself is in bright light to the RIGHT of that shadow. About 1 button width of sunny wood between the button and the right border of that band of shadow. Strong contrast between light and dark. Faint wood grain runs horizontally. Three-quarter view slightly high, no other objects in focus. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png",
+        "originals/E08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V18-01-v01.png",
+      "sha256": "9e79a071d4caf2ec2dcc4d964a7345f6a10bb522cb7099bd9a736e911bd0149d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2072301,
+      "returned_at": "2026-12-29T10:57:06Z",
+      "verified_at": "2026-12-29T10:57:06.795835Z"
+    },
+    {
+      "no": 139,
+      "item": "E18-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:57:25.768526Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae.  The precise little tape character answers someone off screen, looking UP and slightly LEFT, arcs of eyes high and mouth a little open and pleased like he has an idea. The silver hook is JUST peeping neatly out of its separate slot, less than one short black tick of tape exposed as in Image 2. The case deep and chunky with scuffs. NO arms legs or actual eyeballs. A new WIDE scene in the lighting of IMAGE 3, a low point of view on that golden wood table. The full tape measure stands LEFT of frame, nearest the camera, in the sunlight with the blurry sewing basket far behind it in the top left. Mid-frame on the table, a single LONG DARK STRAIGHT vertical stripe, THE SHADOW cast by the window frame in image 3. On the OTHER SIDE of this shadow, on the right, in the light, ONE small glossy round cherry red two-hole button lying flat on the wood. The button is about one THIRD of the WIDTH of the yellow case, no thread, two holes like in image 3, with about its own diameter of SUNNY WOOD between button and the shadow's edge. Both the tape character and button are IN SUNLIGHT on the opposite sides of this straight dark stripe. Clean composition, golden flecks in the air, movie-like amber backlight through the window. No spools, no marks or signs on button or tape. NO people. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png",
+        "originals/T08-02-v01.png",
+        "originals/V18-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E18-01-v01.png",
+      "sha256": "7e561a3c64122290fd28fdb1a7dfc9331d540e3c452e9e395c22e370e91bebc5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2210618,
+      "returned_at": "2026-12-29T10:58:09Z",
+      "verified_at": "2026-12-29T10:58:09.316114Z"
+    },
+    {
+      "no": 140,
+      "item": "E18-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:58:34.542203Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 1 for his newly EXTENDED measuring tape and counting pose, NOT the background. Return to the precise set in image 2, with light and shadow as image 3. A new HIGH ANGLE three-quarter view from above, framed slightly wider than image 2. The tape character is on the left, button on the RIGHT, no other objects. He is taking his first proper measurement. His narrow measuring ribbon sticks out straight horizontally to the RIGHT from the LOW right corner of yellow panel like image 1. A single dark shadow from the rear window muntin like in image 2 falls PERPENDICULAR ACROSS THIS RIBBON at its midpoint. To the RIGHT of the shadow is a handspan of sun and one shiny TWO HOLE round RED button lying just behind the silver L-shaped hook on the wood. The measuring tape ends PRECISELY at the button, so the single silver end hook closest to camera is aligned exactly with the center of the red button horizontally. (Button center x=76%, y=61%. Silver hook center x=76%, y=74%.) It is still in sunshine. The button is ONE THIRD THE WIDTH OF THE CASE. Two holes horizontal. No object obscures the measuring tape, which remains in front of the button on the table. Little dark ridged brake slightly lowered, his face pursed thoughtfully, one navy arch eye raised higher like image 1, professional and very exact. Keep his deep blue thickness and his entire case AND THE STEEL HOOK BOTH in frame. Rich honey wood, strong contrast of a long vertical shaft of darkness between the two bright sunlit pools on wood. Distant blurred teal sewing basket at upper left. Absolutely NO numbers, no letters or extra marks other than plain long and short black ruler ticks. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-03-v01.png",
+        "originals/E18-01-v01.png",
+        "originals/V18-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E18-02-v01.png",
+      "sha256": "a43682101ccaec05d950685b7336f60bea4a84643d7b54ff666f13a5dcbf83e8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2232440,
+      "returned_at": "2026-12-29T10:59:12Z",
+      "verified_at": "2026-12-29T10:59:12.624544Z"
+    },
+    {
+      "no": 141,
+      "item": "E18-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:59:49.300571Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is a character model of an original measuring tape, here we see ONLY THE LAST FEW MARKINGS of his measuring tape with his silver steel L-shaped hook, not his case or face. MACRO INSERT. New shot. ZOOM VERY CLOSE on the red two-hole button and the silver riveted hook exactly as seen in image 2: rule from left parallel to bottom of image, red button behind, hook right in front of center of red button, the same two holes side by side horizontally. Crop just around this little arrangement on the glowing honey-colored wood. The case has been cropped OUT at screen left. The only thing that has CHANGED in this shot: time has passed, and the BAND OF DARK VERTICAL SHADOW HAS NOW REACHED THE BUTTON and is shading just the LEFT HALF OF THE RED BUTTON AND HALF THE METAL HOOK. The right-hand EDGE of the vertical window frame shadow falls across the very center of the red button BETWEEN ITS TWO HOLES, and directly onto the rivet in front of it. Make a straight dark band of shade so the left hole is in cool shade but the right hole and right side of the button are still in vivid warm sunlight. Beautiful close up, the amber sunlight and shadows on the wood of image 3. No extra objects. Keep the hook forepart bent down into an L, with only a narrow sliver of light where the steel leaves the wood. The last 4 ticks on the warm ivory woven ribbon come in from the left as in image 2. NO NUMBERS or letters. No other parts of measuring tape character, no faces. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-03-v01.png",
+        "originals/E18-02-v01.png",
+        "originals/V18-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E18-03-v01.png",
+      "sha256": "1a3038132bf7e8ae81de6ff935afb0a7e57ee214a0fd8d2bd611709327ef200f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2359829,
+      "returned_at": "2026-12-29T11:02:15Z",
+      "verified_at": "2026-12-29T11:02:15.352081Z"
+    },
+    {
+      "no": 142,
+      "item": "E18-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T11:02:46.422249Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Create a NEW WIDER final shot of the sewing table from image 2, preserving the same scene lighting and little character identity. The story change is a much LONGER ruler. Frame the following composition precisely. The entire little tape measure case is in the left THIRD of the frame (his face about 30% of the width of the image). The END of the extended ivory measuring tape, with the one steel L hook, is ALL THE WAY OUT at the FAR RIGHT of the frame, at 92% across, in the sunlight. Between the two is one single straight horizontal run of ribbon as in image 2 but TWICE AS LONG. Black alternating long and short marks. The loose red two-hole button now sits at the MIDDLE OF THIS LONG RIBBON, behind the ribbon, at x=58% of the image, FAR FROM THE HOOK. Both holes should be visible just above the ribbon. Let the tape GO RIGHT PAST the button for a substantial length before ending at the single hook on the extreme right. One narrow window frame shadow crosses vertically over the center of the button and the middle of the tape as in image 3. The hook has moved far to the right of this shadow. Keep the honey wood and golden background with blurred blue wool in a little basket at the back left of images 2 and 4. The character's eyes are two arched navy strokes and he has a sly tiny gentle closed smile on the left of his face (smile as in image 5), pleased with himself for letting someone sleep a little longer. A wider establishing shot from slightly above, enough room to read this simple wordless visual joke. The red button must be HALFWAY ALONG THE EXTENDED MEASURING TAPE, with MANY MARKS AFTER IT. Only one button and only one hook. No digits anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-03-v01.png",
+        "originals/E18-02-v01.png",
+        "originals/E18-03-v01.png",
+        "originals/V18-01-v01.png",
+        "originals/T08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E18-04-v01.png",
+      "sha256": "56e4ed121859fc943e1a3ebb0c05665006738c7a682292c8a7bf90701220d201",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2218307,
+      "returned_at": "2026-12-29T11:03:51Z",
+      "verified_at": "2026-12-29T11:03:51.308827Z"
     }
   ],
   "completed": [
@@ -4811,7 +4982,12 @@
     "E17-02_r2",
     "E17-03",
     "E17-04",
-    "E17-04_r2"
+    "E17-04_r2",
+    "V18-01",
+    "E18-01",
+    "E18-02",
+    "E18-03",
+    "E18-04"
   ],
   "plan": {
     "M01-01": {
@@ -6995,6 +7171,72 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E18-01": {
+      "refs": [
+        "T08-01",
+        "T08-02",
+        "V18-01"
+      ],
+      "input_sha256": "40939087c473ddd906e6deaf4178d08a995beea8af1ac49ee4e056da18dbec86",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E18-02": {
+      "refs": [
+        "T08-03",
+        "E18-01",
+        "V18-01"
+      ],
+      "input_sha256": "a1c94fa985b366a6b0727b32cdbbb40974fb01fa9bd19696055d817cbfd642b7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E18-03": {
+      "refs": [
+        "T08-03",
+        "E18-02",
+        "V18-01"
+      ],
+      "input_sha256": "c70a308d68a03cc84c3e9b4903e49b180b3cbe8866266156c228258daa404c10",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E18-04": {
+      "refs": [
+        "T08-03",
+        "E18-02",
+        "E18-03",
+        "V18-01",
+        "T08-01"
+      ],
+      "input_sha256": "bb24fa282897676e02686c3e2525d7319763c1529bd77257e94d15d16d25aaa6",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -7015,14 +7257,14 @@
     "E14 一口有多大 · 8 格连续性复核",
     "E15 乱了拍子 · 4 格连续性复核",
     "E16 隔着一毫米 · 8 格连续性复核",
-    "E17 分头行动 · 4 格连续性复核"
+    "E17 分头行动 · 4 格连续性复核",
+    "E18 五分钟 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T10:56:20.999105Z",
+  "last_check": "2026-12-29T11:04:14.571011Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "V18-01",
     "M01-05",
     "V19-01",
     "V20-01",
