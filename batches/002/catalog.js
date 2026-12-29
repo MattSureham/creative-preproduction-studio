@@ -68,7 +68,8 @@ window.STUDIO.push({
    "E03-04": "E03-04_r2",
    "E06-02": "E06-02_r2",
    "E06-03": "E06-03_r2",
-   "E07-03": "E07-03_r2"
+   "E07-03": "E07-03_r2",
+   "E09-04": "E09-04_r2"
   },
   "alternates": [
    "G07-01",
@@ -77,7 +78,8 @@ window.STUDIO.push({
    "E03-04",
    "E06-02",
    "E06-03",
-   "E07-03"
+   "E07-03",
+   "E09-04"
   ]
  },
  "cast": [
@@ -2416,9 +2418,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-01",
-      "sha256": null
+      "sha256": "388f0477553930ce84dd5f651117dd696d4e44ce2c3c17b3aea413375402489b"
      },
-     "revision": "60461eb47353423d59dd40a0cb31928d21640b89f76aaf18b41a7d6ddd30b7f4"
+     "revision": "41b9f3262489a050f48c828ce51cbbec37cf5c9fc7155c7a8d3d7c2cd057a88d"
     },
     {
      "id": "E09-02",
@@ -2464,9 +2466,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-02",
-      "sha256": null
+      "sha256": "6235da2657fa4bd0db7407a936101f959324c66d03b9b4eb84663f4365e5350c"
      },
-     "revision": "0cbd6390f2b3c3b9b3592a560bca8ed00a15fdc6b631b2a12e0c4ebb5ddbef98"
+     "revision": "76fe8cfeaf6d1a0ed4daa59e5546579af5a2566c56d5b486b115dbf5b2f5cdea"
     },
     {
      "id": "E09-03",
@@ -2512,9 +2514,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E09-03",
-      "sha256": null
+      "sha256": "6c5b544ee37b8729884d79a3855e4156d27ff9e9a40bf10c10ef306933c62ef9"
      },
-     "revision": "8bfaa0682914c6c177c8bc068853827e100040ef6f51eb7d85c78fef666dca07"
+     "revision": "67c3b519473aab06bda88c6021cabbdd4ff81259c904edc6a1cffd8b51290241"
     },
     {
      "id": "E09-04",
@@ -2559,10 +2561,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E09-04",
-      "sha256": null
+      "item": "E09-04_r2",
+      "sha256": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9"
      },
-     "revision": "df117737ae9b72cc29c0c270ea32e3185c726bdf8628d1c22f0836ccff479e05"
+     "revision": "ee3e16b7aaa3e976dc883480deaaad665ff3c9d576a5c0f662e81c5c35e827a3"
     },
     {
      "id": "E09-05",
@@ -2771,12 +2773,12 @@ window.STUDIO.push({
       "E09-04"
      ],
      "sources": [
-      "60461eb47353423d59dd40a0cb31928d21640b89f76aaf18b41a7d6ddd30b7f4",
-      "0cbd6390f2b3c3b9b3592a560bca8ed00a15fdc6b631b2a12e0c4ebb5ddbef98",
-      "8bfaa0682914c6c177c8bc068853827e100040ef6f51eb7d85c78fef666dca07",
-      "df117737ae9b72cc29c0c270ea32e3185c726bdf8628d1c22f0836ccff479e05"
+      "41b9f3262489a050f48c828ce51cbbec37cf5c9fc7155c7a8d3d7c2cd057a88d",
+      "76fe8cfeaf6d1a0ed4daa59e5546579af5a2566c56d5b486b115dbf5b2f5cdea",
+      "67c3b519473aab06bda88c6021cabbdd4ff81259c904edc6a1cffd8b51290241",
+      "ee3e16b7aaa3e976dc883480deaaad665ff3c9d576a5c0f662e81c5c35e827a3"
      ],
-     "revision": "ab131867cdccbcb7fbf2f5c2ddccbc92e338273519a69a5a3e095ece1dccd8d7"
+     "revision": "0e0dbb789fb4cbe6f888ce43151856bf837b8de41fc2a12cf83ea6c199ecf20c"
     },
     {
      "id": "E09-P02",
@@ -2798,7 +2800,7 @@ window.STUDIO.push({
      "revision": "d5e18c17dcd396e2b5e20cfbde6169b90b70e807d126e4c6787f998285c5b686"
     }
    ],
-   "revision": "da6e219b16aebdb8613c845fabb75ec3263c4664f24aadf1f53acf631a6360fb"
+   "revision": "ad079db0b6e261d87170bb819be847dbab97ea9c7c73b7e3dab30665d7c5007d"
   }
  ],
  "images": [
@@ -4881,6 +4883,285 @@ window.STUDIO.push({
    "revision": "81c6657a1157b54bbeab43c3959de6090ef9ee0461f92e3cef86e919b6cd8062",
    "version": 1,
    "target": "E08-04"
+  },
+  {
+   "no": 56,
+   "item": "M01-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:47:54.704038Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Same character in a NEW dynamic strict SIDE PROFILE, looking to the RIGHT. Caught just after takeoff from honey oak. Nose leading, feathers streaming back, two tiny feet trailing freely in midair over a little separated ground shadow, mittens bent, determined expression. The dusty rose crescent-marked cape wings have LIFTED up and opened in a high upstroke, one wing on each side of her, just two velvet wings TOTAL (no cape remaining), distinct soft individual fibers with warm pink edge transmission. One crescent visible. Body should look compact underneath, no extra limbs. Space ahead of her. Soft cool dawn haze in the far distance, pastel aqua and violet, yellow rim. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/M01-02-v01.png",
+   "sha256": "f05b31975a2063a9f4a53670fa4b92b7578dfad5e0f62d7344480642cce4f3e7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2239265,
+   "returned_at": "2026-12-29T08:48:31Z",
+   "verified_at": "2026-12-29T08:48:31.840314Z",
+   "title": "正侧飞行 · 急着上班",
+   "observed": "双足离开斜下方的投影，身体前倾，触角羽尖往后甩。两只手、两只靴足和上扬的两翅都齐，近翅露出一只月牙。",
+   "issue": "逆光下腹部接近浅蜜色。只能参考起飞、侧脸和翅背，棕腹的本色仍看主定妆。",
+   "revision": "f05b31975a2063a9f4a53670fa4b92b7578dfad5e0f62d7344480642cce4f3e7",
+   "version": 1,
+   "target": "M01-02"
+  },
+  {
+   "no": 57,
+   "item": "M01-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:48:57.315376Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Strict REAR costume and silhouette reference: the camera is exactly BEHIND this moth, facing the back of her HEAD and BACK. She stands still with her BACK TO US, gazing AWAY into a cool glass window. No visible eyes or face, no turning around. One small crown of ivory fluff beneath the curled plum fern antennae. Both plush dusty raspberry wings folded down her back like a triangular cloak with a central seam at top narrowing under the lemon collar, each wing with one unambiguous matching pale yellow crescent, a symmetrical pair. Two tiny brown boot heels just peeking underneath. No tail. Keep the sweet sense of scale. Soft diffuse daylight and pale blue gray backdrop, no reflection or props. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/M01-03-v01.png",
+   "sha256": "3d8b10f31e79a3352d010931d7cd1d8eadcbb9b3c2c576ed3c3797bcb3224fe6",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2625967,
+   "returned_at": "2026-12-29T08:50:19Z",
+   "verified_at": "2026-12-29T08:50:19.292797Z",
+   "title": "正背面 · 合翅",
+   "observed": "没有露出正脸。月牙成对分在中缝两边，翅尖向外，脚跟刚刚露出，双触角从绒毛顶分开。",
+   "issue": "此图是双翅完全收拢的背面轮廓。转过来时不要在背面另生一对有月牙的翅膀。",
+   "revision": "3d8b10f31e79a3352d010931d7cd1d8eadcbb9b3c2c576ed3c3797bcb3224fe6",
+   "version": 1,
+   "target": "M01-03"
+  },
+  {
+   "no": 58,
+   "item": "E09-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:50:33.483166Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 is her same honey wood window sill with large seafoam green lamp base. Image 3 gives her scale only, NOT the pose. New moment late at the end of another night. Indicator is now completely OFF, just a tiny unlit recessed dot. No orange light at all. Moth now standing at the RIGHT of the partially cropped base, both tiny mittens stretched WIDE in relief, eyes tightly closed and mouth open in an enormous yawn, one brown boot up on tiptoe. Both antennae high enough to silhouette beautifully against fogged glass. Beyond the wooden window a faint hint of lavender over dark slate blue rooftops, cool moonlight from the glass, soft warm bounce on ruff from wood, dramatic but lovable and slightly comic. Medium full shot. Keep her recognizable, see her from head to feet. No other creature. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/V01-01-v01.png",
+    "originals/E01-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-01-v01.png",
+   "sha256": "388f0477553930ce84dd5f651117dd696d4e44ce2c3c17b3aea413375402489b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2589182,
+   "returned_at": "2026-12-29T08:51:53Z",
+   "verified_at": "2026-12-29T08:51:53.525148Z",
+   "title": "伸懒腰 · 可以下班了",
+   "observed": "前一篇亮着的灯孔这次黑了。飞蛾双手展开，一只脚刚要抬起，哈欠撑起两根触角。隔窗蓝色与黄领毛分得开。",
+   "issue": "哈欠使嘴张到接近半张脸，收口需要过程。灯座仍有暖反光，灯孔本身已熄。",
+   "revision": "388f0477553930ce84dd5f651117dd696d4e44ce2c3c17b3aea413375402489b",
+   "version": 1,
+   "target": "E09-01"
+  },
+  {
+   "no": 59,
+   "item": "E09-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:52:02.780240Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 supplies ONLY the transparent teardrop and its clear filament in the bottom left of that reference: a single small round glowing tangerine light visible inside a slightly larger transparent drop of water stretching into an almost invisible hair-thin water filament that disappears OFF the upper right edge of the frame. EXCLUDE the rest of the blue animal from view, NO fins, face or body in this shot; ONLY the tip of its glowing tail. Image 3 establishes the dark blue predawn atmosphere and wooden window. An extreme macro cut: an awake amber eye, half of her startled face and curled antenna on the LEFT staring UP at this small warm floating droplet in the upper RIGHT, against moody blue glass fogged with condensation. No lamp, no light fixture, just this single tiny bright orange thing. The glow creates one moving specular in the eye. No sun or additional orange lights in background, night with hints of lavender at horizon. Freeze the sleepy realization. Preserve full character style, even as the crop excludes her feet and wings. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/F05-02-v01.png",
+    "originals/E09-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-02-v01.png",
+   "sha256": "6235da2657fa4bd0db7407a936101f959324c66d03b9b4eb84663f4365e5350c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2700919,
+   "returned_at": "2026-12-29T08:53:25Z",
+   "verified_at": "2026-12-29T08:53:25.435644Z",
+   "title": "亮点 · 露出尾梢",
+   "observed": "橙色只在尾端和绒灯眼睛的倒影里出现。哈欠缩成小口，手还举着，指向玻璃右上。水鳐本体仍在画外。",
+   "issue": "靠左触角被特写切掉大半，下一格需恢复两根完整的外卷轮廓。",
+   "revision": "6235da2657fa4bd0db7407a936101f959324c66d03b9b4eb84663f4365e5350c",
+   "version": 1,
+   "target": "E09-02"
+  },
+  {
+   "no": 60,
+   "item": "E09-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:53:33.693174Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Use the flight silhouette of image 1 but in a DIFFERENT pose, lower in the frame. Image 2 supplies ONLY the transparent teardrop and its clear filament in the bottom left of that reference: a single small round glowing tangerine light visible inside a slightly larger transparent drop of water stretching into an almost invisible hair-thin water filament that disappears OFF the upper right edge of the frame. EXCLUDE the rest of the blue animal from view, NO fins, face or body in this shot; ONLY the tip of its glowing tail. Image 3 is the lighting on the glass and warm color of the little tail tip. Image 4 is the face/wing reference. Wide exhilarating CHASE shot across a misty blue vertical window, full body in flight on the LEFT half, heading to screen RIGHT, hovering well above the wood sill. Moth leans in and reaches ahead with a small brown mitten and calls out urgently, mouth wide open, two small boot feet dangling behind and both wings raised high. Give her at least 12% breathing room on all sides. The tiny orange droplet she is trying to reach is well ahead in the upper right, still just out of reach, its transparent filament flowing upward and out of the frame. This droplet is about the size of her mitten. A broad expanse of lovingly rendered cobalt and violet wet window filling the rest of the frame with dots of water catching the light, softly defocused trees beyond. So much cooler than image 1. No sun or lamp. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-02-v01.png",
+    "originals/F05-02-v01.png",
+    "originals/E09-02-v01.png",
+    "originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-03-v01.png",
+   "sha256": "6c5b544ee37b8729884d79a3855e4156d27ff9e9a40bf10c10ef306933c62ef9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2580139,
+   "returned_at": "2026-12-29T08:55:08Z",
+   "verified_at": "2026-12-29T08:55:08.709726Z",
+   "title": "巡夜追逐 · 等一下",
+   "observed": "伸手和尾梢之间留有一掌的距离，下方的木沿确认了腾空。两只脚、两只手、收拢的羽梳与抬起的翅都可分辨。",
+   "issue": "远侧翅膀没有露出月牙，按内翅处理。适合做追逐参考，左边近翅离边较紧，不宜再裁。",
+   "revision": "6c5b544ee37b8729884d79a3855e4156d27ff9e9a40bf10c10ef306933c62ef9",
+   "version": 1,
+   "target": "E09-03"
+  },
+  {
+   "no": 61,
+   "item": "E09-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:55:21.164219Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 3 is the previous beat for lighting and scale. Image 4 gives dorsal fin shapes of the same water spirit. Reveal: the bright dot from image 3 is the very tip of THIS manta's connected tail and we finally see the whole tiny water creature. One two-shot at a deep cobalt blue window mottled with rain droplets, hint of lavender dawn. Show both of their ENTIRE lovable silhouettes SEPARATELY in the one scene. On the LEFT a hovering surprised fuzzy moth faces RIGHT in three-quarter profile. She is braking in midair, both mitten hands near her chin, brows raised and mouth a tiny embarrassed O. One rose wing lifted behind, two little boots point down. On the RIGHT close against the wet glass, at her eye level, the water spirit (image 2) has turned back, faces LEFT smiling quizzically at the moth. The aqua manta's wing span is about the height of the moth; tail curls around the outer right edge in one graceful hook all the way up to its orange tip. Keep a tiny space between them. One orange light ONLY, no real sun yet. No lamps. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/F05-01-v01.png",
+    "originals/E09-03-v01.png",
+    "originals/F05-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-04-v01.png",
+   "sha256": "cb07e9a5820f7b05da858d7f9ed3ffc751e225a73f57e37b0db6e1178d1c2176",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2784297,
+   "returned_at": "2026-12-29T08:56:47Z",
+   "verified_at": "2026-12-29T08:56:47.386731Z",
+   "title": "初见 · 你叫谁",
+   "observed": "光点和水鳐之间有不打断的细长尾巴，视线对上，小口和笑脸有反差。",
+   "issue": "绒灯身上能数出三道月牙。多出左上方带月牙的翅，与前格和定妆冲突。",
+   "revision": "cb07e9a5820f7b05da858d7f9ed3ffc751e225a73f57e37b0db6e1178d1c2176",
+   "version": 1,
+   "target": "E09-04"
+  },
+  {
+   "no": 62,
+   "item": "E09-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:57:05.719136Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Correct ONE continuity error in IMAGE 1, the close two-shot in front of the cobalt blue window. The moth has an extra pink petal with a yellow moon in the very top LEFT, rising up behind the left plum feather antenna. Erase THAT entire extra upright red wing and its yellow marking above the lemon fur collar, replace it with the blue wet window background. Keep her two dark feathery curled antennae at top intact. The only two pink wings are the two folded, downward-pointing velvety pink cloak panels BELOW her yellow ruff already present, each with a cream crescent. Exactly TWO crescent marks total, both BELOW her face. Images 2 and 3 are her proper closed-wing silhouette. She has just pulled her folded wings down to brake. Preserve absolutely everything else from IMAGE 1: moth hovering at left looking to right, her tiny boots and amazed expression, hands at chin, exact companion from image 4 smiling at right, only one orange sphere in the tip of her translucent curved tail. Moth's raised wing above her collar is GONE. Same 1:1 composition, tactile 3D animation, no new subject, no text.",
+   "refs": [
+    "originals/E09-04-v01.png",
+    "originals/M01-03-v01.png",
+    "originals/M01-01-v01.png",
+    "originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E09-04-v02.png",
+   "sha256": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2483177,
+   "returned_at": "2026-12-29T08:59:09Z",
+   "verified_at": "2026-12-29T08:59:09.516596Z",
+   "title": "初见 · 收翅急刹",
+   "observed": "上面的多余翅膀消失了。两手收回，只有两片垂下的月牙翅，呵气的尾须直连唯一的橙泡。尺度和表情都适合做相遇参考。",
+   "issue": "收翅后脚还悬着，应当很快下落。末端尾须接近右边缘，后续扩画需留安全距离。",
+   "revision": "4404877e3ffd20ed862a88b269f3934a7f9818bcce7136e5265b81e65a5737e9",
+   "version": 2,
+   "target": "E09-04"
   }
  ],
  "clock": {
@@ -4892,7 +5173,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 55,
+ "requests": 62,
  "limit": 160,
  "pending": [
   {
@@ -5126,7 +5407,11 @@ window.STUDIO.push({
     "name": "天快亮的玻璃",
     "description": "夜窗台往上，同一扇窗内侧的凝露区。下沿见蜂蜜木框，远处的屋顶比树梢低。黎明时分先紫后金。",
     "version": 1,
-    "revision": "0cf499462d29ba8ec1045e4dafe967a7019d789fc1202bf16ea1f69c23a6ed03"
+    "guides": [
+     "E09-02",
+     "E09-04_r2"
+    ],
+    "revision": "a8abaf032b0d257df2535dc3cdcf3f945f259cdb082da6aee95aa80eeb93a9aa"
    }
   ],
   "props": [
@@ -5477,6 +5762,16 @@ window.STUDIO.push({
      "panel": "E01-03",
      "label": "硬撑",
      "direction": "一边眼皮先合，触角随之松下来。把下巴藏进领毛，保持另一只眼睛还在工作。"
+    },
+    {
+     "panel": "E09-01",
+     "label": "一排巡完",
+     "direction": "从手心到靴尖都松开。张嘴的幅度只在打哈欠时用，触角还要向上撑一拍。"
+    },
+    {
+     "panel": "E09-03",
+     "label": "追一盏灯",
+     "direction": "嘴先喊，人后到。让伸出去的手悬在刚好够不着的地方。"
     }
    ],
    "N02": [
@@ -5525,6 +5820,11 @@ window.STUDIO.push({
      "panel": "E05-03",
      "label": "偷看",
      "direction": "把头摆到透明窗的边上，张开近侧的眼弧，尾巴尽量藏在自己身后。"
+    },
+    {
+     "panel": "E09-04",
+     "label": "在叫谁",
+     "direction": "面对面时让亮点绕在身后。大幅摆尾，脸和鳍根只动一点，留下安静的笑。"
     }
    ],
    "P04": [
