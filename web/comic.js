@@ -19,7 +19,7 @@ window.makeComicDesk = function (api) {
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
   const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
-  const section=view=>({shots:'story',script:'story',image:'shelf',proof:'shelf'}[view]||view);
+  const section=view=>({shots:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
   const title=(view,id)=>((section(view)==='story'&&episodes.get(id)?.title) ||
     (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
   const scopes=[[w.id,w.name],...[...b.sets,...b.props,...b.series].map(x=>[x.id,x.name])];
@@ -142,23 +142,37 @@ window.makeComicDesk = function (api) {
   const itemsOf = (list,id)=>list.filter(s=> !id || s.series===id || s.id===id || s.cast.includes(id));
   function directory(id) {
     const group=itemsOf(eps,id), by=series.get(id)||people.get(id);
-    return head('全卷　/　'+group.length+' 集',by?.name||'四格漫画',
+    const ideas=itemsOf(b.stories,id).filter(unmade).length;
+    return head((by?'本组':'全卷')+'　/　'+group.length+' 集',by?.name||'四格漫画',
       `<a href="${base}reader.html" class="outline" target="_blank" rel="noopener">连续阅读与打印 ↗</a>`)+
       picker('story',id)+`<p class="lead">${esc(by?.description||by?.logline||'从左上到右下。点画面看高清，点格号看分镜。')}</p>
-      <div class="ccGrid">${tag(group.map((s,n)=>tile(s,n<2)),'这个选择还没有单集。')}</div>`;
+      ${ideas?anchor('ideas'+(by?'/'+by.id:''),(group.length?'另有 ':'还没有漫画，先读 ')+ideas+' 则文字提案　→','more ccMoreIdeas'):''}
+      ${group.length?`<div class="ccGrid">${group.map((s,n)=>tile(s,n<2)).join('')}</div>`:ideas?'':'<p class="empty">这个选择还没有单集。</p>'}`;
   }
 
-  function pitches(id) {
-    const list=itemsOf(b.stories,id),focus=list.some(x=>x.id===id);
-    return head('故事候选　/　'+list.length+' 篇',focus?'故事提案':'故事库',
-      anchor('story','去漫画书架 →','outline'))+picker('pitch',id)+
-      `<section class="ccPitches">${tag(list.map(x=>{
+  const unmade=x=>!eps.some(s=>s.sourceStory===x.id);
+  function beats(x) {
+    if(!x.beats?.length) return '';
+    const total=x.beats.reduce((n,b)=>n+b.sec,0);
+    return `<details class="ccBeats"><summary>试写片段　·　约 ${total} 秒</summary>
+      <ol>${x.beats.map(b=>`<li><b>${b.sec} 秒</b>${esc(b.action)}</li>`).join('')}</ol></details>`;
+  }
+  function pitches(id,onlyIdeas=false) {
+    const all=itemsOf(b.stories,id), drafts=all.filter(unmade), list=onlyIdeas?drafts:all;
+    const focus=list.some(x=>x.id===id), by=series.get(id)||people.get(id);
+    const scope=by?'/'+by.id:'';
+    const toggle=onlyIdeas?anchor('pitch'+scope,'返回故事库','lineLink'):
+      drafts.length&&!focus?anchor('ideas'+scope,'只看文字提案　'+drafts.length,'lineLink'):'';
+    return head('故事候选　/　'+list.length+' 篇',focus?'故事提案':onlyIdeas?'文字提案':'故事库',
+      toggle+anchor('story'+scope,'去漫画书架 →','outline'))+picker(onlyIdeas?'ideas':'pitch',id)+
+      `${by?.description?`<p class="lead">${esc(by.description)}</p>`:''}
+      <section class="ccPitches">${tag(list.map(x=>{
         const made=eps.filter(s=>s.sourceStory===x.id);
         return `<article><div class="spread">${label(x.id+'　'+series.get(x.series).name)}${flag('pitch',x,'故事')}</div>
         <h2>${esc(x.title)}</h2><p>${esc(x.logline)}</p>
         <div class="ccCrew">${castLinks(x.cast)}</div>
         <details ${focus?'open':''}><summary>打开结局</summary><p>${esc(x.ending)}</p></details>
-        <div class="links">${made.map(s=>anchor('story/'+s.id,(ready(s)?'读漫画 ':'看制作进度 ')+s.id+' →','more')).join('')||label('仅有提案')}</div></article>`;
+        ${beats(x)}<div class="links">${made.map(s=>anchor('story/'+s.id,(ready(s)?'读漫画 ':'看制作进度 ')+s.id+' →','more')).join('')||label('仅有提案')}</div></article>`;
       }),'暂时没有故事。')}</section>`;
   }
 
@@ -271,7 +285,7 @@ function world(id) {
       if(id) requestAnimationFrame(()=>document.getElementById('record-'+id)?.scrollIntoView());
       return world(id)
     }
-    if(view==='pitch') return pitches(id);
+    if(view==='pitch'||view==='ideas') return pitches(id,view==='ideas');
     if(view==='cast') return id ? castPage(id) :
       head(d.project.edition,'住户手册',anchor('world','场景与设定 ↗','outline'))+
       `<div class="ccGrid">${cast.map(p=>actor(p,true)).join('')}</div>`;

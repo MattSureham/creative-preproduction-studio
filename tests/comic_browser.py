@@ -1,5 +1,6 @@
 """离线核对真实漫画。所有模拟审阅仅限独立临时 QA 批次和空白浏览器配置。"""
 
+import base64
 import json
 import re
 import shutil
@@ -280,8 +281,40 @@ def reuse(browser, root, source, report):
 
 
 def printed_pages(p):
-    # Chromium 输出的页对象独立于页面内容流。只在内存中计数，不另存作品。
-    return len(re.findall(rb"/Type\s*/Page\b", p.pdf(format="A4", prefer_css_page_size=True)))
+    # 高分辨率整卷可能超过一次消息的承受量。分块读取，只保留页标记可能跨块的尾部。
+    session = p.context.new_cdp_session(p)
+    marker = re.compile(rb"/Type\s*/Page\b")
+    count, tail = 0, b""
+    try:
+        job = session.send(
+            "Page.printToPDF",
+            {
+                "paperWidth": 210 / 25.4,
+                "paperHeight": 297 / 25.4,
+                "preferCSSPageSize": True,
+                "transferMode": "ReturnAsStream",
+            },
+        )
+        handle = job["stream"]
+        try:
+            while True:
+                block = session.send("IO.read", {"handle": handle, "size": 262144})
+                raw = (
+                    base64.b64decode(block["data"])
+                    if block.get("base64Encoded")
+                    else block["data"].encode()
+                )
+                data = tail + raw
+                cut = len(data) if block["eof"] else max(0, len(data) - 48)
+                count += sum(m.start() < cut for m in marker.finditer(data))
+                if block["eof"]:
+                    break
+                tail = data[cut:]
+        finally:
+            session.send("IO.close", {"handle": handle})
+    finally:
+        session.detach()
+    return count
 
 
 def check_rehearsal(p, data):
@@ -396,6 +429,7 @@ def inspect_real(browser, entry):
         p.wait_for_selector(".sillCover")
     check_navigation(p, data)
     check_rehearsal(p, data)
+    print("QA · 全卷翻页、单页打印和按秒试读通过", flush=True)
     for person in data["cast"]:
         visit("cast/" + person["id"])
         amount = len([k for k in keys if k.startswith(person["id"] + "-")])
@@ -489,6 +523,30 @@ def inspect_real(browser, entry):
         if done:
             completed += 1
 
+    used = {ep["sourceStory"] for ep in data["stories"]}
+    drafts = [i for i in data["book"]["stories"] if i["id"] not in used]
+    if drafts:
+        visit("pitch")
+        p.locator(".ccHead a[href$='/ideas']").click()
+        p.wait_for_selector("main[data-view='ideas']")
+        assert p.locator(".ccPitches article h2").all_text_contents() == [
+            d["title"] for d in drafts
+        ]
+        for n, pitch in enumerate(drafts):
+            item = p.locator(".ccPitches article").nth(n)
+            beats = pitch.get("beats", [])
+            assert item.locator(".ccBeats li").count() == len(beats)
+            if beats:
+                item.locator(".ccBeats summary").click()
+                assert str(sum(e["sec"] for e in beats)) + " 秒" in item.inner_text()
+                assert all(e["action"] in item.inner_text() for e in beats)
+        group_id = drafts[-1]["series"]
+        visit("story/" + group_id)
+        p.locator("a.ccMoreIdeas").click()
+        p.wait_for_selector(f"main[data-view='ideas/{group_id}']")
+        assert p.locator(".ccPitches article h2").all_text_contents() == [
+            d["title"] for d in drafts if d["series"] == group_id
+        ]
     for path in ("world", "story", "pitch", "shelf", "proof"):
         visit(path)
         assert p.locator("main .reviewBtn:not(.state0)").count() == 0
@@ -509,6 +567,7 @@ def inspect_real(browser, entry):
             "shots/E01/2",
             "world",
             "pitch",
+            "ideas",
             "shelf",
         ):
             visit(path)
@@ -523,6 +582,7 @@ def inspect_real(browser, entry):
         if all(t["art"]["item"] in files for t in s["shots"])
     )
     assert p.locator("figure").count() == p.locator(".grid").count() * 4
+    print("QA · 已核对真实版面与图源，检查整卷打印", flush=True)
     assert printed_pages(p) == p.locator(".grid").count()
     p.locator("label[for=clean]").click()
     assert p.locator("figcaption:visible").count() == 0

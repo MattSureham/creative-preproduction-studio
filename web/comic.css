@@ -250,3 +250,7 @@
   .paceButtons .paceToggle { min-width:4em }
   .paceWords { font-size:15px; min-height:60px }
 }
+.ccMoreIdeas { display:inline-block; margin:0 0 24px }
+.ccPitches .ccBeats ol { margin:16px 0 0; padding:0; list-style:none }
+.ccBeats li { display:grid; grid-template-columns:50px 1fr; align-items:baseline; gap:6px; border-top:1px solid var(--rule); padding:8px 0; font-size:14px; line-height:1.8 }
+.ccBeats b { font-size:13px; color:var(--red); font-variant-numeric:tabular-nums }

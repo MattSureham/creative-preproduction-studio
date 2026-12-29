@@ -56,6 +56,21 @@ def read_book(folder, project, run):
         "图号空间冲突",
     )
     for p in book["stories"]:
+        if "beats" in p:
+            beats = p["beats"]
+            require(
+                isinstance(beats, list)
+                and beats
+                and all(
+                    isinstance(x, dict)
+                    and type(x.get("sec")) is int
+                    and x["sec"] > 0
+                    and isinstance(x.get("action"), str)
+                    and x["action"].strip()
+                    for x in beats
+                ),
+                p["id"] + " 试写段落缺时长或动作",
+            )
         require(
             p["series"] in by_id(book["series"], "系列") and set(p["cast"]) <= set(scope["cast"]),
             p["id"] + " 创意归属错误",
