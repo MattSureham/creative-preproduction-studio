@@ -817,17 +817,17 @@ window.STUDIO.push({
      "sec": 5,
      "scale": "俯拍全景",
      "camera": "28mm 顶拍向右并行",
-     "where": "鱼头右转，陆从左移盆到鱼背处，祝青挪开右角两块石头",
+     "where": "鱼头右转，陆从左移盆到鱼背处，祝青把右边两块石头拨到纸边，给鱼让道",
      "action": "云的雨线从尾浇到头。红鱼全身离纸半寸，却顶住一道折痕，尾带原地空转",
      "sound": "滚奏加速，纸褶弹响，短促滑稽扑腾",
      "light": "水光在鳞片上逐节移动",
      "cut": "用纸折痕做切线",
-     "match": "一条鱼，无第二幅底画",
+     "match": "一条鱼，无第二幅底画，四石都留在纸边",
      "number": 13,
      "start": 54,
      "version": 1,
      "story": "B",
-     "revision": "07b5cc18458b81017f1e6932a54262669f0fa950badeff621e5243cb7f6d2bd9"
+     "revision": "69181651d40717294885070fac25f20bf9b580aa3e089918ba73bb35dd51d04e"
     },
     {
      "id": "B-14",
@@ -869,7 +869,7 @@ window.STUDIO.push({
      "scale": "中景",
      "camera": "40mm 从白纸后退到两人",
      "where": "空纸居中，陆挪到右边翻正盆，祝青在左",
-     "action": "陆慢慢把脸埋进盆里。祝青抽出右半张纸举到光前，左边两石滑落，一小艘帆船隔纸掠过，她忽然挑眉",
+     "action": "陆慢慢把脸埋进盆里。祝青从右侧提起纸迎着太阳，压角石滑落，一小艘帆船隔纸掠过，她忽然挑眉",
      "sound": "盆里一声闷叹，海面船笛",
      "light": "太阳透过湿纤维勾出鱼形",
      "cut": "船笛挂到剪刀开合",
@@ -878,7 +878,7 @@ window.STUDIO.push({
      "start": 66,
      "version": 1,
      "story": "B",
-     "revision": "2d156ea728d50e6aa2f38027cff099162c32fe148699919b82b1a7fc18961864"
+     "revision": "c949c90ca580aaffa0d5e3432413deea082fcdee58868dd088ae18d951bdf3a3"
     },
     {
      "id": "B-17",
@@ -915,7 +915,7 @@ window.STUDIO.push({
      "revision": "16635813a9703d5d5dba74375bae65c3bdfa8bda2bcb4f8c4ffed8343a22b292"
     }
    ],
-   "revision": "811b89713ea49c97b3298d190712aadd086493ee6c69f224b34c8faab7a377ab"
+   "revision": "48b3fc8f0d0cb18679e2948c4a890b3b094cc659514fddeb4f5ea8b2922be549"
   },
   {
    "id": "C",
@@ -1386,7 +1386,7 @@ window.STUDIO.push({
     ],
     [
      "合",
-     "她在中间没有刻度的地方把木条分成两段，借那副合页做成一把大折尺。刻痕全留下了。失去合页的箱子用她的围巾捆着，两个人一起抬上车。车窗内，他从棉袄口袋里摸出早已备好的新合页。她接住了，又把手摊得更开。他这才把两颗螺钉也补在她掌心。"
+     "她在中间没有刻度的地方下锯，借那副合页做成一把大折尺。再打开，所有人的身高都还从同一个零点算起。失去合页的箱子用她的围巾捆着，两个人一起抬上车。车窗内，他从棉袄口袋里摸出早已备好的新合页。她接住了，又把手摊得更开。他这才把两颗螺钉也补在她掌心。"
     ]
    ],
    "scenes": [
@@ -1400,7 +1400,7 @@ window.STUDIO.push({
     "北埠为平行篇。陆满潮是小寒的父亲，在旧家收拾拟音行头。门柱固定居中、女儿左、父亲右，院车在右。量身时关门，出门再打开。先退掉木条上、下两个固定螺钉，沿原方向揭起，红线始终左，蓝线始终右。",
     "小寒苔绿工装与莓红帽，量身高前摘帽，收箱时戴回。父亲上身为青衫围裙，出门才套棉袄。两人进屋穿袜量，鞋留在门边，室外重新穿好。",
     "窄条左红线由低到高，十七岁后中断。右蓝线由高到低，旧照两人差两公分，今年逆转两公分。红线用红木蜡笔，蓝线用蓝芯黄杆铅笔。",
-    "两片各九十厘米，合页只钉在无刻痕的背面。旧件发暗，备用件黄亮。箱盖失去固定后以梅色围巾绑两圈，末镜新件没装上。"
+    "两片各九十厘米，合页只钉在无刻痕的背面。旧件发暗，备用件黄亮。蝶形件有四孔，门柱上退下的两颗短钉和旧箱的两颗一起钉上新尺。另两颗旧钉留给箱子，所以修箱还缺两颗。箱盖失去固定后以梅色围巾绑两圈，末镜新件没装上。"
    ],
    "blocks": [
     [
@@ -1534,7 +1534,7 @@ window.STUDIO.push({
      "scale": "大特写",
      "camera": "90mm 正对条面，低向高缓慢小摇",
      "where": "门柱上左红右蓝。左边一列逐年长高的红杠，右边一小簇从高处逐级下移的蓝杠",
-     "action": "她把拇指放到最老的高蓝线上，食指落在最新的一道。最下一道蓝正好对齐她最后的红杠",
+     "action": "她用食指从最老的高蓝线往下数，滑到最后一道，指尖向左移，正好接上自己最后的红杠",
      "sound": "车门拍上，屋里静到能听见指腹刮过木刺",
      "light": "红蓝掉漆，冬阳刻出细槽下唇",
      "cut": "红蓝对线接照片两顶脑袋",
@@ -1543,7 +1543,7 @@ window.STUDIO.push({
      "start": 26,
      "version": 1,
      "story": "D",
-     "revision": "e16acab31a8ae96821b698516033c597b0d501e9ee97f16f0757ec9e5ff5dd24"
+     "revision": "db1278da44af3d9ee55978178db31f3b2e7d1e470a2a8561458d052016eded7d"
     },
     {
      "id": "D-07",
@@ -1652,7 +1652,7 @@ window.STUDIO.push({
      "sec": 5,
      "scale": "中近景",
      "camera": "40mm 框边侧拍，跟窄条落下",
-     "where": "固定螺钉已取出，木条落在房内两只旧木凳上，陆伸手要锯上段",
+     "where": "两颗固定短钉已取出，放在箱边，木条落在房内两只旧木凳上，陆伸手要锯上段",
      "action": "她接住锯，拿回黄折尺，在斜线处把两截尺合拢。尺轴卡了一下，她看见了箱盖",
      "sound": "车外“要关门了啊。”陆“别带我的了。”",
      "light": "落下时由蓝转暖",
@@ -1662,7 +1662,7 @@ window.STUDIO.push({
      "start": 64,
      "version": 1,
      "story": "D",
-     "revision": "234c56c16ebde9849ff91f75d685f04a0dd22e1eb3a3334ccaa7ba0a787d39c6"
+     "revision": "d08435ab6ac6bf7fc110dd00d9a1d972981d69d5db373897ba04cac1a87f08b3"
     },
     {
      "id": "D-14",
@@ -1670,16 +1670,16 @@ window.STUDIO.push({
      "scale": "大特写",
      "camera": "75mm 箱铰侧近拍，移焦到手",
      "where": "长箱的一副旧铜合页、磨去漆的木柄起子，袖口在左",
-     "action": "她拇指在父亲当年钉歪的眼上多停一下，取下旧合页，盖子松开。陆的手想挡又收回",
+     "action": "她拇指在父亲当年拧歪的钉上多停一下。跳切，卸掉四颗，掀下旧合页。陆的手想挡又收回",
      "sound": "螺钉落手两声脆响。小寒“都带。”",
      "light": "冬日暖阳衬旧铜，手背背光",
      "cut": "以合页合拢切空一拍",
-     "match": "只取旧件，箱盖从此分离",
+     "match": "四孔蝶形旧件，盖子分离。留两颗给箱子，其余两颗合上门柱短钉，移去木凳",
      "number": 14,
      "start": 69,
      "version": 1,
      "story": "D",
-     "revision": "63bdc7b0c8a23309fbf19535fab5eea63fbffeebd25cfe64d552dd5d2b3d1963"
+     "revision": "11ff3d1688eb27afb6b5ee740a591b90dfa581e826f5444875c8dd62517e488e"
     },
     {
      "id": "D-15",
@@ -1687,7 +1687,7 @@ window.STUDIO.push({
      "scale": "俯拍中景",
      "camera": "35mm 正俯，固定机内跳切",
      "where": "同一排两木凳上，压条中段无刻度处横切。手从两边进",
-     "action": "三次动作跳切。木屑落、两端毛边相贴、旧合页装到背面。两只手把大尺缓缓折起",
+     "action": "三次跳切。木屑落、切面合齐、四钉固定合页。父亲把两颗余钉塞进女儿手里，两人把大尺折起",
      "sound": "两记锯响，合页吱呀。父亲轻咳一下，原来在笑",
      "light": "木屑在暖光里飞，蓝墙暗下",
      "cut": "合到一半切同方向",
@@ -1696,7 +1696,7 @@ window.STUDIO.push({
      "start": 75,
      "version": 1,
      "story": "D",
-     "revision": "6e5b1d6b16eff76f210468d41d5b8cd9c9cc894123a51c52f25b74688b005563"
+     "revision": "d72ff653e58426982ed75f8e686fb63cdd8aff9f694819b7928938c4505145fa"
     },
     {
      "id": "D-16",
@@ -1750,7 +1750,7 @@ window.STUDIO.push({
      "revision": "62c59b59bc4bbbfaced7d6816114943e506d510b8491f66f8f2c0485b9946988"
     }
    ],
-   "revision": "d6eb3d656fc27041bfb51cc755b13151a3f0755c618e5447fb21ed006c3c504b"
+   "revision": "ab31512d5ea4429bdc6ed7939ba6b2b4b3075fb35a26feb0650c1c15f3e044c7"
   }
  ],
  "images": [
@@ -2950,6 +2950,67 @@ window.STUDIO.push({
    "revision": "4f2a3959ead9c0280eb505f0d3e3f8fcaea8e633f8337c27ae472b77178eb4f4",
    "version": 1,
    "target": "D-12"
+  },
+  {
+   "no": 40,
+   "item": "D-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:19:43.831764Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A single macro insert shot in the room of image 1, a wide horizontal 16:9 film still. Fill the center third with the upper end of a vertical, light RAW PINE height-measuring strip of wood, fixed to the peeling mint-green door jamb of an old worker's flat. We look straight at the strip from close up, see the fibers and tiny age cracks as if under a lens. A simple pattern of HANDMADE measurement strokes holds the clue. A column of short RED horizontal pencil marks runs UP along the LEFT edge of the bare wood from below the picture, the lower ones faded and the highest more intense. ONLY NEAR THE TOP, on the RIGHT edge of that same wood are four short BLUE pencil lines that step downward over a short distance, faded pale blue at the very top and the BLUEST ONE lowest down. The LOWEST blue stroke lines up EXACTLY with the very HIGHEST red one, implying two grown people were of equal height. These marks are crude and uneven, all horizontal, no numbers or letters. A young carpenter's callused forefinger from a moss green cuff at lower left touches the uppermost red streak, not covering the blue marks. The blurred pink plaster at left, cool blue snow light at right. A rake of thin winter sun makes the incisions in the grain legible. Shot painted in tactile dry opaque gouache and waxy colored pencil, same style as reference. No faces, no diagrams, no text or numerals.",
+   "refs": [
+    "originals/D-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-06-v01.png",
+   "sha256": "13996479dc640972b092a7294a84ef280f072a624d7d91ce2e75f2a93901da38",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3048617,
+   "returned_at": "2026-12-29T04:21:05Z",
+   "verified_at": "2026-12-29T04:21:05.963378Z",
+   "title": "发现 · 两笔终于对齐",
+   "observed": "左列红线由下向上，右上四道蓝线由浅转深、从高往低。最高红线和最低蓝线几乎连成一笔。旧门漆、扁口螺钉和松木毛刺都能接住冬阳。",
+   "issue": "这张只见一根手指，停在红线上，留作动作末帧。刻度间隔均匀得有点人为，旧红杠可更参差。此稿作为门框各镜的刻痕依据。",
+   "revision": "13996479dc640972b092a7294a84ef280f072a624d7d91ce2e75f2a93901da38",
+   "version": 1,
+   "target": "D-06"
+  },
+  {
+   "no": 41,
+   "item": "D-14",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:21:25.785089Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A single wide 16:9 live-action scale frame in the same hand painted gouache realism as images 1 and 2. Very intimate macro shot behind the old pine carpenter's toolbox from image 1. A narrow strip of horizontal light strikes a single SMALL TARNISHED BUTTERFLY-SHAPED BRASS BUTT HINGE partly unscrewed where the BOX LID joins the back of the box. Simple timber carpentry, dull patina of years of handling, flat slotted screws in the leaves, one screw conspicuously skewed. A strong young woman carpenter's callused thumb with a tiny wood stain, entering from the LEFT in the moss green quilted sleeve, lingers for a second on the edge of the old crooked screw hole. With the other hand she is levering the last screw out using a vertical old wooden-handle flat screwdriver. One loose screw on the honey-colored wooden surface nearby. This hinge is precious. Very tactile physically believable mechanics, shallow depth of field, details of scuffed pine, recessed brass and warm skin, dust, snow light in shadow, creamy peach light from the window. Same dry gouache pencil and textured cold-pressed paper as reference. No lettering, labels, numbers, modern power tools or faces. One hinge, not a front latch.",
+   "refs": [
+    "originals/C03-02-v01.png",
+    "originals/D-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-14-v01.png",
+   "sha256": "9cd672584a7482d32a1419c8e3754094f4d907eaf75528f91686a37b248b78c7",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2698188,
+   "returned_at": "2026-12-29T04:22:41Z",
+   "verified_at": "2026-12-29T04:22:41.861813Z",
+   "title": "选择 · 拧出第一颗",
+   "observed": "蜂蜜色木纹和铜件上的暗绿斑有明显层次，左边是小寒的绿袖和按住旧合页的拇指。四孔蝶形件有一颗螺钉歪出。拿它和 D-18 的亮铜比。",
+   "issue": "起子像在撬而没有完全咬住槽口，按起钉之初演。前面多出的一颗作刚从门柱上退下的固定钉，别算进合页的四颗里。",
+   "revision": "9cd672584a7482d32a1419c8e3754094f4d907eaf75528f91686a37b248b78c7",
+   "version": 1,
+   "target": "D-14"
   }
  ],
  "clock": {
@@ -2961,21 +3022,23 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 40,
+ "requests": 42,
  "limit": 100,
  "pending": [
   {
-   "no": 40,
-   "item": "D-06",
+   "no": 42,
+   "item": "D-18",
    "attempt": 1,
-   "called_at": "2026-12-29T04:19:43.831764Z",
+   "called_at": "2026-12-29T04:23:38.175030Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: illustration-story. A single macro insert shot in the room of image 1, a wide horizontal 16:9 film still. Fill the center third with the upper end of a vertical, light RAW PINE height-measuring strip of wood, fixed to the peeling mint-green door jamb of an old worker's flat. We look straight at the strip from close up, see the fibers and tiny age cracks as if under a lens. A simple pattern of HANDMADE measurement strokes holds the clue. A column of short RED horizontal pencil marks runs UP along the LEFT edge of the bare wood from below the picture, the lower ones faded and the highest more intense. ONLY NEAR THE TOP, on the RIGHT edge of that same wood are four short BLUE pencil lines that step downward over a short distance, faded pale blue at the very top and the BLUEST ONE lowest down. The LOWEST blue stroke lines up EXACTLY with the very HIGHEST red one, implying two grown people were of equal height. These marks are crude and uneven, all horizontal, no numbers or letters. A young carpenter's callused forefinger from a moss green cuff at lower left touches the uppermost red streak, not covering the blue marks. The blurred pink plaster at left, cool blue snow light at right. A rake of thin winter sun makes the incisions in the grain legible. Shot painted in tactile dry opaque gouache and waxy colored pencil, same style as reference. No faces, no diagrams, no text or numerals.",
+   "prompt": "Use case: illustration-story. A single WIDE 16:9 cinematic close-up, the last beat of an original quiet winter drama. Inside the back seat of an old moving truck in motion, focus on TWO HANDS foreground. From screen LEFT the open, upward-facing palm of the 29 year old woman in reference 1 extends from her faded moss quilted work sleeve. Resting on her palm is a single small beautiful BRAND NEW gleaming golden brass butterfly cabinet hinge, a polished pristine replacement of the little worn hinge from reference 3, and ONE loose tiny gold slotted screw. At screen RIGHT, an older man's weathered right hand, broad tan fingertips, emerging from a thick navy winter jacket cuff, gingerly places a SECOND small loose screw next to the hinge in her hand. The human gesture and glint of new metal tell the whole story. In the soft out-of-focus background at the top of frame just a hint of the daughter's smiling cheek with dimple on the left (tight dark curls under cranberry knit cap, NO SCARF), and the father's white moustache and dark navy padded jacket collar on the right, faces mostly out of frame. An impression of horizontal pink and icy blue winter snowfields passing outside, golden bar of street light on their hands. Preserve the original design and hand painted gouache realism of these two adults from images 1 and 2. Tangible pencil hatch and dry brush texture. No additional hands, extra screws or objects, no text, panels or diagrams.",
    "refs": [
-    "originals/D-01-v01.png"
+    "originals/C03-01-v01.png",
+    "originals/C02-01-v01.png",
+    "originals/D-14-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",

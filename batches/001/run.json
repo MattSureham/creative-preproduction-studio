@@ -978,7 +978,7 @@
       "item": "D-06",
       "attempt": 1,
       "called_at": "2026-12-29T04:19:43.831764Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -987,11 +987,62 @@
         "originals/D-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/D-06-v01.png",
+      "sha256": "13996479dc640972b092a7294a84ef280f072a624d7d91ce2e75f2a93901da38",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3048617,
+      "returned_at": "2026-12-29T04:21:05Z",
+      "verified_at": "2026-12-29T04:21:05.963378Z"
+    },
+    {
+      "no": 41,
+      "item": "D-14",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:21:25.785089Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single wide 16:9 live-action scale frame in the same hand painted gouache realism as images 1 and 2. Very intimate macro shot behind the old pine carpenter's toolbox from image 1. A narrow strip of horizontal light strikes a single SMALL TARNISHED BUTTERFLY-SHAPED BRASS BUTT HINGE partly unscrewed where the BOX LID joins the back of the box. Simple timber carpentry, dull patina of years of handling, flat slotted screws in the leaves, one screw conspicuously skewed. A strong young woman carpenter's callused thumb with a tiny wood stain, entering from the LEFT in the moss green quilted sleeve, lingers for a second on the edge of the old crooked screw hole. With the other hand she is levering the last screw out using a vertical old wooden-handle flat screwdriver. One loose screw on the honey-colored wooden surface nearby. This hinge is precious. Very tactile physically believable mechanics, shallow depth of field, details of scuffed pine, recessed brass and warm skin, dust, snow light in shadow, creamy peach light from the window. Same dry gouache pencil and textured cold-pressed paper as reference. No lettering, labels, numbers, modern power tools or faces. One hinge, not a front latch.",
+      "refs": [
+        "originals/C03-02-v01.png",
+        "originals/D-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-14-v01.png",
+      "sha256": "9cd672584a7482d32a1419c8e3754094f4d907eaf75528f91686a37b248b78c7",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2698188,
+      "returned_at": "2026-12-29T04:22:41Z",
+      "verified_at": "2026-12-29T04:22:41.861813Z"
+    },
+    {
+      "no": 42,
+      "item": "D-18",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:23:38.175030Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single WIDE 16:9 cinematic close-up, the last beat of an original quiet winter drama. Inside the back seat of an old moving truck in motion, focus on TWO HANDS foreground. From screen LEFT the open, upward-facing palm of the 29 year old woman in reference 1 extends from her faded moss quilted work sleeve. Resting on her palm is a single small beautiful BRAND NEW gleaming golden brass butterfly cabinet hinge, a polished pristine replacement of the little worn hinge from reference 3, and ONE loose tiny gold slotted screw. At screen RIGHT, an older man's weathered right hand, broad tan fingertips, emerging from a thick navy winter jacket cuff, gingerly places a SECOND small loose screw next to the hinge in her hand. The human gesture and glint of new metal tell the whole story. In the soft out-of-focus background at the top of frame just a hint of the daughter's smiling cheek with dimple on the left (tight dark curls under cranberry knit cap, NO SCARF), and the father's white moustache and dark navy padded jacket collar on the right, faces mostly out of frame. An impression of horizontal pink and icy blue winter snowfields passing outside, golden bar of street light on their hands. Preserve the original design and hand painted gouache realism of these two adults from images 1 and 2. Tangible pencil hatch and dry brush texture. No additional hands, extra screws or objects, no text, panels or diagrams.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "originals/C02-01-v01.png",
+        "originals/D-14-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "D-06",
+  "current": "D-18",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1031,17 +1082,19 @@
     "C03-02",
     "D-01",
     "C03-03",
-    "D-12"
+    "D-12",
+    "D-06",
+    "D-14"
   ],
   "state": "ACTIVE",
-  "count": 40,
+  "count": 42,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:20:14.529607Z",
+  "last_check": "2026-12-29T04:24:06.130248Z",
   "unresolved": [
-    40
+    42
   ],
   "blocked": [
-    "D-06"
+    "D-18"
   ],
   "queue": [
     "C01-07",
@@ -1055,7 +1108,9 @@
     "C03-06",
     "C03-07",
     "D-10",
-    "D-14"
+    "D-16",
+    "D-12_r2",
+    "D-01_r2"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
@@ -1448,6 +1503,20 @@
         "D-14"
       ],
       "input_sha256": "9f373745eccaec3d0d41bcf07a022298cd708f8616efedbc5bfbd958bf96c4a6"
+    },
+    "D-12_r2": {
+      "refs": [
+        "D-12",
+        "D-06"
+      ],
+      "input_sha256": "ef60a5cc7d0d59cd601d1ef06766d6bd0c6eb48de59eb4e48ad3d11574421133"
+    },
+    "D-01_r2": {
+      "refs": [
+        "D-01",
+        "D-06"
+      ],
+      "input_sha256": "f094800a25b78f39945c7493ccfd4e8cae23ddee97a466a5861236bc87ec5f8a"
     }
   }
 }
