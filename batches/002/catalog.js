@@ -3595,6 +3595,7 @@ window.STUDIO.push({
    "direction": "先让读者和她一起找小灯，再转到翅膀后面。末格说名字和说下班之间停一下。她是头一回给自己交班。",
    "highlight": "E12-02",
    "seconds": 17,
+   "quality": "首格用翅下特写藏住真月牙，第二格的浅倒影用来拉开距离，第三格的开口方向随玻璃上下翻转。末格贴胸的小动作和第 1 篇的执勤口气相呼应。靴下反光有意加强，三格的黑玻璃长宽、倒影压缩不完全一致。视频需按实物重新做光线与倒影，给转身补中间帧。",
    "pitch": "灯灭了，绒灯掀翅发现地上还有两道亮弯。她往前走，弯弯也跟着走。",
    "accent": "#187362",
    "fps": 24,
@@ -3623,7 +3624,7 @@ window.STUDIO.push({
      "scale": "局部特写",
      "angle": "从屏幕边缘贴地斜看",
      "move": "沿着两道弯纹慢移",
-     "action": "脚步停住，两只靴子往后撤一点",
+     "action": "脚步停住，前脚抬起，小心避开亮纹",
      "expression": "只见脚和翅角，犹豫",
      "emotion": "疑心",
      "dialogue": [
@@ -3653,9 +3654,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E12-01",
-      "sha256": null
+      "sha256": "07717b127fbdffd853b69f853b1b1398344c2f92376e2f554787d110295d2ffa"
      },
-     "revision": "8505424816f33004dd88b2a9d97ba768925f462cc1e616bd0b4e90b47d9ac3fb"
+     "revision": "b45768dbb22d48610025ce36eb9249e8d2ee983940c7f9b58c1c16bf40b6ab68"
     },
     {
      "id": "E12-02",
@@ -3702,9 +3703,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E12-02",
-      "sha256": null
+      "sha256": "17d9807257fbebdb81bade3b05681130d1d484dc5e00b06b5bea2c04f01ad571"
      },
-     "revision": "544cee2212670c1f3d195c773a2b879f8b22a8dedaa26a83cb3bcd3079b1342d"
+     "revision": "a2a2c99c61487dd8f90046d2080d77a08c3f9bfead90ac7f01bddc1d9251805b"
     },
     {
      "id": "E12-03",
@@ -3745,9 +3746,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E12-03",
-      "sha256": null
+      "sha256": "048d54c7d175efad3557fb3c39debf77be9645e71fc786030e9127c7451c5333"
      },
-     "revision": "abef3bd263f184e8c98e46cd0fdfcc31f62eec60a9116c57554a318eb4579f2e"
+     "revision": "b9c0b8dad368ca3e8b476e6e945255ed798e63c62432a3f2614f743a807b6649"
     },
     {
      "id": "E12-04",
@@ -3755,12 +3756,10 @@ window.STUDIO.push({
       "M01"
      ],
      "set": "L01",
-     "props": [
-      "V12"
-     ],
+     "props": [],
      "sec": 5,
      "purpose": "第一次好好对自己说晚安",
-     "composition": "转正面，绒灯垂眼，把一只手放在鹅黄领毛上。前景一截铜边",
+     "composition": "绒灯把手放在领毛上。两边触角垂成弧形，背后几扇远窗亮着",
      "scale": "近景",
      "angle": "眼平",
      "move": "很轻地推到脸",
@@ -3780,7 +3779,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "屋外末班车远去",
-     "match": "只留近处玻璃反光，领毛顶着下巴。屏幕始终不亮",
+     "match": "镜头收在胸前，手机留在画外。蓝窗、暗红的翅缘和领毛的暖调接前格",
      "entry": "眼睛还在看脚下",
      "exit": "嘴角慢慢翘起",
      "version": 1,
@@ -3799,9 +3798,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E12-04",
-      "sha256": null
+      "sha256": "8befa1dbc0833130dc1bf041ebf495e107b689fb73a36ad35f183f332e198749"
      },
-     "revision": "9e0729dc273292c47a5c036068da13a452cbdfd992b48a9a27aa9ced046d64d9"
+     "revision": "b95c229d18f51d4094762f35d55a5b423714f29a81c95b208baea9506a268a57"
     }
    ],
    "frames": [
@@ -3823,15 +3822,15 @@ window.STUDIO.push({
       "E12-04"
      ],
      "sources": [
-      "8505424816f33004dd88b2a9d97ba768925f462cc1e616bd0b4e90b47d9ac3fb",
-      "544cee2212670c1f3d195c773a2b879f8b22a8dedaa26a83cb3bcd3079b1342d",
-      "abef3bd263f184e8c98e46cd0fdfcc31f62eec60a9116c57554a318eb4579f2e",
-      "9e0729dc273292c47a5c036068da13a452cbdfd992b48a9a27aa9ced046d64d9"
+      "b45768dbb22d48610025ce36eb9249e8d2ee983940c7f9b58c1c16bf40b6ab68",
+      "a2a2c99c61487dd8f90046d2080d77a08c3f9bfead90ac7f01bddc1d9251805b",
+      "b9c0b8dad368ca3e8b476e6e945255ed798e63c62432a3f2614f743a807b6649",
+      "b95c229d18f51d4094762f35d55a5b423714f29a81c95b208baea9506a268a57"
      ],
-     "revision": "e33f9be410bf2604939130e6e28a32a93de14d9e4757dbc40ab2d37b5177fb0e"
+     "revision": "0adfde9bbc71babcb3089c46e38721bbacb80176c10b23c2d8967a7dc99dacc6"
     }
    ],
-   "revision": "53edbf17c5ce54d6964a42c34db481dec6a52290c6db5d7301c05fad43b5bea0"
+   "revision": "102255372289175aca4f72e7c63b07972b98eff5d5de1c3f8ff4f26f06c46c60"
   },
   {
    "id": "E13",
@@ -7442,6 +7441,246 @@ window.STUDIO.push({
    "revision": "9091a8ef7c1cd78962c66308eb31472e383dedc603eabc201c7997e8a95241e0",
    "version": 1,
    "target": "E11-04"
+  },
+  {
+   "no": 88,
+   "item": "V12-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:39:45.943016Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. Design a reusable EMPTY surface, for an original night sequence on top of an unlit screen. Image 1 shows the established honey oak windowsill and mint lamp. Image 2 gives the night palette and scale only; DO NOT include the character. In the foreground rests ONE oversized simple generic smartphone, lying perfectly flat on the wood with its screen OFF, entirely black glass mirror reflecting subtle far city lights and the window mullion, thin brushed copper edge and rounded corners, no buttons on top, no branding, no charger, no interface. Most of the dark surface is clean pure ink blue with very subtle reflected light, a tiny dust mote or two. Macro oblique view from a height of 3 centimeters from the sill, close to the near corner, its long edge recedes toward frame right. A creamy mint lamp base well beyond the phone at the far left in very soft focus is completely UNLIT. Deep, beautifully serene luminous blue hour. All artificial room lights turned OFF, skyglow mixed with honey light from a distant streetlamp. ONLY a prop image. No characters, insects, animals, people or figures even as reflections. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V01-01-v01.png",
+    "originals/E01-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V12-01-v01.png",
+   "sha256": "314b537891198943061adee92aa86a412631574c19cb449eeee7da7e55e8827b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1716053,
+   "returned_at": "2026-12-29T09:40:40Z",
+   "verified_at": "2026-12-29T09:40:40.213705Z",
+   "title": "黑屏 · 窗外灯影",
+   "observed": "木窗、未亮的薄荷色台灯和蜂蜜色木沿都延续了首篇。平放的黑玻璃映出窗框、树叶和少量灯点，有清爽的大片暗部。",
+   "issue": "远端机身出画，短铜边清楚。倒影中仍有两三颗街灯高光，后续避免与要找的两道弯纹混在一起。",
+   "revision": "314b537891198943061adee92aa86a412631574c19cb449eeee7da7e55e8827b",
+   "version": 1,
+   "target": "V12-01"
+  },
+  {
+   "no": 89,
+   "item": "M01-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:40:45.520247Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. NEW pose for animation reference. Show her in a REAR 3/4 STANDING pose facing AWAY towards the RIGHT, body bent slightly forward and her neck twisted to turn her face back and DOWN to the LEFT to inspect something on the floor just behind one heel. She has stopped in mid-step on one foot with the other foot suspended a centimeter forward, looking very suspicious: one eyebrow arched on the little ivory face, one eye narrow in profile, lips pursed into a tiny circle. Two hands near her chest. The two broad mauve-pink cape wings belong on the BACK as in image 2, embroidered-looking pale crescent in the fluff of each. Nearest wing visible in full, other partly hidden. Raised just enough to make the silhouette of the feet visible. No extra wings. Two curling wine-colored feather antennae, one bending backwards in curiosity. Indirect cool blue moonlight with an amber edge catching the antenna hairs, on matte pale blue studio floor without reflection, soft pool of light, no objects. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/M01-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/M01-04-v01.png",
+   "sha256": "e0c0db4d11c5b8b6c1d9e94e590e49eccbf8c90de3399388a7d572ba5879984e",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2294612,
+   "returned_at": "2026-12-29T09:41:23Z",
+   "verified_at": "2026-12-29T09:41:23.810400Z",
+   "title": "回头 · 靴子还悬着",
+   "observed": "一只靴离地，眼睛越过肩膀向左下看。埋在领子里的半边脸让戒备感更强，触角一高一低，两扇翅面上各一弯浅黄。",
+   "issue": "这张只用作急停和视线参考。两只靴子离得很开，腰部受翅膀遮挡，制片时不要直接拉长身体。",
+   "revision": "e0c0db4d11c5b8b6c1d9e94e590e49eccbf8c90de3399388a7d572ba5879984e",
+   "version": 1,
+   "target": "M01-04"
+  },
+  {
+   "no": 90,
+   "item": "E12-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:41:43.815661Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Cinematic mystery detail shot, VERY tight macro framing of the FEET and their REFLECTION ONLY. Image 1 shows the backs of the two dusty rose velvet wings hanging like a cape with one lemon cream crescent on each wing. Image 2 provides the same character's two tiny soft brown boot-shaped feet. Image 3 is the stage: black mirror glass of the large dormant copper-edged phone lying perfectly flat on a wooden sill at night. She is STANDING on this horizontal black glass. Foreground: on the dark indigo glass just below the two brown boots, we see TWO small soft luminous pale-gold CRESCENT shapes next to each other. They are the reflection of the two markings on the robe-like wings above them, as in image 1. Hints of dark burgundy reflection around them. Not lightbulbs or screen graphics. Background: her actual TWO little boot-shaped brown feet, one just raised, and just the very low fuzzy bottom edges of two pink wings. The rest of her including the actual markings, face and head are cropped out ABOVE THE UPPER EDGE. Faint warm hint of the copper phone rim on the bottom edge. Dominant atmospheric dark negative space and a luminous pale yellow pair of reflected moons as visual focus. Very shallow depth of field, moody blue night with mauve edge light, believable contact and optical reflections; no visible stars, no lamp or other lights on screen. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-03-v01.png",
+    "originals/M01-01-v01.png",
+    "originals/V12-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E12-01-v01.png",
+   "sha256": "07717b127fbdffd853b69f853b1b1398344c2f92376e2f554787d110295d2ffa",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1947810,
+   "returned_at": "2026-12-29T09:42:16Z",
+   "verified_at": "2026-12-29T09:42:16.866594Z",
+   "title": "还漏了两盏 · 只见靴尖",
+   "observed": "一只靴子贴在玻璃上，另一只还悬着。红翅只露出边角，黑屏里有两道镜像的毛茸茸亮纹。手机铜边提供反光面的厚度。",
+   "issue": "两处高光相当亮，像真在发光，是这个误会所需的夸张。开口朝外的月牙要接第三格的背影。",
+   "revision": "07717b127fbdffd853b69f853b1b1398344c2f92376e2f554787d110295d2ffa",
+   "version": 1,
+   "target": "E12-01"
+  },
+  {
+   "no": 91,
+   "item": "E12-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:42:38.987435Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 is the established original velvet moth character frozen in a suspicious LOOKING-BACK pose. Retain it, including two heavy amber eyes, two curly plum feather antennae, two brown mittens, one raised foot and the other on the ground, one moon on each of her TWO folded wings, and the long yellow ruff. Image 2 confirms her facial features. Stage this original character on the middle of the dormant phone screen in image 3 on the window sill at night, in the same light and colors as the detail shot image 4. This is a wider NEW SAME SCENE from a higher angle. Full body three-quarter view, heading right then suddenly turning over her shoulder to look down LEFT at the dark screen behind her as if someone was following her. The two pale cream crescent marks on her dusty rose wings catch street light. Show a hint of her faint upside-down reflection, dark and blurred in the horizontal black glass just below her feet. Keep the entire optical reflection ON THE GLASS only, fade it out as it approaches the near edge of the phone. A thin copper rim of phone runs diagonally at bottom left. The screen is OFF at all times. Her small mouth is pursed in surprise, one brow sharply up. Strong cool moon blue, rich cherry with a trace of honey rim light. A few distant house lights in soft focus outside the window, far left a blurry unlit mint lamp. No other source of light on the screen, no icons, objects or graphics. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-04-v01.png",
+    "originals/M01-01-v01.png",
+    "originals/V12-01-v01.png",
+    "originals/E12-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E12-02-v01.png",
+   "sha256": "17d9807257fbebdb81bade3b05681130d1d484dc5e00b06b5bea2c04f01ad571",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2070863,
+   "returned_at": "2026-12-29T09:43:16Z",
+   "verified_at": "2026-12-29T09:43:16.797129Z",
+   "title": "谁跟着我 · 急停",
+   "observed": "单脚将落未落，一只眼从领毛上方瞥向身后，触角卷得高低不一。月牙在翅上和黑玻璃里同时出现，街灯留在窗外。",
+   "issue": "相较第一格玻璃反射弱了，符合俯视角度。前靴似乎已经蹭到屏幕，下一格两脚站定。",
+   "revision": "17d9807257fbebdb81bade3b05681130d1d484dc5e00b06b5bea2c04f01ad571",
+   "version": 1,
+   "target": "E12-02"
+  },
+  {
+   "no": 92,
+   "item": "E12-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:43:55.814615Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Use image 1 exactly for the character's BACK VIEW. She is a tiny fuzzy moth. This is the visual reveal of what we saw in image 3. A little character STANDING on top of the horizontal dormant black screen of image 2. Image 4 gives the night light. New camera directly behind her looking slightly down at her back and its matching INVERTED reflection on the polished horizontal black glass. Perfectly symmetrical, centered, wider than before. In TOP HALF a full back view of one tiny original moth exactly as in image 1, two curled burgundy fronds, yellow ruff, two velvet pink cape wings hanging CLOSED so close that they meet in the middle, cream crescent patch on each wing, two dark brown boots on the screen. Absolutely no face. Her feet touch the glass at about 58% down the picture. In LOWER HALF, exactly under her, show the darkened, slightly softened UPSIDE DOWN reflection of her boots and her pink wings, including the SAME TWO bright cream moon shaped markings in matching location. It is enough that only feet, wings and moon markings are visible in the reflection. Camera composition lets the reader compare the real marks and their mirror image. Never an upright second figure. One moth, one dim reflection directly UNDER her. Phone copper rim across very bottom, softest blue hour night window and warm streetlight bokeh high behind her. No moon or other source of light in screen. Screen completely OFF. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-03-v01.png",
+    "originals/V12-01-v01.png",
+    "originals/E12-01-v01.png",
+    "originals/E12-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E12-03-v01.png",
+   "sha256": "048d54c7d175efad3557fb3c39debf77be9645e71fc786030e9127c7451c5333",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1978220,
+   "returned_at": "2026-12-29T09:44:53Z",
+   "verified_at": "2026-12-29T09:44:53.304877Z",
+   "title": "亮纹归位 · 一个背影",
+   "observed": "两翅的月牙开向外上，玻璃里朝外下，连到了同一双靴子。金领和触角在反光里逐渐暗下去，画左薄荷灯未亮。",
+   "issue": "屏幕和人都端正得像一张证件照，刻意停下来读这个对称关系。倒影纵向有压缩，手机角度比前格正，后续沿人物背后微绕接正。",
+   "revision": "048d54c7d175efad3557fb3c39debf77be9645e71fc786030e9127c7451c5333",
+   "version": 1,
+   "target": "E12-03"
+  },
+  {
+   "no": 93,
+   "item": "E12-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:44:59.605066Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 shows the scene and palette, image 3 the night location and the small mothy-scale copper-edged surface underfoot. New emotional CLOSE PORTRAIT looking at her from the FRONT, with her eyes fully closed, the tiniest peaceful, amused smile, no longer stern. She presses ONE fuzzy mitten flat against her luminous soft yellow ruff like an oath and bows her ivory velvet chin gently into its downy feathers as if bidding herself goodnight. Her plush dark frond antennae droop low in graceful arcs to either side of her head, include both delicate curled tips within the frame. Shoulders relax, wings closed BEHIND, visible soft rose edges only. Frame intimately from her tummy up, no need to show her legs or floor. The dark blue of the night with out-of-focus golden lights softly visible through the window, light from the left catching her fur, matching image 2. Eyes gently closed with defined lashes, no tears. No bright phone or symbols, no props in hands. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/M01-01-v01.png",
+    "originals/E12-02-v01.png",
+    "originals/V12-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E12-04-v01.png",
+   "sha256": "8befa1dbc0833130dc1bf041ebf495e107b689fb73a36ad35f183f332e198749",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2702321,
+   "returned_at": "2026-12-29T09:46:17Z",
+   "verified_at": "2026-12-29T09:46:17.383180Z",
+   "title": "下班 · 把手放在胸口",
+   "observed": "闭起来的眼睫和垂下的两支羽触角形成平行线，手指收在领毛里。笑幅很小，翅膀在两侧。夜窗仍有几格亮着。",
+   "issue": "单手幅度略大，另一只藏在左翼后。构图切到了胸前，手机没有入画。可以只借这个克制的微笑。",
+   "revision": "8befa1dbc0833130dc1bf041ebf495e107b689fb73a36ad35f183f332e198749",
+   "version": 1,
+   "target": "E12-04"
   }
  ],
  "clock": {
@@ -7453,7 +7692,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 87,
+ "requests": 93,
  "limit": 160,
  "pending": [
   {
@@ -7593,6 +7832,13 @@ window.STUDIO.push({
     "description": "日用品对自己的用法各有主张。收进抽屉之前，请听他们说两句。",
     "version": 1,
     "revision": "372fa46f18ff527b1b8dd75760b560e0a4d8942a61ebca6d36769ddf131afe69"
+   },
+   {
+    "id": "WIND",
+    "name": "三点那阵风",
+    "description": "四个机位跟着一截红毛线，从晾绳到窗玻璃，最后落在厨房地面。每篇都可以单独看。",
+    "version": 1,
+    "revision": "13b72cb7d0764432eb20ed9a5b33c225bb10290278f54d883c96333bb886c6a1"
    }
   ],
   "sets": [
@@ -7603,9 +7849,10 @@ window.STUDIO.push({
     "version": 1,
     "guides": [
      "V01-01",
-     "E01-04"
+     "E01-04",
+     "V12-01"
     ],
-    "revision": "1cab8f9759950e1556307d3a8e9f6dc8310fab731f79304dc0d8484014f13abf"
+    "revision": "727a6e4d3b69007816f0e66900e08b544b44c21a8ecdaad0fd9dcc75c30de9bc"
    },
    {
     "id": "L02",
@@ -7809,7 +8056,11 @@ window.STUDIO.push({
     "name": "关了屏的手机",
     "version": 1,
     "description": "平躺在内窗台上的大块黑玻璃，一圈圆角薄铜边，短边横跨两只蛾。没有亮屏。正反光时翅上的浅黄月牙映得最清楚。",
-    "revision": "47de0957bf4f9714aaea60a61bd0d6de0dbef9b76357cbf96efeb061d471af74"
+    "guides": [
+     "V12-01",
+     "E12-02"
+    ],
+    "revision": "3e4bbf878ecc6850148241ea8311d5030bc776ed30088d8cd9f9d3984ae7111b"
    },
    {
     "id": "V10",
@@ -8090,7 +8341,25 @@ window.STUDIO.push({
     "logline": "人一出门，抽屉深处响起一长一短的两声。夹生开合弹簧，尺半伸缩钢尺，各自想等对方停下再练琴。",
     "ending": "两个越让越快，抽屉快被敲开了。终于合上最后一拍。安静里，最里头一枚回形针慢悠悠地滚下来，叮。",
     "version": 1,
-    "revision": "70a3ebc1c7f9b0c3d937f7eaae5f64942d15e64586fec513f28db54dcf71e5f2"
+    "beats": [
+     {
+      "sec": 3,
+      "action": "抽屉只开一条细缝。光里，夹生试试弹簧。吱，嗒。"
+     },
+     {
+      "sec": 4,
+      "action": "光外有人跟了一句长的。尺半探出一小截尺带，「还要等几拍？」"
+     },
+     {
+      "sec": 5,
+      "action": "「您先。」「你先。」两声咔嗒又撞在一起。夹生来不及客气，直接加快。"
+     },
+     {
+      "sec": 6,
+      "action": "一短一长的拍子忽然合上。光缝震宽了一点。都停。等一拍，回形针滑进亮处，叮。"
+     }
+    ],
+    "revision": "b7a00b76674e019a4288f0811c7a43db8b814e4dfd2cee827441eaaa5a775395"
    },
    {
     "id": "S22",
@@ -8102,7 +8371,25 @@ window.STUDIO.push({
     "logline": "呵气照着玻璃上一个小手印描边。画到小指时，原来的水汽干了。一年四季，她一直留意那只手。",
     "ending": "下回终于等来的掌印，比她记住的大了一圈。她重新描了一遍，把去年那只留在掌心。全篇不露脸也不说话。",
     "version": 1,
-    "revision": "a5f97ac8a87c48ba3e9d100a9b349a6863fa5ca0d1569e4de756081260a3e4a2"
+    "beats": [
+     {
+      "sec": 4,
+      "action": "下雨的窗上，一枚小手印只有四个指尖清楚。呵气的尾泡搁在掌心。"
+     },
+     {
+      "sec": 4,
+      "action": "她用鳍补上最后一处。风吹过，整面玻璃都透亮了。尾巴还悬在那儿。"
+     },
+     {
+      "sec": 5,
+      "action": "同一个机位，窗外枝条发芽、浓绿、变秃。每次起雾，她都游回这里，在原地比一下。"
+     },
+     {
+      "sec": 6,
+      "action": "一枚新的手印落在原处，比上次大了。她描完外圈，转向里面，凭记忆游出去年那一只。"
+     }
+    ],
+    "revision": "efea20dd64e69af5a685d46aea7aeee548b261e04695a15ccc37968d2064a12c"
    },
    {
     "id": "S23",
@@ -8115,7 +8402,25 @@ window.STUDIO.push({
     "logline": "晾衣绳上只剩一只小黄袜子。夹生怎么也不肯让逗号取件，说要等另一只一起走。",
     "ending": "逗号背着货停稳。另一只黄袜子早就在他背上，慢得没被发现。夹生一松口，两只袜子一上一下刚好对了脚尖。",
     "version": 1,
-    "revision": "b27fba7bafab8485dbd22e58d0ecbfd7a37c5a9ea0df5211b88f1f670ab1f4d7"
+    "beats": [
+     {
+      "sec": 4,
+      "action": "夹生拖住黄袜口，「少一只。不交。」一对眼柄在绳下等着。"
+     },
+     {
+      "sec": 5,
+      "action": "日光挪过两道窗缝。逗号说「有进展」，一只眼抬起来看袜子，另一只慢慢转向背后。"
+     },
+     {
+      "sec": 4,
+      "action": "镜头跟过去。一整个画面都是那种熟悉的黄。夹生的眉毛挑到了掉漆的位置。"
+     },
+     {
+      "sec": 5,
+      "action": "两只袜子头并着头，趾尖的红补丁拼到了一起。「行。拿走……两只。」"
+     }
+    ],
+    "revision": "e3610c1806a909c9d922ace875a8a65866feb8860c69084ecf182dcd9fbdd829"
    },
    {
     "id": "S24",
@@ -8127,7 +8432,146 @@ window.STUDIO.push({
     "logline": "绒灯给冰箱里的小灯送去一张花瓣做的席子。门一关，她在黑暗里听了一会儿。跟自己换班的家伙根本没来。",
     "ending": "门开，小灯准时亮起。门合，准时熄灭。她在门外贴着胶条小声请教。您是怎么做到一躺下就睡着的？",
     "version": 1,
-    "revision": "c881c1e9580ee31e67bab585a9cc42376cd9fd8c8d5e72cad1f9ce88646a441e"
+    "beats": [
+     {
+      "sec": 3,
+      "action": "冰箱亮了。绒灯推着一张比自己大的花瓣，「夜班，换你歇。」"
+     },
+     {
+      "sec": 5,
+      "action": "门封条吸上。花瓣又弹回她脸上。她贴着门，听了半天，没有同事应声。"
+     },
+     {
+      "sec": 4,
+      "action": "门再开，灯亮。她把花瓣递进去。没等松手，门缝又黑了。"
+     },
+     {
+      "sec": 6,
+      "action": "绒灯只好把花瓣铺在门外。躺下，睁眼，翻身。她对着胶条轻声说，「请问，怎么能一躺下就睡着？」"
+     }
+    ],
+    "revision": "9a098330443f97fca48927ec490a64d75f50ae0b32667ba23bf401608425ca15"
+   },
+   {
+    "id": "S25",
+    "series": "WIND",
+    "cast": [
+     "P04"
+    ],
+    "title": "尾巴留给谁",
+    "logline": "三点钟，窗被推开了。夹生在红围巾上发现一根跳得很凶的线头。他不明白，为什么越把它往回拽，围巾就越短。",
+    "ending": "线头从他嘴边滑进厨房，他扑过去，一口咬紧围巾开线的地方。这回，跑出去的那一截只有巴掌长。",
+    "version": 1,
+    "beats": [
+     {
+      "sec": 4,
+      "action": "墙钟第三声。窗锁咔哒响。红围巾的流苏全往一边倒，只有一根直直朝窗里飞。"
+     },
+     {
+      "sec": 4,
+      "action": "夹生斜过去咬住线头，「归队。」他退后一步，织纹散了一排。"
+     },
+     {
+      "sec": 4,
+      "action": "再退一步，又少一排。他看看嘴边长出来的线，再看看空出来的绳子。"
+     },
+     {
+      "sec": 5,
+      "action": "他把夹口移到开线的那一针。线头绷断，断下来的半截飞进窗。他含混地补一句，「大头保住了。」"
+     }
+    ],
+    "revision": "ace6b3bedaca1c557ca5924a5ca732a287028de8a385cff6a23a93d489516c66"
+   },
+   {
+    "id": "S26",
+    "series": "WIND",
+    "cast": [
+     "F05"
+    ],
+    "title": "红色的河",
+    "logline": "三点钟的第一阵风带着一根红毛线贴上玻璃。呵气第一次看见一条不用自己画就有的路。她赶紧沿着它游。",
+    "ending": "毛线滑下去，露出她刚才绕出的水路，几乎碰上了自己的尾巴。她倒回来，用尾泡把最后那一点接上。",
+    "version": 1,
+    "beats": [
+     {
+      "sec": 3,
+      "action": "三声钟刚落，窗锁响了。呵气的尾泡被一缕红影遮了一下。"
+     },
+     {
+      "sec": 4,
+      "action": "红线黏成一条弯河。她把半边身子往上搭，「从这儿……」"
+     },
+     {
+      "sec": 5,
+      "action": "她边游边回头等那颗跟不上的尾泡。快到线头时，整条红河向下滑走了。"
+     },
+     {
+      "sec": 5,
+      "action": "眼前只剩玻璃上自己的路线。还差一指宽。她松开尾巴，让最后一颗泡正好把两头接上。"
+     }
+    ],
+    "revision": "637d4bfa8c6dc87b83980e5658ce2384a6795ca6253de254e6290a883355410c"
+   },
+   {
+    "id": "S27",
+    "series": "WIND",
+    "cast": [
+     "D03"
+    ],
+    "title": "冲线练习",
+    "logline": "窗锁咔哒一响，红毛线从上面飘下来。踏踏已经摆好了冲过终点时的表情，偏偏想不起来从哪里起跑。",
+    "ending": "他正一步步向后量跑道，风把红线吹过了他的胸口。踏踏低头，冲那根线鼓了鼓掌。第一名，终点。",
+    "version": 1,
+    "beats": [
+     {
+      "sec": 3,
+      "action": "钟响，咔哒。头顶飘下来一条红线，恰好横过踏踏的胸口那么高。"
+     },
+     {
+      "sec": 3,
+      "action": "他咧嘴、挺胸、张开小翅膀。停在这一刻，往后瞟了一眼。"
+     },
+     {
+      "sec": 5,
+      "action": "「各就各位。」他倒着小碎步往后数。正要蹬地，风把软软的线推上胸口。"
+     },
+     {
+      "sec": 5,
+      "action": "低头。双脚还在原地，线已经过了他。两片翅膀慢慢拍两下。「第一名，终点。」"
+     }
+    ],
+    "revision": "104584da817de6d9de54d7899033fffdc4196ec00f49b1519431199f56c18491"
+   },
+   {
+    "id": "S28",
+    "series": "WIND",
+    "cast": [
+     "G07",
+     "N02"
+    ],
+    "title": "快捷方式",
+    "logline": "反面趴在橱柜底下，把落地的红毛线摆成一条从这里到门口的近路。逗号慢悠悠走到第一个弯，陷入沉思。",
+    "ending": "逗号把短短的线头盘好放上架子。反面问他去哪儿。他说，有人丢了一条路，我送回去。",
+    "version": 1,
+    "beats": [
+     {
+      "sec": 3,
+      "action": "三声钟过去有一会儿了。反面从柜底探头，勾住滚到面前的一截红线。"
+     },
+     {
+      "sec": 4,
+      "action": "尾巴一甩，红线越过一摊水，正好接到门口。「抄近道，走这儿。」"
+     },
+     {
+      "sec": 6,
+      "action": "逗号走到第一个弯，就停了。两只眼睛沿着线各看一遍。「有地址吗？」"
+     },
+     {
+      "sec": 6,
+      "action": "反面用尾尖将线盘上货架。逗号掉头往晾绳走。「有人丢了一条路。我送回去。」"
+     }
+    ],
+    "revision": "00d1562d7891c203a19dd647363d92a19e3ef0866b5c2bc96364c23cb8a122ae"
    }
   ],
   "performances": {
@@ -8151,6 +8595,11 @@ window.STUDIO.push({
      "panel": "E09-03",
      "label": "追一盏灯",
      "direction": "嘴先喊，人后到。让伸出去的手悬在刚好够不着的地方。"
+    },
+    {
+     "panel": "E12-04",
+     "label": "给自己交班",
+     "direction": "手贴着领毛，别鞠太深。上眼皮落到底以后，触角再弯，嘴角只翘起一点。"
     }
    ],
    "N02": [

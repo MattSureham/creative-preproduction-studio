@@ -77,7 +77,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 87,
+  "count": 93,
   "attempts": [
     {
       "no": 1,
@@ -2941,6 +2941,210 @@
       "bytes": 2287306,
       "returned_at": "2026-12-29T09:39:02Z",
       "verified_at": "2026-12-29T09:39:02.420326Z"
+    },
+    {
+      "no": 88,
+      "item": "V12-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:39:45.943016Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Design a reusable EMPTY surface, for an original night sequence on top of an unlit screen. Image 1 shows the established honey oak windowsill and mint lamp. Image 2 gives the night palette and scale only; DO NOT include the character. In the foreground rests ONE oversized simple generic smartphone, lying perfectly flat on the wood with its screen OFF, entirely black glass mirror reflecting subtle far city lights and the window mullion, thin brushed copper edge and rounded corners, no buttons on top, no branding, no charger, no interface. Most of the dark surface is clean pure ink blue with very subtle reflected light, a tiny dust mote or two. Macro oblique view from a height of 3 centimeters from the sill, close to the near corner, its long edge recedes toward frame right. A creamy mint lamp base well beyond the phone at the far left in very soft focus is completely UNLIT. Deep, beautifully serene luminous blue hour. All artificial room lights turned OFF, skyglow mixed with honey light from a distant streetlamp. ONLY a prop image. No characters, insects, animals, people or figures even as reflections. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/V01-01-v01.png",
+        "originals/E01-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V12-01-v01.png",
+      "sha256": "314b537891198943061adee92aa86a412631574c19cb449eeee7da7e55e8827b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1716053,
+      "returned_at": "2026-12-29T09:40:40Z",
+      "verified_at": "2026-12-29T09:40:40.213705Z"
+    },
+    {
+      "no": 89,
+      "item": "M01-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:40:45.520247Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. NEW pose for animation reference. Show her in a REAR 3/4 STANDING pose facing AWAY towards the RIGHT, body bent slightly forward and her neck twisted to turn her face back and DOWN to the LEFT to inspect something on the floor just behind one heel. She has stopped in mid-step on one foot with the other foot suspended a centimeter forward, looking very suspicious: one eyebrow arched on the little ivory face, one eye narrow in profile, lips pursed into a tiny circle. Two hands near her chest. The two broad mauve-pink cape wings belong on the BACK as in image 2, embroidered-looking pale crescent in the fluff of each. Nearest wing visible in full, other partly hidden. Raised just enough to make the silhouette of the feet visible. No extra wings. Two curling wine-colored feather antennae, one bending backwards in curiosity. Indirect cool blue moonlight with an amber edge catching the antenna hairs, on matte pale blue studio floor without reflection, soft pool of light, no objects. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/M01-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/M01-04-v01.png",
+      "sha256": "e0c0db4d11c5b8b6c1d9e94e590e49eccbf8c90de3399388a7d572ba5879984e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2294612,
+      "returned_at": "2026-12-29T09:41:23Z",
+      "verified_at": "2026-12-29T09:41:23.810400Z"
+    },
+    {
+      "no": 90,
+      "item": "E12-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:41:43.815661Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Cinematic mystery detail shot, VERY tight macro framing of the FEET and their REFLECTION ONLY. Image 1 shows the backs of the two dusty rose velvet wings hanging like a cape with one lemon cream crescent on each wing. Image 2 provides the same character's two tiny soft brown boot-shaped feet. Image 3 is the stage: black mirror glass of the large dormant copper-edged phone lying perfectly flat on a wooden sill at night. She is STANDING on this horizontal black glass. Foreground: on the dark indigo glass just below the two brown boots, we see TWO small soft luminous pale-gold CRESCENT shapes next to each other. They are the reflection of the two markings on the robe-like wings above them, as in image 1. Hints of dark burgundy reflection around them. Not lightbulbs or screen graphics. Background: her actual TWO little boot-shaped brown feet, one just raised, and just the very low fuzzy bottom edges of two pink wings. The rest of her including the actual markings, face and head are cropped out ABOVE THE UPPER EDGE. Faint warm hint of the copper phone rim on the bottom edge. Dominant atmospheric dark negative space and a luminous pale yellow pair of reflected moons as visual focus. Very shallow depth of field, moody blue night with mauve edge light, believable contact and optical reflections; no visible stars, no lamp or other lights on screen. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-03-v01.png",
+        "originals/M01-01-v01.png",
+        "originals/V12-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E12-01-v01.png",
+      "sha256": "07717b127fbdffd853b69f853b1b1398344c2f92376e2f554787d110295d2ffa",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1947810,
+      "returned_at": "2026-12-29T09:42:16Z",
+      "verified_at": "2026-12-29T09:42:16.866594Z"
+    },
+    {
+      "no": 91,
+      "item": "E12-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:42:38.987435Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is the established original velvet moth character frozen in a suspicious LOOKING-BACK pose. Retain it, including two heavy amber eyes, two curly plum feather antennae, two brown mittens, one raised foot and the other on the ground, one moon on each of her TWO folded wings, and the long yellow ruff. Image 2 confirms her facial features. Stage this original character on the middle of the dormant phone screen in image 3 on the window sill at night, in the same light and colors as the detail shot image 4. This is a wider NEW SAME SCENE from a higher angle. Full body three-quarter view, heading right then suddenly turning over her shoulder to look down LEFT at the dark screen behind her as if someone was following her. The two pale cream crescent marks on her dusty rose wings catch street light. Show a hint of her faint upside-down reflection, dark and blurred in the horizontal black glass just below her feet. Keep the entire optical reflection ON THE GLASS only, fade it out as it approaches the near edge of the phone. A thin copper rim of phone runs diagonally at bottom left. The screen is OFF at all times. Her small mouth is pursed in surprise, one brow sharply up. Strong cool moon blue, rich cherry with a trace of honey rim light. A few distant house lights in soft focus outside the window, far left a blurry unlit mint lamp. No other source of light on the screen, no icons, objects or graphics. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-04-v01.png",
+        "originals/M01-01-v01.png",
+        "originals/V12-01-v01.png",
+        "originals/E12-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E12-02-v01.png",
+      "sha256": "17d9807257fbebdb81bade3b05681130d1d484dc5e00b06b5bea2c04f01ad571",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2070863,
+      "returned_at": "2026-12-29T09:43:16Z",
+      "verified_at": "2026-12-29T09:43:16.797129Z"
+    },
+    {
+      "no": 92,
+      "item": "E12-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:43:55.814615Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Use image 1 exactly for the character's BACK VIEW. She is a tiny fuzzy moth. This is the visual reveal of what we saw in image 3. A little character STANDING on top of the horizontal dormant black screen of image 2. Image 4 gives the night light. New camera directly behind her looking slightly down at her back and its matching INVERTED reflection on the polished horizontal black glass. Perfectly symmetrical, centered, wider than before. In TOP HALF a full back view of one tiny original moth exactly as in image 1, two curled burgundy fronds, yellow ruff, two velvet pink cape wings hanging CLOSED so close that they meet in the middle, cream crescent patch on each wing, two dark brown boots on the screen. Absolutely no face. Her feet touch the glass at about 58% down the picture. In LOWER HALF, exactly under her, show the darkened, slightly softened UPSIDE DOWN reflection of her boots and her pink wings, including the SAME TWO bright cream moon shaped markings in matching location. It is enough that only feet, wings and moon markings are visible in the reflection. Camera composition lets the reader compare the real marks and their mirror image. Never an upright second figure. One moth, one dim reflection directly UNDER her. Phone copper rim across very bottom, softest blue hour night window and warm streetlight bokeh high behind her. No moon or other source of light in screen. Screen completely OFF. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-03-v01.png",
+        "originals/V12-01-v01.png",
+        "originals/E12-01-v01.png",
+        "originals/E12-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E12-03-v01.png",
+      "sha256": "048d54c7d175efad3557fb3c39debf77be9645e71fc786030e9127c7451c5333",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1978220,
+      "returned_at": "2026-12-29T09:44:53Z",
+      "verified_at": "2026-12-29T09:44:53.304877Z"
+    },
+    {
+      "no": 93,
+      "item": "E12-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T09:44:59.605066Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Keep the EXACT rosy moth character from image 1: ivory velvet face, arched brows, heavy upper lids, amber irises, a large fluffy lemon ruff, dusty rose cape-like wings with one cream crescent each, two dark burgundy fern antennae with curled tips, two brown mittens and two brown boot feet. Preserve the specific face proportions and haughty chin. Image 2 shows the scene and palette, image 3 the night location and the small mothy-scale copper-edged surface underfoot. New emotional CLOSE PORTRAIT looking at her from the FRONT, with her eyes fully closed, the tiniest peaceful, amused smile, no longer stern. She presses ONE fuzzy mitten flat against her luminous soft yellow ruff like an oath and bows her ivory velvet chin gently into its downy feathers as if bidding herself goodnight. Her plush dark frond antennae droop low in graceful arcs to either side of her head, include both delicate curled tips within the frame. Shoulders relax, wings closed BEHIND, visible soft rose edges only. Frame intimately from her tummy up, no need to show her legs or floor. The dark blue of the night with out-of-focus golden lights softly visible through the window, light from the left catching her fur, matching image 2. Eyes gently closed with defined lashes, no tears. No bright phone or symbols, no props in hands. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png",
+        "originals/E12-02-v01.png",
+        "originals/V12-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E12-04-v01.png",
+      "sha256": "8befa1dbc0833130dc1bf041ebf495e107b689fb73a36ad35f183f332e198749",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2702321,
+      "returned_at": "2026-12-29T09:46:17Z",
+      "verified_at": "2026-12-29T09:46:17.383180Z"
     }
   ],
   "completed": [
@@ -3029,7 +3233,13 @@
     "E11-02",
     "E11-03",
     "E11-02_r2",
-    "E11-04"
+    "E11-04",
+    "V12-01",
+    "M01-04",
+    "E12-01",
+    "E12-02",
+    "E12-03",
+    "E12-04"
   ],
   "plan": {
     "M01-01": {
@@ -4377,6 +4587,72 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E12-01": {
+      "refs": [
+        "M01-03",
+        "M01-01",
+        "V12-01"
+      ],
+      "input_sha256": "8831cfa6ee2c582bc12312f4b86dd44723b77a932d1312271b55e2683a9a47fa",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E12-02": {
+      "refs": [
+        "M01-04",
+        "M01-01",
+        "V12-01",
+        "E12-01"
+      ],
+      "input_sha256": "6859c7e368119da4635d96a37dcf4f4a25179cbc94518ea7a12f73dbee475176",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E12-03": {
+      "refs": [
+        "M01-03",
+        "V12-01",
+        "E12-01",
+        "E12-02"
+      ],
+      "input_sha256": "c7b07594ef89ca5577aa52a642fca3a41a6e0f4cfbf8fc8371dcd79ef320cb31",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E12-04": {
+      "refs": [
+        "M01-01",
+        "E12-02",
+        "V12-01"
+      ],
+      "input_sha256": "39903faf8e30086826f1abbe05ebdc117beadcd75dc564feab5a169187534c8f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -4391,17 +4667,16 @@
     "E08 得再近一点 · 4 格连续性复核",
     "E09 这盏灯会跑 · 8 格连续性复核",
     "E10 空车回去 · 8 格连续性复核",
-    "E11 稍息 · 4 格连续性复核"
+    "E11 稍息 · 4 格连续性复核",
+    "E12 熄灯以后 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T09:39:36.603886Z",
+  "last_check": "2026-12-29T09:46:50.910156Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "V12-01",
     "V13-01",
-    "P04-03",
-    "M01-04"
+    "P04-03"
   ],
   "current": "待选下一项"
 }
