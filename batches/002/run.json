@@ -57,7 +57,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 30,
+  "count": 36,
   "attempts": [
     {
       "no": 1,
@@ -1025,6 +1025,205 @@
       "bytes": 2365311,
       "returned_at": "2026-12-29T08:01:27Z",
       "verified_at": "2026-12-29T08:01:27.595547Z"
+    },
+    {
+      "no": 31,
+      "item": "F05-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:01:51.721263Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Now an overcast cool-grey MORNING hero reference of the FULL silhouette viewed from ABOVE AND ALMOST BEHIND as she does a graceful banking turn to the RIGHT, over wet glass. The thin ribbon tail trails DOWN-LEFT. Face and leading edge point upper RIGHT. The wing nearest the camera is just curling inward, the far one is stretched. Show the tail joining the back anatomically clearly: one fluid surface. Pale ripples from the two fin tips. Subdued teal morning, condensation and very soft fog through the window, luminous orange drop at the TAIL TIP only is the ONE vivid warm point. No sun. Asymmetrical shape full of life, beautiful rain refraction and movement. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/F05-02-v01.png",
+      "sha256": "93301da8eeebe9f29f6dbc8de77f7adc824b7498a928d4c28143e60bd588c8cc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2433578,
+      "returned_at": "2026-12-29T08:03:14Z",
+      "verified_at": "2026-12-29T08:03:14.465896Z"
+    },
+    {
+      "no": 32,
+      "item": "V05-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:03:28.325794Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 provides ONLY the design of the big yellow sunflower, warm wood and white window. A REVERSE ANGLE in a new scene from the INSIDE of this kitchen looking out towards the garden in the cool pale mint morning. A macro miniature lens, head-on to a simple sheet of lightly dew-speckled window glass, a narrow vertical border of white-painted timber along far LEFT. Immediately outside the pane, a single splendid fully open golden SUNFLOWER, warm umber seed center with large plump golden petals, facing us straight on, slightly off to frame RIGHT, about 45 percent of frame width. One green stem descends out the lower edge. A few clear raindrops on the pane. Defocused pale sage porch railing behind the flower at bottom, a quiet milky dawn sky and soft green tree bokeh. Character-free reusable set for an animated film. No flower pot visible. NO SNAIL, NO eyes or face or creature, no rack, no other subject, flower and window only. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E02-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V05-01-v01.png",
+      "sha256": "5f925bd6b38ddab411c3f0c73673d14395657cfe126c5563b624bc3886743e51",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2560030,
+      "returned_at": "2026-12-29T08:06:56Z",
+      "verified_at": "2026-12-29T08:06:56.863957Z"
+    },
+    {
+      "no": 33,
+      "item": "E05-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:07:43.615980Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 2 is the same character swimming toward the RIGHT and our overcast lighting. Image 3 is the scene for spatial context only; BEFORE that visibility, the WINDOW IS NOW OPAQUE WITH STEAM. Opening shot of a wordless story. Our sweet translucent water manta hovers in the LEFT HALF, head angled right, her full silhouette and trailing glowing tail visible. She studies a mysterious fuzzy pale mango-yellow circular smudge behind the foggy pane to the RIGHT. Curious quizzical expression, tiny pursed mouth and two dark blue eye arcs, one raised like a question. Behind her: grey mint pastel opaque steamy condensation, extremely dense milky mist, surface of a bathroom mirror after a shower with countless tiny bright droplets, shallow depth. A very narrow edge of a white wooden window frame far left. The yellow shape is very DIFFUSE, should be visually unidentifiable, no legible sunflower or petals yet. Clear dramatic directional morning rim light on her, clean high contrast magic against the soft cloudy plane. No humans or drawn lines. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/F05-02-v01.png",
+        "originals/V05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E05-01-v01.png",
+      "sha256": "81d2b76afa32faa2d75aabb850e0b3acf4b036a607f6e6ed2fcb893d18e8af09",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2885051,
+      "returned_at": "2026-12-29T08:09:35Z",
+      "verified_at": "2026-12-29T08:09:35.868200Z"
+    },
+    {
+      "no": 34,
+      "item": "E05-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:10:00.689902Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 2 establishes the fogged window pane and fuzzy yellow shape beyond. New energetic action: she has just swooped across the TOP of the yellow smudge and is skating DOWN along the RIGHT, smiling with two curved eye slits like image 1, her fluid wings banking. As she banks, she is WIPING THE STEAM OFF with her wide back and leaving a great WIDE CRESCENT SWIPE of clear GLASS in the fog behind her. It is very important to see the GREAT ARC of crystal clear glass, going from mid-left upward and over the top of the foggy yellow spot, around and ending behind her at right. Through the clean very wet glass of that arc only, we see spring green leaves and little sun bokeh in focus. The rest of this pane is densely milky opaque steamy condensation with rain drops, like image 2. Keep the smudge a blurry soft yellow patch with no fine details, still in the middle of fog. The character is about a third of frame, fully visible near lower right, her tail follows her and curves up to her left. Wide shot. No white lines or solid rings. Mist has been rubbed away only on the crescent path of her body. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/E05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E05-02-v01.png",
+      "sha256": "8ed7c9c4b7c32bffceb6a227ace358cb07baca16fe4164f3618b654dbac64e1e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 3033935,
+      "returned_at": "2026-12-29T08:10:59Z",
+      "verified_at": "2026-12-29T08:10:59.727903Z"
+    },
+    {
+      "no": 35,
+      "item": "E05-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:13:35.004629Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Images 2 and 3 are previous shots of the same dewy, steamed-up pane. She has finished wiping a ROUND PEEPHOLE in the steam by swimming on it. NEW COMPOSITION. A close and intimate view from INSIDE, head-on to this milky mint fogged-up window. To the RIGHT of center is just one small roughly ROUND TRANSPARENT SPOT in the steam like a little palm-sized window about 35% of frame width, its damp irregular edge beaded with pushed-aside droplets. No border or frame, the glass itself has not broken. Only in that clear spot we see the green bokeh and rich sunlight outside, with JUST THE TIP OF ONE yellow flower petal barely entering the lower right of this clear spot. All steam is otherwise opaque. Our translucent little character occupies the left half and leans in VERY CLOSE to the edge of her clear patch of glass. Show her in a distinct 3/4 SIDE profile facing RIGHT and peeking with one curious wide navy oval eye and tiny o-shaped mouth, fins pulled in, tail curling underneath, orange bubble safely inside the picture. White wood at far left, soft blue steam. Do NOT show an entire flower, just ONE small yellow petal at the EDGE. A moment of suspense. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/E05-01-v01.png",
+        "originals/E05-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E05-03-v01.png",
+      "sha256": "210c1e5a835ec41f3399c75bae04ce21b2e40070a9d3fe92b8a3f430f7ae4eed",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2718301,
+      "returned_at": "2026-12-29T08:15:32Z",
+      "verified_at": "2026-12-29T08:15:32.613318Z"
+    },
+    {
+      "no": 36,
+      "item": "E05-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:15:40.110449Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. Image 2 is the peek-through spot she wiped in the foggy glass. Image 3 is the sunflower's exact design and color OUTSIDE THE WINDOW. New reveal shot. The same clear round patch on the right side of the opaque steamy mint window glass is completely filled NOW by the enormous bright smiling COLOR of a single SUNFLOWER gently pressed to the far side of the pane by the wind. One natural round warm umber seed head ringed by vivid lemon-gold petals, up VERY CLOSE as if peering back at us. This is an ordinary flower with absolutely NO face, eyes or human traits. The golden petals are only clear through the damp round patch; the rest disappears into fog. Tiny crystal dew around the edge. Our original water creature is on the LEFT of that circle, facing the sunflower, instantly throwing her two delicate aqua fins up in an astonished joyful laugh with TWO HAPPY CURVED NAVY EYES like image 1 and a laughing mouth. Her single long tail curls around lower left, one orange orb at its very tip, her whole silhouette in frame. Magical bright yellow sunlight in the fog, glittering color caustics. A distinct visual punchline, the ordinary sunflower is bigger than our creature. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/F05-01-v01.png",
+        "originals/E05-03-v01.png",
+        "originals/V05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E05-04-v01.png",
+      "sha256": "64ae83615b56bec54de8a543de81e42f4c2ef44c2edb0317164342905aceddf3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 3095479,
+      "returned_at": "2026-12-29T08:16:53Z",
+      "verified_at": "2026-12-29T08:16:54.101110Z"
     }
   ],
   "completed": [
@@ -1057,7 +1256,13 @@
     "E04-01",
     "E04-02",
     "E04-03",
-    "E04-04"
+    "E04-04",
+    "F05-02",
+    "V05-01",
+    "E05-01",
+    "E05-02",
+    "E05-03",
+    "E05-04"
   ],
   "plan": {
     "M01-01": {
@@ -1542,6 +1747,69 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E05-01": {
+      "refs": [
+        "F05-01",
+        "F05-02",
+        "V05-01"
+      ],
+      "input_sha256": "64412e6a6d7ba3efa9db80190585a57c4accef5aee3a20750cbdb63eb37ca205",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E05-02": {
+      "refs": [
+        "F05-01",
+        "E05-01"
+      ],
+      "input_sha256": "4b03e44733b8a91809e2623cbd7bbd04f936b6051bf9731cc9c68f2f1c50a15d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E05-03": {
+      "refs": [
+        "F05-01",
+        "E05-01",
+        "E05-02"
+      ],
+      "input_sha256": "a9d34c4308e3232965aa7307d3e0b7daf760edbab81e150e994bf6d40a7d03fd",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E05-04": {
+      "refs": [
+        "F05-01",
+        "E05-03",
+        "V05-01"
+      ],
+      "input_sha256": "12881f003d0e0b2abebdd4bc8b9dc17006e19738fac527a4a300c0030620b84f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -1549,17 +1817,16 @@
     "E01 你先睡 · 4 格连续性复核",
     "E02 一站直达 · 4 格连续性复核",
     "E03 最后那位 · 4 格连续性复核",
-    "E04 明天那份 · 4 格连续性复核"
+    "E04 明天那份 · 4 格连续性复核",
+    "E05 借过一下 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T08:01:45.851296Z",
+  "last_check": "2026-12-29T08:17:09.031762Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
     "H06-02",
-    "F05-02",
-    "P04-02",
-    "V05-01"
+    "P04-02"
   ],
   "current": "待选下一项"
 }

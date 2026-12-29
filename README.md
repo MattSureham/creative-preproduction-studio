@@ -1,4 +1,23 @@
-# 潮声放映队
+# Creative Pre-production Studio
+
+从本地 [index.html](index.html) 进入审阅室，或在项目根目录执行 `open index.html`。右上角可切换两批独立作品。整份项目一起保留，图片、文字和审阅界面都能离线打开。
+
+## 002 · 窗沿小事
+
+人类不在家的时候，一公分也能走很久。
+
+| [绒灯 · 你先睡](batches/002/reader.html#E01-P01) | [逗号 · 一站直达](batches/002/reader.html#E02-P01) | [踏踏 · 最后那位](batches/002/reader.html#E03-P01) | [晚点 · 明天那份](batches/002/reader.html#E04-P01) |
+| --- | --- | --- | --- |
+| [![小蛾子给台灯接班](batches/002/originals/E01-02-v01.png)](batches/002/originals/E01-02-v01.png) | [![蜗牛带着盆栽穿过阵雨](batches/002/originals/E02-02-v01.png)](batches/002/originals/E02-02-v01.png) | [![领队鸭正给队尾发令](batches/002/originals/E03-02-v01.png)](batches/002/originals/E03-02-v01.png) | [![仓鼠压着脸等到半夜](batches/002/originals/E04-02-v01.png)](batches/002/originals/E04-02-v01.png) |
+
+- [连续阅读本](batches/002/reader.html) 包含已经画完的故事。每格一张无字原图，可以单独隐藏台词或按纸页打印。请在下载到本地的项目中打开 HTML。
+- [漫画审阅室](index.html#/002/home) 可以逐个角色、系列、单集、页、画格或原图提出意见。设定和故事提案也单独审阅。候选分支不会自动转为正式历史。
+- [制作与审阅说明](COMICS.md) 包含建批、隔离与挂接、续画和归档步骤。`python3 run.py check 002` 只读核验，`python3 run.py handoff 002 E02` 可导出分镜、独立字幕和引用记录。
+- 交付素材位于 [batches/002](batches/002/)。[分支设定与提案](batches/002/book.json)、[角色手册](batches/002/cast/)、[分镜](batches/002/stories/)、[逐图目检](batches/002/notes.json) 和[生成账本](batches/002/run.json) 分别保存。
+
+## 001 · 潮声放映队
+
+原有静帧预演保留在 [001 审片室](index.html#/001/home) 与[首辑封存快照](snapshots/001-review.html)。以下数量、命令和创作约定属于首辑。
 
 把整个工作目录放在一起，双击 [index.html](index.html)。在本机项目根目录也可以执行下面的命令。看图、阅读和审阅无需安装依赖，无需网络或本地服务器。
 
