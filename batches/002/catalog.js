@@ -97,7 +97,9 @@ window.STUDIO.push({
    "E11-02": "E11-02_r2",
    "E17-02": "E17-02_r2",
    "E17-04": "E17-04_r2",
-   "E10-02": "E10-02_r2"
+   "E10-02": "E10-02_r2",
+   "E14-08": "E14-08_r2",
+   "E07-01": "E07-01_r2"
   },
   "alternates": [
    "G07-01",
@@ -113,7 +115,9 @@ window.STUDIO.push({
    "E11-02",
    "E17-02",
    "E17-04",
-   "E10-02"
+   "E10-02",
+   "E14-08",
+   "E07-01"
   ],
   "featured": [
    "E09",
@@ -1998,7 +2002,7 @@ window.STUDIO.push({
    "direction": "把第一格的砖缝当成地图。反面朝右趴，右边实际通向水面。第三格转回人类的竖直方向。第四格留一拍等倒影显出来。",
    "highlight": "E07-01",
    "seconds": 17,
-   "quality": "按从左到右、从鼻尖到水面的路线读，开始以为是地面，第三格水龙头和白池把位置翻回来。第三格修正两只前脚，保留微距第一格掌后趾尖的遮挡。末格的窗格和云之间天空稍亮，运动时可加一道破开倒影的波纹，再听他说学游泳。",
+   "quality": "按从左到右、从鼻尖到水面的路线读，开始以为是地面，第三格水龙头和白池把位置翻回来。第一格近掌五枚趾垫分开，第三格也修正了两只前脚。末格的窗格和云之间天空稍亮，运动时可加一道破开倒影的波纹，再听他说学游泳。",
    "pair": {
     "shots": [
      2,
@@ -2063,10 +2067,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E07-01",
-      "sha256": "c5afa608a687b86c530aeccb660d13df4bd4652792d8349ab247b67fe64b8381"
+      "item": "E07-01_r2",
+      "sha256": "d7ac554a9462462f6033d36f85ffc74a7269f5fad957a594ff0739b70a38e1bc"
      },
-     "revision": "4373a1b0a97978914c773e4b50382d7c31462666c83e41f9e361f11bf4e58508"
+     "revision": "057a2cdf29e03bc4d13c82497ab0522c8c8cd6ce1dd2721b31f47e2c2ff4d7cb"
     },
     {
      "id": "E07-02",
@@ -2232,15 +2236,15 @@ window.STUDIO.push({
       "E07-04"
      ],
      "sources": [
-      "4373a1b0a97978914c773e4b50382d7c31462666c83e41f9e361f11bf4e58508",
+      "057a2cdf29e03bc4d13c82497ab0522c8c8cd6ce1dd2721b31f47e2c2ff4d7cb",
       "2aec75d81e09f1a43f4ed2af36ece577fc4f5561012e5cbb4f3e66f5db6a6d29",
       "9c2a7234ca066ffe766c829df6d3028c593a699c692ba26c74021dcc8875e39d",
       "5a3569b5e0a5125eff4a42bb335bffff94343690774845a303829079ea0892cb"
      ],
-     "revision": "10f7cab653179f4aa622927f5f83df984daa0caf65589c88fd354477911f7fe0"
+     "revision": "14e91697ba339f41d2c3b1243ad0494da118cce2bdb737df873b48d2402fac80"
     }
    ],
-   "revision": "fc17ca8f57ff2255a57d0bb925266a13be47c3e6d4a3205844851d3d44d59575"
+   "revision": "845f961d12689b1f42731d9c25588b9b51a535d3fdddc746e1b5913ee353decf"
   },
   {
    "id": "E08",
@@ -4295,7 +4299,7 @@ window.STUDIO.push({
    "direction": "前页的两位都像在认真做实验。翻页空隙里听到咔嚓，第二页先让读者自己数饼干。说「右边」时是晚点自己的右边，不可随意翻图。",
    "highlight": "E14-01",
    "seconds": 33,
-   "quality": "上页把八个孔看清楚，翻到第二页先静四秒，半块四孔，右边碎屑，再拉回钢钩。晚点的右颊始终在画左，额纹和深耳斑没反过来。两次抬爪要隔一拍才好笑。第二格背景罐子偏右，第五格尺盒略小，银钩过冲，刻度不能逐条接。末格指尖稍长。制作时以整饼两倍尺盒宽、断口一盒宽和腰侧条纹为准。",
+   "quality": "上页把八个孔看清楚，翻到第二页先静四秒，半块四孔，右边碎屑，再拉回钢钩。晚点的右颊始终在画左，额纹和深耳斑没反过来。两次抬爪隔一拍，末格改成和前一格相同的短爪轻拍空颊。第二格背景罐子偏右，第五格尺盒略小，银钩过冲，刻度不能逐条接。制作时以整饼两倍尺盒宽、断口一盒宽和腰侧条纹为准。",
    "pair": {
     "shots": [
      4,
@@ -4665,11 +4669,11 @@ window.STUDIO.push({
      ],
      "sec": 5,
      "purpose": "另一边还没有试过",
-     "composition": "同一机位拉开，另一爪点向耳斑下的空颊。那半块饼又露出来了",
+     "composition": "同一机位拉开，另一爪在深耳斑下面轻拍空颊。那半块饼又露出来了",
      "scale": "中近景",
      "angle": "正面略俯",
      "move": "慢退到能看见半块饼",
-     "action": "她点点另一边，等着领下一口。爪子停在空颊上",
+     "action": "她用并起来的爪尖拍一拍另一边，收住小爪等答复",
      "expression": "认真挑眼，门牙悄悄露出来",
      "emotion": "一本正经地讨价还价",
      "dialogue": [
@@ -4681,7 +4685,7 @@ window.STUDIO.push({
      ],
      "sound": "尺带在画外嗖一声收了回去",
      "match": "鼓颊仍在画左，画右小爪贴自己的空左颊。没再咬",
-     "entry": "指向对面耳斑",
+     "entry": "爪子移到空脸颊上，胡子上滑下来一粒屑",
      "exit": "半块仍在，先切黑",
      "version": 1,
      "story": "E14",
@@ -4698,10 +4702,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E14-08",
-      "sha256": "abffa05f8702f31ae41e04e184adf60ce50c9d6abaad5da206a9720ddec07d1d"
+      "item": "E14-08_r2",
+      "sha256": "339fe49ee2b949b67d2b66947cc69d909a46a7c3cf81baf764cf09a353531bc8"
      },
-     "revision": "2ae5eaac618de241b78d7c747c52421cd9ac221bf0fa072c76c6b63fcad8466a"
+     "revision": "aec97a510436fc146e007392b2d9651aca63180bb3225bbc9a47c3792192c05d"
     }
    ],
    "frames": [
@@ -4749,12 +4753,12 @@ window.STUDIO.push({
       "90b0b74a549062e884931a14d4d44b54287d71d721794a9d8f0bc0a779f27e3f",
       "4345eb454cd9e6ea3ebc1fb81538cbd1ba67d3ce1f78a432512d088cee3baf7c",
       "444cd1652c1773472a839c3fb1dff587864a500c7b3079dca49ca56b0a8ea93d",
-      "2ae5eaac618de241b78d7c747c52421cd9ac221bf0fa072c76c6b63fcad8466a"
+      "aec97a510436fc146e007392b2d9651aca63180bb3225bbc9a47c3792192c05d"
      ],
-     "revision": "3db197312348144c0a42eb616b6b3478934cf96c673e939ce58816cd1040cac4"
+     "revision": "91b1b542219f160a188714f6ec68e2eb0e21905e16fba9d2b9b4881788e15a50"
     }
    ],
-   "revision": "10efb5d89e95a74d56463fcfb04674d37067405c12d0e4d7bd7aa21033b83aba"
+   "revision": "17cb0509173855fdbaece8b3c7406b281bdfb670c0c18efcbf3deb2f4221a939"
   },
   {
    "id": "E15",
@@ -12607,6 +12611,88 @@ window.STUDIO.push({
    "revision": "50c09faf0c0f7d2118bdc26f1dd8815ca767bf292d753253665224f373c1e0ef",
    "version": 2,
    "target": "E10-02"
+  },
+  {
+   "no": 157,
+   "item": "E14-08_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:30:55.178692Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. ONE SMALL ANATOMICAL EDIT. The beautiful original hamster in image 1 is tapping her smaller cheek. The raised pink paw on the RIGHT OF THE PICTURE is accidentally drawn like a little human pointing hand. Replace ONLY this long pointing finger gesture with one TINY ROUND PINK HAMSTER PAW gently patting that SAME smaller cheek on the viewer's RIGHT. Pad turned inward. Show THREE very short plump little pink rounded fingertips placed right alongside each other like three little peas, all three touching that cheek together at once, just under her dark ear. NO isolated raised finger, no extended digits, no nails, no human hands. Use image 2 for the ideal size and shape of the tiny pink paw pads on this character, but that is a PREVIOUS frame where the big cheek was being patted, and now it must be the opposite paw patting the opposite, EMPTY cheek on screen RIGHT. Keep the paw on screen LEFT lowered as in image 1. Preserve everything else in image 1 precisely: same smile and skew tooth and fluffy whiskers with tiny crumbs, same impish eyes looking up, SAME exaggerated overfull cheek on viewer LEFT and smaller unfilled cheek below coffee brown ear on viewer RIGHT, identical tiny striped cream dwarf hamster body and two little feet on the counter, warm morning light. The HALF golden scalloped biscuit in lower left still has exactly FOUR little holes, broken edge on the right, with crumbs. Images 3-5 are only for fine details of paws and character identity. No seeds or extra biscuit. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+   "refs": [
+    "originals/E14-08-v01.png",
+    "originals/E14-07-v01.png",
+    "originals/H06-02-v01.png",
+    "originals/H06-04-v01.png",
+    "originals/H06-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-08-v02.png",
+   "sha256": "339fe49ee2b949b67d2b66947cc69d909a46a7c3cf81baf764cf09a353531bc8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2266467,
+   "returned_at": "2026-12-29T11:31:25Z",
+   "verified_at": "2026-12-29T11:31:26.055201Z",
+   "title": "重测 · 小爪拍一拍",
+   "observed": "画右的小指头收回了，三枚圆圆的粉爪尖并着轻拍空颊，和前一格托住鼓颊的左侧小爪同形。碎屑挂在胡子上，深耳、歪牙、四孔半饼和朝右的断口都没换边。",
+   "issue": "改选这版。指示的方向比单指稍弱，抬爪时要让人看清这边颊囊还空着。切出特写时让右边胡须上的饼屑落下。",
+   "revision": "339fe49ee2b949b67d2b66947cc69d909a46a7c3cf81baf764cf09a353531bc8",
+   "version": 2,
+   "target": "E14-08"
+  },
+  {
+   "no": 158,
+   "item": "E07-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:31:49.012000Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-edit. Edit IMAGE 1 in place. In the lower left foreground of image 1, four yellow discs are visible on the gecko's nearest front foot, one is hidden. Reveal the FIFTH so that there are exactly FIVE DISTINCT SUNFLOWER-YELLOW ROUNDED TOE PADS all on that ONE front foot. Edit that foot only, together with the corresponding reflection. Pull it a fraction down and to the right and turn the palm outward just enough so we see all five, as a splayed little fan with each toe lying flat on the tile, all five pads separate, side by side along a gentle arc. Make the five short lilac toes and their yellow tips slightly narrower to fit the same area. The five yellow tips must not overlap and should be evenly spaced. The outside pinkie is a bit smaller. No toes hidden, no extra limbs. Reference 2 shows the original design of this gecko viewed from above with its correct five toes per foot, and reference 3 only for the NUMBER and rounded shape of its pads. Do not add any other limbs. Keep the gecko's low peering expression, heavy sleepy eyelids, luminous golden eyes with two dark vertical pupils and tiny upturn of his mouth EXACTLY as in image 1. Same crop. Preserve the precise shape and size of that little mound of shimmering soap bubbles on the right, the polished mint tile with its soft reflection, the warm amber bokeh in upper left and soft-focus aqua background. Keep the 1:1 square full-bleed composition, polished tactile cinematic 3D cartoon style and exact light of image 1. No text, no frames, no lettering, no other objects, no captions, no watermark. One single frame.",
+   "refs": [
+    "originals/E07-01-v01.png",
+    "originals/G07-01-v02.png",
+    "originals/G07-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E07-01-v02.png",
+   "sha256": "d7ac554a9462462f6033d36f85ffc74a7269f5fad957a594ff0739b70a38e1bc",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1927594,
+   "returned_at": "2026-12-29T11:33:54Z",
+   "verified_at": "2026-12-29T11:33:54.386412Z",
+   "title": "微距修订 · 五趾着地",
+   "observed": "五枚黄色趾垫在同一排铺开，反光与掌尖逐一相接。远眼先抬、近眼半睁，下巴仍压得很低。",
+   "issue": "比旧图少了掌后突起的短影，趾干稍细；保留瓷砖上那条容易看成地平线的接缝。",
+   "revision": "d7ac554a9462462f6033d36f85ffc74a7269f5fad957a594ff0739b70a38e1bc",
+   "version": 2,
+   "target": "E07-01"
   }
  ],
  "clock": {
@@ -12618,7 +12704,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 156,
+ "requests": 158,
  "limit": 160,
  "pending": [
   {
@@ -13019,10 +13105,10 @@ window.STUDIO.push({
     "description": "白色洗碗泡沫。细泡密，外缘三四个大泡反出虹光，巴掌从底下一托就会散。",
     "version": 1,
     "guides": [
-     "E07-01",
+     "E07-01_r2",
      "E07-02"
     ],
-    "revision": "f10231679ad54ba76abcd28311e301247cd77d4b493fde3c2a984eac2408473e"
+    "revision": "ec6f59cb07f64611a3e2f4674fbf212449412f25311bce52b1b6edab1eeea073"
    },
    {
     "id": "V08",
@@ -13777,7 +13863,7 @@ window.STUDIO.push({
     {
      "panel": "E14-08",
      "label": "还有一边",
-     "direction": "举起空颊那边的爪子，抬眉问人。另一边的眼睛仍被储粮顶住，不能跟着睁开。"
+     "direction": "三枚短爪尖一起轻拍空脸颊，抬眉问人。另一边的眼睛仍被储粮顶住，不能跟着睁开。"
     },
     {
      "panel": "E20-03",
@@ -13838,7 +13924,7 @@ window.STUDIO.push({
     {
      "panel": "E07-01",
      "label": "贴地偷瞧",
-     "direction": "下巴几乎蹭到釉面，只抬远侧的眼睑。用到轮廓时另查完全展开的五趾。"
+     "direction": "下巴几乎蹭到釉面，只抬远侧的眼睑。前掌铺平，五枚黄趾垫紧贴倒影。"
     },
     {
      "panel": "E07-02",
