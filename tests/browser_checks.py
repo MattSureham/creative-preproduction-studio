@@ -128,6 +128,9 @@ def inspect_real(browser, entry):
                 tracks.add(t["id"])
                 if len(real) > 1:
                     assert page.locator(".variants .picture").count() == len(real)
+                    assert page.locator(".variants .picture").evaluate_all(
+                        "els=>els.map(el=>el.dataset.val)"
+                    ) == [i["item"] for i in real]
             else:
                 assert page.locator(".scriptOnly").count() == 1
             if t.get("study") and any(i["item"] == t["study"]["item"] for i in d["images"]):
@@ -156,6 +159,7 @@ def inspect_real(browser, entry):
         "els=>els.map(e=>e.getAttribute('href'))"
     )
     checked = 0
+    by_file = {i["file"]: i["item"] for i in d["images"]}
     for i in d["images"]:
         page.locator(f'.ledger [data-do="source"][data-val="{i["item"]}"]').click()
         page.wait_for_selector("#modal[open] .source[open]")
@@ -165,7 +169,16 @@ def inspect_real(browser, entry):
         ) == [i["width"], i["height"]]
         assert page.locator("#modal .source pre").first.inner_text() == i["sha256"]
         assert page.locator("#modal .source pre").last.text_content() == i["prompt"]
-        assert page.locator("#modal .source button[data-do=zoom]").count() == len(i["refs"])
+        assert page.locator("#modal .source button[data-do=zoom]").evaluate_all(
+            "els=>els.map(el=>el.dataset.val)"
+        ) == [by_file[ref] for ref in i["refs"]]
+        owner, n = i["target"].rsplit("-", 1)
+        address = (
+            f"cast/{owner}"
+            if any(c["id"] == owner for c in d["cast"])
+            else f"shots/{owner}/{int(n)}"
+        )
+        assert page.locator("#modal .source .links a").get_attribute("href") == "#/001/" + address
         assert page.locator("#modal .reviewBtn").get_attribute("class").endswith("state0")
         links += page.locator('#modal a[href]:not([href^="#"])').evaluate_all(
             "els=>els.map(e=>e.getAttribute('href'))"
@@ -201,6 +214,7 @@ def inspect_real(browser, entry):
             "story/C",
             "script/B",
             "shots/A/1",
+            "shots/B/18",
             "shots/C/10",
             "proof",
             "shelf",
