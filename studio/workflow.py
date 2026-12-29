@@ -407,6 +407,7 @@ def reviewed_versions(folder, path):
                     for i in data["images"]
                     if kind in ("place", "prop") and i["target"].startswith(obj["id"] + "-")
                 ]
+                edges = list(dict.fromkeys(edges + obj.get("guides", [])))
                 register(kind, obj["id"], obj, edges)
     byfile = {i["file"]: i["item"] for i in data["images"]}
     imgs = {i["item"]: i for i in data["images"]}

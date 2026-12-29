@@ -68,6 +68,9 @@ def parser():
     q = add("close", "收束并保护批次。无人工审阅动作")
     q.add_argument("result", choices=["COMPLETE", "PARTIAL", "BLOCKED"])
     q.add_argument("reason")
+    q = add("handoff", "生成单集分镜表、节奏字幕和引用清单")
+    q.add_argument("episode")
+    q.add_argument("--media", action="store_true", help="带入入选画格及其上游实际参考原件")
     add("canon", "从人工审阅单提取明确指定的正式设定和资产").add_argument("review", type=Path)
     add("archive", "仅按人工导出审阅单打包已归档版本及引用").add_argument("review", type=Path)
     return p
@@ -167,6 +170,10 @@ def main(argv=None):
     elif a.cmd == "close":
         close(folder, a.result, a.reason)
         output(status(folder))
+    elif a.cmd == "handoff":
+        from handoff import handoff
+
+        print(handoff(folder, a.episode, a.media).relative_to(ROOT))
     elif a.cmd == "canon":
         print(canonical_manifest(folder, a.review).relative_to(ROOT))
     elif a.cmd == "archive":

@@ -1,0 +1,204 @@
+"""只读提取单集视频交接资料。字幕为试排节奏，不代表录音或已制作视频。"""
+
+import csv
+import html
+import io
+import json
+import zipfile
+
+from catalog import build, digest, require
+from dispatch import ROOT, check_id
+from workflow import verify_seal
+
+
+def ms(time):
+    sec, part = divmod(time, 1000)
+    minute, sec = divmod(sec, 60)
+    hour, minute = divmod(minute, 60)
+    return f"{hour:02d}:{minute:02d}:{sec:02d}.{part:03d}"
+
+
+def materials(data, eid):
+    """沿实际引用查回上游，文字、字幕和画格分开，排除其他候选版本。"""
+    book = data["book"]
+    story = next((s for s in data["stories"] if s["id"] == eid), None)
+    require(story and story.get("quality"), "请选择已完成目检的单集")
+    images = {i["item"]: i for i in data["images"]}
+    bypath = {i["file"]: i["item"] for i in images.values()}
+    assets = {}
+
+    def collect(key):
+        if key in assets:
+            return
+        require(key in images, "缺少原图 " + key)
+        assets[key] = image = images[key]
+        for source in image["refs"]:
+            collect(bypath[source])
+
+    cast = {c["id"]: c for c in data["cast"] if c["id"] in story["cast"]}
+    names = {k: v["name"] for k, v in cast.items()}
+    names.update({"旁白": "旁白", "声": "音效"})
+    rows = io.StringIO(newline="")
+    out = csv.writer(rows)
+    out.writerow(
+        [
+            "画格",
+            "页",
+            "页内序",
+            "入点",
+            "出点",
+            "首帧",
+            "止帧（不含）",
+            "秒",
+            "出镜",
+            "环境",
+            "道具",
+            "目的",
+            "构图",
+            "景别",
+            "机位",
+            "运镜",
+            "动作",
+            "表情",
+            "情绪",
+            "台词",
+            "环境声",
+            "连续性",
+            "起帧",
+            "尾帧",
+            "排版原图",
+            "SHA256",
+            "直接引用",
+        ]
+    )
+    locations = {x["id"]: x for x in book["sets"] if x["id"] in story["settings"]}
+    props = {x["id"]: x for x in book["props"] if x["id"] in story["props"]}
+    cues = ["WEBVTT", "", "NOTE 试排节奏，非实录。同格多句均分时长。", ""]
+    timeline = []
+    fps = story["fps"]
+    for t in story["shots"]:
+        key = t["art"]["item"]
+        collect(key)
+        image = images[key]
+        start = t["start"]
+        end = start + t["sec"]
+        lines = []
+        for n, line in enumerate(t["dialogue"]):
+            name = names[line["speaker"]] + ("·心声" if line["kind"] == "独白" else "")
+            text = name + "　" + line["text"]
+            lines.append(text)
+            span = t["sec"] * 1000
+            count = len(t["dialogue"])
+            a = start * 1000 + span * n // count
+            b = start * 1000 + span * (n + 1) // count
+            cues.extend(
+                [
+                    t["id"] + "-" + str(n + 1),
+                    ms(a) + " --> " + ms(b),
+                    html.escape(text, quote=False),
+                    "",
+                ]
+            )
+        refs = [bypath[k] for k in image["refs"]]
+        timeline.append(
+            dict(
+                panel=t["id"],
+                startFrame=start * fps,
+                endFrameExclusive=end * fps,
+                image=key,
+                inputs=refs,
+            )
+        )
+        row = [
+            t["id"],
+            t["page"],
+            t["cell"],
+            ms(start * 1000),
+            ms(end * 1000),
+            start * fps,
+            end * fps,
+            t["sec"],
+            "、".join(names[k] for k in t["cast"]),
+            locations[t["set"]]["name"],
+            "、".join(props[q]["name"] for q in t["props"]),
+            *[
+                t[k]
+                for k in "purpose composition scale angle move action expression emotion".split()
+            ],
+            " / ".join(lines),
+            t["sound"],
+            t["match"],
+            t["entry"],
+            t["exit"],
+            image["file"],
+            image["sha256"],
+            " ".join(refs),
+        ]
+        # 表格中的自由文本按字面量导出。
+        out.writerow(
+            [
+                "'" + x if isinstance(x, str) and x.lstrip().startswith(("=", "+", "-", "@")) else x
+                for x in row
+            ]
+        )
+    spec = dict(
+        batch=data["batch"],
+        context=data["project"]["comic"],
+        review="AWAITING_HUMAN_REVIEW",
+        purpose="每格是可扩展的关键帧。帧号从 0 起，区间含首不含尾。字幕只作节奏建议。未制作音视频。",
+        production=book["production"],
+        style=book["style"],
+        cast=cast,
+        settings=locations,
+        props=props,
+        story=story,
+        timeline=timeline,
+        assets=assets,
+    )
+    return spec, rows.getvalue().encode("utf-8-sig"), ("\n".join(cues) + "\n").encode("utf-8")
+
+
+def handoff(folder, eid, media=False, root=ROOT):
+    if (folder / "sealed.json").exists():
+        verify_seal(folder)
+    data = build(folder, full=True)
+    require("book" in data, "只适用于漫画批次")
+    spec, csv_data, subtitles = materials(data, check_id(eid))
+    spec["mediaIncluded"] = media
+    spec["sourceRoot"] = "." if media else "../../../batches/" + folder.name
+    entries = {
+        "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
+        "shots.csv": csv_data,
+        "dialogue.vtt": subtitles,
+    }
+    destination = root / "review-data" / folder.name
+    destination.mkdir(exist_ok=True, parents=True)
+    key = digest(dict(spec=spec, rows=csv_data.decode("utf-8"), lines=subtitles.decode("utf-8")))
+    path = destination / (eid + ("-media-" if media else "-data-") + key[:16] + ".zip")
+    expected = {v["file"]: v["sha256"] for v in spec["assets"].values()} if media else {}
+
+    def verify(zipped):
+        import hashlib
+
+        with zipfile.ZipFile(zipped, "r") as pack:
+            require(set(pack.namelist()) == set(entries) | set(expected), "交接包缺项")
+            for name, raw in entries.items():
+                require(pack.read(name) == raw, "已有交接资料不符")
+            for name, sha in expected.items():
+                require(hashlib.sha256(pack.read(name)).hexdigest() == sha, "交接原图不符")
+
+    if path.exists():
+        verify(path)
+        return path
+    tmp = path.with_suffix(".partial")
+    try:
+        with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_STORED) as pack:
+            for name, raw in entries.items():
+                pack.writestr(name, raw)
+            for name in expected:
+                pack.write(folder / name, name)
+        verify(tmp)
+        tmp.replace(path)
+    finally:
+        tmp.unlink(missing_ok=True)
+    return path

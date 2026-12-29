@@ -23,7 +23,7 @@ class NewComic(unittest.TestCase):
         self.ctx = new_context("BAY", "test", "STY", "SQ4")
         self.brief = self.root / "brief.md"
         self.brief.write_text("isolated test")
-        self.run = create("sample", self.brief, self.root, context=self.ctx)
+        self.ledger = create("sample", self.brief, self.root, context=self.ctx)
         self.folder = self.root / "batches" / "sample"
 
     def plan(self):
@@ -40,7 +40,7 @@ class NewComic(unittest.TestCase):
         self.assertEqual(data["images"], [])
         self.assertEqual(data["stories"], [])
         self.assertEqual(data["cast"], [])
-        self.assertEqual(self.run, create("sample", self.brief, self.root, context=self.ctx))
+        self.assertEqual(self.ledger, create("sample", self.brief, self.root, context=self.ctx))
         for key in ["universe", "branch", "style", "production"]:
             with self.assertRaises(ValueError):
                 create("sample", self.brief, self.root, context={**self.ctx, key: "other"})
@@ -73,7 +73,7 @@ class NewComic(unittest.TestCase):
                 build(self.folder)
 
     def test_schedule(self):
-        run = self.run
+        run = self.ledger
         start = utc(run["clock"]["t0"])
         self.assertEqual(comic_schedule(start), run["clock"])
         for minute, name in (
@@ -89,3 +89,100 @@ class NewComic(unittest.TestCase):
             guard(run, start + timedelta(hours=17), "expand")
         with self.assertRaises(TimeoutError):
             guard(run, start + timedelta(hours=18), "wrap")
+
+
+class Productions(unittest.TestCase):
+    """将真实交付数据作为只读测试输入，破坏性测试只在内存副本执行。"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.folder = ROOT / "batches/002"
+        cls.graph = build(cls.folder)
+        cls.ledger = read_json(cls.folder / "run.json")
+        cls.notes = read_json(cls.folder / "notes.json")
+
+    def test_cannot_pass_missing_actors_square_or_reused_frames(self):
+        import copy
+
+        from comics import inspect_comic
+
+        for problem in ("references", "size", "reuse", "binding"):
+            with self.subTest(problem=problem), self.assertRaises(ValueError):
+                data = copy.deepcopy(self.graph)
+                picture = next(i for i in data["images"] if i["item"] == "E01-01")
+                if problem == "references":
+                    picture["refs"] = []
+                if problem == "size":
+                    picture["height"] -= 1
+                if problem == "reuse":
+                    data["stories"][0]["pages"][0]["panels"][2] = "E01-01"
+                if problem == "binding":
+                    picture["context"]["branch"] = "broken"
+                inspect_comic(data, self.ledger, self.notes, False)
+
+    def test_change_to_active_image_versions_all_parents(self):
+        from comics import episode_data
+
+        images = {r["item"]: r["sha256"] for r in self.graph["images"]}
+        base = self.graph["project"]["display"]
+        path = self.folder / "stories" / "E03.json"
+
+        def assemble(pick):
+            return episode_data(
+                path,
+                self.graph["book"],
+                self.ledger["context"],
+                rendered=images,
+                display={**base, "E03-01": pick},
+            )
+
+        a = assemble("E03-01")
+        b = assemble("E03-01_r2")
+        self.assertNotEqual(a["shots"][0]["revision"], b["shots"][0]["revision"])
+        self.assertEqual(a["shots"][1]["revision"], b["shots"][1]["revision"])
+        self.assertNotEqual(a["pages"][0]["revision"], b["pages"][0]["revision"])
+        self.assertNotEqual(a["revision"], b["revision"])
+
+    def test_reader_has_four_independent_targets_per_page(self):
+        from comics import stats
+        from reader import reader
+
+        html = reader(self.graph)
+        figures = stats(self.graph)
+        self.assertEqual(html.count("<figure "), figures["pages"] * 4)
+        self.assertIn("E03-01-v02.png", html)
+        self.assertNotIn("E03-01-v01.png", html)
+        self.assertIn('type="checkbox"', html)
+
+    def test_cut_sheet_is_separate_and_frame_accurate(self):
+        import csv
+        import io
+
+        from handoff import materials, ms
+
+        self.assertEqual(ms(3723064), "01:02:03.064")
+        for story in self.graph["stories"]:
+            if not story.get("quality"):
+                continue
+            hand, csv_data, vtt = materials(self.graph, story["id"])
+            self.assertEqual(hand["review"], "AWAITING_HUMAN_REVIEW")
+            rows = list(csv.reader(io.StringIO(csv_data.decode("utf-8-sig"))))
+            self.assertEqual(len(rows), 1 + len(story["shots"]))
+            self.assertEqual(set(map(len, rows)), {len(rows[0])})
+            self.assertTrue(vtt.startswith(b"WEBVTT"))
+            lines = sum(len(t["dialogue"]) for t in story["shots"])
+            self.assertEqual(vtt.count(b" --> "), lines)
+            timing = hand["timeline"]
+            self.assertEqual(timing[0]["startFrame"], 0)
+            self.assertEqual(timing[-1]["endFrameExclusive"], story["fps"] * story["seconds"])
+            for i, t in enumerate(timing):
+                if i:
+                    self.assertEqual(t["startFrame"], timing[i - 1]["endFrameExclusive"])
+                self.assertTrue(set(t["inputs"]) <= set(hand["assets"]))
+                self.assertIn(t["image"], hand["assets"])
+
+    def test_empty_cues_and_unknown_episode(self):
+        from handoff import materials
+
+        with self.assertRaises(ValueError):
+            materials(self.graph, "MISSING")

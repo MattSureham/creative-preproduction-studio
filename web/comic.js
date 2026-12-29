@@ -11,6 +11,7 @@ window.makeComicDesk = function (api) {
   const people=map(cast), series=map(b.series), episodes=map(eps), settings=map(b.sets), props=map(b.props);
   const byfile=new Map(d.images.map(x=>[x.file,x]));
   const group=id=>d.images.filter(i=>i.target.startsWith(id+'-'));
+  const guide=x=>[...new Set([...group(x.id),...(x.guides||[]).map(im)])];
   const ready=s=>s.shots.every(t=>frame(t.id));
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
@@ -25,7 +26,7 @@ window.makeComicDesk = function (api) {
   for (const x of b.facts) add('fact',x.id,x.title,x,'world/'+x.id,w.id,x.text);
   for (const x of b.stories) add('pitch',x.id,x.title,x,'pitch/'+x.id,x.series,x.logline);
   for (const [kind,items] of [['place',b.sets],['prop',b.props]]) {
-    for (const x of items) add(kind,x.id,x.name,x,'world/'+x.id,x.id,x.description,group(x.id)[0]?.item);
+    for (const x of items) add(kind,x.id,x.name,x,'world/'+x.id,x.id,x.description,guide(x)[0]?.item);
   }
   for (const pg of pages) {
     const s=episodes.get(pg.episode);
@@ -59,7 +60,7 @@ window.makeComicDesk = function (api) {
       link('prop',e.scope);
     }
     if(['place','prop'].includes(e.type)) {
-      group(o.id).forEach(i=>link('image',i.item));
+      guide(o).forEach(i=>link('image',i.item));
       eps.filter(s=>s.settings.includes(o.id)||s.props.includes(o.id)).forEach(s=>link('story',s.id));
     }
   }
@@ -213,10 +214,10 @@ function world(id) {
     const assets=d.images.filter(x=>isCanon('image',x.item));
     const fact=x=>`<article class="ccNote" id="record-${x.id}"><div class="spread"><h3>${esc(x.title)}</h3>${flag('fact',x)}</div><p>${esc(x.text)}</p></article>`;
     const entity=(kind,x)=>{
-      const refs=group(x.id);
+      const refs=guide(x);
       const related=eps.filter(s=>(kind==='place'?s.settings:s.props).includes(x.id));
       return `<article class="ccNote" id="record-${x.id}"><div class="spread"><h3>${esc(x.name)}</h3>${flag(kind,x)}</div><p>${esc(x.description)}</p>
-      ${refs.length?sourceSet(refs):label('文字设定')}
+      ${refs.length?label('取景与比例参考')+sourceSet(refs):label('文字设定')}
       <div class="links">${related.map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','more')).join('')}</div></article>`
     };
     return `<section class="ccWorld">${head(w.id+'　/　'+w.branchName+' · 候选分支',w.name,flag('world',w,'宇宙'))}

@@ -191,6 +191,19 @@ def inspect_comic(data, run, notes, strict):
                 any(k.startswith(actor + "-") for k in inputs),
                 chosen + " 缺少实际角色引用 " + actor,
             )
+    for category, key in [("sets", "set"), ("props", "props")]:
+        for row in book[category]:
+            for guide in row.get("guides", []):
+                require(
+                    guide in pics and guide not in ignored, row["id"] + " 缺可用的场景或道具参考"
+                )
+                target = pics[guide]["target"]
+                if target in panels:
+                    source = panels[target]
+                    require(
+                        row["id"] == source[key] if key == "set" else row["id"] in source[key],
+                        "不能跨场景或道具引用画格",
+                    )
     for s in data["stories"]:
         for page in s["pages"]:
             keys = [display.get(k, k) for k in page["panels"]]
@@ -221,7 +234,14 @@ def stats(data):
         planned_panels=len(panels),
         panel_files=sum(i["target"] in ids for i in data["images"]),
         references=sum(len(i["refs"]) for i in data["images"]),
-        seconds=sum(s["seconds"] for s in data["stories"]),
+        seconds=sum(
+            s["seconds"] for s in data["stories"] if all(t["id"] in targets for t in s["shots"])
+        ),
+        planned_seconds=sum(s["seconds"] for s in data["stories"]),
+        alternates=len(data["project"].get("alternates", [])),
+        locations=len(data["book"]["sets"]),
+        props=len(data["book"]["props"]),
+        reviewed_by_agent=sum(bool(s.get("quality")) for s in data["stories"]),
         canonical_assets=0,
         canonical_facts=0,
     )
