@@ -9,8 +9,34 @@
     "hard": "2026-12-29T07:50:56Z"
   },
   "limit": 100,
-  "attempts": [],
-  "current": "第一张定妆 C01-01",
-  "completed": [],
-  "state": "ACTIVE"
+  "attempts": [
+    {
+      "no": 1,
+      "item": "C01-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T02:51:58.413Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Create one single exquisite original character key visual for a hand-painted dramatic short set in a working coastal cinema. No panels, no text, no logos. Vertical portrait down to belt, just off frontal 3/4 view, eyes meeting us. A Chinese woman aged 34, travelling projection technician Zhu Qing. Lean long neck, broad cheekbones taper to a pointed chin, low straight eyebrows above hooded almond-shaped dark eyes, sun freckles across nose, distinct single dark mole under her left eye. A black blunt bob cut to the jaw, very short uneven fringe, two parallel vermilion enamel hair slides above her LEFT ear. Distinctive orange-red fine cord at neck carries a small solid brass door key on her sternum. Boxy indigo blue cotton work jacket, big patch pockets, one golden yellow triangle fabric repair on left chest pocket, ivory ribbed crew neck shirt. Holds very still, chin thrust forward, a skeptical tiny crease at one mouth corner as if timing a lie. Restrained warm ivory limewashed wall behind her with a single oblique shaft of sea-blue shadow. Raking sunlight from upper left. Museum-quality analog gouache and dry brush on textured paper, precise gestural dark blue pencil edges, layered flat shapes with expressive muted shadows, tangible worn cloth, charismatic adult face, cinematic restraint and beautiful negative space. Editorial realism in proportions, no glossy rendering, no anime, no photorealism, no reference to any existing person or IP.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/C01-01-v01.png",
+      "sha256": "e096aac29887f6541f076283c9f6dcec17d400a5bc9bf2302f91448f633af587",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3107152,
+      "returned_at": "2026-12-29T02:54:13Z",
+      "verified_at": "2026-12-29T02:55:00.866Z"
+    }
+  ],
+  "current": "待选下一项",
+  "completed": [
+    "C01-01"
+  ],
+  "state": "ACTIVE",
+  "count": 1
 }
