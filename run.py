@@ -125,6 +125,14 @@ def main(argv=None):
         current = index_current(folder, data)
         if sealed and not current:
             raise ValueError("交付索引与原始数据不一致")
+        image_ids = {i["target"] for i in data["images"]}
+        cast_counts = {
+            c["id"]: sum(i["item"].startswith(c["id"] + "-") for i in data["images"])
+            for c in data["cast"]
+        }
+        frame_counts = {
+            s["id"]: sum(t["id"] in image_ids for t in s["shots"]) for s in data["stories"]
+        }
         output(
             dict(
                 batch=a.batch,
@@ -132,6 +140,9 @@ def main(argv=None):
                 index_current=current,
                 cast=len(data["cast"]),
                 images=len(data["images"]),
+                cast_images=cast_counts,
+                illustrated_shots=frame_counts,
+                extra_versions=len(data["images"]) - len(image_ids),
                 shots=sum(len(s["shots"]) for s in data["stories"]),
                 stories={s["title"]: s["seconds"] for s in data["stories"]},
                 **{

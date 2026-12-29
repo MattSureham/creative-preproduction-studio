@@ -321,7 +321,11 @@
   function proof() {
     const d = data,
       rows = d.images.slice().sort((a, b) => a.no - b.no);
+    const ids = new Set(rows.map(i => i.target)),
+      actors = [...ids].filter(k => d.cast.some(c => k.startsWith(c.id + '-'))).length,
+      frames = d.stories.reduce((n, s) => n + s.shots.filter(t => ids.has(t.id)).length, 0);
     return `${crumb('制作记录')}<h1>制作记录</h1><p class="lead">${d.requests} / ${d.limit} 次请求　·　${d.images.length} 张原图　·　${d.pending.filter(x=>x.status==='failed').length} 次失败　·　${d.pending.filter(x=>x.status==='unknown').length} 次待核实</p>
+ <p class="mono">${actors} 个角色图号　/　${frames} 个有图镜号　/　${rows.length-ids.size} 张追加版本</p>
  <section class="two notes"><div><h3>本轮约定</h3><p>${esc(d.project.approach)}</p><p>${esc(d.project.palette)}</p></div><div><h3>输入与工具</h3><p>生图由本次 Codex 会话调用内置工具。脚本负责记账和验收，不会自行发图。未返回的模型与 seed 保留为 unknown。</p><div class="links"><a class="more" href="${base}brief.md" target="_blank" rel="noopener">原始委托 ↗</a><a class="more" href="${base}run.json" target="_blank" rel="noopener">请求账本 ↗</a></div></div></section>
  ${heading('','原图清单','<small>按调用顺序排列 · 点图查输入</small>')}
  <div class="boards ledger">${rows.map(i=>`<article>${picture(i,'wide')}<div class="spread under"><span>${pad(i.no)}　${i.item}　·　${i.width} × ${i.height}</span>${btn('source',i.item,'输入 ↗','textBtn')}</div></article>`).join('')}</div>
@@ -359,7 +363,7 @@
   function sourcePanel(i, open) {
     const links = related(entry('image', i.item));
     return `<details ${open?'open':''} class="source"><summary>输入、引用与校验</summary><div class="links">${links.map(e=>e.type==='image'?btn('zoom',e.id,'参考 '+e.id,'outline'):anchor(e.path,types[e.type]+' '+e.id+' ↗','outline')).join('')}</div>
- <p>第 ${i.no} 次调用　·　尝试 ${i.attempt}<br>${esc(i.tool)}<br>模型　${esc(i.model)}　 /　seed　${esc(i.seed)}<br>调用　${esc(i.called_at)}<br>返回　${esc(i.returned_at)}<br>${i.format} · ${i.mode} · ${i.bytes.toLocaleString()} 字节<br>${esc(src(i))}</p>
+ <p>第 ${i.no} 次调用　·　${version(i.version)} 的第 ${i.attempt} 次尝试<br>${esc(i.tool)}<br>模型　${esc(i.model)}　 /　seed　${esc(i.seed)}<br>调用　${esc(i.called_at)}<br>返回　${esc(i.returned_at)}<br>${i.format} · ${i.mode} · ${i.bytes.toLocaleString()} 字节<br>${esc(src(i))}</p>
  <small class="mono">SHA-256</small><pre>${esc(i.sha256)}</pre><small>实际提示词</small><pre>${esc(i.prompt)}</pre>
  <a class="more" href="${base}inputs/${i.item}.txt" target="_blank" rel="noopener">打开提示词文件 ↗</a></details>`;
   }

@@ -1227,7 +1227,7 @@
       "item": "C01-07",
       "attempt": 1,
       "called_at": "2026-12-29T04:38:22.048604Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -1237,11 +1237,60 @@
         "originals/C01-02-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C01-07-v01.png",
+      "sha256": "532a4ba41a22dcbfdfebccb1101df53029cc642ce8a64aa415aa943f9e90bd3a",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3004873,
+      "returned_at": "2026-12-29T04:45:56Z",
+      "verified_at": "2026-12-29T04:45:57.065564Z"
+    },
+    {
+      "no": 51,
+      "item": "C02-07",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:46:07.789549Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Design a rainy-season costume option for this very same elderly Chinese sound artist with thick white moustache, low round spectacles, broad face, silver fringe and balding head, right ear pencil. Reference 1 for face and original wardrobe, image 2 for exact body proportions, chipped red enamel basin. One vertical head to toe, easy hunched stance, turned slightly toward the RIGHT, peering over the top of his glasses with an expression of wry mistrust, ears perked to the rain. New layer: long dark bottle green waxed cotton storm coat with worn brass snaps, split open at front to show his buckled brown apron and pale celadon collar; loose dark trousers tucked into storm grey gumboots. His arms are bent to hold his familiar red enamel washbasin upside down a few inches ABOVE his bald head like a comically small rain roof. Catch every drop coming off its dark chipped blue rim. Both hands grasp it securely. All of basin and both boot soles inside the frame, spare background of harbor blue sky, a few diagonal silver rain lines, wet paving stone, no other objects. Match the same rich dry brush and oil gouache on paper, deep blue and burnt sienna tones, no lettering or extra figures.",
+      "refs": [
+        "originals/C02-01-v01.png",
+        "originals/C02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-07-v01.png",
+      "sha256": "ba574794e341a71939a16e8f2eb1c087e46f18c8e185d4e310f65f83de06adfc",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 2831202,
+      "returned_at": "2026-12-29T04:47:50Z",
+      "verified_at": "2026-12-29T04:47:50.569759Z"
+    },
+    {
+      "no": 52,
+      "item": "A-16_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:47:58.458946Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Make one corrected widescreen film continuity still using image 1 as the edit target, preserving the exact camera angle, pose, desk, bowing figures on screen, lamps, camcorder, framing, gouache texture and color. Keep HER POSE and IDENTICAL facial structure. This view shows the RIGHT side of the woman's face. The visible temple here has plain black bobbed hair with NO red barrettes at all; the red clips are actually hidden on the far side. Remove the two red clips completely. Remove the single prominent dark mole below the visible eye only, leaving soft nose freckles untouched, as that mole belongs on her hidden left cheek. ONE further tiny change: the black earbud she is holding is wired; extend the fine black cable from between her fingers in a loose arc trailing down behind the wooden ledge. Keep the same small round brass key on the orange cord. Preserve EVERYTHING else as in image 1, including triangle patch at the edge of her far pocket and all negative space. No writing, no extra items, no mirrored composition.",
+      "refs": [
+        "originals/A-16-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C01-07",
+  "current": "A-16_r2",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1291,25 +1340,26 @@
     "C03-05",
     "C03-06",
     "C03-07",
-    "B-18_r2"
+    "B-18_r2",
+    "C01-07",
+    "C02-07"
   ],
   "state": "ACTIVE",
-  "count": 50,
+  "count": 52,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:38:32.742084Z",
+  "last_check": "2026-12-29T04:48:13.699645Z",
   "unresolved": [
-    50
+    52
   ],
   "blocked": [
-    "C01-07"
+    "A-16_r2"
   ],
   "queue": [
-    "C02-07",
     "A-01_r2",
     "A-04_r2",
-    "A-16_r2",
     "D-12_r2",
-    "D-01_r2"
+    "D-01_r2",
+    "C01-07_r2"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
@@ -1719,6 +1769,12 @@
         "D-06"
       ],
       "input_sha256": "f094800a25b78f39945c7493ccfd4e8cae23ddee97a466a5861236bc87ec5f8a"
+    },
+    "C01-07_r2": {
+      "refs": [
+        "C01-07"
+      ],
+      "input_sha256": "b19f7b261231ba720f11fb34be2888285b0e68806df11bbfb1bf37ce27f463a4"
     }
   }
 }

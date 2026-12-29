@@ -52,12 +52,13 @@ window.STUDIO.push({
    "variables": [
     "袖口可卷到前臂，风只吹开鬓发",
     "左侧被挡时不补画发夹或痣，钥匙俯身时可摆离胸骨",
-    "A 案不解绳，B、C 各自复位。胶片盒只在搬运时出现。"
+    "A 案不解绳，B、C 各自复位。胶片盒只在搬运时出现。",
+    "雨季巡演可另加芥黄油布斗篷、收裤脚进黑胶靴。C 案在棚内，仍用工装。"
    ],
    "ref": "C01-01",
    "costumeRef": "C01-02",
    "accent": "#24506a",
-   "revision": "723aa7d004e600706de0f5784b187f52facd6746f1fc6a07b09b4df1e9dc751c"
+   "revision": "1de5e24d4e00b1e12a64ef495b53c896ed56d4bf34648d652d2fb01c1154a126"
   },
   {
    "id": "C02",
@@ -82,12 +83,13 @@ window.STUDIO.push({
     "铅笔可取下使用，放回右耳。听细声时越过镜片看人",
     "盆可正、扣、挂在左臂，磨损斑点不逐颗配准",
     "围裙下摆随蹲姿起皱，灯色可把青衫压暗，织补仍保留明度",
-    "北埠旧屋内脱鞋露灰袜，出门加一件深蓝棉袄。黄杆铅笔在这一案用蓝芯"
+    "北埠旧屋内脱鞋露灰袜，出门加一件深蓝棉袄。黄杆铅笔在这一案用蓝芯",
+    "雨季巡演另有过膝的松绿油布长衣和灰胶靴，红盆临时遮雨"
    ],
    "ref": "C02-01",
    "costumeRef": "C02-02",
    "accent": "#913f28",
-   "revision": "09e988c387592034526a8db93313ea8c13bb0eda449ab8b7eebe58d6c394603f"
+   "revision": "dfef1f5171c171c4e8b1399ecb29e2d6c0d3103c33c0eccbdaffcbed41f352f0"
   },
   {
    "id": "C03",
@@ -111,12 +113,13 @@ window.STUDIO.push({
    "variables": [
     "量身须摘帽，头发仍为贴耳短卷。长箱可肩扛或由父女分提",
     "进屋脱靴，围巾到收箱时才解，后改绑箱盖",
-    "父亲的黄铅笔是细圆杆，小寒的黄折尺是多片铆接，不混作同一件"
+    "父亲的黄铅笔是细圆杆，小寒的黄折尺是多片铆接，不混作同一件",
+    "留在工坊做活可换深梅毛衫和赭黄帆布裤，肘部两片浅色织补，折尺放手边"
    ],
    "ref": "C03-01",
    "costumeRef": "C03-02",
    "accent": "#8d3448",
-   "revision": "fe65b7ceffd5644b56958bf4a2b488103686d79486bcd7b0b085c25325e85c42"
+   "revision": "6e0c4703afebafde0a41d511e7d6579185e051b431de79d2d20c627ff3de8bed"
   }
  ],
  "stories": [
@@ -3382,6 +3385,68 @@ window.STUDIO.push({
    "revision": "6437daf8f434e983565f7629f260c0312fa7c050b2b3a2d72813cd1927e59b0c",
    "version": 2,
    "target": "B-18"
+  },
+  {
+   "no": 50,
+   "item": "C01-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:38:22.048604Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. Same Chinese woman ages 34 from images 1 and 2, exact recognisable features in a NEW alternative rainy-season touring costume, one vertical head-to-toe pose. Slim and erect, narrow shoulders thrown back, looking out toward the LEFT as if assessing a storm. Outfit VARIANT: a short, weather-beaten mustard ochre hooded oilskin rain cape OPEN in front over her familiar indigo work jacket with triangular yellow repair, cream ribbed tee, orange cord and brass key. Folded hood behind her neck, wet hair framing her angular face and short bangs. Same two red barrettes above LEFT ear, freckles and mole under left eye. Navy trouser cuffs tucked into short matte ink-black rubber boots. Holding the same round silver film can by one side low at her right thigh, she pulls the other lapel shut with her left hand. Dark harbor blue sky against warm ochre fabric, a few fine silver rain streaks falling diagonally, wet paving stones, controlled wind from the left. Full silhouette and boot soles in frame. Study the contrast of dull waxed waterproof cotton and the worn indigo beneath. Painterly gouache on warm paper, realistic adult proportions, textured broken edges. One figure, one panel, no text or extra people.",
+   "refs": [
+    "originals/C01-01-v01.png",
+    "originals/C01-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C01-07-v01.png",
+   "sha256": "532a4ba41a22dcbfdfebccb1101df53029cc642ce8a64aa415aa943f9e90bd3a",
+   "format": "PNG",
+   "width": 1024,
+   "height": 1536,
+   "mode": "RGB",
+   "bytes": 3004873,
+   "returned_at": "2026-12-29T04:45:56Z",
+   "verified_at": "2026-12-29T04:45:57.065564Z",
+   "title": "雨季巡演 · 芥黄短斗篷",
+   "observed": "高颧、窄下巴、长颈，左耳上的两道红夹与左眼下痣保持住了。油布水光、靛蓝棉衣和旧片盒表面很好区分。右手提盒，双脚站得稳。",
+   "issue": "三角补丁跳到了本人右胸，按定妆应藏在画面右侧的手和斗篷下面。头身比例稍长。作为巡演备用装，水景棚内仍穿普通工装。",
+   "revision": "532a4ba41a22dcbfdfebccb1101df53029cc642ce8a64aa415aa943f9e90bd3a",
+   "version": 1,
+   "target": "C01-07"
+  },
+  {
+   "no": 51,
+   "item": "C02-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:46:07.789549Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. Design a rainy-season costume option for this very same elderly Chinese sound artist with thick white moustache, low round spectacles, broad face, silver fringe and balding head, right ear pencil. Reference 1 for face and original wardrobe, image 2 for exact body proportions, chipped red enamel basin. One vertical head to toe, easy hunched stance, turned slightly toward the RIGHT, peering over the top of his glasses with an expression of wry mistrust, ears perked to the rain. New layer: long dark bottle green waxed cotton storm coat with worn brass snaps, split open at front to show his buckled brown apron and pale celadon collar; loose dark trousers tucked into storm grey gumboots. His arms are bent to hold his familiar red enamel washbasin upside down a few inches ABOVE his bald head like a comically small rain roof. Catch every drop coming off its dark chipped blue rim. Both hands grasp it securely. All of basin and both boot soles inside the frame, spare background of harbor blue sky, a few diagonal silver rain lines, wet paving stone, no other objects. Match the same rich dry brush and oil gouache on paper, deep blue and burnt sienna tones, no lettering or extra figures.",
+   "refs": [
+    "originals/C02-01-v01.png",
+    "originals/C02-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C02-07-v01.png",
+   "sha256": "ba574794e341a71939a16e8f2eb1c087e46f18c8e185d4e310f65f83de06adfc",
+   "format": "PNG",
+   "width": 1024,
+   "height": 1536,
+   "mode": "RGB",
+   "bytes": 2831202,
+   "returned_at": "2026-12-29T04:47:50Z",
+   "verified_at": "2026-12-29T04:47:50.569759Z",
+   "title": "雨季巡演 · 顶一只盆",
+   "observed": "油绿长雨衣掀开露出卷边青领和围裙织补。两手把倒盆当伞，圆镜下滑，眼神越过镜框去找雨，右耳铅笔和白胡都能接定妆。靴跟压地，仍是矮壮厚颈的轮廓。",
+   "issue": "盆遮住了部分头顶，内壁受暗光看上去偏灰。滴水排列过匀，拍摄留长短间隔。仅作巡演备选，D 案出门的深蓝棉袄另算。",
+   "revision": "ba574794e341a71939a16e8f2eb1c087e46f18c8e185d4e310f65f83de06adfc",
+   "version": 1,
+   "target": "C02-07"
   }
  ],
  "clock": {
@@ -3393,22 +3458,21 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 50,
+ "requests": 52,
  "limit": 100,
  "pending": [
   {
-   "no": 50,
-   "item": "C01-07",
+   "no": 52,
+   "item": "A-16_r2",
    "attempt": 1,
-   "called_at": "2026-12-29T04:38:22.048604Z",
+   "called_at": "2026-12-29T04:47:58.458946Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: identity-preserve. Same Chinese woman ages 34 from images 1 and 2, exact recognisable features in a NEW alternative rainy-season touring costume, one vertical head-to-toe pose. Slim and erect, narrow shoulders thrown back, looking out toward the LEFT as if assessing a storm. Outfit VARIANT: a short, weather-beaten mustard ochre hooded oilskin rain cape OPEN in front over her familiar indigo work jacket with triangular yellow repair, cream ribbed tee, orange cord and brass key. Folded hood behind her neck, wet hair framing her angular face and short bangs. Same two red barrettes above LEFT ear, freckles and mole under left eye. Navy trouser cuffs tucked into short matte ink-black rubber boots. Holding the same round silver film can by one side low at her right thigh, she pulls the other lapel shut with her left hand. Dark harbor blue sky against warm ochre fabric, a few fine silver rain streaks falling diagonally, wet paving stones, controlled wind from the left. Full silhouette and boot soles in frame. Study the contrast of dull waxed waterproof cotton and the worn indigo beneath. Painterly gouache on warm paper, realistic adult proportions, textured broken edges. One figure, one panel, no text or extra people.",
+   "prompt": "Use case: precise-object-edit. Make one corrected widescreen film continuity still using image 1 as the edit target, preserving the exact camera angle, pose, desk, bowing figures on screen, lamps, camcorder, framing, gouache texture and color. Keep HER POSE and IDENTICAL facial structure. This view shows the RIGHT side of the woman's face. The visible temple here has plain black bobbed hair with NO red barrettes at all; the red clips are actually hidden on the far side. Remove the two red clips completely. Remove the single prominent dark mole below the visible eye only, leaving soft nose freckles untouched, as that mole belongs on her hidden left cheek. ONE further tiny change: the black earbud she is holding is wired; extend the fine black cable from between her fingers in a loose arc trailing down behind the wooden ledge. Keep the same small round brass key on the orange cord. Preserve EVERYTHING else as in image 1, including triangle patch at the edge of her far pocket and all negative space. No writing, no extra items, no mirrored composition.",
    "refs": [
-    "originals/C01-01-v01.png",
-    "originals/C01-02-v01.png"
+    "originals/A-16-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",
