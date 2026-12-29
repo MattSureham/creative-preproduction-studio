@@ -669,16 +669,16 @@ window.STUDIO.push({
      "scale": "俯拍近景",
      "camera": "50mm 正顶，跟一道水线",
      "where": "朱红鱼尾在左，眼和嘴仍在右，云影掠过尾尖",
-     "action": "陆想把雨送往泄口，横过纸角。尾端湿墨鼓起，先卷走一个小压角石",
+     "action": "陆想把雨送往泄口，横过纸角。尾端湿墨鼓起，把小压角石顶偏一寸",
      "sound": "纸纤维噼啪，石头滚",
      "light": "水珠反白，墨色加深",
      "cut": "尾带弹起带切",
-     "match": "只湿尾端，左上压石离纸",
+     "match": "只湿尾端，左上压石略移",
      "number": 7,
      "start": 28,
      "version": 1,
      "story": "B",
-     "revision": "58367de98a2afebe501374a7885bd6a5cda2e6a2fdf7aa3fa9ec5cf6cbcc6af5"
+     "revision": "4204779ee2d70dac5fdb6a48f4e7b2e77b394bcd3029801a340a03e99ab9b981"
     },
     {
      "id": "B-08",
@@ -868,7 +868,7 @@ window.STUDIO.push({
      "revision": "16635813a9703d5d5dba74375bae65c3bdfa8bda2bcb4f8c4ffed8343a22b292"
     }
    ],
-   "revision": "bc95d2a84e81d7d197300173856213ec79fb2cd640cef9d571f2e48596b726d6"
+   "revision": "6102270e478e7e6b3444f6bd1d799729514d5cff96adddb611ac5f2fcf0c6b0a"
   }
  ],
  "images": [
@@ -1374,6 +1374,65 @@ window.STUDIO.push({
    "issue": "地上是暗鱼，按光学应为纸影里的亮鱼。船外多了浅光圈，祝青双夹偏到右侧。需校正影子或避开地面。",
    "revision": "90fb050e3d67b999ccc0322f2380e4181444e858ba05295038af228c81a9a43c",
    "version": 1
+  },
+  {
+   "no": 18,
+   "item": "B-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:24:07.263Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Create an absurd but beautiful action gag on the sunlit white rooftop of the cinema in image 1. One wide 16:9 frame viewed from just above the ground straight across the giant ivory poster toward the blue harbor. Keep the vivid VERMILION carp with the ivory EMPTY EYE patch STRICTLY a flat DRY ink drawing on the RIGHT HALF of the paper, head to the right. But its two soaked red tail ribbons on the LEFT have magically peeled OFF the wet paper and are whipping upwards like powerful, dripping crimson brushstrokes, smacking a wet fan of droplets across the startled bespectacled white moustached man at LEFT (image 2). He keeps the small red enamel basin upside down, one stick in hand. A tiny dark raincloud directly over the two moving tail tips sheds a very narrow band of rain, clear blue skies everywhere else. A little fleck of red on his glasses. Watch the boundary between wet, living tail and completely flat ink scales. Woman out of frame. Sun-bleached ivory, turquoise and brilliant vermilion, fast gestural arcs, dry brush and lively marks on rough paper, stylized realism, lighthearted. Single clear composition, no extra fish, no text, no graphic effects.",
+   "refs": [
+    "originals/B-01-v01.png",
+    "originals/C02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/B-08-v01.png",
+   "sha256": "1922500c39853df8a49ddad3aa4feab6a9bf68a12a8d9a4985c7febaaad20467",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3477168,
+   "returned_at": "2026-12-29T03:25:57Z",
+   "verified_at": "2026-12-29T03:25:57.280Z",
+   "title": "反扑 · 湿尾离纸",
+   "observed": "白眼没变，湿尾朝画左挥出弧线，画右鱼头仍压在纸面。红色飞溅、木槌、盆与张嘴的反应关系明确。",
+   "issue": "水花最高一弧像第三条尾巴，倒盆内壁偏红，海报四角仍有石头。拍摄只保留两尾，左上石头改为移位不滚出画。",
+   "revision": "1922500c39853df8a49ddad3aa4feab6a9bf68a12a8d9a4985c7febaaad20467",
+   "version": 1
+  },
+  {
+   "no": 19,
+   "item": "C01-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:26:04.345Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. One intimate rehearsal still, a new expression for the exact projectionist in image 1. Horizontal tight close-up from just below her collarbones including top of hair. Turn her squarely face on to the lens. Looking down a little at something just out of frame on lower right, having decided to let her partner break a rule. Show the first millimetre of an involuntary, rueful smile on just ONE side of a closed mouth and the first softening at her eyelids. Restrained and hard won; no teeth, no tears. Retain short black blunt bob, short uneven fringe, two parallel vermilion clips over her anatomical LEFT temple on screen right, freckles, sharp cheekbones, dark mole below her left eye, indigo work jacket, ivory rib neck, thin orange cord vanishing below frame. Cool petrol shadow in a backstage booth broken by one low amber bar of light across her eyes. Same textured analog gouache and colored pencil, physically real adult proportions. No text, no logos or extra people.",
+   "refs": [
+    "originals/C01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C01-04-v01.png",
+   "sha256": "32c45cf5a9720a048d92de0fff9914bcd7221b12dc5a42d06195feb0f76b65db",
+   "format": "PNG",
+   "width": 1536,
+   "height": 1024,
+   "mode": "RGB",
+   "bytes": 2573263,
+   "returned_at": "2026-12-29T03:26:47Z",
+   "verified_at": "2026-12-29T03:26:47.581Z",
+   "title": "微表情 · 终于松口",
+   "observed": "正脸偏下视，右边嘴角只起一线，眼睑比定妆松。低照度下鼻梁雀斑、痣、双夹和颈线仍可辨。",
+   "issue": "顶部被画框切掉，瞳仁比预想更靠下。只有微笑的起点，避免直接连到大笑。",
+   "revision": "32c45cf5a9720a048d92de0fff9914bcd7221b12dc5a42d06195feb0f76b65db",
+   "version": 1
   }
  ],
  "clock": {
@@ -1385,21 +1444,20 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 18,
+ "requests": 20,
  "limit": 100,
  "pending": [
   {
-   "no": 18,
-   "item": "B-08",
+   "no": 20,
+   "item": "C02-04",
    "attempt": 1,
-   "called_at": "2026-12-29T03:24:07.263Z",
+   "called_at": "2026-12-29T03:27:04.095Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: illustration-story. Create an absurd but beautiful action gag on the sunlit white rooftop of the cinema in image 1. One wide 16:9 frame viewed from just above the ground straight across the giant ivory poster toward the blue harbor. Keep the vivid VERMILION carp with the ivory EMPTY EYE patch STRICTLY a flat DRY ink drawing on the RIGHT HALF of the paper, head to the right. But its two soaked red tail ribbons on the LEFT have magically peeled OFF the wet paper and are whipping upwards like powerful, dripping crimson brushstrokes, smacking a wet fan of droplets across the startled bespectacled white moustached man at LEFT (image 2). He keeps the small red enamel basin upside down, one stick in hand. A tiny dark raincloud directly over the two moving tail tips sheds a very narrow band of rain, clear blue skies everywhere else. A little fleck of red on his glasses. Watch the boundary between wet, living tail and completely flat ink scales. Woman out of frame. Sun-bleached ivory, turquoise and brilliant vermilion, fast gestural arcs, dry brush and lively marks on rough paper, stylized realism, lighthearted. Single clear composition, no extra fish, no text, no graphic effects.",
+   "prompt": "Use case: identity-preserve. A single, new horizontal extreme close portrait facing straight ahead of the precise elderly man from image 1, from shirt collar to full crown. He has recognised a sound he has not heard in years. Show him trying unsuccessfully NOT to laugh, the faint start of a tear hugging one lower eyelid, nostrils flaring, cheeks lifted into crescent eyes, the corners of his thick white moustache pushing up, mouth still closed. Kind and dignified, subtle acting, no open grin, no streaming tears. Low round black reading glasses, bald dome and short fringe of silver, yellow pencil above his RIGHT ear at image LEFT, pale celadon band collar and dark brown straps. Film light from below, one tiny square of warm white reflected on a lens, deep petrol shadow in background. Use exact first image's layered handpainted gouache with amber and teal planes, hand-tooled details and dry scumbled paper. No text, no objects or people beyond this one character.",
    "refs": [
-    "originals/B-01-v01.png",
     "originals/C02-01-v01.png"
    ],
    "transparent_background": false,

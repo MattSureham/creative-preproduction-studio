@@ -433,7 +433,7 @@
       "item": "B-08",
       "attempt": 1,
       "called_at": "2026-12-29T03:24:07.263Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -443,11 +443,59 @@
         "originals/C02-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/B-08-v01.png",
+      "sha256": "1922500c39853df8a49ddad3aa4feab6a9bf68a12a8d9a4985c7febaaad20467",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3477168,
+      "returned_at": "2026-12-29T03:25:57Z",
+      "verified_at": "2026-12-29T03:25:57.280Z"
+    },
+    {
+      "no": 19,
+      "item": "C01-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:26:04.345Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. One intimate rehearsal still, a new expression for the exact projectionist in image 1. Horizontal tight close-up from just below her collarbones including top of hair. Turn her squarely face on to the lens. Looking down a little at something just out of frame on lower right, having decided to let her partner break a rule. Show the first millimetre of an involuntary, rueful smile on just ONE side of a closed mouth and the first softening at her eyelids. Restrained and hard won; no teeth, no tears. Retain short black blunt bob, short uneven fringe, two parallel vermilion clips over her anatomical LEFT temple on screen right, freckles, sharp cheekbones, dark mole below her left eye, indigo work jacket, ivory rib neck, thin orange cord vanishing below frame. Cool petrol shadow in a backstage booth broken by one low amber bar of light across her eyes. Same textured analog gouache and colored pencil, physically real adult proportions. No text, no logos or extra people.",
+      "refs": [
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-04-v01.png",
+      "sha256": "32c45cf5a9720a048d92de0fff9914bcd7221b12dc5a42d06195feb0f76b65db",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2573263,
+      "returned_at": "2026-12-29T03:26:47Z",
+      "verified_at": "2026-12-29T03:26:47.581Z"
+    },
+    {
+      "no": 20,
+      "item": "C02-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:27:04.095Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. A single, new horizontal extreme close portrait facing straight ahead of the precise elderly man from image 1, from shirt collar to full crown. He has recognised a sound he has not heard in years. Show him trying unsuccessfully NOT to laugh, the faint start of a tear hugging one lower eyelid, nostrils flaring, cheeks lifted into crescent eyes, the corners of his thick white moustache pushing up, mouth still closed. Kind and dignified, subtle acting, no open grin, no streaming tears. Low round black reading glasses, bald dome and short fringe of silver, yellow pencil above his RIGHT ear at image LEFT, pale celadon band collar and dark brown straps. Film light from below, one tiny square of warm white reflected on a lens, deep petrol shadow in background. Use exact first image's layered handpainted gouache with amber and teal planes, hand-tooled details and dry scumbled paper. No text, no objects or people beyond this one character.",
+      "refs": [
+        "originals/C02-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "B-08",
+  "current": "C02-04",
   "completed": [
     "C01-01",
     "C02-01",
@@ -465,8 +513,10 @@
     "B-05",
     "A-07",
     "A-12",
-    "B-18"
+    "B-18",
+    "B-08",
+    "C01-04"
   ],
   "state": "ACTIVE",
-  "count": 18
+  "count": 20
 }
