@@ -41,7 +41,8 @@ window.STUDIO.push({
     "E16",
     "E17",
     "E18",
-    "E19"
+    "E19",
+    "E20"
    ],
    "sets": [
     "L01",
@@ -74,7 +75,8 @@ window.STUDIO.push({
     "V15",
     "V17",
     "V18",
-    "V19"
+    "V19",
+    "V20"
    ]
   },
   "comic": {
@@ -4967,6 +4969,7 @@ window.STUDIO.push({
     ],
     "note": "盯住雾里被擦亮的那个小圆。最后回来的是谁，另一边还在吗？"
    },
+   "quality": "室内机位，反面隔雾，呵气的水翼在前。顺读上页，左下小趾和鳍尖从留有空隙到相抵。第四格和第八格分居两页右下角，第二次只剩黄垫。七、八格的露珠圈、右侧水线和杏色光斑能对位。掌纹以近景为准，远景较简。第五格眼神带点狡黠。第六格仍在回望，向左游走要另补。小比例只适用这一场。",
    "pitch": "反面把五枚趾垫按在起雾的玻璃外面。呵气在里面挑了个最小的圆，拿鳍尖碰了一下。",
    "accent": "#187362",
    "fps": 24,
@@ -5183,9 +5186,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E16-05",
-      "sha256": null
+      "sha256": "d3dade06695a537881f26b39b12de74e5bbf40427a46be5fbefdadb029e661d1"
      },
-     "revision": "50788bc196ba767e6e98bf4596011c429e3c141197ac0c161e1ace4817e96e8d"
+     "revision": "eed57baba391abe8bb3a5ac9f34f01e4df5a035d7d1dbd2173cb091b4d01231e"
     },
     {
      "id": "E16-06",
@@ -5196,16 +5199,16 @@ window.STUDIO.push({
      "props": [],
      "sec": 4,
      "purpose": "两边都准备走",
-     "composition": "回到接触处，黄垫已松开。呵气向左游开，小透孔留在画心",
+     "composition": "回到接触处，黄垫已松开。呵气退到画左，近鳍收回，回望小圆。",
      "scale": "近景",
      "angle": "仍在室内平视",
      "move": "跟着尾泡退半步又停",
-     "action": "她回头看一眼再甩动尾巴，最后离开的是橙色光点",
+     "action": "她往后让开一点，又朝右看一眼，再转身朝左游。最后离开的是橙色光点。",
      "expression": "弧眼柔和，嘴角上扬",
      "emotion": "有点舍不得",
      "dialogue": [],
      "sound": "一声轻轻的水响，从近到远",
-     "match": "圆孔比水鳐头小很多，窗上的雾短时没有重新合拢",
+     "match": "一圈透明区比两鳍张开的宽度小很多，周围有一圈水滴，右侧长雨痕还在。",
      "entry": "半透明的小圆空出来",
      "exit": "尾泡游出画左",
      "version": 1,
@@ -5224,9 +5227,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E16-06",
-      "sha256": null
+      "sha256": "7ea2101b20764aad6b0f810f46a83b0e947d7c39565e43dec04ff8654a72b097"
      },
-     "revision": "b27a510c614b5db628adaf4cb71d7cd6ac023f36212714d576ffc4a88cb74ff4"
+     "revision": "c512289d5b6ea0796419eeb388c213c4e1ac1c5543438158f5a41b4418abf822"
     },
     {
      "id": "E16-07",
@@ -5265,9 +5268,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E16-07",
-      "sha256": null
+      "sha256": "6477f7b37dacc538b41450a3f13f1e37be18578d82d2de453b3c16276406429b"
      },
-     "revision": "c1a269b4e01ad5ec40ad556369fd55533811b3766e79aad91f9323443349558e"
+     "revision": "f932fbd59d16056f7139ad822299edff8d9716329478d27267ca345d3d235bfd"
     },
     {
      "id": "E16-08",
@@ -5306,9 +5309,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E16-08",
-      "sha256": null
+      "sha256": "e20c86eacbf37ca5ccf14ca08e291c07bd355e6d0ad85fbe1c150c6b31413b94"
      },
-     "revision": "b95208dd1af6cc3317474a50af2ea834cd8d2a93a6729778cea16ad7dd3ae04b"
+     "revision": "8b24ade22cdd6bdf6374b6bca665d30659c1288c642efe1008df67dc701cd98c"
     }
    ],
    "frames": [
@@ -5353,15 +5356,15 @@ window.STUDIO.push({
       "E16-08"
      ],
      "sources": [
-      "50788bc196ba767e6e98bf4596011c429e3c141197ac0c161e1ace4817e96e8d",
-      "b27a510c614b5db628adaf4cb71d7cd6ac023f36212714d576ffc4a88cb74ff4",
-      "c1a269b4e01ad5ec40ad556369fd55533811b3766e79aad91f9323443349558e",
-      "b95208dd1af6cc3317474a50af2ea834cd8d2a93a6729778cea16ad7dd3ae04b"
+      "eed57baba391abe8bb3a5ac9f34f01e4df5a035d7d1dbd2173cb091b4d01231e",
+      "c512289d5b6ea0796419eeb388c213c4e1ac1c5543438158f5a41b4418abf822",
+      "f932fbd59d16056f7139ad822299edff8d9716329478d27267ca345d3d235bfd",
+      "8b24ade22cdd6bdf6374b6bca665d30659c1288c642efe1008df67dc701cd98c"
      ],
-     "revision": "22c9f88fbc5f7f49022db9490aa7a7fb002fd152623e5970fa9ca7b7011b4350"
+     "revision": "aab7de5cefdce6ef8384dee30179ff88cf1d8cc81fa1c7918cf366add217e9a1"
     }
    ],
-   "revision": "233a2d46cb869f1e07a01452a9bfd31155921ef99f9b5e51015c4e146cd72184"
+   "revision": "8c56e0f8ede6004f79d87fff2e107c7f7221a8d512e3d2ccf9c63272b7dca6c7"
   },
   {
    "id": "E17",
@@ -6149,6 +6152,276 @@ window.STUDIO.push({
     }
    ],
    "revision": "0ddc640311e4074498dddb452832babb615ba014ce1079c3adaaa5f77daa6448"
+  },
+  {
+   "id": "E20",
+   "title": "请排成一列",
+   "version": 1,
+   "sourceStory": "S20",
+   "series": "FLOOR",
+   "cast": [
+    "D03",
+    "H06"
+   ],
+   "settings": [
+    "L03"
+   ],
+   "props": [
+    "V20"
+   ],
+   "assumption": "踏踏说从后面领，意思是让晚点照看队尾。晚点以为是从后面开始领取。",
+   "direction": "这一回是晚点抢走了踏踏的队员。前两格，领队以为自己在带队，晚点以为自己在领东西。第三格留一点真空，给观众先找到队伍。最后一声尽量轻，别把乘客吵醒。",
+   "highlight": "E20-01",
+   "seconds": 18,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "从一排麦片到一张鼓起来的脸，找找领队说话的对象。"
+   },
+   "pitch": "踏踏把掉出来的燕麦排成一列，让晚点从队尾领起。等他转过身，整支队伍不见了。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E20-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E20-01",
+     "cast": [
+      "D03",
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V20"
+     ],
+     "sec": 5,
+     "purpose": "把队伍摆好",
+     "composition": "左边一张低低的鸭嘴刚摆正一排浅金色燕麦。右边仓鼠蹲着，脸还没鼓，盯着最近的一片",
+     "scale": "双人近景",
+     "angle": "贴着地面朝地柜",
+     "move": "沿着砖缝平移",
+     "action": "踏踏用喙拨正第一片，晚点把爪子收到胸前等分配",
+     "expression": "鸭眉毛很认真，仓鼠微笑露牙",
+     "emotion": "各有期待",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "排成一列！晚点，从后面领。"
+      }
+     ],
+     "sound": "干麦片刮过地砖，最后一片顿一下",
+     "match": "踏踏在左，晚点在右，燕麦沿横向浅色砖缝排好。地面已经干了",
+     "entry": "鸭嘴还在整理",
+     "exit": "右边两爪伸出来",
+     "version": 1,
+     "story": "E20",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E20-01",
+      "sha256": null
+     },
+     "revision": "12df460d87fdd4fe70c9751809a0790950e8114be3d3592e3e9da9165a4dd00b"
+    },
+    {
+     "id": "E20-02",
+     "cast": [
+      "D03",
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V20"
+     ],
+     "sec": 4,
+     "purpose": "发令的工夫领得只剩一片",
+     "composition": "左边踏踏背过身，喙指向左。晚点双手抱着最后一片，一侧脸已经涨起来",
+     "scale": "全景",
+     "angle": "沿着砖缝微仰",
+     "move": "让焦点从领队换到队尾",
+     "action": "他背向队伍喊口令。她在后头飞快搬运，清空了中间的地面",
+     "expression": "小鸭得意闭眼，仓鼠咧嘴，右眼被鼓脸抬高",
+     "emotion": "各忙各的",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "齐步——"
+      }
+     ],
+     "sound": "一连串细碎的沙沙声，刹住",
+     "match": "身高约二比一。仓鼠在画右，面向观众的左边颊囊开始变大。余下一片在爪间",
+     "entry": "鸭子转身",
+     "exit": "最后一片进嘴",
+     "version": 1,
+     "story": "E20",
+     "number": 2,
+     "start": 5,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E20-02",
+      "sha256": null
+     },
+     "revision": "f0d467cc932d8357ef7d0a4561a84d1454c290a89d4f9deaf1a8cf4a0782dfcb"
+    },
+    {
+     "id": "E20-03",
+     "cast": [
+      "D03",
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V20"
+     ],
+     "sec": 4,
+     "purpose": "领队发现全员失踪",
+     "composition": "砖缝空了，小鸭刚从左边回头往地上找。右边仓鼠一边脸鼓得大，双爪空空",
+     "scale": "稍俯中景",
+     "angle": "略高于空地",
+     "move": "压低看地面，再抬到鼓包",
+     "action": "晚点往旁边挪了一小步，踏踏也跟着挪一步，目光追上她的脸",
+     "expression": "喙慢慢合不上，仓鼠把嘴紧闭",
+     "emotion": "困惑，生怕露馅",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "H06",
+       "text": "唔。"
+      }
+     ],
+     "sound": "仓鼠一声闷响，一声蹼掌擦过干砖",
+     "match": "只有一点屑，地上和爪里都没有完整麦片，深色耳在画面右侧",
+     "entry": "找不到踏步的动静",
+     "exit": "鼓起来的半张脸动了一下",
+     "version": 1,
+     "story": "E20",
+     "number": 3,
+     "start": 9,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E20-03",
+      "sha256": null
+     },
+     "revision": "3f67c3b2bc16393d45125aa7b07b0d5af29bc148f0ebad7b17796d750c1bb06c"
+    },
+    {
+     "id": "E20-04",
+     "cast": [
+      "D03",
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V20"
+     ],
+     "sec": 5,
+     "purpose": "给乘客确认座位",
+     "composition": "鸭喙几乎碰上鼓鼓的脸颊。晚点脸上还剩一点笑意，爪子在下面轻轻托着",
+     "scale": "双人极近特写",
+     "angle": "齐着晚点的眼睛",
+     "move": "靠近，停够两拍",
+     "action": "踏踏压低声音，只对着那张大脸发问。晚点点一点头，鼓鼓的颊囊慢半拍才跟上。",
+     "expression": "领队的眉头松下来，仓鼠眼睛弯起",
+     "emotion": "照顾好每一位",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "都坐稳了？"
+      }
+     ],
+     "sound": "几粒麦片细碎的摩擦声，像轻轻的点头",
+     "match": "喙与鼓包隔着一线光，颊囊在画面左边，耳色不对调",
+     "entry": "喙尖探过去",
+     "exit": "点头后多留一拍",
+     "version": 1,
+     "story": "E20",
+     "number": 4,
+     "start": 13,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E20-04",
+      "sha256": null
+     },
+     "revision": "f1f9924ef36dccaa5b5303e116516d8651751f1c77a28c10624e2de3205712f7"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E20-P01",
+     "version": 1,
+     "episode": "E20",
+     "number": 1,
+     "panels": [
+      "E20-01",
+      "E20-02",
+      "E20-03",
+      "E20-04"
+     ],
+     "sources": [
+      "12df460d87fdd4fe70c9751809a0790950e8114be3d3592e3e9da9165a4dd00b",
+      "f0d467cc932d8357ef7d0a4561a84d1454c290a89d4f9deaf1a8cf4a0782dfcb",
+      "3f67c3b2bc16393d45125aa7b07b0d5af29bc148f0ebad7b17796d750c1bb06c",
+      "f1f9924ef36dccaa5b5303e116516d8651751f1c77a28c10624e2de3205712f7"
+     ],
+     "revision": "7bf0b79bf40adc879222a166658f3cadb959f37f7472742288b2533aa5b40ff6"
+    }
+   ],
+   "revision": "a15b54d6c2c9b71254ab4725a769b19dac88f39d66b93f10881c7ace56a57241"
   }
  ],
  "images": [
@@ -11030,6 +11303,172 @@ window.STUDIO.push({
    "revision": "76ac35beb4319c3a7f23473c8222cd58f2ec02858a9a7f778a51b96c00632dc9",
    "version": 1,
    "target": "E16-04"
+  },
+  {
+   "no": 126,
+   "item": "E16-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:38:53.412932Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A FACE-ONLY emotional reaction shot of the inverted gecko from image 1. In the previous shot (image 4) he just got a very gentle hello from a tiny blue friend; no contact, paws, fins, or other creatures in this frame. A delicate cool silver-blue misty kitchen window at the end of the rain, muted leaf shadows and teal railing low along the bottom edge, a diffuse apricot glow at upper left, pinhead drops of condensation. We always look from indoors outwards, sharp dew on the inside pane, filtered light and bluish haze on the far side. Cut up to the face of the creature from image 3. ZOOM very close to his one visible eye. He is STILL HANGING upside down on the OUTSIDE of the window, his pale mist-lavender pebbly temple coming in from UPPER RIGHT, his cream chin, two nostril dots and nose tip hanging down towards lower LEFT. Feature one HUGE beautiful drowsy half-lidded almond amber eye with a single narrow black slit pupil, a tiny streak of reflected turquoise in the iris, not a picture or sphere. An expression of PURE QUIET AFFECTION. A small delighted close-lipped smile, line running from the underside of his nose to the corner of his cheek. Image 2 for eye, cheek and skin reference. Like a shy child presses their nose up against the glass. Keep our gaze on the intimate softness of the eye and the little smile, with a few very sharp little rain beads on the window close to that cheek. Detail gradually disappears into soft cool mist near edges. Amber glow from top left. No hand, no portrait of friend, no full body, no round clearing in this shot. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-04-v01.png",
+    "originals/G07-01-v02.png",
+    "originals/E16-01-v01.png",
+    "originals/E16-04-v01.png",
+    "originals/L16-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E16-05-v01.png",
+   "sha256": "d3dade06695a537881f26b39b12de74e5bbf40427a46be5fbefdadb029e661d1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2533728,
+   "returned_at": "2026-12-29T10:40:18Z",
+   "verified_at": "2026-12-29T10:40:18.600913Z",
+   "title": "收到 · 眼里的水色",
+   "observed": "金色竖瞳里映出一条蓝光，眼皮半垂，嘴角向上弯。鼻尖和侧颊仍在玻璃后方，周围几粒雨珠很清晰。",
+   "issue": "金眼放大后神情略显狡黠。需要连着前面打招呼的动作，判断这点笑意读来是否足够亲切。",
+   "revision": "d3dade06695a537881f26b39b12de74e5bbf40427a46be5fbefdadb029e661d1",
+   "version": 1,
+   "target": "E16-05"
+  },
+  {
+   "no": 127,
+   "item": "E16-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:40:38.260037Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. A delicate cool silver-blue misty kitchen window at the end of the rain, muted leaf shadows and teal railing low along the bottom edge, a diffuse apricot glow at upper left, pinhead drops of condensation. We always look from indoors outwards, sharp dew on the inside pane, filtered light and bluish haze on the far side. New framing as wide as shot in image 3. The other side of the window is now EMPTY, ALL yellow toe pads and ALL gecko body parts have vanished. Just one small very circular CLEAR PATCH of glass on the foggy window remains at x=55%, y=57%, a perfect little circle of erased fog edged by a ring of several fine beads of dew, diameter ONLY about 12% of this frame width, a miniaturized version of the ring of dew in image 4. We see cool green leaf-blur through it. Empty patch, no marks or colored streaks, NO bubbles in it. Action: the little blue water manta is now swimming back toward the LEFT edge, glancing behind her at this tiny empty circle. An unusual emotional performance. Her two delicate translucent fins have angled to sweep towards screen LEFT and up, surfing away, the little face on the leading edge still turned towards screen RIGHT, with a very faint smile and a hint of wistful blush. A distinct S curl to her single thin trailing tail with its one transparent bubble enclosing an orange glow low on screen, LEFT and below the clear patch. Entire figure in the LEFT 45% of the frame, her head as small as in image 3. Image 2 for body transparency and dewdrops, image 5 is the background. Very gentle lighting. No gecko, no hand, no foot and NO warm colored items except the orange glow in the tail, and soft apricot light from upper left. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/F05-02-v01.png",
+    "originals/F05-03-v01.png",
+    "originals/E16-03-v01.png",
+    "originals/E16-04-v01.png",
+    "originals/L16-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E16-06-v01.png",
+   "sha256": "7ea2101b20764aad6b0f810f46a83b0e947d7c39565e43dec04ff8654a72b097",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2740757,
+   "returned_at": "2026-12-29T10:41:38Z",
+   "verified_at": "2026-12-29T10:41:38.695979Z",
+   "title": "余光 · 转身之前",
+   "observed": "黄垫撤走，玻璃上只余一个能透见叶色的小圆。水鳐在左边，近鳍收回，表情放松，橙色尾泡转向下方。",
+   "issue": "脸仍望向圆的方向，选回眸这一刻。转身游离的动作留给后续补帧。水滴渐密，右边长水痕朝里偏了一点。",
+   "revision": "7ea2101b20764aad6b0f810f46a83b0e947d7c39565e43dec04ff8654a72b097",
+   "version": 1,
+   "target": "E16-06"
+  },
+  {
+   "no": 128,
+   "item": "E16-07",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:42:02.760953Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. This is the quiet pause in the story, an ALMOST EMPTY FRAME. A new extreme close up on the little transparent round spot in that misted window. Camera at the same magnification as image 3. The clear circular patch with a very delicate ring of little rim droplets in image 2 is now EXACTLY CENTER FRAME, diameter 40% frame width, surrounded by smaller descending rain beads as in image 3. You can see nothing through that circle except a SOFT BLUR OF GREEN LEAVES. Far side of glass at UPPER RIGHT CORNER ONLY, one lilac tail tip slowly leaving: USE ONLY THE LAST THIN TERMINAL HOOK OF THE TAIL from image 1, softly BLURRED on far side of misted glass, a small upward curl entering from upper right edge of frame, not touching circle. All the rest of gecko far offscreen. NO limbs, body, toes or face. NO blue creature at all, NO fin, no orange bubble, NO yellow, no finger. We want the clear circle of emptiness surrounded by dew, a fleeting memory from their brief encounter. A still crystalline, gentle image. Image 4 for apricot in upper left, misty blue and aqua surroundings, a thin winding vertical water trail to right. No physical object or metal ring on glass, just a tiny patch wiped clear in the fog and sharp droplets of water gathered on the circular edge. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-04-v01.png",
+    "originals/E16-06-v01.png",
+    "originals/E16-04-v01.png",
+    "originals/L16-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E16-07-v01.png",
+   "sha256": "6477f7b37dacc538b41450a3f13f1e37be18578d82d2de453b3c16276406429b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2650938,
+   "returned_at": "2026-12-29T10:42:57Z",
+   "verified_at": "2026-12-29T10:42:57.679708Z",
+   "title": "迟疑 · 空着的一拍",
+   "observed": "露珠在中央围成一圈，透出去是叶子的颜色。右上角一截窄小的紫尾钩藏在水线后面，水鳐已经离开。",
+   "issue": "比第四格更近，清亮的圆斑占画面约半宽。尾尖很淡，在手机小图上容易错过，落点留在圆上。",
+   "revision": "6477f7b37dacc538b41450a3f13f1e37be18578d82d2de453b3c16276406429b",
+   "version": 1,
+   "target": "E16-07"
+  },
+  {
+   "no": 129,
+   "item": "E16-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:43:15.821933Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. The same exact shot as IMAGE 2, a few seconds later, like a locked-off camera. Match the background window, same position, shape and size of the central dew rimmed CIRCLE in image 2, light, same winding rain track to right, and framing. Remove the little tail from top right corner. An almost imperceptible little farewell: From the RIGHT one tiny lilac gecko toe has come back alone and pressed the soft end of its round warm yellow adhesive pad against the far side of the glass exactly in the CENTER OF THE CLEAR CIRCLE. The ROUND YELLOW PAD with fine curved vertical ridges should now almost fill the clear opening, framed intimately by the rim of dew beads from IMAGE 2. Only a sliver of the blurry green should peek through behind it. Image 1 shows the foot structure; use ONLY THE LOWEST SMALLEST TOE. A single tapered lilac pebbled finger extends from that pad to the middle RIGHT EDGE of the frame, fading softly behind the milky mist like image 4. Image 3 for the same small pad's yellow colour, ridges and lighting when it touched that exact spot. Unlike that previous moment all is quiet and blue to the LEFT. NO fin, NO other creature to meet it, a final moment of poignant stillness. ABSOLUTELY NO other body parts, no other toes, no blue water fin, no tail, no heads or hands. One horizontal gecko toe only. Same amber glow at upper left. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/G07-03-v01.png",
+    "originals/E16-07-v01.png",
+    "originals/E16-04-v01.png",
+    "originals/E16-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E16-08-v01.png",
+   "sha256": "e20c86eacbf37ca5ccf14ca08e291c07bd355e6d0ad85fbe1c150c6b31413b94",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2696923,
+   "returned_at": "2026-12-29T10:43:55Z",
+   "verified_at": "2026-12-29T10:43:55.700489Z",
+   "title": "又折回来 · 再见",
+   "observed": "同一机位，左上斜光和右边水线、圆环上一颗较大的水珠都还在。只有一枚带平行褶的黄垫从画右回来，把那个空圈填上。",
+   "issue": "末尾只留一线绿，没有蓝鳍。小趾接近正圆，和第四格比有更多压力，拍动作时由轻到重。",
+   "revision": "e20c86eacbf37ca5ccf14ca08e291c07bd355e6d0ad85fbe1c150c6b31413b94",
+   "version": 1,
+   "target": "E16-08"
   }
  ],
  "clock": {
@@ -11041,7 +11480,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 125,
+ "requests": 129,
  "limit": 160,
  "pending": [
   {
@@ -11504,6 +11943,13 @@ window.STUDIO.push({
     "description": "青瓷蓝薄棉窗帘，底边一道米白缝线。帘子最靠墙那角垂着一粒奶白色小木珠，一吹风就会嗒地碰在墙上。",
     "version": 1,
     "revision": "ed28e4c28c0f0fd97008c142f13ca304fad091407607e39fa26ed974d19abf59"
+   },
+   {
+    "id": "V20",
+    "name": "队员们",
+    "description": "六片浅金色压扁的燕麦，边缘有一点碎屑。沿厨房地砖横缝隔开站好，左起第一片微微卷边。",
+    "version": 1,
+    "revision": "b8e1e8319f9dec7539b659aed46c3d1529920f7fd85adb537190435db1e71072"
    }
   ],
   "stories": [
@@ -12185,6 +12631,16 @@ window.STUDIO.push({
      "panel": "E11-03",
      "label": "试地",
      "direction": "从墙面放下前掌时，小趾先试一下温度，剩下四枚软垫再慢慢压平。"
+    },
+    {
+     "panel": "E16-05",
+     "label": "心里有一点亮",
+     "direction": "不张嘴，让微笑从脸颊向眼尾走。眼里的小片光只随眼皮露出一瞬。"
+    },
+    {
+     "panel": "E16-08",
+     "label": "再摸一次",
+     "direction": "只伸刚才犹豫的那个趾头，停住。让指腹的褶在玻璃上多压扁一点。"
     }
    ],
    "T08": [
