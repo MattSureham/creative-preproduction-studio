@@ -12693,6 +12693,84 @@ window.STUDIO.push({
    "revision": "d7ac554a9462462f6033d36f85ffc74a7269f5fad957a594ff0739b70a38e1bc",
    "version": 2,
    "target": "E07-01"
+  },
+  {
+   "no": 159,
+   "item": "P04-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:34:50.069708Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the exact original worn red painted wooden clothespeg with two wood halves, silver spring around waist and single raised eyebrow, lazy dark eyes, short line mouth on the exterior of the shorter gripping end only. Absolutely no limbs, feet or hands. The two supplied views show the same character in his CLOSED position. New animation reference: strict SIDE elevation of him OPENING to bite. Alone upright on a sunlit balcony wood sill, standing on the two long handles at bottom, short rounded jaws on TOP. Camera looks directly through the axis of the rolled silver wire spring, so we see a single concentric silver coil with a dark hole at its center, broadside. This 90-degree side view HIDES all facial features as the face points off to the right, AWAY from us. The unpainted center silhouette between the two RED wooden halves is the point of this pose. With the two long handles squeezed parallel almost touching at bottom, the SHORT TOP jaws gape wide apart like a V, a definite wedge of visible clear blue sky between their very tips, wider than one tip. Each upper jaw has a matching shallow semicircular notch on the INSIDE edge. Both are hard straight pieces spanning from bottom to top, pivot point just above the midpoint. Retain the painted cinnabar wood grain, scuffed pale tips, sun through a leafy green tree far out of focus, no cloth, rope, people, tools, or other pegs. Study silhouette and spring action; no face visible from this angle. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/P04-01-v01.png",
+    "originals/P04-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/P04-04-v01.png",
+   "sha256": "0609b84f311d442690fdd31e3ba34e9737c641d8a7bf3bf522d3a1ede3bdf7a8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1944444,
+   "returned_at": "2026-12-29T11:35:37Z",
+   "verified_at": "2026-12-29T11:35:37.169168Z",
+   "title": "正侧 · 放手前一瞬",
+   "observed": "沿圆轴看过去，下端两柄合在一起，上面两枚半圆凹槽分开。钳口中央的天光能交代放手，侧面没有额外的脸。",
+   "issue": "两半的折角被夸大，弹簧孔也偏粗。只取开合姿态；转正后脸放在靠镜头的短端，木片长短和磨损沿用 01。",
+   "revision": "0609b84f311d442690fdd31e3ba34e9737c641d8a7bf3bf522d3a1ede3bdf7a8",
+   "version": 1,
+   "target": "P04-04"
+  },
+  {
+   "no": 160,
+   "item": "F05-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T11:36:05.787096Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines the original tiny water spirit: a single translucent turquoise water film like a flying manta with crescent tips on two broad sweeping fins, rounded leading edge with two expressive navy curved slit eyes and a tiny mouth, pearlescent ripples and dew droplets, a long thin single tail curving into a transparent bulb enclosing ONE glowing orange sphere only at the very tip. No arms or legs or fins beyond its two wings. For a new animation turn reference show this exact tiny glass-window manta swimming straight AWAY from camera and up towards the top of frame, its smooth dorsal surface clearly visible. Centered, fully visible pure BACK view. The head is at the TOP of the picture, face completely hidden by the turn, NO eyes or expression on its back or visible through its skin. Both swept transparent film fins gracefully curl down on the left and right sides like the gently recurved tips of a calligrapher's brush; left fin half a beat higher. Small freshwater beads scattered on the sky blue arched back as in image 1, subtle translucent ripples. Tail flows from center down to bottom third in a soft S bend and ends in a single clear round bubble with just one tiny glowing amber orange orb INSIDE. The orange glow is the only warm color. No disconnected parts or extra limbs. Early blue hour foggy window, background soft deep marine teal. A ribbon of wiped-clear glass in the condensation in its wake. Let light through the thin edges so the whole silhouette reads clearly in reflected blue dawn. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/F05-02-v01.png",
+    "originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/F05-04-v01.png",
+   "sha256": "8958fb722a372e6b0d3b19ab9d5c1f0bc699c2bb6c0d3ccc2305d506dc4bbc29",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2367087,
+   "returned_at": "2026-12-29T11:37:10Z",
+   "verified_at": "2026-12-29T11:37:10.641440Z",
+   "title": "背面 · 天快亮了",
+   "observed": "左鳍先收，右鳍略低，弯尖之间的细尾拐成一个 S。背面没有透出的眼嘴，尾泡内只有一粒橙光。",
+   "issue": "背脊受冷光后比正面深，尾泡下的小段暖色是玻璃反光。飞离时先收鳍再带动尾尖，不能让光点走在她前面。",
+   "revision": "8958fb722a372e6b0d3b19ab9d5c1f0bc699c2bb6c0d3ccc2305d506dc4bbc29",
+   "version": 1,
+   "target": "F05-04"
   }
  ],
  "clock": {
@@ -12704,7 +12782,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 158,
+ "requests": 160,
  "limit": 160,
  "pending": [
   {
