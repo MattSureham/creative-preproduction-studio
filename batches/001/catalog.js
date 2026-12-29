@@ -26,10 +26,12 @@ window.STUDIO.push({
   },
   "version": 1,
   "display": {
-   "B-18": "B-18_r2",
+   "B-18": "B-18_r3",
    "A-16": "A-16_r2",
    "A-01": "A-01_r2",
-   "A-04": "A-04_r2"
+   "A-04": "A-04_r2",
+   "B-15": "B-15_r2",
+   "B-01": "B-01_r2"
   }
  },
  "cast": [
@@ -3540,6 +3542,96 @@ window.STUDIO.push({
    "revision": "c3ac9d2669e8a06cdc010b515623a7330e18f0eb4fe2220be92d5fb19c16c543",
    "version": 2,
    "target": "A-04"
+  },
+  {
+   "no": 55,
+   "item": "B-15_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:51:15.213248Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Make just two minuscule continuity fixes to the little kneeling woman at the LOWER LEFT of this exact original wide 16:9 hand-painted illustration. 1. She took OFF her necklace. Erase the DUPLICATE small dark key and string currently painted on her chest at her neckline. Leave a plain cream T-shirt from her bare neck to her belt under the jacket. KEEP, completely unchanged, the ONE large gleaming brass key on the loose vermilion cord dangling from her clenched HAND in front of her bent knee. That is the ONLY key in the picture. 2. Erase the TWO tiny short red hair clips above her visible ear, restore plain dark windblown hair there. No barrettes visible in profile. Keep her face, pose, fingers, work jacket and yellow repair, elderly man, his raised red basin, the ENTIRE spectacular red brushstroke fish with its blue eye, all droplets, sky, paper on the floor, laundry and harbor IDENTICAL to the input. Match the original brilliant hand-painted dry brush texture of the red fish precisely. No new elements, do not crop, do not change composition or colors. One horizontal frame.",
+   "refs": [
+    "originals/B-15-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/B-15-v02.png",
+   "sha256": "0fc57b8b2f9b24abcf726acb045b7614e43bed9b84919ef69b7a220f425e11b4",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2632417,
+   "returned_at": "2026-12-29T04:55:54Z",
+   "verified_at": "2026-12-29T04:55:54.182939Z",
+   "title": "高潮 · 一把钥匙",
+   "observed": "颈口露出白衫，橙绳和唯一可见的钥匙垂在握拳下。近侧右鬓不再有红夹。红鱼仍朝右上游，长尾把倒扣的红盆与整片天空连在一起。",
+   "issue": "新图里的鱼鳞和衣褶比初版平整。纸上的鱼已经腾空，四块压纸石、卷起的裤脚与水槽缺口都要留到下一镜。",
+   "revision": "0fc57b8b2f9b24abcf726acb045b7614e43bed9b84919ef69b7a220f425e11b4",
+   "version": 2,
+   "target": "B-15"
+  },
+  {
+   "no": 56,
+   "item": "B-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:58:02.835738Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Reproduce the original wide landscape 16:9 illustration IDENTICALLY, changing two tiny localized continuity details only. In the middle distance near the center of the picture, the young woman with the short black bob is holding her face up to the sun. Remove BOTH tiny red parallel hair clips at her visible temple. Leave just natural black brushed strands with no hair ornaments. Keep the two red hairpins hidden on the FAR side of her head. Also ERASE the three off-white exclamation rays to the right of the old man's red basin, restoring the underlying unobstructed blue shadow on the roof paving. Preserve everything else EXACTLY including the red brushstroke fish with large completely empty cream-colored eye, paper pinned under four stones, her yellow pocket patch, neck key, red paintbrush, the posture and expression of both figures, mallets, basin, blue washing line, red reels on the cinema building, blue drainage channel and boats. Match the paint texture and camera angle. No added symbols, no words. One full frame, no zoom or mirror.",
+   "refs": [
+    "originals/B-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/B-01-v02.png",
+   "sha256": "2a4052c35f7318f85e901a58b5bdeb1fb88a42562d76b5e4cd158b3ce68e3993",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2783298,
+   "returned_at": "2026-12-29T05:04:15Z",
+   "verified_at": "2026-12-29T05:04:15.455456Z",
+   "title": "起笔 · 正午的空白眼窝",
+   "observed": "近侧的两枚红夹和倒盆旁的三条响声符号都已消失。陆手里的双槌一落一抬，祝青仰头晒太阳。两条红尾带往左，右边的空白眼窝正对着蓝槽和海。",
+   "issue": "笔触比初版细软，陆围裙上的白织补几乎看不清。近景换回定妆的位置和宽度。剪刀、蓝墨碟从下一镜的纸边入画。",
+   "revision": "2a4052c35f7318f85e901a58b5bdeb1fb88a42562d76b5e4cd158b3ce68e3993",
+   "version": 2,
+   "target": "B-01"
+  },
+  {
+   "no": 57,
+   "item": "B-18_r3",
+   "attempt": 1,
+   "called_at": "2026-12-29T05:04:25.254979Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. ONE TINY DETAIL ONLY in the input wide picture. In the small black bobbed hair of the woman standing at the extreme LEFT under the cinema frieze, ERASE the two bright horizontal RED marks just above her ear. Paint over both little red strokes with plain black hair. There are no red marks in her hair, no hair ornaments on this side. The woman still holds the giant paper with the fish-shaped cutout. Preserve the exact silhouettes, the two smiles, her neck key and yellow patch, the man's red bowl and pencil, the red sailboat in the sea in the fish's eye position, bright turquoise water, cloudless sky and ESPECIALLY the sunlit fish shape surrounded by the dark blue rectangular sheet shadow on the ground. Do NOT change anything besides those tiny two red dashes in the woman's hair. Keep the gouache and colored pencil textures, all colors of the harbor and same 16:9 framing. No extra figures, graphics, letters or signs.",
+   "refs": [
+    "originals/B-18-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/B-18-v03.png",
+   "sha256": "c6bb22b125b799816dde497f8132065058db6cf2c911fef9022e8da275f33aff",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2479355,
+   "returned_at": "2026-12-29T05:07:17Z",
+   "verified_at": "2026-12-29T05:07:17.410866Z",
+   "title": "尾声 · 让红帆游到眼位",
+   "observed": "与第二版相比，祝青近侧耳上的两道红夹终于藏到了远侧。颈上的钥匙、右边正放的红盆、纸洞里的小帆船和蓝方影中的亮鱼都保住了。",
+   "issue": "脸部和远山的笔触比第二版软。纸上的双尾不等长，地上两条尾尖更相近。以真实镂空试光，陆最后那一敲留到帆船就位后。",
+   "revision": "c6bb22b125b799816dde497f8132065058db6cf2c911fef9022e8da275f33aff",
+   "version": 3,
+   "target": "B-18"
   }
  ],
  "clock": {
@@ -3551,26 +3643,8 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 55,
+ "requests": 57,
  "limit": 100,
- "pending": [
-  {
-   "no": 55,
-   "item": "B-15_r2",
-   "attempt": 1,
-   "called_at": "2026-12-29T04:51:15.213248Z",
-   "status": "unknown",
-   "tool": "image_gen__imagegen",
-   "model": "unknown",
-   "seed": "unknown",
-   "prompt": "Use case: precise-object-edit. Make just two minuscule continuity fixes to the little kneeling woman at the LOWER LEFT of this exact original wide 16:9 hand-painted illustration. 1. She took OFF her necklace. Erase the DUPLICATE small dark key and string currently painted on her chest at her neckline. Leave a plain cream T-shirt from her bare neck to her belt under the jacket. KEEP, completely unchanged, the ONE large gleaming brass key on the loose vermilion cord dangling from her clenched HAND in front of her bent knee. That is the ONLY key in the picture. 2. Erase the TWO tiny short red hair clips above her visible ear, restore plain dark windblown hair there. No barrettes visible in profile. Keep her face, pose, fingers, work jacket and yellow repair, elderly man, his raised red basin, the ENTIRE spectacular red brushstroke fish with its blue eye, all droplets, sky, paper on the floor, laundry and harbor IDENTICAL to the input. Match the original brilliant hand-painted dry brush texture of the red fish precisely. No new elements, do not crop, do not change composition or colors. One horizontal frame.",
-   "refs": [
-    "originals/B-15-v01.png"
-   ],
-   "transparent_background": false,
-   "file": "unknown",
-   "sha256": "unknown"
-  }
- ],
+ "pending": [],
  "brief": "d9ac1ec0a45003e6a2a286b4aa016191a101c900f13b87c917e0c4a8082bd6cd"
 });

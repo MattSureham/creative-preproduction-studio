@@ -10,7 +10,7 @@ open index.html
 
 | A-14 · 第五拍才伸手 | B-15 · 一小块坏天气 |
 | --- | --- |
-| [![幕布上的舞者和幕后人的影子](batches/001/originals/A-14-v01.png)](batches/001/originals/A-14-v01.png) | [![越过矮墙的朱墨笔触](batches/001/originals/B-15-v01.png)](batches/001/originals/B-15-v01.png) |
+| [![幕布上的舞者和幕后人的影子](batches/001/originals/A-14-v01.png)](batches/001/originals/A-14-v01.png) | [![越过矮墙的朱墨笔触](batches/001/originals/B-15-v02.png)](batches/001/originals/B-15-v02.png) |
 
 ## 这一辑里有什么
 

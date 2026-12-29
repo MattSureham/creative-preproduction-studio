@@ -1349,7 +1349,7 @@
       "item": "B-15_r2",
       "attempt": 1,
       "called_at": "2026-12-29T04:51:15.213248Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -1358,11 +1358,66 @@
         "originals/B-15-v01.png"
       ],
       "transparent_background": false,
-      "file": "unknown",
-      "sha256": "unknown"
+      "file": "originals/B-15-v02.png",
+      "sha256": "0fc57b8b2f9b24abcf726acb045b7614e43bed9b84919ef69b7a220f425e11b4",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2632417,
+      "returned_at": "2026-12-29T04:55:54Z",
+      "verified_at": "2026-12-29T04:55:54.182939Z"
+    },
+    {
+      "no": 56,
+      "item": "B-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:58:02.835738Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Reproduce the original wide landscape 16:9 illustration IDENTICALLY, changing two tiny localized continuity details only. In the middle distance near the center of the picture, the young woman with the short black bob is holding her face up to the sun. Remove BOTH tiny red parallel hair clips at her visible temple. Leave just natural black brushed strands with no hair ornaments. Keep the two red hairpins hidden on the FAR side of her head. Also ERASE the three off-white exclamation rays to the right of the old man's red basin, restoring the underlying unobstructed blue shadow on the roof paving. Preserve everything else EXACTLY including the red brushstroke fish with large completely empty cream-colored eye, paper pinned under four stones, her yellow pocket patch, neck key, red paintbrush, the posture and expression of both figures, mallets, basin, blue washing line, red reels on the cinema building, blue drainage channel and boats. Match the paint texture and camera angle. No added symbols, no words. One full frame, no zoom or mirror.",
+      "refs": [
+        "originals/B-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/B-01-v02.png",
+      "sha256": "2a4052c35f7318f85e901a58b5bdeb1fb88a42562d76b5e4cd158b3ce68e3993",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2783298,
+      "returned_at": "2026-12-29T05:04:15Z",
+      "verified_at": "2026-12-29T05:04:15.455456Z"
+    },
+    {
+      "no": 57,
+      "item": "B-18_r3",
+      "attempt": 1,
+      "called_at": "2026-12-29T05:04:25.254979Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. ONE TINY DETAIL ONLY in the input wide picture. In the small black bobbed hair of the woman standing at the extreme LEFT under the cinema frieze, ERASE the two bright horizontal RED marks just above her ear. Paint over both little red strokes with plain black hair. There are no red marks in her hair, no hair ornaments on this side. The woman still holds the giant paper with the fish-shaped cutout. Preserve the exact silhouettes, the two smiles, her neck key and yellow patch, the man's red bowl and pencil, the red sailboat in the sea in the fish's eye position, bright turquoise water, cloudless sky and ESPECIALLY the sunlit fish shape surrounded by the dark blue rectangular sheet shadow on the ground. Do NOT change anything besides those tiny two red dashes in the woman's hair. Keep the gouache and colored pencil textures, all colors of the harbor and same 16:9 framing. No extra figures, graphics, letters or signs.",
+      "refs": [
+        "originals/B-18-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/B-18-v03.png",
+      "sha256": "c6bb22b125b799816dde497f8132065058db6cf2c911fef9022e8da275f33aff",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2479355,
+      "returned_at": "2026-12-29T05:07:17Z",
+      "verified_at": "2026-12-29T05:07:17.410866Z"
     }
   ],
-  "current": "B-15_r2",
+  "current": "待选下一项",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1417,24 +1472,21 @@
     "C02-07",
     "A-16_r2",
     "A-01_r2",
-    "A-04_r2"
+    "A-04_r2",
+    "B-15_r2",
+    "B-01_r2",
+    "B-18_r3"
   ],
   "state": "ACTIVE",
-  "count": 55,
+  "count": 57,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:51:29.764511Z",
-  "unresolved": [
-    55
-  ],
-  "blocked": [
-    "B-15_r2"
-  ],
+  "last_check": "2026-12-29T05:07:39.795706Z",
+  "unresolved": [],
+  "blocked": [],
   "queue": [
     "D-12_r2",
     "D-01_r2",
-    "C01-07_r2",
-    "B-01_r2",
-    "B-18_r3"
+    "C01-07_r2"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {

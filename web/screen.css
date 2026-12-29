@@ -1970,6 +1970,11 @@ textarea {
 }
 
 @media(min-width:1121px) {
+  .variants:has(> :nth-child(3)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px
+  }
+
   .pair:has(> :nth-child(3)) .personCard {
     grid-template-columns: 36% minmax(0, 1fr)
   }
