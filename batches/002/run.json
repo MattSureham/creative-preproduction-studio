@@ -36,25 +36,28 @@
       "E01",
       "E02",
       "E03",
-      "E04"
+      "E04",
+      "E05"
     ],
     "sets": [
       "L01",
       "L02",
       "L03",
-      "L04"
+      "L04",
+      "L05"
     ],
     "props": [
       "V01",
       "V02",
       "V03",
-      "V04"
+      "V04",
+      "V05"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 26,
+  "count": 30,
   "attempts": [
     {
       "no": 1,
@@ -889,6 +892,139 @@
       "bytes": 2376088,
       "returned_at": "2026-12-29T07:53:29Z",
       "verified_at": "2026-12-29T07:53:29.431114Z"
+    },
+    {
+      "no": 27,
+      "item": "E04-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:54:16.027345Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact set, the clock position and exact time on dial, seed and dish. SETUP: the same little hamster on the LEFT, sitting upright and just now nudging the saucer away from herself to save it for tomorrow. She is using her empty paws to push the rim, with a smug smirk of self restraint, eyes on her prize. The one and only seed lies ON the saucer, never in the paws. The shallow saucer centered at bottom foreground. The green analog clock on the RIGHT a short distance back, entire dial 11:55 precisely like image 2 (short hand points straight up and the long hand points to 11). A little dark peacock-green circular enamel analog clock with two short brass feet, 12 gold dot markers instead of numbers, dark hands and gold center pin. A shallow ivory saucer with a dark thin jade rim and a single flat oversized olive green pumpkin seed. Night kitchen with speckled cream counter, blurred wood-lidded jars, cool moonlit window at back left, warm amber sidelight from the right. Wider eye-level view, show the whole hamster on the left, about the same height as the clock. Quiet intimate stillness. Two key focal points, her face and the time. No hands on the hamster other than the two pink front paws. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/V03-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E04-01-v01.png",
+      "sha256": "cd1031d8ebf07d51a484b11a4623537c697013cacfef9ac02195718bf6eadf1b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2206627,
+      "returned_at": "2026-12-29T07:56:51Z",
+      "verified_at": "2026-12-29T07:56:51.918983Z"
+    },
+    {
+      "no": 28,
+      "item": "E04-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:57:03.894835Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is our exact set and clock. Image 3 is the instant just before this shot. A different, very close, funny LOW shot at counter height. In the LEFT foreground, the very sleepy hamster's big bulging cheek is now SQUISHED flat against the counter like a pillow. Her chin almost touches the jade rim of the single saucer to the right in front of her. Both of her little eyes are wide awake inside her sleepy face, glancing way up to the RIGHT at the clock. Her one tiny tooth just peeking out, little pink nose twitching, one ear pricked, her paws completely out of the way. Dim warm light outlines her fine fur. Blur the entire green clock in the right BACKGROUND to a large soft circle; focus is very shallow, only her furtive look and the one mouthwatering olive kernel in its dish in focus. Do not add a seed or food anywhere else. A little dark peacock-green circular enamel analog clock with two short brass feet, 12 gold dot markers instead of numbers, dark hands and gold center pin. A shallow ivory saucer with a dark thin jade rim and a single flat oversized olive green pumpkin seed. Night kitchen with speckled cream counter, blurred wood-lidded jars, cool moonlit window at back left, warm amber sidelight from the right.  One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/V03-01-v01.png",
+        "originals/E04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E04-02-v01.png",
+      "sha256": "957271f268694506db54125073314f22cdc49f82049787bb44a11963660602f0",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2031800,
+      "returned_at": "2026-12-29T07:58:47Z",
+      "verified_at": "2026-12-29T07:58:47.563932Z"
+    },
+    {
+      "no": 29,
+      "item": "E04-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:59:00.989480Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines our inanimate green clock shape and design, enamel, cream face, gold dots. NOW TIME HAS JUST REACHED EXACT MIDNIGHT. Extreme CLOSE UP straight-on, focus on JUST THE CLOCK DIAL, bright enough to read clearly, filling the square with only a little rim of dark peacock-green enamel on all sides. The most important instruction: make the hands EXACTLY STRICTLY VERTICAL. Both hands are completely superimposed and appear as ONE SINGLE VERY THIN STRAIGHT BLACK TAPERED HAND pointing DUE NORTH from the round brass pivot DEAD CENTER to the TOP CENTER gold dot at TWELVE o'clock. NO DIAGONAL HAND. NO horizontal hand, no second hand, no separate short hand. The rest is completely blank except the twelve perfectly spaced brass studs around the edge, exactly like in image 1. No text, no decoration, no numbers. Luminous golden reflection on the right side of the green rim and soft blue glint on the left in the dark kitchen. No saucer, no food, no hamster. A beautiful simple graphic time beat in the action. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/V03-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E04-03-v01.png",
+      "sha256": "eca7aa00dc8287a7ff71a90da0a89269e49ab0db9b753cec2bfe9e0261b52be0",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2242072,
+      "returned_at": "2026-12-29T07:59:38Z",
+      "verified_at": "2026-12-29T07:59:38.807684Z"
+    },
+    {
+      "no": 30,
+      "item": "E04-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:00:06.204258Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the story setup and position of the small dish and clock. Image 3 is the clock at midnight. The payoff: a new tender low-angle CLOSE shot of this hamster, centered slightly left, cuddling the ONE olive-green pumpkin seed close to her chest with both little pink hands, head tilting sideways to nuzzle it, both eyes just closed, tooth out, blissful smile of genuine gratitude and love. Ears relaxed. Behind at the RIGHT, green clock deliberately out of focus at midnight, one vertical hand straight up. VERY IMPORTANT: in front in the LOWER RIGHT sits the same thin green-rimmed cream saucer NOW COMPLETELY EMPTY. Only one seed in the image held in her paws. Private night-time kitchen. Cool blue moonlight through window at upper left, warm amber light gently wrapping her soft hair from the right. Glass jars in bokeh. Fine contact shadows and luminous rim light. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/H06-01-v01.png",
+        "originals/E04-01-v01.png",
+        "originals/E04-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E04-04-v01.png",
+      "sha256": "e241cf78d5ea6df0ee42296077bcdba2db328fbb881341508085a65bd745ae18",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2365311,
+      "returned_at": "2026-12-29T08:01:27Z",
+      "verified_at": "2026-12-29T08:01:27.595547Z"
     }
   ],
   "completed": [
@@ -917,7 +1053,11 @@
     "E03-03",
     "E03-04",
     "V03-01",
-    "E03-04_r2"
+    "E03-04_r2",
+    "E04-01",
+    "E04-02",
+    "E04-03",
+    "E04-04"
   ],
   "plan": {
     "M01-01": {
@@ -1388,24 +1528,38 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "V05-01": {
+      "refs": [
+        "E02-04"
+      ],
+      "input_sha256": "dae24aeb300d0d1ae3da502d5c8e840b4631732d19417b42861910962f461087",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
     "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标",
     "E01 你先睡 · 4 格连续性复核",
     "E02 一站直达 · 4 格连续性复核",
-    "E03 最后那位 · 4 格连续性复核"
+    "E03 最后那位 · 4 格连续性复核",
+    "E04 明天那份 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T07:54:08.782809Z",
+  "last_check": "2026-12-29T08:01:45.851296Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
     "H06-02",
     "F05-02",
     "P04-02",
-    "E04-01",
-    "E04-03"
+    "V05-01"
   ],
   "current": "待选下一项"
 }

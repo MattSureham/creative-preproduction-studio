@@ -26,19 +26,22 @@ window.STUDIO.push({
     "E01",
     "E02",
     "E03",
-    "E04"
+    "E04",
+    "E05"
    ],
    "sets": [
     "L01",
     "L02",
     "L03",
-    "L04"
+    "L04",
+    "L05"
    ],
    "props": [
     "V01",
     "V02",
     "V03",
-    "V04"
+    "V04",
+    "V05"
    ]
   },
   "comic": {
@@ -1079,6 +1082,7 @@ window.STUDIO.push({
    "direction": "用逐渐放大的嘀嗒声抵住想伸出来的爪子。第三格可以拆成指针和耳朵两个近景。到点后声音停半拍。",
    "highlight": "E04-02",
    "seconds": 18,
+   "quality": "把四张图并排检查，角色、钟和碟子的左右顺序不变。双针由十一点五十五到十二点，碟里的唯一一粒瓜子最后移进双爪。第二格压扁脸颊，第三格停在钟面，给出足够的等待。镜头若做成连续时间，需补抓起瓜子和扶直身体两段中间动作。",
    "pitch": "晚点答应把最后一颗南瓜子留给明天的自己。快到半夜了，她仍旧守着小碟子。",
    "accent": "#187362",
    "fps": 24,
@@ -1138,9 +1142,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E04-01",
-      "sha256": null
+      "sha256": "cd1031d8ebf07d51a484b11a4623537c697013cacfef9ac02195718bf6eadf1b"
      },
-     "revision": "3897ebbfb055b4e1a033bac559d70a50cd0ddd1df564cddd97a9f889adcdbe12"
+     "revision": "c56bba8b4b5e1ec832270bc666ba5422b1234e3aa44de325e673e80f038f1ed9"
     },
     {
      "id": "E04-02",
@@ -1159,8 +1163,8 @@ window.STUDIO.push({
      "angle": "贴台面",
      "move": "轻推到眼睛",
      "action": "伏低，把一只爪放到身后，眼珠使劲向上瞟",
-     "expression": "眼睑压低，眉梢却提着",
-     "emotion": "又困又馋",
+     "expression": "鼓颊压扁，眼白露出，眉梢偷偷提起",
+     "emotion": "强撑着困意等时间",
      "dialogue": [],
      "sound": "钟声放大，听见一次很轻的吞咽",
      "match": "同一颗瓜子，脸颊挤扁，手不碰碟子",
@@ -1182,9 +1186,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E04-02",
-      "sha256": null
+      "sha256": "957271f268694506db54125073314f22cdc49f82049787bb44a11963660602f0"
      },
-     "revision": "2b3bf695f4e3a0e6b23aeb29219a0baf3b0a3d5f9f0c3e966189cb78f87f972e"
+     "revision": "c956e126478dc6939e0bd545bd5062bf4cf82ace2c0daa29b60dc06a8164af6c"
     },
     {
      "id": "E04-03",
@@ -1229,9 +1233,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E04-03",
-      "sha256": null
+      "sha256": "eca7aa00dc8287a7ff71a90da0a89269e49ab0db9b753cec2bfe9e0261b52be0"
      },
-     "revision": "0b85298519bc96db4322cda86f518f4192430b7bb7a89ca1be36ae58d4dd3bbc"
+     "revision": "af3774e68dd670fe5630fb70d3f711e689f92d1b0d6c0b9679e4d6ac881e102a"
     },
     {
      "id": "E04-04",
@@ -1279,9 +1283,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E04-04",
-      "sha256": null
+      "sha256": "e241cf78d5ea6df0ee42296077bcdba2db328fbb881341508085a65bd745ae18"
      },
-     "revision": "4358232ee6c5b4e257994a9c94c060e6cb6b430285a8b1f4c35c3cac9416822c"
+     "revision": "ffbf6f3981120b889091a78f88819299f93a9ccc2c1c7b86414be296b622b79d"
     }
    ],
    "frames": [
@@ -1303,15 +1307,249 @@ window.STUDIO.push({
       "E04-04"
      ],
      "sources": [
-      "3897ebbfb055b4e1a033bac559d70a50cd0ddd1df564cddd97a9f889adcdbe12",
-      "2b3bf695f4e3a0e6b23aeb29219a0baf3b0a3d5f9f0c3e966189cb78f87f972e",
-      "0b85298519bc96db4322cda86f518f4192430b7bb7a89ca1be36ae58d4dd3bbc",
-      "4358232ee6c5b4e257994a9c94c060e6cb6b430285a8b1f4c35c3cac9416822c"
+      "c56bba8b4b5e1ec832270bc666ba5422b1234e3aa44de325e673e80f038f1ed9",
+      "c956e126478dc6939e0bd545bd5062bf4cf82ace2c0daa29b60dc06a8164af6c",
+      "af3774e68dd670fe5630fb70d3f711e689f92d1b0d6c0b9679e4d6ac881e102a",
+      "ffbf6f3981120b889091a78f88819299f93a9ccc2c1c7b86414be296b622b79d"
      ],
-     "revision": "816aed87bb728bcba4c7da97b18e2d6135494f6f9a9bd6ab45cbba2c1d8a9cd8"
+     "revision": "23a36cfa4a9d5c51adc031bcab2e7ac66dd49c1f0bcebcdde7ca678cc3758242"
     }
    ],
-   "revision": "1f9b12318b7cc63b79f8e522f7f2804efc238d249990f27cb9d63ec05e0ad13e"
+   "revision": "4a99acd33b4a13cc701a286b29b8970dd835a0a41a12523247350c8f331c2b95"
+  },
+  {
+   "id": "E05",
+   "title": "借过一下",
+   "version": 1,
+   "sourceStory": "S05",
+   "series": "MIST",
+   "cast": [
+    "F05"
+   ],
+   "settings": [
+    "L05"
+   ],
+   "props": [
+    "V05"
+   ],
+   "assumption": "可以把窗外的黄色看成逗号刚送来的花。这里只借轮廓，花的来历和两篇先后都没有定下。",
+   "direction": "无台词。把第一格的黄斑、第二格的弧线、第三格的空圈都留在画右，迎着第四格逼近的花。面朝玻璃的一拍可插尾尖小幅摆动。",
+   "highlight": "E05-02",
+   "seconds": 16,
+   "pitch": "浓雾挡住了窗外的花。呵气在玻璃上游出一块刚好够看一只眼睛的空白。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E05-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E05-01",
+     "cast": [
+      "F05"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 4,
+     "purpose": "雾里一块不明亮色",
+     "composition": "水鳐从画左偏上拐进来，右边一团模糊的黄色透过玻璃",
+     "scale": "中景",
+     "angle": "正对雾面",
+     "move": "沿玻璃轻推",
+     "action": "收住一边鳍，向那团黄靠过去",
+     "expression": "抿住小嘴，一只眼弧压低",
+     "emotion": "好奇",
+     "dialogue": [],
+     "sound": "窗外有风，水珠落在木沿上",
+     "match": "雾在近处，花还没有边，尾泡是橙色",
+     "entry": "先让黄斑随风动",
+     "exit": "鳍尖触到雾面",
+     "version": 1,
+     "story": "E05",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E05-01",
+      "sha256": null
+     },
+     "revision": "591e6a3cfdaf2c1294b89091f1585cac4a4dd9da055e83005dfd2fa7004b3046"
+    },
+    {
+     "id": "E05-02",
+     "cast": [
+      "F05"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 4,
+     "purpose": "给自己擦一扇窗",
+     "composition": "身体绕着黄斑走，身后留下一条透亮的弯道",
+     "scale": "全景",
+     "angle": "偏左斜看",
+     "move": "跟着尾尖画半弧",
+     "action": "一鳍压低一鳍抬高，身体贴住玻璃",
+     "expression": "嘴角上扬",
+     "emotion": "找到玩法",
+     "dialogue": [],
+     "sound": "轻轻的吱声，水声从左向右",
+     "match": "弧线通到身后，不能多长尾泡",
+     "entry": "一颗水珠被推开",
+     "exit": "回旋靠近起游处",
+     "version": 1,
+     "story": "E05",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E05-02",
+      "sha256": null
+     },
+     "revision": "bec8f4d5de3b0dcae95a096986cb4c871007f7ab19f0b00b76925771bd276e9f"
+    },
+    {
+     "id": "E05-03",
+     "cast": [
+      "F05"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 3,
+     "purpose": "够看一眼了",
+     "composition": "一小块圆窗被擦透，呵气贴近边缘朝外探",
+     "scale": "近景",
+     "angle": "与窗面齐",
+     "move": "轻微移焦从脸到窗外",
+     "action": "两鳍后收，探出头，尾尖落在雾上",
+     "expression": "眼睛等着看，嘴收住",
+     "emotion": "屏息",
+     "dialogue": [],
+     "sound": "水滴声停了一下，只剩短短的风声",
+     "match": "擦过的圈没有窗框，露出一点院子",
+     "entry": "透明的斑点渐渐定形",
+     "exit": "花瓣刚碰到空圈边缘",
+     "version": 1,
+     "story": "E05",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E05-03",
+      "sha256": null
+     },
+     "revision": "041fe53a313b9043a460e70e4409b8c8cacbee9011cfba37278de97dda947cf2"
+    },
+    {
+     "id": "E05-04",
+     "cast": [
+      "F05"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 5,
+     "purpose": "两边都想看",
+     "composition": "黄花顶到透明圆窗前，左边的水鳐猝然向后仰",
+     "scale": "中近景",
+     "angle": "在厨房看向外面",
+     "move": "退半个身位",
+     "action": "先缩一下，尾巴跟上，最后露出笑",
+     "expression": "先张嘴再笑",
+     "emotion": "意外的亲近",
+     "dialogue": [],
+     "sound": "花瓣擦过玻璃，留一声水泡破开",
+     "match": "花在外，水鳐在内，两者之间仍有玻璃",
+     "entry": "花盘快速靠近",
+     "exit": "定在水鳐和花隔窗相望",
+     "version": 1,
+     "story": "E05",
+     "number": 4,
+     "start": 11,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E05-04",
+      "sha256": null
+     },
+     "revision": "d3e3bcbf3b15c11336b652b90c739938e4a6e0dff19db49310d86947ce6361ed"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E05-P01",
+     "version": 1,
+     "episode": "E05",
+     "number": 1,
+     "panels": [
+      "E05-01",
+      "E05-02",
+      "E05-03",
+      "E05-04"
+     ],
+     "sources": [
+      "591e6a3cfdaf2c1294b89091f1585cac4a4dd9da055e83005dfd2fa7004b3046",
+      "bec8f4d5de3b0dcae95a096986cb4c871007f7ab19f0b00b76925771bd276e9f",
+      "041fe53a313b9043a460e70e4409b8c8cacbee9011cfba37278de97dda947cf2",
+      "d3e3bcbf3b15c11336b652b90c739938e4a6e0dff19db49310d86947ce6361ed"
+     ],
+     "revision": "abbbeece1fbf767f0b1f7da696025fec6bd12335e628b6a7665c559505200235"
+    }
+   ],
+   "revision": "ce5e6bfb9ccd3630f3ddfffe4a4896fb5a61a1d8d32f23ef3092167a7c027bd6"
   }
  ],
  "images": [
@@ -2304,6 +2542,163 @@ window.STUDIO.push({
    "revision": "96ddd759cec03502017941f8b5ff7b4d1ed16c9b65b31faf3da028ac4a8cb4fb",
    "version": 2,
    "target": "E03-04"
+  },
+  {
+   "no": 27,
+   "item": "E04-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:54:16.027345Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the exact set, the clock position and exact time on dial, seed and dish. SETUP: the same little hamster on the LEFT, sitting upright and just now nudging the saucer away from herself to save it for tomorrow. She is using her empty paws to push the rim, with a smug smirk of self restraint, eyes on her prize. The one and only seed lies ON the saucer, never in the paws. The shallow saucer centered at bottom foreground. The green analog clock on the RIGHT a short distance back, entire dial 11:55 precisely like image 2 (short hand points straight up and the long hand points to 11). A little dark peacock-green circular enamel analog clock with two short brass feet, 12 gold dot markers instead of numbers, dark hands and gold center pin. A shallow ivory saucer with a dark thin jade rim and a single flat oversized olive green pumpkin seed. Night kitchen with speckled cream counter, blurred wood-lidded jars, cool moonlit window at back left, warm amber sidelight from the right. Wider eye-level view, show the whole hamster on the left, about the same height as the clock. Quiet intimate stillness. Two key focal points, her face and the time. No hands on the hamster other than the two pink front paws. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/V03-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E04-01-v01.png",
+   "sha256": "cd1031d8ebf07d51a484b11a4623537c697013cacfef9ac02195718bf6eadf1b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2206627,
+   "returned_at": "2026-12-29T07:56:51Z",
+   "verified_at": "2026-12-29T07:56:51.918983Z",
+   "title": "分给明天 · 推碟子",
+   "observed": "爪在碟沿，只有一粒橄榄绿瓜子。鼓颊在左，深色耳根在右，视线全落在瓜子上。台钟短针朝上、长针向十一。",
+   "issue": "道具照的钟略靠左，这里腾出了仓鼠的位置，后镜头按这一版。右脚藏在碟子后方。",
+   "revision": "cd1031d8ebf07d51a484b11a4623537c697013cacfef9ac02195718bf6eadf1b",
+   "version": 1,
+   "target": "E04-01"
+  },
+  {
+   "no": 28,
+   "item": "E04-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:57:03.894835Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is our exact set and clock. Image 3 is the instant just before this shot. A different, very close, funny LOW shot at counter height. In the LEFT foreground, the very sleepy hamster's big bulging cheek is now SQUISHED flat against the counter like a pillow. Her chin almost touches the jade rim of the single saucer to the right in front of her. Both of her little eyes are wide awake inside her sleepy face, glancing way up to the RIGHT at the clock. Her one tiny tooth just peeking out, little pink nose twitching, one ear pricked, her paws completely out of the way. Dim warm light outlines her fine fur. Blur the entire green clock in the right BACKGROUND to a large soft circle; focus is very shallow, only her furtive look and the one mouthwatering olive kernel in its dish in focus. Do not add a seed or food anywhere else. A little dark peacock-green circular enamel analog clock with two short brass feet, 12 gold dot markers instead of numbers, dark hands and gold center pin. A shallow ivory saucer with a dark thin jade rim and a single flat oversized olive green pumpkin seed. Night kitchen with speckled cream counter, blurred wood-lidded jars, cool moonlit window at back left, warm amber sidelight from the right.  One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/V03-01-v01.png",
+    "originals/E04-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E04-02-v01.png",
+   "sha256": "957271f268694506db54125073314f22cdc49f82049787bb44a11963660602f0",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2031800,
+   "returned_at": "2026-12-29T07:58:47Z",
+   "verified_at": "2026-12-29T07:58:47.563932Z",
+   "title": "对视 · 瓜子和钟",
+   "observed": "压扁的脸颊顶起同侧眼皮，眼白露出，视线指向画右上。钟虚了仍能读出双针未合，鼻尖紧挨着碟子，只有一粒瓜子。",
+   "issue": "角色比脚本更清醒，身体压得很低，背只露一缕。保留偷瞟时刻，表演从困倦跳到强撑。",
+   "revision": "957271f268694506db54125073314f22cdc49f82049787bb44a11963660602f0",
+   "version": 1,
+   "target": "E04-02"
+  },
+  {
+   "no": 29,
+   "item": "E04-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T07:59:00.989480Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines our inanimate green clock shape and design, enamel, cream face, gold dots. NOW TIME HAS JUST REACHED EXACT MIDNIGHT. Extreme CLOSE UP straight-on, focus on JUST THE CLOCK DIAL, bright enough to read clearly, filling the square with only a little rim of dark peacock-green enamel on all sides. The most important instruction: make the hands EXACTLY STRICTLY VERTICAL. Both hands are completely superimposed and appear as ONE SINGLE VERY THIN STRAIGHT BLACK TAPERED HAND pointing DUE NORTH from the round brass pivot DEAD CENTER to the TOP CENTER gold dot at TWELVE o'clock. NO DIAGONAL HAND. NO horizontal hand, no second hand, no separate short hand. The rest is completely blank except the twelve perfectly spaced brass studs around the edge, exactly like in image 1. No text, no decoration, no numbers. Luminous golden reflection on the right side of the green rim and soft blue glint on the left in the dark kitchen. No saucer, no food, no hamster. A beautiful simple graphic time beat in the action. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V03-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E04-03-v01.png",
+   "sha256": "eca7aa00dc8287a7ff71a90da0a89269e49ab0db9b753cec2bfe9e0261b52be0",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2242072,
+   "returned_at": "2026-12-29T07:59:38Z",
+   "verified_at": "2026-12-29T07:59:38.807684Z",
+   "title": "零点 · 嗒",
+   "observed": "刻点数为十二，深色指针与钟轴、上方刻点成直线，绿壳左边一点蓝光、右边偏金。与上一格的虚焦轮廓能对上。",
+   "issue": "双针重合被画成了一根细针，近看比首格手针窄。拍跳时镜头时先让两针分离再合拢。",
+   "revision": "eca7aa00dc8287a7ff71a90da0a89269e49ab0db9b753cec2bfe9e0261b52be0",
+   "version": 1,
+   "target": "E04-03"
+  },
+  {
+   "no": 30,
+   "item": "E04-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:00:06.204258Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines ONE original little dwarf hamster, smoky brown waist stripes, cream fur, dark brown ear patch on the viewer's RIGHT only (her left ear), chocolate brow stripe, small black eyes, pink nose, one skew front tooth, enormous cheek on the viewer's LEFT only. Two tiny pink paws, two tiny feet. Image 2 is the story setup and position of the small dish and clock. Image 3 is the clock at midnight. The payoff: a new tender low-angle CLOSE shot of this hamster, centered slightly left, cuddling the ONE olive-green pumpkin seed close to her chest with both little pink hands, head tilting sideways to nuzzle it, both eyes just closed, tooth out, blissful smile of genuine gratitude and love. Ears relaxed. Behind at the RIGHT, green clock deliberately out of focus at midnight, one vertical hand straight up. VERY IMPORTANT: in front in the LOWER RIGHT sits the same thin green-rimmed cream saucer NOW COMPLETELY EMPTY. Only one seed in the image held in her paws. Private night-time kitchen. Cool blue moonlight through window at upper left, warm amber light gently wrapping her soft hair from the right. Glass jars in bokeh. Fine contact shadows and luminous rim light. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-01-v01.png",
+    "originals/E04-01-v01.png",
+    "originals/E04-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E04-04-v01.png",
+   "sha256": "e241cf78d5ea6df0ee42296077bcdba2db328fbb881341508085a65bd745ae18",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2365311,
+   "returned_at": "2026-12-29T08:01:27Z",
+   "verified_at": "2026-12-29T08:01:27.595547Z",
+   "title": "隔日收件 · 昨天的我真好",
+   "observed": "双爪合抱一粒瓜子，前景奶油碟空了，右后的绿钟长短针仍直指上方。两眼弯起，歪门牙和大颊均保留。",
+   "issue": "瓜子贴在下巴和胸口之间，尚未碰鼻。与第一格的偏移由向前抱起的动作完成，仰角可再低一点。",
+   "revision": "e241cf78d5ea6df0ee42296077bcdba2db328fbb881341508085a65bd745ae18",
+   "version": 1,
+   "target": "E04-04"
   }
  ],
  "clock": {
@@ -2315,7 +2710,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 26,
+ "requests": 30,
  "limit": 160,
  "pending": [],
  "brief": "6ef04985174e5fcc171d325a7f25b38b3c11ea1ea9a58cd31020dc4dd7f4c229",
@@ -2434,28 +2829,50 @@ window.STUDIO.push({
     "name": "夜窗台",
     "description": "卧室与厨房交界的内窗台。蜂蜜色木纹，背景是深蓝窗玻璃和散焦的街灯。室内灯熄后以窗外月光勾边。",
     "version": 1,
-    "revision": "ed305b57d8efe9d274fe7ff53837da9fdab1395fba2cc8da6ec4ffd655eefb19"
+    "guides": [
+     "V01-01",
+     "E01-04"
+    ],
+    "revision": "1cab8f9759950e1556307d3a8e9f6dc8310fab731f79304dc0d8484014f13abf"
    },
    {
     "id": "L02",
     "name": "花箱栈道",
     "description": "雨棚下的一段木沿，正在花箱前面。褪色的青绿漆栏杆在远处，移动方向从左到右，尽头是白色窗框。",
     "version": 1,
-    "revision": "8b7fd7b125e45551d657add3a064a940c1d6ad57ab6b4787819414c98e72a40e"
+    "guides": [
+     "E02-01",
+     "E02-04"
+    ],
+    "revision": "869afd15fbd40e10ac129d3ed0303f0e16f765c308cb07cffae6ded509186df1"
    },
    {
     "id": "L03",
     "name": "厨房方砖地",
     "description": "蛋壳色地柜下踢脚线，青瓷色小方砖，象牙色细缝。一扇窗从左边投下日光。砖边约九厘米。",
     "version": 1,
-    "revision": "e169ab6da2e9226192c9f7a3d514f5f78d0ee127b630c57076c8b0c6a55e6bc8"
+    "guides": [
+     "D03-02",
+     "E03-01_r2"
+    ],
+    "revision": "dd0864f692f1eaa0970fd1e081202f4cbf771ef1a3e94c2f40a0f55109f87bdb"
    },
    {
     "id": "L04",
     "name": "罐子背后",
     "description": "燕麦色斑点台面，左后方是玻璃储物罐和小窗，右边立着砧板和奶油白瓷罐。夜里蓝色月光从左侧进来。",
     "version": 1,
-    "revision": "5c8408a4eac0f5c7c140fc700efdb518a6dc12c23dec7f689dc6067bb0788e44"
+    "guides": [
+     "V03-01"
+    ],
+    "revision": "a9f0394a1cf0a403f18df5f6720b441bff3530cc1e0906e16fcbd3c28b5f4119"
+   },
+   {
+    "id": "L05",
+    "name": "雾窗内侧",
+    "version": 1,
+    "description": "从厨房向外隔着一层凝水玻璃看花箱。白木框在画左，外侧下方一截青栏杆。雾面抹过会留下短暂的透明通路。",
+    "revision": "10f9523439e37cb8951cf743bb41468b78482f51173983e32c05a8a072169122"
    }
   ],
   "props": [
@@ -2471,7 +2888,11 @@ window.STUDIO.push({
     "name": "蓝釉小盆",
     "description": "壳宽约三分之一的钴蓝圆花盆，直身，盆口翻边。土里一粒瓜子状浅色种子。没有托盘。",
     "version": 1,
-    "revision": "aafa9daa939b13192fad9bc93b64d304419226a98a03a71fbf2d1e11ce01c7df"
+    "guides": [
+     "E02-01",
+     "E02-02"
+    ],
+    "revision": "11a3af3f5fb3ec756c3cbc73616e51b05de7749b984daec0738cbcfc57566374"
    },
    {
     "id": "V03",
@@ -2485,7 +2906,18 @@ window.STUDIO.push({
     "name": "明天的碟子",
     "description": "一只奶油瓷浅碟，窄窄的孔雀绿边，放一粒格外大的橄榄绿南瓜子仁。",
     "version": 1,
-    "revision": "a08ecd6f64e2b8a6a2814dffd9b4886993f33ed9ceec0043d2cb212021c69e21"
+    "guides": [
+     "V03-01",
+     "H06-01"
+    ],
+    "revision": "b7605575023f949eed655cda78910a112583bf7a5a9e969d0325cb7af46f54df"
+   },
+   {
+    "id": "V05",
+    "name": "窗外的黄花",
+    "version": 1,
+    "description": "暖棕花心，两层饱满黄瓣，清晨迎窗。只在这组试读里借用了逗号送到的那朵花的造型，没有确认为同一天。",
+    "revision": "94ea5938214ac4b7ef6420f731f54bd0555228468ec2207b82d3231f15cc92c0"
    }
   ],
   "stories": [
