@@ -131,8 +131,37 @@ def fixture(root):
     return d
 
 
+def check_boards(browser, root, folder):
+    from handoff import handoff
+
+    for media in (False, True):
+        path = handoff(folder, "B1", media, root)
+        assert path == handoff(folder, "B1", media, root)
+        target = path.with_suffix("") if not media else root / "offline"
+        with zipfile.ZipFile(path) as z:
+            z.extractall(target)
+        page, errors = start(browser, (target / "index.html").as_uri())
+        decoded(page)
+        assert page.locator("article").count() == 4
+        assert page.locator("article").first.get_attribute("data-image") == "B1-01_r2"
+        page.locator("nav a").last.click()
+        assert page.url.endswith("#B1-04")
+        assert "至 479 帧" in page.locator("article:target").inner_text()
+        page.locator("article:target summary").click()
+        assert "QA only" in page.locator("article:target details").inner_text()
+        for href in page.locator("a").evaluate_all("a=>a.map(x=>x.getAttribute('href'))"):
+            assert href.startswith("#") or (target / href).is_file(), href
+        for w in (1280, 390, 320):
+            page.set_viewport_size(dict(width=w, height=845))
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert not errors, errors
+        page.context.close()
+    print("QA · 图文分镜的原地包和带图包均可离线查看、跳格及追溯", flush=True)
+
+
 def exercise(browser, root):
     d = fixture(root)
+    check_boards(browser, root, d)
     uri = (root / "index.html").as_uri() + "#/QACOMIC/"
     p, errors = start(browser, uri + "home", 390)
 

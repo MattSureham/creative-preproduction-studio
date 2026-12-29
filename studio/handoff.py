@@ -8,6 +8,7 @@ import zipfile
 
 from catalog import build, digest, require
 from dispatch import ROOT, check_id
+from storyboard import render
 from workflow import verify_seal
 
 
@@ -167,11 +168,12 @@ def handoff(folder, eid, media=False, root=ROOT):
     spec, csv_data, subtitles = materials(data, check_id(eid))
     add_paths(folder, spec, media)
     entries = {
+        "index.html": render(spec).encode("utf-8"),
         "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
         "shots.csv": csv_data,
         "dialogue.vtt": subtitles,
     }
-    key = digest(dict(spec=spec, rows=csv_data.decode("utf-8"), lines=subtitles.decode("utf-8")))
+    key = digest({name: raw.decode("utf-8") for name, raw in entries.items()})
     return write_package(folder, root, eid, key, spec, entries)
 
 

@@ -356,6 +356,33 @@ class Productions(unittest.TestCase):
                 self.assertTrue(set(t["inputs"]) <= set(hand["assets"]))
                 self.assertIn(t["image"], hand["assets"])
 
+    def test_storyboard_shows_chosen_images_real_inputs_and_inclusive_last_frame(self):
+        from copy import deepcopy
+
+        from handoff import add_paths, materials
+        from storyboard import render
+
+        hand, *_ = materials(deepcopy(self.graph), "E03")
+        add_paths(self.folder, hand, False)
+        hand["story"]["direction"] = "起点 <i>止</i>"
+        hand["assets"]["E03-01_r2"]["prompt"] = "<script>test</script>"
+        markup = render(hand)
+        self.assertIn("起点 &lt;i&gt;止&lt;/i&gt;", markup)
+        self.assertIn("&lt;script&gt;test&lt;/script&gt;", markup)
+        self.assertNotIn("<script>", markup)
+        self.assertIn("../../../batches/002/originals/E03-01-v02.png", markup)
+        self.assertEqual(len(hand["timeline"]), markup.count("<img "))
+        self.assertIn(f"至 {hand['timeline'][-1]['endFrameExclusive'] - 1} 帧", markup)
+        for cue in hand["timeline"]:
+            self.assertIn(f'id="{cue["panel"]}"', markup)
+            self.assertIn(f'data-image="{cue["image"]}"', markup)
+            for k in cue["inputs"]:
+                self.assertIn(f'/batches/002/{hand["assets"][k]["file"]}"', markup)
+        add_paths(self.folder, hand, True)
+        movable = render(hand)
+        self.assertNotIn("../", movable)
+        self.assertIn('src="originals/E03-01-v02.png"', movable)
+
     def test_empty_cues_and_unknown_episode(self):
         from handoff import materials
 
