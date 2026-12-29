@@ -18,7 +18,7 @@ from dispatch import (
     read_json,
     write,
 )
-from timing import guard, now, phase, root_item, schedule, tick, utc, wait_seconds
+from timing import request_limit, guard, now, phase, root_item, schedule, tick, utc, wait_seconds
 
 
 def create(batch, brief, root=ROOT):
@@ -95,7 +95,7 @@ def summary(run):
         completed=run["completed"],
         unresolved=run.get("unresolved", []),
         failures=[x["no"] for x in run["attempts"] if x["status"] == "failed"],
-        remaining=max(0, min(100, run["limit"]) - run["count"]),
+        remaining=max(0, request_limit(run) - run["count"]),
         current=run["current"],
         queue=run.get("queue", []),
         awaiting_refs=waiting,

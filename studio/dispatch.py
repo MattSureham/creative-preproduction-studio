@@ -106,6 +106,25 @@ def clock_digest(clock):
     return hashlib.sha256(json.dumps(clock, sort_keys=True).encode()).hexdigest()
 
 
+def asset_context(folder, run, item, refs):
+    """漫画的每个计划和回执都绑定当前宇宙、候选分支、视觉与制作配置。"""
+    if run.get("mode") != "comic":
+        return {}
+    context = run["context"]
+    project = read_json(folder / "project.json")
+    if project.get("comic") != context:
+        raise ValueError("创作上下文已改变，必须另开批次")
+    owner = root_item(item).rsplit("-", 1)[0]
+    names = sum((run["scope"].get(k, []) for k in ("cast", "stories", "sets", "props")), [])
+    if names.count(owner) != 1 or not re.fullmatch("[A-Za-z0-9]+-[0-9]{2}",root_item(item)):
+        raise ValueError("图号需属于当前批次的唯一角色、场景、道具或单集")
+    if any(run.get("plan",{}).get(k,{}).get("context") != context for k in refs):
+        raise ValueError("不得跨宇宙、风格、制作配置或批次引用")
+    if "_r" in item and not any(root_item(k) == root_item(item) for k in refs):
+        raise ValueError("变体必须引用原画或前版")
+    return {"context":context}
+
+
 def plan_request(folder, item, refs, kind="expand"):
     check_id(item)
     for ref in refs:
@@ -115,7 +134,7 @@ def plan_request(folder, item, refs, kind="expand"):
         path = folder / "inputs" / (item + ".txt")
         if not path.is_file() or path.is_symlink() or not path.read_text().strip():
             raise ValueError("先保存非空提示词到 inputs/" + item + ".txt")
-        row = dict(refs=list(refs), input_sha256=checksum(path))
+        row = dict(refs=list(refs), input_sha256=checksum(path), **asset_context(folder,run,item,refs))
         if item in plan:
             if row != plan[item]:
                 raise ValueError("任务已经登记，修改请另建版本")
@@ -141,6 +160,9 @@ def reserve(batch, item, refs=None, root=ROOT):
         planned = run.get("plan", {}).get(item)
         if not planned or item not in run["queue"]:
             raise ValueError("未排入清单或参考图尚未就绪")
+        binding = asset_context(folder,run,item,planned["refs"])
+        if binding and planned.get("context") != binding["context"]:
+            raise ValueError("请求不属于当前创作上下文")
         path = folder / "inputs" / (item + ".txt")
         if checksum(path) != planned["input_sha256"]:
             raise ValueError("提示词已被修改")
@@ -149,7 +171,11 @@ def reserve(batch, item, refs=None, root=ROOT):
         if refs is not None and list(refs) != files:
             raise ValueError("传入参考与任务清单不符")
         for key in planned["refs"]:
-            if checksum(folder / lookup[key]["file"]) != lookup[key]["sha256"]:
+            source = folder / lookup[key]["file"]
+            if (source.is_symlink() or source.resolve().parent != folder.resolve() / "originals"
+                    or (binding and lookup[key].get("context") != binding["context"])):
+                raise ValueError("非法的批次外引用")
+            if checksum(source) != lookup[key]["sha256"]:
                 raise ValueError("参考图被改变")
         prior = [x for x in attempts if x["item"] == item]
         entry = dict(
@@ -166,6 +192,7 @@ def reserve(batch, item, refs=None, root=ROOT):
             transparent_background=False,
             file="unknown",
             sha256="unknown",
+            **binding,
         )
         guard(run, entry["called_at"], "image", item)
         attempts.append(entry)

@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from dispatch import ROOT, atomic_text, check_id, checksum, clock_digest
-from timing import MAX_TRIES, image_name, revision, root_item, utc
+from timing import request_limit, MAX_TRIES, image_name, revision, root_item, utc
 
 
 def read(path, default=None):
@@ -121,7 +121,7 @@ def build(folder, full=False, strict=False):
     for s in stories:
         require(set(s["cast"]) <= set(castids), "存在未登记角色 " + s["id"])
     attempts = run["attempts"]
-    require(len(attempts) == run.get("count", 0) <= min(100, run["limit"]), "预算计数不一致")
+    require(len(attempts) == run.get("count", 0) <= request_limit(run), "预算计数不一致")
     for i, entry in enumerate(attempts, 1):
         item = check_id(entry["item"])
         require(

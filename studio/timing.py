@@ -14,6 +14,17 @@ PHASES = ("PRODUCE", "FREEZE", "DRAIN", "WRAP", "EXIT", "HARD_STOP")
 MAX_REQUESTS = 100
 MAX_TRIES = 3
 MAX_WAIT = 120
+COMIC_LIMIT = 160
+COMIC_STEPS = (0, 1020, 1050, 1065, 1075, 1080)
+
+
+def request_limit(run):
+    ceiling = COMIC_LIMIT if run.get("mode") == "comic" else MAX_REQUESTS
+    return min(ceiling, run["limit"])
+
+
+def comic_schedule(t0):
+    return {k: iso(utc(t0) + timedelta(minutes=m)) for (k, _), m in zip(STEPS, COMIC_STEPS)}
 
 
 def utc(value):
@@ -95,7 +106,7 @@ def tick(run, at):
         raise ValueError("时钟倒退，禁止重置")
     run.update(phase=name, last_check=iso(at))
     count = len(run["attempts"])
-    if count != run.get("count", 0) or count > min(MAX_REQUESTS, run["limit"]):
+    if count != run.get("count", 0) or count > request_limit(run):
         raise ValueError("请求计数异常")
     outstanding = [x for x in run["attempts"] if x["status"] == "unknown"]
     queue, blocked = worklist(run)
@@ -108,14 +119,14 @@ def tick(run, at):
     if (
         name in ("DRAIN", "WRAP", "EXIT")
         or run["state"] != "ACTIVE"
-        or count >= min(MAX_REQUESTS, run["limit"])
+        or count >= request_limit(run)
         or run.get("image_hold")
     ):
         run["queue"] = []
         if (
             name in ("DRAIN", "WRAP", "EXIT")
             or run["state"] != "ACTIVE"
-            or count >= min(MAX_REQUESTS, run["limit"])
+            or count >= request_limit(run)
         ):
             run["cancelled"] = [
                 x for x in run.get("plan", {}) if x not in run["completed"] and x not in blocked
@@ -175,7 +186,7 @@ def guard(run, at, kind, item=None):
             raise ValueError("还有最小工作项未完")
         if run.get("image_hold"):
             raise ValueError("内置工具受限，生图已暂停")
-        if len(run["attempts"]) >= min(MAX_REQUESTS, run["limit"]):
+        if len(run["attempts"]) >= request_limit(run):
             raise ValueError("额度用尽")
         if run.get("unresolved"):
             raise ValueError("先查明待核实回执，不得盲发")
