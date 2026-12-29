@@ -879,7 +879,7 @@
       "item": "C03-02",
       "attempt": 1,
       "called_at": "2026-12-29T04:01:18.423431Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -888,11 +888,60 @@
         "originals/C03-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C03-02-v01.png",
+      "sha256": "a2df34cade5587e82950eae0bc244b0a15dbdac5b6a3649de5b2faaa1f905163",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3040920,
+      "returned_at": "2026-12-29T04:09:44Z",
+      "verified_at": "2026-12-29T04:09:44.568854Z"
+    },
+    {
+      "no": 37,
+      "item": "D-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:09:53.175795Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. One WIDE 16:9 cinematic painted still for an original quiet Chinese family drama, an establishing shot. Wide 28mm eye level shot INSIDE a humble now empty northern harbor workers' flat. Exposed worn pale wooden floorboards, recesses where furniture once stood on faded shell-pink plaster walls. At the center, a mint-green painted door frame, the door open to a little courtyard of bright blue-white snow. The LEFT upright of this doorway bears a very slim, pale unpainted pine strip from floor to head height with tiny red and blue horizontal height marks near its top. A red vintage moving truck, seen OUTSIDE in the distance on the RIGHT through the doorway and a side window. No lettering. Two full length people are the only figures and occupy about half the image height. On the LEFT the exact adult daughter from image 1 is setting down her long honey pine wooden toolbox by its leather handle, her red knit cap, moss quilted coat, plum scarf, brown trousers and boots catching snow light. On the RIGHT the exact elderly father in image 2, low round spectacles, bald crown, silver moustache, rolled pale green sleeves and worn brown bib apron, clutches his very familiar red enamel basin to his belly and sidesteps to make room. Both avoid bumping that thin strip of wood. A navy padded coat still hanging from a hook on the wall on the far right. Empty space, cold slanting blue shadows stretch toward us, peach reflected light in the room. Tactile opaque gouache and dark pencil on cold-pressed paper exactly as references, quietly observant, warm and specific. No text, labels or other figures.",
+      "refs": [
+        "originals/C03-02-v01.png",
+        "originals/C02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-01-v01.png",
+      "sha256": "ef9a18a95f5631f315cacf41703f0977c724713252685355b5dfe0623ae70af6",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3188836,
+      "returned_at": "2026-12-29T04:14:46Z",
+      "verified_at": "2026-12-29T04:14:46.543532Z"
+    },
+    {
+      "no": 38,
+      "item": "C03-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:14:55.730909Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. A fresh, closely observed RIGHT profile, from the shoulders up, of the exact same 29 year old Chinese carpenter from the reference, as if a sculptor were matching her silhouette. Single portrait, vertical composition, the nose points to the RIGHT of the picture, only her nearer right eye visible. She has just removed the red cap. Show her ENTIRE bare head, springy very short and dense black curls in a close rounded shape, ear free, nape tapering to the neck. Preserve her strong square jaw, plump cheek, warm tan flushed skin, broad subtle upper lip, bold dark arched brow with a short sliver through its outer end, dark lively eyes and a small pale mint disc earring. A sober expression concentrating on a difficult measurement, the dimple has relaxed. Keep the deep plum scarf and weathered moss-green quilted shoulder. Raking blue snow-light from the right, warm rim to the left. The same layered opaque gouache, dark pencil and cold-press paper grain. Sparse dusty rose plaster wall. No hat in the image, no words, no grids, no props, no second view.",
+      "refs": [
+        "originals/C03-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C03-02",
+  "current": "C03-03",
   "completed": [
     "C01-01",
     "C02-01",
@@ -928,17 +977,19 @@
     "C01-06",
     "C02-06",
     "C03-01",
-    "C-20"
+    "C-20",
+    "C03-02",
+    "D-01"
   ],
   "state": "ACTIVE",
-  "count": 36,
+  "count": 38,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:09:05.817639Z",
+  "last_check": "2026-12-29T04:15:12.258723Z",
   "unresolved": [
-    36
+    38
   ],
   "blocked": [
-    "C03-02"
+    "C03-03"
   ],
   "queue": [
     "C01-07",
@@ -947,7 +998,11 @@
     "A-01_r2",
     "A-04_r2",
     "A-16_r2",
-    "C03-03"
+    "C03-05",
+    "C03-06",
+    "D-06",
+    "D-10",
+    "D-14"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {

@@ -102,7 +102,7 @@ window.STUDIO.push({
    "anchors": [
     "宽颌圆颊、浓挑眉，右眉尾前有断口，笑时右脸单酒窝",
     "黑色短紧卷，浅青圆耳钉，莓红粗针短帽",
-    "深梅围巾、苔绿绗缝短棉衣、白麻绳木扣，右胸袋露出黄木折尺",
+    "深梅围巾、苔绿绗缝棉衣到大腿中段、四颗麻绳木扣，右胸袋露出黄木折尺",
     "褐色直筒工裤，米色羊毛袜，深棕绑带雪靴，提一只旧松木长箱"
    ],
    "variables": [
@@ -113,7 +113,7 @@ window.STUDIO.push({
    "ref": "C03-01",
    "costumeRef": "C03-02",
    "accent": "#8d3448",
-   "revision": "a86a492ee47a520b68bdec1fa40fb37467cc7bf87e8ec3009b7992b049b61a20"
+   "revision": "fe65b7ceffd5644b56958bf4a2b488103686d79486bcd7b0b085c25325e85c42"
   }
  ],
  "stories": [
@@ -134,7 +134,7 @@ window.STUDIO.push({
    "accent": "#984831",
    "rules": [
     "船棚正在录巡演样片，旧片最后一段只剩这一场带观众的演出。经办人正通过耳机听取现场。合格条件是原样独舞、一镜到底、可重复使用的干净脚步声。",
-    "银幕左半放无声黑白片，右半原是给字幕留的空布。幕后一盏带遮扉的工作灯接到放映桌调光轮，亮起只投右区。舞者每轮第四拍向空处摊手，第五拍收回。"
+    "银幕左半放无声黑白片，右半原是给字幕留的空布。幕后一盏带遮扉的工作灯接到放映桌调光轮，亮起只投右区。舞者每轮第四拍向空处摊手，第五拍停住，拍末才收回。"
    ],
    "beats": [
     [
@@ -151,7 +151,7 @@ window.STUDIO.push({
     ],
     [
      "合",
-     "两只手在布上相接。老人没了空手补脚步，一双观众的鞋替他踩下空拍，接着是整排。耳机里那句“十站撤了”清清楚楚。散场后祝青把两张车票收进空片盒，陆满潮把盒子顶回去，自己在地板上踏出第一课。"
+     "两只手在布上相接。老人腾了一只手，补不齐左右脚，一双观众的鞋替他踩下空拍，接着是整排。耳机里那句“十站撤了”清清楚楚。散场后祝青把两张车票收进空片盒，陆满潮把盒子顶回去，自己在地板上踏出第一课。"
     ]
    ],
    "scenes": [
@@ -165,7 +165,7 @@ window.STUDIO.push({
     "面向银幕为正轴。左机右幕，祝青始终向画右看。陆满潮在右后区向画左看，幕后侧拍保持投影布在左。回正轴用银幕中心竖缝作中性过渡。",
     "双红鞋从双手在鞋内，到右手抽出、右鞋留板、左手保拍，再到两鞋离手。红盆始终倒扣，木板在上。末镜皮鞋是陆自己的棕鞋。",
     "祝青双夹和黄补始终在本人左侧，钥匙不离颈。陆的铅笔在本人右耳，白补不换边。A-12 前工作灯关闭，A-13 后只亮右半。",
-    "原片独舞循环按每拍 0.5 秒排练。先用前后两块遮光旗隔开投影和影灯。拍到 A-14 时只校手高、布距和落点，保留一指宽的软边。"
+    "原片独舞循环按每拍 0.5 秒排练。投影和影灯各用一块遮光旗。把拟音桌压在影灯光束下沿，让陆起身时左掌仍够得着木板。拍到 A-14 时只校手高、布距和落点，保留一指宽的软边。"
    ],
    "blocks": [
     [
@@ -276,7 +276,7 @@ window.STUDIO.push({
      "scale": "中景",
      "camera": "50mm 正面中轴，固定",
      "where": "舞者在左向右伸手，右空处留足一臂",
-     "action": "她第四拍摊掌，第五拍落空收回，转身再来",
+     "action": "她第四拍摊掌，第五拍悬了半秒才收回，转身再来",
      "sound": "三短一长，收手无乐",
      "light": "幕面平，厅灯压暗",
      "cut": "耳机串音先入",
@@ -285,7 +285,7 @@ window.STUDIO.push({
      "start": 21,
      "version": 1,
      "story": "A",
-     "revision": "5ab2e2ce7bafae7f030318bb8e073bbf6d7617bc55115761452e0cd4a20f9be0"
+     "revision": "c4f4176485d0b80e6fab41955fc727a1726dd517e597645f29dce77246b04096"
     },
     {
      "id": "A-06",
@@ -310,7 +310,7 @@ window.STUDIO.push({
      "scale": "大特写",
      "camera": "90mm 桌面正俯，定机",
      "where": "左下两张同色船票，右上通话盒，钥匙垂入",
-     "action": "食指将上票拨离一寸，手背一顿，转而按下返听键",
+     "action": "食指将上票拨离一寸，手背一顿，赶在经办人说下一句前按下返听键",
      "sound": "经办人“脚步录干净就买断。以后放带子。”末字带返听空响",
      "light": "琥珀桌灯，票缝投锐影",
      "cut": "末字搭接到幕后的扬声器",
@@ -319,7 +319,7 @@ window.STUDIO.push({
      "start": 32,
      "version": 1,
      "story": "A",
-     "revision": "94b5093ea17d9d254dd5f41dea3c15312266c686ab2c1cb55a79a5817575d034"
+     "revision": "b16ea112365a2fba823a35952372bc49115228e6374165720f1c2b6ad68160fd"
     },
     {
      "id": "A-08",
@@ -328,15 +328,15 @@ window.STUDIO.push({
      "camera": "65mm 低桌正侧，微推",
      "where": "老人右，返听小喇叭左上，盆在下",
      "action": "他越过镜框看左，右鞋后跟擦一下蓝盆沿，笑纹收紧",
-     "sound": "陆“随你。”返听断，左手多敲一下",
+     "sound": "陆“随你。”经办人收声，左手多敲一下",
      "light": "蓝光在眼镜上一闪",
      "cut": "错拍带回前场",
-     "match": "两只手还在鞋内，声音从左来",
+     "match": "两只手还在鞋内，声音从左来，返听未关",
      "number": 8,
      "start": 37,
      "version": 1,
      "story": "A",
-     "revision": "551ca905d6fc2a9c7bd53d3b8619fc3584d5e95c1d1e7b3c4e25228cee78512f"
+     "revision": "15ed768669b9c8403e0f68fb97dffb6f91ae445b46b2c634c7ff1e7cb0e2eb09"
     },
     {
      "id": "A-09",
@@ -462,7 +462,7 @@ window.STUDIO.push({
      "sec": 6,
      "scale": "中景",
      "camera": "35mm 后排偏左，跟祝青半步",
-     "where": "她左侧，红点相机居中，远处幕上影子谢幕",
+     "where": "她留在左侧，隔一臂是居中的红点相机，远处幕上影子谢幕",
      "action": "她拔下右耳塞，放在仍亮红点的机子旁，脚尖也点了一下",
      "sound": "经办人“十站撤了。”耳机落桌变细，观众齐踩",
      "light": "金光逐退，红点不灭",
@@ -472,7 +472,7 @@ window.STUDIO.push({
      "start": 78,
      "version": 1,
      "story": "A",
-     "revision": "5acdcd1c6dc6429c42471a5797f2204171a6be6bc9cc5b3c91567613fad5ef31"
+     "revision": "ab8aa9369f2ab1abce69d48388e42d69054e1d31d783f74a3f8dd85c146c88f4"
     },
     {
      "id": "A-17",
@@ -509,7 +509,7 @@ window.STUDIO.push({
      "revision": "38764a0c01a0d4f30d58290e71d14ea3598ea4a1500fe057ad57ba401b014b33"
     }
    ],
-   "revision": "0e2181d9ec848cebf3dfe372893b3bf8a9033b5394fbc6c64c981c1cae9ffcec"
+   "revision": "0db5a1f02352b19c556d8d80219d65eab846a99f4f06610127ed94e770a656aa"
   },
   {
    "id": "B",
@@ -517,7 +517,7 @@ window.STUDIO.push({
    "title": "一小块坏天气",
    "genre": "无对白奇想喜剧",
    "tag": "肯不肯放跑自己画的招牌",
-   "pitch": "正午，拟音师在屋顶敲出一小朵真雨，把海报上的半条鱼敲活了。画师得赶在水干前决定，是留下今晚的招牌，还是给它点一只会找海的眼睛。",
+   "pitch": "正午，拟音师在屋顶敲出一小朵真雨，把海报上的半条鱼敲活了。画海报的祝青得赶在水干前决定，是留下今晚的招牌，还是给它点一只会找海的眼睛。",
    "difference": "日头底下的追逐喜剧。用一只盆控制降雨，让一次救场彻底弄丢主角。",
    "cast": [
     "C01",
@@ -556,9 +556,9 @@ window.STUDIO.push({
    "money": "B-15 只给腾空三秒。鱼离纸后仍是一条扁平的红笔触，尾巴扫过去才让人看见白纸。把蓝天留大，别急着交代鱼落在哪里。",
    "silent": "两次朝向相反的敲盆试验，配上秃顶局部降雨。即便静音，也能从头发、雨点与旁边干燥的白地看出这朵云只跟一件东西走。",
    "continuity": [
-    "朝北看海，房门在画左，纸居中，蓝釉槽从右下通往右墙缺口。鱼终始头朝画右，云落后盆一个节拍。追云段横移不过轴，俯拍仍左尾右头。",
+    "朝北看海，房门在画左，纸居中，蓝釉槽从右下通往右墙缺口。鱼始终头朝画右，云落后盆一个节拍。追云段横移不过轴，俯拍仍左尾右头。",
     "白眼到 B-12 才有蓝瞳。B-08 只湿尾，B-13 才全活。离纸后白纸仍完整，B-17 亲自剪洞。尾带两叉，红帆始终是实物。",
-    "祝青左夹、左补丁不换位，右手持笔后持钥匙。B-11 摘绳，B-14 把绳交左手，B-17 擦干挂回。陆眼镜沾红后用围裙揩，盆在 03 至 15 全程倒扣。",
+    "祝青左夹、左补丁不换位，右手持笔后持钥匙。B-11 摘绳，B-14 把绳交左手，B-17 擦干挂回。陆眼镜沾红后用围裙揩，盆在 03 末翻回倒扣，直到 16 才翻正。",
     "只用云下窄区喷水，靠强顶光显水滴。以湿纸翻边、逐格替换的薄纸鱼和抛物线吊线做预演。纸在过墙后接落水声，省掉落海穿帮。"
    ],
    "blocks": [
@@ -685,7 +685,7 @@ window.STUDIO.push({
      "scale": "中景",
      "camera": "35mm 保持同侧，滑轨向右",
      "where": "祝青把笔放回筒，陆拾回左槌，倒盆挪到左臂，右手并双槌往右走",
-     "action": "云重生。他猛跨一步，等，雨慢一拍才跟到头上。退一步又被浇",
+     "action": "他用右手交替滚双槌，云重生。猛跨一步，等，雨慢一拍才跟到头上。退一步又被浇",
      "sound": "脚一步，雨一步，空半拍",
      "light": "云影落后半个身位",
      "cut": "按节奏连切两次错位",
@@ -694,7 +694,7 @@ window.STUDIO.push({
      "start": 23,
      "version": 1,
      "story": "B",
-     "revision": "c7235a8b713c5369c5dee4e7444b0ea1eea6f7e368e7b1947dfac132760ed832"
+     "revision": "18b4694e99bb667ad9c1e61e742210e78b2411252b2f8f11cfb5f1d5976858f4"
     },
     {
      "id": "B-07",
@@ -719,7 +719,7 @@ window.STUDIO.push({
      "scale": "中景",
      "camera": "35mm 低机位平移，跟尾带向上",
      "where": "画左是陆，画右红鱼前半仍粘在平纸上",
-     "action": "双尾一甩溅在他脸上。他仰头退，围裙擦眼镜，敲击停下",
+     "action": "双尾一甩溅在他脸上。他仰头退，停敲。左臂搂盆，低头把镜片蹭在围裙胸口",
      "sound": "水花一扇，镜片尖响，滚奏断",
      "light": "暴晒下的红水珠",
      "cut": "甩尾动作切手压尾",
@@ -728,7 +728,7 @@ window.STUDIO.push({
      "start": 32,
      "version": 1,
      "story": "B",
-     "revision": "8f5ead7f1066f3dcb13aa56d5de5281073adcec4e1455cb5ee4286962c364bcf"
+     "revision": "0e3c91f8c5acbf95d09c1871f6a8d4cb97da27a9f1c52b3891986ea5bcc57592"
     },
     {
      "id": "B-09",
@@ -855,7 +855,7 @@ window.STUDIO.push({
      "scale": "中景",
      "camera": "40mm 从白纸后退到两人",
      "where": "空纸居中，陆挪到右边翻正盆，祝青在左",
-     "action": "陆慢慢把脸埋进盆里。祝青举起湿边透光，一小艘帆船隔纸掠过，她忽然挑眉",
+     "action": "陆慢慢把脸埋进盆里。祝青抽出右半张纸举到光前，左边两石滑落，一小艘帆船隔纸掠过，她忽然挑眉",
      "sound": "盆里一声闷叹，海面船笛",
      "light": "太阳透过湿纤维勾出鱼形",
      "cut": "船笛挂到剪刀开合",
@@ -864,7 +864,7 @@ window.STUDIO.push({
      "start": 66,
      "version": 1,
      "story": "B",
-     "revision": "0560092d7dbaf7047ffd9a2acd8fba23c360ad9919c7865c6517c81882bceba9"
+     "revision": "2d156ea728d50e6aa2f38027cff099162c32fe148699919b82b1a7fc18961864"
     },
     {
      "id": "B-17",
@@ -872,7 +872,7 @@ window.STUDIO.push({
      "scale": "特写",
      "camera": "65mm 俯拍，跟剪口短移",
      "where": "左手擦干钥匙重新挂颈，右手取早先的剪刀",
-     "action": "折纸后沿湿印连剪，展开时一条白鱼落在陆的盆里，陆眼镜往下一滑",
+     "action": "跳接三次，折纸、沿湿印连剪、展开。白鱼落在陆的盆里，陆眼镜往下一滑",
      "sound": "剪刀三响，纸落无声，盆底小响",
      "light": "剪口落下鱼形光斑",
      "cut": "缺口匹配下一镜实海",
@@ -881,7 +881,7 @@ window.STUDIO.push({
      "start": 71,
      "version": 1,
      "story": "B",
-     "revision": "c2fda24f983637f840ea144da3f985f0a1ab4250ee4470711d5b802633411ed3"
+     "revision": "6116560427099e4160b9867166bdbb2a0ee4e079ec859c1ab5b8d595571d8fcc"
     },
     {
      "id": "B-18",
@@ -901,7 +901,7 @@ window.STUDIO.push({
      "revision": "16635813a9703d5d5dba74375bae65c3bdfa8bda2bcb4f8c4ffed8343a22b292"
     }
    ],
-   "revision": "6102270e478e7e6b3444f6bd1d799729514d5cff96adddb611ac5f2fcf0c6b0a"
+   "revision": "b08da2500ef5ca52ac0b921327fefbb4afe2d30bddc45ec20c095952fe121ca3"
   },
   {
    "id": "C",
@@ -919,8 +919,8 @@ window.STUDIO.push({
    "highlight": "C-16",
    "accent": "#385c71",
    "rules": [
-    "旧片厂用两只联动舱拍沉船戏。左边是运景物的铁笼，右边是封闭的船舱布景。两边都停在水面上方，够不着。断电后，台上储下的动力只够选一边升到平台，另一边会沉进倒灌的潮水。",
-    "中控台有两路线。放音机在循环昨晚的敲舱音效，返听拾取布景里的声音。停掉放音不会切掉返听。水雾挡住了红舱唯一的圆窗，从操作台看不到低处。"
+    "旧片厂用两只联动舱拍沉船戏。左边是运景物的铁笼，右边是封闭的船舱布景。两边都停在水面上方，够不着。断电后，台上储下的动力只够选一边升到平台，另一边会沉进倒灌的潮水。池底闸门已被冲开，卷散的带子会跟着回流去外海。",
+    "中控台的电池还撑着两路声音。一路在循环昨晚的敲舱音效，一路通向舱内对讲，能听也能说。停掉放音不会切掉返听。水雾挡住了红舱唯一的圆窗，从操作台看不到低处。"
    ],
    "beats": [
     [
@@ -933,7 +933,7 @@ window.STUDIO.push({
     ],
     [
      "转",
-     "她关掉放音，剩水声。陆不肯白白丢了母带，拿黄铅笔敲话筒。他敲两下，请对面只还一下。等到连他也要放弃，湿哑的一下贴着底噪过来。圆窗仍是空的。祝青把手抽开，陆亲手将档杆扳右。"
+     "她关掉放音，剩水声。陆不肯白白丢了母带，拿黄铅笔敲话筒。他要对面只还一下，然后敲了两下。等到连他也要放弃，湿哑的一下贴着底噪过来。圆窗仍是空的。祝青把手抽开，陆亲手将档杆扳右。"
     ],
     [
      "合",
@@ -951,7 +951,7 @@ window.STUDIO.push({
     "正轴从控制台望向水池。左笼银盘、右舱红门永不调换。陆在台左、祝青在台右，看向右舱时两人同向。所有反打只拍脸或手，不带两舱。",
     "水线依次逼近舱底、触碰底边、吞进左笼。C-15 扳档之前两舱平齐，C-16 才反向运动，C-18 才允许出现匿名成年工人的黄手套。",
     "银盘用一根橙色绑带。陆右耳黄铅笔在 C-11 取下，C-14 插回，末镜再取下。祝青的钥匙一直连在颈上。两人沿用工装，后半段只有袖口和发梢溅湿。",
-    "前三声的音高、间隔和尾颤必须复用同一条录音。第四下只进手边的金属栏杆。关掉录音后保留现场水声和返听。末声用相近音色，不与开场铃完全一样。"
+    "前三声的音高、间隔和尾颤必须复用同一条录音。第四下被水声盖住，只留表针轻颤、栏杆震动和一丝近处低响。关掉录音后保留现场水声和返听。末声用相近音色，不与开场铃完全一样。"
    ],
    "blocks": [
     [
@@ -1113,7 +1113,7 @@ window.STUDIO.push({
      "scale": "大特写",
      "camera": "100mm 贴栏，焦点从红窗移到指腹",
      "where": "祝青的左手在右下摸着金属栏杆，远处红窗仍糊",
-     "action": "第三下之后手心发麻，指下两颗水珠又跳了一次。她把右手从杆上放开",
+     "action": "第三下之后手心发麻，指下两颗水珠又跳了一次。她把右手从白色档杆上放开",
      "sound": "很低的一下闷撞，近处指甲刮锈",
      "light": "栏杆红光细线，指节冷白",
      "cut": "动作内切到关放音",
@@ -1122,7 +1122,7 @@ window.STUDIO.push({
      "start": 35,
      "version": 1,
      "story": "C",
-     "revision": "0b08f02448d21f8b0ea54bd626629fecbba3ac23f17e8cc65cea808ed73b0ef6"
+     "revision": "ed2c4098fd2f4c5f8745fe785cbacca25f7c206cbc2b5d064ed5b878fb4c7d58"
     },
     {
      "id": "C-09",
@@ -1197,8 +1197,8 @@ window.STUDIO.push({
      "sec": 7,
      "scale": "近景",
      "camera": "55mm 管窥祝青，缓推后止",
-     "where": "她靠台右蹲低，一只手捂住耳罩，另一只手握在身前",
-     "action": "前四秒什么都没来，她眼睛合上。第五秒，耳罩里只有一个艰难的闷响。她睁眼看陆",
+     "where": "她靠台右蹲低，右手拿起台边单耳听筒，左手握在身前",
+     "action": "前四秒什么都没来，她眼睛合上。第五秒，听筒里只有一个艰难的闷响。她睁眼看陆",
      "sound": "雨声压薄，一下湿撞，连着极轻的呼吸",
      "light": "闪电过后只留窄红边",
      "cut": "撞声落在画内，不作回声",
@@ -1207,7 +1207,7 @@ window.STUDIO.push({
      "start": 58,
      "version": 1,
      "story": "C",
-     "revision": "94756aeb78b84da2e140520134a734e96fdc3a68b21d5bf56ed1e62ef8242c00"
+     "revision": "746371698efa6b87671fca8f00edc3e28d2b1755926b83709f2e137736763d20"
     },
     {
      "id": "C-14",
@@ -1215,16 +1215,16 @@ window.STUDIO.push({
      "scale": "双人中近景",
      "camera": "45mm 回台后正轴，小幅靠前",
      "where": "陆在左，视线掠过左带笼到右红门，祝青在右看他",
-     "action": "祝青退开双手。陆把铅笔插回右耳，先看一眼照片的位置，右手越过红灯",
+     "action": "祝青放下听筒，退开双手。陆把铅笔插回右耳，先看一眼照片的位置，右手越过红灯",
      "sound": "祝青“窗里还是空的。”陆“他少敲了一下。”",
-     "light": "红光扫过湿袖，再落入蓝黑",
+     "light": "一股浪花扑上来，红光扫过湿袖",
      "cut": "手势相接",
      "match": "铅笔归位，右手可握杆",
      "number": 14,
      "start": 65,
      "version": 1,
      "story": "C",
-     "revision": "00adeed4606fec2134c8363019db92cce06992b3508f2571a7594513ad56a531"
+     "revision": "e7708ce760420de60462c68a918369105c533bb73a2c6d474fa1e44c6561c9e9"
     },
     {
      "id": "C-15",
@@ -1248,7 +1248,7 @@ window.STUDIO.push({
      "sec": 8,
      "scale": "大全景",
      "camera": "复用 01 正中固定机位，不摇移",
-     "where": "左铁笼向左下沉，右红舱升去右上平台，二人留在画下",
+     "where": "左铁笼原位下沉，右红舱直升到接驳桥，二人留在画下",
      "action": "浪越过橙带，一缕黑带抽出来。陆仍抓着杆，祝青被水扑得眯眼，窗里还是空的",
      "sound": "压低电机，拉长黑带破水声，最后两秒只剩水",
      "light": "红的倒影断成短点，白浪盖过银盘",
@@ -1258,7 +1258,7 @@ window.STUDIO.push({
      "start": 74,
      "version": 1,
      "story": "C",
-     "revision": "329e4fbaeb4ac5705a19fe0545999133f3132e9737e5854330b4972263df40ca"
+     "revision": "e082517e8e6dcdcd28f819670805e32e76480f7e9287e13efaf30a99805719b2"
     },
     {
      "id": "C-17",
@@ -1299,7 +1299,7 @@ window.STUDIO.push({
      "sec": 4,
      "scale": "近景",
      "camera": "70mm 从右桥俯拍水面，锁定",
-     "where": "左笼原位只有一圈黑带在浪里漂，远边一角黄毯已上平台",
+     "where": "左笼原位只有一圈黑带正随回流漂走，远边一角黄毯已上平台",
      "action": "黑带打一个圈又散掉。忽然响起那声已经拆走的收工铃，比上次短",
      "sound": "铃声从右侧开始，最后一颤走了调",
      "light": "水色铁青，细白反光划过黑带",
@@ -1309,7 +1309,7 @@ window.STUDIO.push({
      "start": 92,
      "version": 1,
      "story": "C",
-     "revision": "00e45bdd6db5000b07e1184e0b9511e3b828274c58c5092d3fbe15d8fe89cc86"
+     "revision": "2cd05e7bdcfb7c057d699059f8c289cc1f25b7e8784a810abd8bb497c7fdaacc"
     },
     {
      "id": "C-20",
@@ -1317,7 +1317,7 @@ window.STUDIO.push({
      "scale": "双人近景",
      "camera": "50mm 桥上从胸前摇到双眼，停",
      "where": "陆在左，右手拿黄铅笔，祝青在右将还挂颈的钥匙托平",
-     "action": "陆以笔尾轻敲钥匙第二次，摇头，抬眼。祝青把钥匙往他那边再递半寸",
+     "action": "祝青提起绳，让铜齿离掌半指。陆以笔尾轻敲第二次，摇头，抬眼。祝青把钥匙往他那边再递半寸",
      "sound": "陆“再来一遍。”短促的走调铃声，雨还在。黑",
      "light": "晨前冷白压住红灯，只留钥匙一点金",
      "cut": "动作未完即黑",
@@ -1326,10 +1326,10 @@ window.STUDIO.push({
      "start": 96,
      "version": 1,
      "story": "C",
-     "revision": "507c4a1e4b9d253d3a8620fca37b203de3b4fa2b1c75439d60c5987c34237673"
+     "revision": "6d3a166b93570ad738a65a318aca9f399222c3a656103dc3c43b79e16c326260"
     }
    ],
-   "revision": "fb09186a26b917664775719d22303d9c199ef58680733996c5791c03c37b903a"
+   "revision": "87f312ff64849e849368d81ddb4df92b861754c10a0cf36a6863837c5cd8e766"
   },
   {
    "id": "D",
@@ -1421,16 +1421,16 @@ window.STUDIO.push({
      "scale": "大全景",
      "camera": "28mm 空房内朝门固定，略低于眼平",
      "where": "空屋中央一道薄荷绿门框，左侧木条，右院一辆红货车。女左父右",
-     "action": "小寒拖着长木箱走到门内，陆抱盆侧身让她。两个人都下意识避开门柱",
+     "action": "小寒弯腰放下长木箱，陆抱盆侧身让她。两个人都下意识避开门柱",
      "sound": "远车怠速，倒车的两声，司机“十分钟呀。”",
      "light": "雪反光把屋里托成粉灰，门内地板一块浅蓝",
      "cut": "箱落地切近",
-     "match": "靴子带雪，两人都在门槛停脚",
+     "match": "靴子带雪，木条在门左柱，棉袄挂右墙钩",
      "number": 1,
      "start": 0,
      "version": 1,
      "story": "D",
-     "revision": "bf49e21fc4490fcbc9aa8f8fcadcc26de9ddf0e156145b505fa29a8aacc5742f"
+     "revision": "a4eebcf4cddbb16bbba917613dcb1ac80d3c142adb77ace1fad5727554df9154"
     },
     {
      "id": "D-02",
@@ -1438,7 +1438,7 @@ window.STUDIO.push({
      "scale": "近景",
      "camera": "55mm 靠箱面，微推到铜扣",
      "where": "箱盖横穿下方，画左绿袖，右边红盆",
-     "action": "陆想把盆放箱上，她拿衣袖抢先垫一下。他挪开盆，摸摸挂在门边的旧棉袄口袋，里面叮一声",
+     "action": "陆想把盆放箱上，她拿衣袖抢先垫一下。他挪开盆，摸摸挂在右墙的旧棉袄口袋，里面叮一声",
      "sound": "木箱轻响，两件小五金在袋内相碰",
      "light": "雪光映旧铜件，暗哑红盆边",
      "cut": "铜扣圆钉接压条钉头",
@@ -1447,7 +1447,7 @@ window.STUDIO.push({
      "start": 7,
      "version": 1,
      "story": "D",
-     "revision": "a47405e49bb3422a1c0fad8e2e0de3cbaeb244151f51ed12aa4b6eb56938145e"
+     "revision": "60b7fd1b25b892066aa2ddcbcd1e5bbe1eb269de22176f65977ea8fb96ed007b"
     },
     {
      "id": "D-03",
@@ -1576,14 +1576,14 @@ window.STUDIO.push({
      "where": "薄木片来到右边那双灰袜跟下，米白脚尖缩回",
      "action": "他先顺势站在上面一瞬，随即抬跟把木片踢回。她用大脚趾把它按住",
      "sound": "陆在画外“人能矮，尺不能跑。”",
-     "light": "红车反光一闪，袜面冷灰",
+     "light": "红车倒车灯的反光一闪，袜面冷灰",
      "cut": "木片停住才切脸",
      "match": "垫片回到左侧，不在脚下",
      "number": 10,
      "start": 47,
      "version": 1,
      "story": "D",
-     "revision": "4304dde6b3998bb724e94ff934ebbdfac8fb3eae11d4b95f329fe8a62f138fbc"
+     "revision": "87981eaf1faea7c67b0ff081cdc2225b1d785c9beaccd7bab20f01a0f73c845e"
     },
     {
      "id": "D-11",
@@ -1722,7 +1722,7 @@ window.STUDIO.push({
      "revision": "62c59b59bc4bbbfaced7d6816114943e506d510b8491f66f8f2c0485b9946988"
     }
    ],
-   "revision": "f94b53b96eb521df17b1af6adff65d882de1f60bf14710f16f8f583d7b4f58c7"
+   "revision": "42e459f6dc697e66845cb1338264f84c0c1d39bb52dada7d215d7b25f6551c23"
   }
  ],
  "images": [
@@ -2799,6 +2799,67 @@ window.STUDIO.push({
    "revision": "66d57d6d0a265651f156a959152b4e639a75e839359578f4e7d420a3cf3dc38d",
    "version": 1,
    "target": "C-20"
+  },
+  {
+   "no": 36,
+   "item": "C03-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:01:18.423431Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. Image 1 is THE character and style reference, the same compact, athletic carpenter Lu Xiaohan aged 29. One new vertical full-body costume and luggage design study, single person, winter light, both feet and hat fully visible and generous paper margin. She stands sturdily with feet apart on compact snow, facing slightly to screen right, her sharp eyes looking straight at us with a tiny smirk. Her exact red rib-knit cap with short tight dark curls, small pale mint round studs, tan ruddy cheeks, right eyebrow break and right cheek dimple. Her boxy moss quilted thigh-length winter work coat with wooden toggle buttons, deep plum scarf, the short yellow folding ruler in her RIGHT chest pocket. Straight roomy cinnamon brown work trousers, ecru thick wool socks peeking above dark brown laced snow boots. Her muscular RIGHT arm carries a long narrow honey pine carpenter toolbox by the worn leather handle horizontally at her side. Box length about HALF of her height, flat hinged lid, two darkened brass catches. Her left hand tucked into the coat pocket. A snowy doorstep, empty pale shell-pink plaster wall and slanting winter sunlight, icy blue floor shadow. Same refined layered dry brush and colored pencil, extraordinarily warm humane gouache realism on paper. No type, no other person, no diagrams. Preserve her build, not a fashion model.",
+   "refs": [
+    "originals/C03-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-02-v01.png",
+   "sha256": "a2df34cade5587e82950eae0bc244b0a15dbdac5b6a3649de5b2faaa1f905163",
+   "format": "PNG",
+   "width": 1024,
+   "height": 1536,
+   "mode": "RGB",
+   "bytes": 3040920,
+   "returned_at": "2026-12-29T04:09:44Z",
+   "verified_at": "2026-12-29T04:09:44.568854Z",
+   "title": "全身 · 雪靴和松木长箱",
+   "observed": "右手提箱、左手插袋。断眉、浅青耳钉和酒窝在同一侧，帽沿紧，领口宽，木扣从上到下四颗，深褐靴口露厚袜，肩胯很稳。",
+   "issue": "棉衣长到大腿中段，木扣绳偏棕。工具箱比设定的九十二厘米短，按此稿取双锁扣、皮提手和松木榫头，长度以 D-04、D-16 为准。",
+   "revision": "a2df34cade5587e82950eae0bc244b0a15dbdac5b6a3649de5b2faaa1f905163",
+   "version": 1,
+   "target": "C03-02"
+  },
+  {
+   "no": 37,
+   "item": "D-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:09:53.175795Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. One WIDE 16:9 cinematic painted still for an original quiet Chinese family drama, an establishing shot. Wide 28mm eye level shot INSIDE a humble now empty northern harbor workers' flat. Exposed worn pale wooden floorboards, recesses where furniture once stood on faded shell-pink plaster walls. At the center, a mint-green painted door frame, the door open to a little courtyard of bright blue-white snow. The LEFT upright of this doorway bears a very slim, pale unpainted pine strip from floor to head height with tiny red and blue horizontal height marks near its top. A red vintage moving truck, seen OUTSIDE in the distance on the RIGHT through the doorway and a side window. No lettering. Two full length people are the only figures and occupy about half the image height. On the LEFT the exact adult daughter from image 1 is setting down her long honey pine wooden toolbox by its leather handle, her red knit cap, moss quilted coat, plum scarf, brown trousers and boots catching snow light. On the RIGHT the exact elderly father in image 2, low round spectacles, bald crown, silver moustache, rolled pale green sleeves and worn brown bib apron, clutches his very familiar red enamel basin to his belly and sidesteps to make room. Both avoid bumping that thin strip of wood. A navy padded coat still hanging from a hook on the wall on the far right. Empty space, cold slanting blue shadows stretch toward us, peach reflected light in the room. Tactile opaque gouache and dark pencil on cold-pressed paper exactly as references, quietly observant, warm and specific. No text, labels or other figures.",
+   "refs": [
+    "originals/C03-02-v01.png",
+    "originals/C02-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-01-v01.png",
+   "sha256": "ef9a18a95f5631f315cacf41703f0977c724713252685355b5dfe0623ae70af6",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3188836,
+   "returned_at": "2026-12-29T04:14:46Z",
+   "verified_at": "2026-12-29T04:14:46.543532Z",
+   "title": "空间 · 最后一道门",
+   "observed": "屋里已搬空，墙上留着家具的印子。女儿在左放箱，父亲在右抱盆，身高条在门的左柱，右墙还挂着棉袄，窗外红车与港口同在。两人衣装、耳钉和眼镜可接定妆。",
+   "issue": "远景刻痕变成横贯木条的红蓝相间线，不能照此排刻度。箱长也沿用全身稿的短比例。按 D-06 分左右两列，按 D-04 留足净长。",
+   "revision": "ef9a18a95f5631f315cacf41703f0977c724713252685355b5dfe0623ae70af6",
+   "version": 1,
+   "target": "D-01"
   }
  ],
  "clock": {
@@ -2810,19 +2871,19 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 36,
+ "requests": 38,
  "limit": 100,
  "pending": [
   {
-   "no": 36,
-   "item": "C03-02",
+   "no": 38,
+   "item": "C03-03",
    "attempt": 1,
-   "called_at": "2026-12-29T04:01:18.423431Z",
+   "called_at": "2026-12-29T04:14:55.730909Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: identity-preserve. Image 1 is THE character and style reference, the same compact, athletic carpenter Lu Xiaohan aged 29. One new vertical full-body costume and luggage design study, single person, winter light, both feet and hat fully visible and generous paper margin. She stands sturdily with feet apart on compact snow, facing slightly to screen right, her sharp eyes looking straight at us with a tiny smirk. Her exact red rib-knit cap with short tight dark curls, small pale mint round studs, tan ruddy cheeks, right eyebrow break and right cheek dimple. Her boxy moss quilted thigh-length winter work coat with wooden toggle buttons, deep plum scarf, the short yellow folding ruler in her RIGHT chest pocket. Straight roomy cinnamon brown work trousers, ecru thick wool socks peeking above dark brown laced snow boots. Her muscular RIGHT arm carries a long narrow honey pine carpenter toolbox by the worn leather handle horizontally at her side. Box length about HALF of her height, flat hinged lid, two darkened brass catches. Her left hand tucked into the coat pocket. A snowy doorstep, empty pale shell-pink plaster wall and slanting winter sunlight, icy blue floor shadow. Same refined layered dry brush and colored pencil, extraordinarily warm humane gouache realism on paper. No type, no other person, no diagrams. Preserve her build, not a fashion model.",
+   "prompt": "Use case: identity-preserve. A fresh, closely observed RIGHT profile, from the shoulders up, of the exact same 29 year old Chinese carpenter from the reference, as if a sculptor were matching her silhouette. Single portrait, vertical composition, the nose points to the RIGHT of the picture, only her nearer right eye visible. She has just removed the red cap. Show her ENTIRE bare head, springy very short and dense black curls in a close rounded shape, ear free, nape tapering to the neck. Preserve her strong square jaw, plump cheek, warm tan flushed skin, broad subtle upper lip, bold dark arched brow with a short sliver through its outer end, dark lively eyes and a small pale mint disc earring. A sober expression concentrating on a difficult measurement, the dimple has relaxed. Keep the deep plum scarf and weathered moss-green quilted shoulder. Raking blue snow-light from the right, warm rim to the left. The same layered opaque gouache, dark pencil and cold-press paper grain. Sparse dusty rose plaster wall. No hat in the image, no words, no grids, no props, no second view.",
    "refs": [
     "originals/C03-01-v01.png"
    ],
