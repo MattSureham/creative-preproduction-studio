@@ -482,7 +482,7 @@
       "item": "C02-04",
       "attempt": 1,
       "called_at": "2026-12-29T03:27:04.095Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -491,11 +491,110 @@
         "originals/C02-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C02-04-v01.png",
+      "sha256": "0b3a5a6740ed8526f3dfe4bcadf2553e57affb51fffeb296f517c20a59507fa3",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2825007,
+      "returned_at": "2026-12-29T03:27:57Z",
+      "verified_at": "2026-12-29T03:27:58.107Z"
+    },
+    {
+      "no": 21,
+      "item": "C-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:28:21.448Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. New 16:9 wide cinematic establishing frame of a maritime suspense film in a cavernous abandoned indoor WATER STAGE for making movies, at stormy midnight. Use images 1 and 2 as the exact two original characters and painterly style only. View from behind them on the high, safe, dry grating of a control balcony, looking DOWN into an enormous flooded sound stage with tall wet steel trusses, rain broken skylight and rippling blue-black water. TWO AND ONLY TWO small matching hoist modules hang at THE SAME LEVEL just above the water, suspended by thick taut cables over one great central pulley in the roof. The LEFT hoist is an OPEN SQUARE steel supply cage full of shelves of vintage silver audio tape reels and old brown tape boxes secured by a striking orange canvas strap. The RIGHT hoist is an opaque square industrial dark RED steel prop cabin, closed, with a single ROUND fogged porthole. A gulf of black water separates them. Perfect and unambiguous left-right symmetry. In foreground, small on left looking out is short thick elderly sound engineer in pale green shirt, brown canvas apron and silver bald head from image 2; bob-haired indigo work jacket woman from image 1 at RIGHT, two parallel red hair clips on the back LEFT side of her hair. Between them a dark control desk with a thick ivory lever. Top lighting in shafts from stormy aquamarine skylight, one tiny red safety light, rich cool black shadows, turquoise reflections and scarlet slashes only, HIGH drama, no amber sunset. Traditional textured gouache over rough paper, bold pencil marks, believable human scale. No lettering, no graphics, no additional people or faces, no subtitles.",
+      "refs": [
+        "originals/C01-02-v01.png",
+        "originals/C02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-01-v01.png",
+      "sha256": "cec64d2110d0aed5d65d692d99f7778d7abcbc913b72c62bb5d4dee22aeaa56d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3090526,
+      "returned_at": "2026-12-29T03:29:53Z",
+      "verified_at": "2026-12-29T03:29:53.852Z"
+    },
+    {
+      "no": 22,
+      "item": "C-16",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:30:26.025Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Edit reference image 1 into the critical NEXT moment of the same maritime thriller, a single 16:9 widescreen hand-painted gouache frame. Preserve the camera angle, central roof pulley, trusses, midnight lightning, two characters and control balcony and especially their left-right arrangement. The symmetry is now broken dramatically. The open LEFT steel lift cage with orange cargo strap, brown boxes and antique silver tape reels is PLUNGING INTO the dark water, more than half of the metal cage is BELOW the disturbed water surface. A violent white wave bursts OVER the silver reels, a single long black ribbon of recording tape uncoils in the spray. On the opposite diagonal, the same square scarlet steel prop cabin with one round misted porthole on the RIGHT has RISEN dramatically almost to the roof, high in the upper right, waterfalls cascading from its bottom corners, no visible face inside. The two roofs are at VERY DIFFERENT heights. Keep taut cables, rising storm water. In the lower foreground the elderly stocky man on the LEFT lunges RIGHT arm out across desk to seize the ivory lever, throwing its handle decisively to the RIGHT, and the black bob-haired woman on RIGHT keeps her hands well away from the lever. Same colors, amber alarm lamp red, teal black water, scarlet wipe of paint, huge foaming white diagonal, same detailed graphic gouache surface. Evoke the instant a sacrifice is made. No new objects, no other people, no lettering or UI.",
+      "refs": [
+        "originals/C-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-16-v01.png",
+      "sha256": "1806f15b08d23c3a692bf6e9401809d4d6bb89eefc8182840723dce918dee94d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3352245,
+      "returned_at": "2026-12-29T03:31:38Z",
+      "verified_at": "2026-12-29T03:31:38.421Z"
+    },
+    {
+      "no": 23,
+      "item": "C01-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:32:10.866Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Images 1 and 2 are face and full costume references of the exact projectionist Zhu Qing. One new vertical full-length physical action study from a low rear 3/4 angle, captured mid-stride running from screen left toward screen right along a wind-battered pier. We see the BACK of the indigo cotton chore jacket and backs of legs clearly in motion, the whole woman including both flat blue canvas shoes in the frame with negative space around them, one heel flies up. Her head is thrown back over HER LEFT SHOULDER to look to frame LEFT in profile, short black bob and two vermilion clamped slides above her LEFT ear. Carry one round silver-grey lidded film can tightly at her RIGHT hip, bracing against the wind. Left arm swings naturally. Turned-up dark trouser legs, cream socks. No patch or pendant on the back of jacket, no backpack. Preserve her structure, long neck and lean wiry build; strong diagonal thrust of weight, dramatic fabric folds, sparse sea wall and gull-white sky, vivid bruised blue shadows slant across the floor. Warm, tactile, expressive drybrush gouache and pencil matching the exact surface of the references. No text or people. Single image, one natural moment.",
+      "refs": [
+        "originals/C01-01-v01.png",
+        "originals/C01-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-05-v01.png",
+      "sha256": "e4fb4aaf08bf10edee4ed06b5cbb8f7ec83da162c1fee8cb831d06f6cc74bc4f",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "bytes": 3105445,
+      "returned_at": "2026-12-29T03:33:05Z",
+      "verified_at": "2026-12-29T03:33:05.840Z"
+    },
+    {
+      "no": 24,
+      "item": "C02-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:33:53.480Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. New full-length vertical gesture painting. Image 1 defines the exact elderly sound technician's face and physical details, image 2 his costume, height, shoes and the chipped red enamel basin. Camera 3/4 from BEHIND, the large canvas apron bow tied around his back fully visible. He is caught in a very low, wide-legged crouch at the edge of a wharf, back rounded, turned so that his right ear, glasses in profile, pencil and moustache show as he peers intently toward screen RIGHT. He is tipping the round red enamel washbasin with both hands and pouring out a thin fan of water onto the planks as delicately as a tea ceremony to make a trickling sound. Right fingers clearly grip the near chipped navy rim. His shoulders are thick, neck short, hips over planted heels. Both chunky lace-up dark brown shoes firmly on the ground. Same bald crown, silver fringe, low thin black glasses, crescent white moustache, yellow pencil over the right ear, rolled celadon sleeves, worn chestnut canvas apron tied at the back. Single pose, whole body from head to sole, water and wood in sunlight, minimal wall cutting a dark marine shadow, painterly drybrush gouache on cream paper. No text, symbols or other people.",
+      "refs": [
+        "originals/C02-01-v01.png",
+        "originals/C02-02-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C02-04",
+  "current": "C02-05",
   "completed": [
     "C01-01",
     "C02-01",
@@ -515,8 +614,12 @@
     "A-12",
     "B-18",
     "B-08",
-    "C01-04"
+    "C01-04",
+    "C02-04",
+    "C-01",
+    "C-16",
+    "C01-05"
   ],
   "state": "ACTIVE",
-  "count": 20
+  "count": 24
 }
