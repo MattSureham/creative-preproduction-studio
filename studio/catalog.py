@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from dispatch import ROOT, atomic_text, check_id, checksum, clock_digest
-from timing import request_limit, MAX_TRIES, image_name, revision, root_item, utc
+from timing import MAX_TRIES, image_name, request_limit, revision, root_item, utc
 
 
 def read(path, default=None):
@@ -96,14 +96,15 @@ def build(folder, full=False, strict=False):
     if "scope" in run and run.get("phase") != "PRODUCE":
         require(scope == run["scope"], "冻结范围变动")
     cast = [mark(read(p)) for p in sorted((folder / "cast").glob("*.json"))]
-    comic = run.get("mode")=="comic"
-    stories_on_disk=sorted((folder/"stories").glob("*.json"))
+    comic = run.get("mode") == "comic"
+    stories_on_disk = sorted((folder / "stories").glob("*.json"))
     if comic:
-        from comics import read_book, episode_data, inspect_comic
-        book=read_book(folder,project,run)
-        stories=[episode_data(p,book,project["comic"]) for p in stories_on_disk]
+        from comics import episode_data, inspect_comic, read_book
+
+        book = read_book(folder, project, run)
+        stories = [episode_data(p, book, project["comic"]) for p in stories_on_disk]
     else:
-        stories=[story_data(p) for p in stories_on_disk]
+        stories = [story_data(p) for p in stories_on_disk]
     images = []
     paths = set()
     sha = set()
@@ -215,7 +216,7 @@ def build(folder, full=False, strict=False):
             set(scope["cast"]) == set(castids) and set(scope["stories"]) == set(sids),
             "范围未完成",
         )
-        for p in ([] if comic else cast):
+        for p in [] if comic else cast:
             require({p["ref"], p["costumeRef"]} <= imageids, "缺角色基准")
         for s in stories:
             require(
@@ -235,7 +236,7 @@ def build(folder, full=False, strict=False):
             == {Path(s).name for s in paths},
             "有未登记原图",
         )
-    output=dict(
+    output = dict(
         batch=run["batch"],
         project=project,
         cast=cast,
@@ -249,8 +250,8 @@ def build(folder, full=False, strict=False):
         brief=hashlib.sha256((folder / "brief.md").read_bytes()).hexdigest(),
     )
     if comic:
-        output["book"]=book
-        inspect_comic(output,run,notes,strict)
+        output["book"] = book
+        inspect_comic(output, run, notes, strict)
     return output
 
 

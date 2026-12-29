@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""潮声放映队的离线命令行入口。默认只读校验交付批次。"""
+"""前期创作室的离线命令行入口。默认只读校验交付批次。"""
 
 import argparse
 import json
@@ -8,6 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "studio"))
 from catalog import index_current
+from comics import new_context, stats
 from dispatch import ROOT, directory, fail, plan_request, read_json, reserve
 from timing import now, wait_seconds
 from workflow import (
@@ -37,6 +38,10 @@ def parser():
         return q
 
     add("new", "显式创建新批次，复用同名委托不会重置").add_argument("brief", type=Path)
+    q = add("new-comic", "创建独立漫画宇宙或候选分支")
+    q.add_argument("brief", type=Path)
+    for field in ("universe", "branch", "style", "production"):
+        q.add_argument(field)
     add("status", "查看时钟、用量与状态")
     add("resume", "核对持久状态，刷新可审索引，不发请求")
     add("publish", "更新可审索引，封存批次只做校验")
@@ -73,7 +78,10 @@ def main(argv=None):
     def output(d):
         print(json.dumps(d, ensure_ascii=False, indent=2))
 
-    if a.cmd == "new":
+    if a.cmd == "new-comic":
+        create(a.batch, a.brief, context=new_context(a.universe, a.branch, a.style, a.production))
+        output(status(folder))
+    elif a.cmd == "new":
         create(a.batch, a.brief)
         output(status(folder))
     elif a.cmd == "plan":
@@ -137,6 +145,7 @@ def main(argv=None):
             dict(
                 batch=a.batch,
                 sealed=sealed,
+                **(dict(comic=stats(data)) if "book" in data else {}),
                 index_current=current,
                 cast=len(data["cast"]),
                 images=len(data["images"]),

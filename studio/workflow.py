@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 
 from catalog import build, publish, require
+from comics import blank_book
 from dispatch import (
     ROOT,
     atomic_text,
@@ -18,19 +19,33 @@ from dispatch import (
     read_json,
     write,
 )
-from timing import request_limit, guard, now, phase, root_item, schedule, tick, utc, wait_seconds
+from timing import (
+    COMIC_LIMIT,
+    comic_schedule,
+    guard,
+    now,
+    phase,
+    request_limit,
+    root_item,
+    schedule,
+    tick,
+    utc,
+    wait_seconds,
+)
 
 
-def create(batch, brief, root=ROOT):
+def create(batch, brief, root=ROOT, *, context=None):
     folder = directory(batch, root)
     content = Path(brief).read_bytes()
     require(bool(content.decode("utf-8").strip()), "委托不能为空")
     if folder.exists():
         require((folder / "brief.md").read_bytes() == content, "批次同名但委托不同，不能覆盖")
-        return read_json(folder / "run.json")
+        existing = read_json(folder / "run.json")
+        require(context == existing.get("context"), "同名批次的创作上下文不符")
+        return existing
     parent = folder.parent
     parent.mkdir(parents=True, exist_ok=True)
-    clock = schedule(now())
+    clock = (comic_schedule if context else schedule)(now())
     run = dict(
         batch=batch,
         clock=clock,
@@ -45,6 +60,9 @@ def create(batch, brief, root=ROOT):
         checklist=[],
         scope=dict(cast=[], stories=[], worlds=[]),
     )
+    if context:
+        run.update(mode="comic", context=context, limit=COMIC_LIMIT, review="AWAITING_HUMAN_REVIEW")
+        run["scope"].update(worlds=[context["universe"]], sets=[], props=[])
     tick(run, now())
     with tempfile.TemporaryDirectory(dir=parent) as tmp:
         work = Path(tmp) / batch
@@ -66,6 +84,18 @@ def create(batch, brief, root=ROOT):
                 version=1,
             ),
         )
+        if context:
+            write(work / "clock.json", clock)
+            write(work / "book.json", blank_book(context))
+            project = read_json(work / "project.json")
+            project.update(
+                comic=context,
+                name=context["universe"],
+                medium="方格漫画",
+                display={},
+                scope=run["scope"],
+            )
+            write(work / "project.json", project)
         work.rename(folder)
     return run
 
@@ -164,6 +194,12 @@ def snapshot(folder, name, root=ROOT):
         '<script src="web/desk.js"></script>',
         "<script>" + (root / "web/desk.js").read_text() + "</script>",
     )
+    for name, tag, template in (
+        ("comic.css", '<link rel="stylesheet" href="web/comic.css">', "<style>{}</style>"),
+        ("comic.js", '<script src="web/comic.js"></script>', "<script>{}</script>"),
+    ):
+        if tag in html:
+            html = html.replace(tag, template.format((root / "web" / name).read_text()))
     out.parent.mkdir(exist_ok=True)
     atomic_text(out, html)
     return out
@@ -240,18 +276,21 @@ def close(folder, result, reason, root=ROOT):
     with locked(folder) as r:
         capture_scope(folder, r, now())
         if result == "COMPLETE":
-            require(
-                len(d["stories"]) >= 2 and len(d["cast"]) >= 2, "完整交付至少两个故事和两位角色"
-            )
             require(not r.get("unresolved") and not r.get("active_unit"), "仍有未核实的在途项")
             require(set(r["plan"]) <= set(r["completed"]), "计划存在缺口")
-            require(
-                all(
-                    sum(i["item"].startswith(c["id"] + "-") for i in d["images"]) >= 6
-                    for c in d["cast"]
-                ),
-                "人物图不足六张",
-            )
+            if "book" in d:
+                require(d["stories"], "完整交付须有完整漫画")
+            else:
+                require(
+                    len(d["stories"]) >= 2 and len(d["cast"]) >= 2, "完整交付至少两个故事和两位角色"
+                )
+                require(
+                    all(
+                        sum(i["item"].startswith(c["id"] + "-") for i in d["images"]) >= 6
+                        for c in d["cast"]
+                    ),
+                    "人物图不足六张",
+                )
         r.update(
             state=result,
             stop_reason=reason,
