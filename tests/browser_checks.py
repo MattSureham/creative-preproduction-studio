@@ -56,7 +56,9 @@ def goto(p, name, path):
 
 def inspect_real(browser, entry):
     d = build(ROOT / "batches/001", full=True)
-    assert index_current(ROOT / "batches/001", d), "有新回执或改稿，先运行 python3 run.py publish 001"
+    assert index_current(ROOT / "batches/001", d), (
+        "有新回执或改稿，先运行 python3 run.py publish 001"
+    )
     page, errors = open_page(browser, entry)
     decoded(page)
     assert page.locator(".personCard").count() == len(d["cast"])
@@ -412,10 +414,52 @@ def exercise(browser, root):
     p.wait_for_selector('button[data-val="shot/Z-01"].state0')
     p.locator('main button[data-val="shot/Z-01"]').click()
     assert "历史记录 · 3" in p.locator("#review").inner_text()
+    p.locator("#review [data-do=dismiss]").click()
+    choose("cast/T01", 3, "单独归档这个角色", True)
+    actor_sheet = root / "review-actor.json"
+    download(actor_sheet)
+    with zipfile.ZipFile(archive(f, actor_sheet, root)) as z:
+        manifest = json.loads(z.read("manifest.json"))
+        assert [i["content"]["id"] for i in manifest["archived"]] == ["T01"]
+        assert set(manifest["references"]) == {"T01-01"}
+        assert {i.split("@")[0] for i in manifest["archived"][0]["related"]} == {
+            "image/T01-01",
+            "story/Z",
+        }
+    # 用隔离副本模拟改稿与批次切换。相同 ID 不能把上一版的意见套到新稿。
+    meta = read_json(f / "cast/T01.json")
+    updated = dict(meta, version=2, logline="仅用于测试的第二版")
+    write(f / "cast/T01.json", updated)
+    refresh(f, root)
+    other = root / "batches/QA-alt"
+    create(other.name, root / "fixture.md", root)
+    other_project = read_json(other / "project.json")
+    other_project["scope"]["cast"] = ["T01"]
+    write(other / "project.json", other_project)
+    write(other / "cast/T01.json", meta)
+    refresh(other, root)
+    p.reload()
+    p.wait_for_selector('button[data-val="cast/T01"].state0')
+    assert "仅用于测试的第二版" in p.locator(".shelf").inner_text()
+    assert "单独归档这个角色" in p.locator("main details").text_content()
+    assert p.locator('main button[data-val="story/Z"].state2').count() == 1
+    p.locator("#batch").select_option(other.name)
+    p.wait_for_function("location.hash === '#/QA-alt/home'")
+    p.wait_for_selector('.personCard button[data-val="cast/T01"].state0')
+    p.locator("#restore").set_input_files(actor_sheet)
+    p.wait_for_function("document.querySelector('#flash').textContent.includes('批次或委托不匹配')")
+    assert p.evaluate("localStorage.length") == 1
+    write(f / "cast/T01.json", meta)
+    refresh(f, root)
+    p.reload()
+    p.locator("#batch").select_option("QA")
+    p.wait_for_selector('.personCard button[data-val="cast/T01"].state3')
+    assert len(review_data()) == 10
     assert not errors, errors
     p.close()
     print(
-        "QA · 独立保留、退回、双版筛选、跨镜选择、显式归档及解档、刷新、导出、导入去重、离线归档 ZIP 均通过。",
+        "QA · 独立保留、退回、双版筛选、跨镜选择、显式归档及解档、刷新、导入去重、"
+        "单镜与单人 ZIP 归档、改稿回溯与批次隔离均通过。",
         flush=True,
     )
 
