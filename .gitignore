@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.lock
+*.partial
+.tmp/
+.local/
+review-data/
+*.log
+.env*
