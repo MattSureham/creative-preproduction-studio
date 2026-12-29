@@ -16,6 +16,8 @@ let data,base,batch,storeKey,entries,history=[],selected=new Set(),compare={},fi
 const keyOf=(type,id)=>type+'/'+id;
 const entry=(type,id)=>entries.get(keyOf(type,id));
 const im=id=>data.images.find(i=>i.item===id);
+const alternatives=id=>data.images.filter(i=>(i.target||i.item)===id);
+const frame=id=>im(data.project.display?.[id]||id);
 const byId=(group,id)=>data[group].find(i=>i.id===id);
 const src=i=>base+i.file;
 const route=(path='')=>'#/'+batch+'/'+path;
@@ -83,7 +85,7 @@ function personCard(p){
  <p>${esc(p.logline)}</p>${anchor(e.path,'人物小传与图像对照　↗','more')}</div></article>`
 }
 function storyCard(s){
- const e=entry('story',s.id),i=im(s.cover)||data.images.find(x=>x.item.startsWith(s.id+'-'));
+ const e=entry('story',s.id),i=frame(s.cover)||data.images.find(x=>x.item.startsWith(s.id+'-'));
  return `<article class="storyCard" style="--accent:${s.accent}"><div class="still">${picture(i,'wide',true)}${i?`<span class="frameNo">${i.item}</span>`:''}</div>
  <div class="spread filmMeta"><span><b>${s.id}</b>　${esc(s.genre)}</span><span>${s.shots.length} 镜 · ${tc(s.seconds)}</span></div>
  <h2>${anchor(e.path,esc(s.title))}</h2>
@@ -106,7 +108,7 @@ function imageCaption(i){
 }
 function castPage(id){
  const ps=data.cast,p=byId('cast',id)||ps[0];if(!p)return '还没有角色。';
- const e=entry('cast',p.id),pics=data.images.filter(i=>i.item.startsWith(p.id+'-'));
+ const e=entry('cast',p.id),pics=data.images.filter(i=>i.item.startsWith(p.id+'-')).sort((a,b)=>a.item.localeCompare(b.item));
  const picks=compare[p.id]||(compare[p.id]=pics.slice(0,2).map(i=>i.item));
  const col=(i,n)=>`<div class="compareItem"><div class="spread"><span class="folio">对照 ${n?'乙':'甲'}</span>
  <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${j.item}　${esc(j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
@@ -129,22 +131,22 @@ function storyMenu(){
 function storyPage(id){
  const s=byId('stories',id);
  if(!s)return storyMenu();
- const e=entry('story',id),c=im(s.cover),keys=s.shots.filter(t=>im(t.id));
+ const e=entry('story',id),c=frame(s.cover),keys=s.shots.filter(t=>im(t.id));
  return `<div class="spread">${crumb(s.id,anchor('story','故事对照')+'<b>／</b>')}${tabbar('story',data.stories,id)}</div>
- <article class="film" style="--accent:${s.accent}"><section class="filmHero"><div>${picture(c,'wide',true)}<div class="spread under"><span>${esc(s.cover)}　·　${esc(c?.title)}</span>${c?reviewBtn(entry('image',s.cover),'原图'):''}</div></div>
+ <article class="film" style="--accent:${s.accent}"><section class="filmHero"><div>${picture(c,'wide',true)}<div class="spread under"><span>${esc(s.cover)}　·　${esc(c?.title)}</span>${c?reviewBtn(entry('image',c.item),'原图'):''}</div></div>
  <div><span class="folio">${s.id}　/　${esc(s.genre)}　/　${tc(s.seconds)}</span><h1>${esc(s.title)}</h1><p class="lead">${esc(s.pitch)}</p><div class="actions">${anchor('shots/'+id+'/1','看 '+s.shots.length+' 镜 →','primary')}${reviewBtn(e,'故事')}</div></div></section>
  ${heading('01','故事全文',`<small>${esc(s.tag)}</small>`)}
  <section class="read"><div class="beats">${s.beats.map(([k,v],n)=>`<div><b>${esc(k)}</b><p>${esc(v)}</p>${s.blocks[n]?anchor('shots/'+id+'/'+s.blocks[n][1],pad(s.blocks[n][1])+' – '+pad(s.blocks[n][2])+'　↗','more'):''}</div>`).join('')}</div>
  <aside><h3>世界规则</h3>${textList(s.rules)}<h3>关键场景</h3>${textList(s.scenes)}<div class="links">${s.cast.map(cid=>anchor('cast/'+cid,esc(byId('cast',cid).name)+' ↗','outline')).join('')}</div></aside></section>
  <section class="two notes"><div><h3>最值得拍　${anchor('shots/'+id+'/'+Number(s.highlight.split('-').pop()),s.highlight+' ↗','more')}</h3><p>${esc(s.money)}</p></div><div><h3>关掉声音也看得懂</h3><p>${esc(s.silent)}</p></div></section>
  ${heading('02','关键帧',anchor('shots/'+id+'/1','查看完整分镜 →','more'))}
- <section class="boards">${keys.map(t=>`<div>${picture(im(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(im(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',t.id))}</div></div>`).join('')}</section>
+ <section class="boards">${keys.map(t=>`<div>${picture(frame(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(frame(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',frame(t.id).item))}</div></div>`).join('')}</section>
  ${heading('03','连戏核对')}${textList(s.continuity)}
  <div class="actions">${anchor('shots/'+id+'/1','从第一镜开始 →','primary')}${anchor('story','换一个故事','outline')}</div></article>`
 }
 function shotPage(id,number){
  const s=byId('stories',id)||data.stories[0];if(!s)return '还没有分镜。';
- const t=s.shots[Number(number)-1]||s.shots[0],i=im(t.id),n=t.number;
+ const t=s.shots[Number(number)-1]||s.shots[0],i=frame(t.id),n=t.number;
  const url=k=>'shots/'+s.id+'/'+k;
  const step=(j,lab)=>s.shots[j-1]?anchor(url(j),lab,'outline step'):`<span class="outline disabled">${lab}</span>`;
  const item=entry('shot',t.id);
@@ -156,13 +158,14 @@ function shotPage(id,number){
  <div class="track" aria-label="镜号索引">${s.shots.map(x=>`<a style="--sec:${x.sec}" href="${route(url(x.number))}" class="${x===t?'current ':''}${im(x.id)?'hasImage ':''}state${state(entry('shot',x.id))}" title="${esc(x.id+' '+x.scale+' '+x.sec+' 秒'+(im(x.id)?' · 有图':''))}">${pad(x.number)}<i></i></a>`).join('')}</div>
  <div class="spread smallHelp"><span>短线标出关键帧　·　← → 切镜</span><span>${tc(t.start)} – ${tc(t.start+t.sec)}　/　${tc(s.seconds)}</span></div>
  <section class="shotStage"><div>${i?picture(i,'wide',true)+`<div class="spread under"><span>${esc(i.title)}　${btn('zoom',i.item,'原图与输入 ↗','textBtn')}</span>${reviewBtn(entry('image',i.item),'原图')}</div><p class="issue">${esc(i.issue)}</p>`:`<div class="scriptOnly"><span class="folio">${t.id}　/　文字镜头</span><p>${esc(t.action)}</p><div>${esc(t.sound)}</div></div>
- <div class="bridges">${[s.shots.slice(0,n-1).reverse().find(x=>im(x.id)),s.shots.slice(n).find(x=>im(x.id))].map((v,j)=>v?anchor(url(v.number),`<img alt="${v.id}" src="${src(im(v.id))}"><small>${j?'下一帧':'上一帧'}　${v.id}</small>`):'').join('')}</div>`}
+ <div class="bridges">${[s.shots.slice(0,n-1).reverse().find(x=>im(x.id)),s.shots.slice(n).find(x=>im(x.id))].map((v,j)=>v?anchor(url(v.number),`<img alt="${v.id}" src="${src(frame(v.id))}"><small>${j?'下一帧':'上一帧'}　${v.id}</small>`):'').join('')}</div>`}
  </div><div class="shotSheet"><div class="spread"><b class="shotNum">${t.id}</b>${reviewBtn(item,'此镜')}</div>
  <div class="mono">${t.sec} 秒　/　${t.sec*s.fps} 帧　/　${esc(t.scale)}　/　${version(t.version)}</div>
  <dl class="facts">${[['机位',t.camera],['空间',t.where],['表演',t.action],['声音',t.sound],['光线',t.light],['衔接',t.cut],['连戏',t.match]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
  <div class="spread bottomStep">${btn('jumpBlock',s.id+'|'+block[1]+'|'+block[2],'选这一段　'+pad(block[1])+'–'+pad(block[2]),'outline')}${controls}</div>
+ ${alternatives(t.id).length>1?`${heading('','同镜不同版','<small>仅作对照，版本分开审阅</small>')}<section class="two variants">${alternatives(t.id).map(j=>`<div>${picture(j,'wide')}${imageCaption(j)}</div>`).join('')}</section>`:''}
  ${heading('','关键帧索引',anchor('script/'+s.id,'跨镜选择 →','more'))}
- <div class="thumbs">${s.shots.filter(v=>im(v.id)).map(v=>anchor(url(v.number),`<img src="${src(im(v.id))}" alt="${v.id}"><small>${v.id}　${tc(v.start)}</small>`,v===t?'current':'')).join('')}</div>
+ <div class="thumbs">${s.shots.filter(v=>im(v.id)).map(v=>anchor(url(v.number),`<img src="${src(frame(v.id))}" alt="${v.id}"><small>${v.id}　${tc(v.start)}</small>`,v===t?'current':'')).join('')}</div>
  <details><summary>轴线、服装与道具</summary>${textList(s.continuity)}</details>`;
 }
 function scriptPage(id){
@@ -174,7 +177,7 @@ function scriptPage(id){
  <div class="pickbar"><div>选中 <b id="nSel">${selected.size}</b> 镜　<small>只处理勾选的分镜，不改变原图、故事或人物。</small></div><div class="actions">${btn('none','','清空','textBtn')}${btn('bundle','','一起审阅','primary')}</div></div>
  <div class="scripts">${s.shots.map(t=>`<article id="row-${t.id}"><div><label><input type="checkbox" data-choice="shot/${t.id}" ${selected.has('shot/'+t.id)?'checked':''}> ${t.id}</label>
  <div class="mono">${tc(t.start)} · ${t.sec}s</div>${reviewBtn(entry('shot',t.id))}</div>
- <div>${picture(im(t.id),'wide')}${anchor('shots/'+s.id+'/'+t.number,esc(t.scale)+'　逐镜 ↗','more')}</div>
+ <div>${picture(frame(t.id),'wide')}${anchor('shots/'+s.id+'/'+t.number,esc(t.scale)+'　逐镜 ↗','more')}</div>
  <div><h3>${esc(t.action)}</h3><p>${esc(t.where)}　·　${esc(t.camera)}</p><p>${esc(t.sound)}</p></div>
  <div><p>${esc(t.light)}</p><p>${esc(t.cut)}</p><p class="issue">${esc(t.match)}</p></div></article>`).join('')}</div>
  ${heading('','连戏核对')}${textList(s.continuity)}`;
@@ -185,7 +188,7 @@ function shelf(){
  const group=values.filter(e=>(!filter.kind||filter.kind===e.type)&&(!filter.scope||filter.scope===e.scope));
  const list=group.filter(e=>filter.status==null||filter.status===state(e));
  const rows=list.map(e=>{
-  const p=im(e.preview),rec=last(e);
+  const p=e.type==='shot'?frame(e.preview):im(e.preview),rec=last(e);
   return `<article><span class="sheetID">${types[e.type]}<br>${version(e.obj.version)}</span>${p?picture(p,'tiny'):'<span class="mono">'+esc(e.id)+'</span>'}
   <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note?`<p class="comment">✎　${esc(rec.note)}</p>`:''}</div>${reviewBtn(e)}</article>`;
  }).join('');
@@ -210,9 +213,9 @@ function related(e){
  const add=(type,id)=>{const x=entry(type,id);if(x&&x!==e&&!links.includes(x))links.push(x)};
  if(e.type==='cast'){data.images.filter(i=>i.item.startsWith(e.id+'-')).forEach(i=>add('image',i.item));data.stories.filter(s=>s.cast.includes(e.id)).forEach(s=>add('story',s.id))}
  if(e.type==='story'){o.cast.forEach(id=>add('cast',id));o.shots.forEach(t=>add('shot',t.id))}
- if(e.type==='shot'){add('story',o.story);add('image',o.id)}
+ if(e.type==='shot'){add('story',o.story);alternatives(o.id).forEach(j=>add('image',j.item))}
  if(e.type==='image'){
-  add('shot',e.id);add('cast',e.scope);
+  add('shot',o.target||e.id);add('cast',e.scope);
   o.refs.forEach(r=>add('image',data.images.find(i=>i.file===r)?.item));
  }
  return links;
@@ -314,6 +317,7 @@ function render(jump=true){
  if(view!=='script'||[...selected].some(k=>entries.get(k)?.scope!==id))selected.clear();
  page.innerHTML=view==='cast'?castPage(id):view==='story'?storyPage(id):view==='shots'?shotPage(id,num):view==='script'?scriptPage(id):
   view==='shelf'?shelf():view==='proof'?proof():home();
+ page.dataset.view=parts().slice(1).join('/')||'home';
  if(jump){window.scrollTo(0,0);$('.track .current')?.scrollIntoView({block:'nearest',inline:'center'})}
  if(view==='image'&&im(id))zoom(id);
 }

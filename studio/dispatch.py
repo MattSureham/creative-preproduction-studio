@@ -48,6 +48,18 @@ def locked(folder):
         if run['batch']!=folder.name:raise ValueError('批次不符')
         if run.get('clock_digest') and run['clock_digest']!=clock_digest(run['clock']):raise ValueError('时钟指纹错误')
         tick(run,now())
+        if run['phase']=='PRODUCE' and run['state']=='ACTIVE':
+            run['scope']=read_json(folder/'project.json')['scope']
+        if run.get('snapshot_due'):
+            from workflow import snapshot
+            try:
+                snapshot(folder,'freeze',folder.parent.parent)
+                run['snapshot_due']=False
+                run['snapshot']='snapshots/'+folder.name+'-freeze.html'
+            except (ValueError,KeyError,OSError) as err:
+                run['snapshot_error']=type(err).__name__
+            tick(run,now())
+            write(path,run)
         try:yield run
         except Exception:
             clean=read_json(path)

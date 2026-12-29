@@ -892,7 +892,7 @@ window.STUDIO.push({
    "beats": [
     [
      "起",
-     "清场喇叭说红舱已经空了。暴雨将旧摄影棚的水池灌成了海，左笼里是陆满潮三十年跑港口的母带，最上面一盘是早已拆掉的船厂收工铃。祝青找他来接这批东西。两人都已把手伸向左档。"
+     "清场喇叭说红舱已经空了。暴雨将旧摄影棚的水池灌成了海，左笼里是陆满潮三十年跑港口的母带，靠外一盘是早已拆掉的船厂收工铃。祝青找他来接这批东西。两人都已把手伸向左档。"
     ],
     [
      "承",
@@ -1011,7 +1011,7 @@ window.STUDIO.push({
      "sec": 5,
      "scale": "近景",
      "camera": "105mm 台面同侧长焦，压向银盘",
-     "where": "左笼上层银盘带一张旧厂铜铃小照，橙带压住纸角",
+     "where": "左笼靠外银盘上夹着一张旧厂铜铃小照，橙带贴着盘边",
      "action": "湿气沿照片边渗上来，照片一角掀起，露出卷紧的黑带",
      "sound": "一声完整响亮的厂铃作陆的听觉回忆，暗收尾音",
      "light": "一线白光掠过胶面，外圈全黑",
@@ -1021,7 +1021,7 @@ window.STUDIO.push({
      "start": 16,
      "version": 1,
      "story": "C",
-     "revision": "9d89d47289f34660af42c798e126a44aa4c712725ed99658c1003bb35b3dee60"
+     "revision": "a4103f4615ab1af54c84421417e9d8966ded26803c994ae3737f6da91c958b5f"
     },
     {
      "id": "C-05",
@@ -1296,7 +1296,7 @@ window.STUDIO.push({
      "revision": "507c4a1e4b9d253d3a8620fca37b203de3b4fa2b1c75439d60c5987c34237673"
     }
    ],
-   "revision": "30fcc964ae5a8206d5ca28c27ad45c4b6fcbd9bd4c68bf2f8e8ea8680b683483"
+   "revision": "fb09186a26b917664775719d22303d9c199ef58680733996c5791c03c37b903a"
   }
  ],
  "images": [
@@ -1325,7 +1325,8 @@ window.STUDIO.push({
    "observed": "腰上三分之二侧面，齐颌黑短发、左眼下痣和双红夹清晰。红绳从领口垂到黄铜钥匙，黄补丁实际压在本人左胸袋盖的外角，采用这个位置。嘴角比提示更平，怀疑主要落在上眼睑。",
    "issue": "头顶余量很小。人物左侧是正面画右，背面反向。",
    "revision": "e096aac29887f6541f076283c9f6dcec17d400a5bc9bf2302f91448f633af587",
-   "version": 1
+   "version": 1,
+   "target": "C01-01"
   },
   {
    "no": 2,
@@ -1354,7 +1355,8 @@ window.STUDIO.push({
    "observed": "圆框下沉、秃顶银鬓和浓白胡构成三层轮廓。右耳黄铅笔、双铜扣、白织补与红盆磕瓷边清楚，胸围厚重，视线上挑。",
    "issue": "盆底和前臂出画，无法据此定盆深。顶端发丝贴边，不能作全身比例稿。",
    "revision": "0cb95fe77daa636c696d7dbd7e4bcb8a210481062f15df610be99a753ec3eb79",
-   "version": 1
+   "version": 1,
+   "target": "C02-01"
   },
   {
    "no": 3,
@@ -1383,7 +1385,8 @@ window.STUDIO.push({
    "observed": "高颧和眉眼仍窄，左臂放松，右肘夹片盒，肩线和颈长可接定妆。深色卷裤与蓝鞋形成连续轮廓，左补丁、发夹、钥匙齐。",
    "issue": "发尾略收，鼻雀斑在全景弱化。片盒较大，现场搬运注意遮挡右口袋。",
    "revision": "668c33859560f56fa4c581ce8bef31b02d60df655ba936315a93fb7c7b5a5651",
-   "version": 1
+   "version": 1,
+   "target": "C01-02"
   },
   {
    "no": 4,
@@ -1412,7 +1415,8 @@ window.STUDIO.push({
    "observed": "左投影机、中录像机、右侧通道成立。幕布大块空白先于影子出现，观众人数控制得住。",
    "issue": "从背后看两红夹落到画右，和本人左耳锚点相反。场面调度可用，发夹侧别回看 C01-01。",
    "revision": "936cff1fd8262076ca4aeafd49061765c1fe110d12aa78a04ecf522e39526859",
-   "version": 1
+   "version": 1,
+   "target": "A-01"
   },
   {
    "no": 5,
@@ -1441,7 +1445,8 @@ window.STUDIO.push({
    "observed": "鞋内是两只手，画左鞋跟悬空。木板、反扣盆和幕上黑白脚形成三层，一眼可读。厚实手臂和围裙织补保留。",
    "issue": "黄铅笔漂到可见的左耳，右耳应被遮。幕后投影只作局部示意，拍摄需保持前后反向。",
    "revision": "11b6e49a48383d7d998375aa892e0ab86113557d0c69078cabae20c3abeb32b6",
-   "version": 1
+   "version": 1,
+   "target": "A-04"
   },
   {
    "no": 6,
@@ -1471,7 +1476,8 @@ window.STUDIO.push({
    "observed": "黑白舞者向右，暖幕上厚肩圆镜的影子向左。指尖恰在中缝轻抵，右区从空白到有人的变化可与 01 对读。",
    "issue": "影子头顶碎发比定妆更密，影子腰后束带略长。接触只有一点，排练要按镜头视差校位。",
    "revision": "34c86ce98a0bc4dc578b787567f39d22c458135dcd82cc5758c001c81f17f864",
-   "version": 1
+   "version": 1,
+   "target": "A-14"
   },
   {
    "no": 7,
@@ -1500,7 +1506,8 @@ window.STUDIO.push({
    "observed": "宽肩圆腹，重心在脚跟。围裙停在膝上方，棕鞋磨白，铅笔、织补与左右肩扣在位。盆在左臂下，口径约一肩。",
    "issue": "银发较暖，镜腿很细。围裙有些像皮革，实拍按厚蜡布垂坠处理。",
    "revision": "3fdf0afc7bab84efa808819f294f0052dc81c8b34dad1adc9ff41438a1bb92dc",
-   "version": 1
+   "version": 1,
+   "target": "C02-02"
   },
   {
    "no": 8,
@@ -1530,7 +1537,8 @@ window.STUDIO.push({
    "observed": "画左敲盆、中段朱红鱼、右端泄水口，方位和行动线很清楚。鱼眼留作白块，适合用钥匙点睛。",
    "issue": "陆身边有三笔拟声符号，水槽呈亮蓝易读成有水，按蓝釉干槽排戏。祝青红夹看似在右侧。",
    "revision": "6ed92edcc7ec61145c8121081a850109e9bd48c19e1fea12da75e5d44422b17a",
-   "version": 1
+   "version": 1,
+   "target": "B-01"
   },
   {
    "no": 9,
@@ -1560,7 +1568,8 @@ window.STUDIO.push({
    "observed": "眉眼、痣、双夹、补丁与钥匙在暗光下仍清楚，朝右看的视线成立，手和旋轮间留有一线距离。",
    "issue": "食指和中指轮廓挤近，旋轮边缘被下画框切断。实拍统一用白线在十一点钟作起位，A-12 只接转动后半段。",
    "revision": "47af51db50bfcf62d49d4bdcde635446770b17bdcdf8162c9914aa2119206153",
-   "version": 1
+   "version": 1,
+   "target": "A-10"
   },
   {
    "no": 10,
@@ -1591,7 +1600,8 @@ window.STUDIO.push({
    "observed": "人物压在左下。巨大红鱼朝右腾空，蓝瞳、双尾、朱墨负形和水珠串都在，地上留白，红绳已在祝青左手。",
    "issue": "纸缩小得较明显，云在画左上沿被切。祝青可见侧的发夹疑似反向，头发略长。过墙前的尾部高度以此图为准。",
    "revision": "c16f85d2fae4857cbadaca964bdce1e07ad7dab4d3749d27576b230111820b49",
-   "version": 1
+   "version": 1,
+   "target": "B-15"
   },
   {
    "no": 11,
@@ -1621,7 +1631,8 @@ window.STUDIO.push({
    "observed": "画面明确是铜钥匙齿尖点在蓝色空圈里，红鱼仍是纤维纸面上的平面笔触。绳、袖色和指腹蓝渍都能读到。",
    "issue": "原要求圆头印章，返回的是齿尖。改用齿尖激起蓝圈、圈缩成瞳的表演，保留原请求。图中拇指位置偏向左手，现场以右手为准。",
    "revision": "223f7652e91cf201f0417a9298eae0e73493e6fc40d9e7e04f8fb9615fe0b0ab",
-   "version": 1
+   "version": 1,
+   "target": "B-12"
   },
   {
    "no": 12,
@@ -1650,7 +1661,8 @@ window.STUDIO.push({
    "observed": "鼻向左，左眼下痣、发夹和碎刘海沿颧骨排好，黑发断面贴着长颈。雀斑和肤色能接定妆。",
    "issue": "鼻梁略挺，下颌显得更尖，远侧在鼻根残留一小截眉线。发尾稍向后吹，不宜原样接无风戏。",
    "revision": "64908e251effe5b4edb449ea70ddc4981c073a1b7baf4d95068ef176d35c38a9",
-   "version": 1
+   "version": 1,
+   "target": "C01-03"
   },
   {
    "no": 13,
@@ -1679,7 +1691,8 @@ window.STUDIO.push({
    "observed": "从右耳看去，黄铅笔与镜腿位置可辨，圆镜下滑，白胡和鼻尖轮廓都接近定妆，厚颈与肩相连。",
    "issue": "远眼还露了一线，略偏四分之三，铅笔看上去短了一截。两张都以右耳为准，笔尖朝前上方。",
    "revision": "31e18470217b2e4a75b51353c9c89c4ee54f2300369069d73dc961139844a5df",
-   "version": 1
+   "version": 1,
+   "target": "C02-03"
   },
   {
    "no": 14,
@@ -1710,7 +1723,8 @@ window.STUDIO.push({
    "observed": "只有陆的秃顶和倒盆在小云下淋湿，画笔停在干燥的红鱼旁边。两人的锚点明显，视线都朝云，干湿分界可辨。",
    "issue": "陆只见一根槌。调整为左槌临时搁桌，下一镜再拿起。祝青的笔在此镜后才放回筒，纸大小以首镜为准。",
    "revision": "13f51dc94a92e8fa971ae535475ed96f970abc61079377d8fbc6dfe959f7137b",
-   "version": 1
+   "version": 1,
+   "target": "B-05"
   },
   {
    "no": 15,
@@ -1739,7 +1753,8 @@ window.STUDIO.push({
    "observed": "一对鲑红船票的缺齿与船图清晰，右手按键的位置和返听逻辑一眼可认。黄钥匙把两件事分开。",
    "issue": "钥匙更像平贴箱面，绳要留在画外连着脖子。两票间距略窄，滑开动作需再多半指。",
    "revision": "4d5359c554b12ca33984f378534548461b7be5bdd11e94573ac3adec2eca7e29",
-   "version": 1
+   "version": 1,
+   "target": "A-07"
   },
   {
    "no": 16,
@@ -1770,7 +1785,8 @@ window.STUDIO.push({
    "observed": "黑色竖纹旋钮与 A-10 接近，白线落在两点钟，指节暖光和远端录像红点同框。反衬这次选择会留下记录。",
    "issue": "大拇指在画面下沿，读起来偏左手。实拍以 A-10 右手为准，在轮子中途切特写。",
    "revision": "9ef5f26fee915794a47db31d58af8ea9d92201418a6dec5569bed8251804b8ce",
-   "version": 1
+   "version": 1,
+   "target": "A-12"
   },
   {
    "no": 17,
@@ -1801,7 +1817,8 @@ window.STUDIO.push({
    "observed": "镂空的鱼朝右，真海和一艘小帆船落进鱼眼，正盆、归颈的钥匙和两人的表情可以读到。",
    "issue": "地上是暗鱼，按光学应为纸影里的亮鱼。船外多了浅光圈，祝青双夹偏到右侧。需校正影子或避开地面。",
    "revision": "90fb050e3d67b999ccc0322f2380e4181444e858ba05295038af228c81a9a43c",
-   "version": 1
+   "version": 1,
+   "target": "B-18"
   },
   {
    "no": 18,
@@ -1831,7 +1848,8 @@ window.STUDIO.push({
    "observed": "白眼没变，湿尾朝画左挥出弧线，画右鱼头仍压在纸面。红色飞溅、木槌、盆与张嘴的反应关系明确。",
    "issue": "水花最高一弧像第三条尾巴，倒盆内壁偏红，海报四角仍有石头。拍摄只保留两尾，左上石头改为移位不滚出画。",
    "revision": "1922500c39853df8a49ddad3aa4feab6a9bf68a12a8d9a4985c7febaaad20467",
-   "version": 1
+   "version": 1,
+   "target": "B-08"
   },
   {
    "no": 19,
@@ -1860,7 +1878,8 @@ window.STUDIO.push({
    "observed": "正脸偏下视，右边嘴角只起一线，眼睑比定妆松。低照度下鼻梁雀斑、痣、双夹和颈线仍可辨。",
    "issue": "顶部被画框切掉，瞳仁比预想更靠下。只有微笑的起点，避免直接连到大笑。",
    "revision": "32c45cf5a9720a048d92de0fff9914bcd7221b12dc5a42d06195feb0f76b65db",
-   "version": 1
+   "version": 1,
+   "target": "C01-04"
   },
   {
    "no": 20,
@@ -1889,7 +1908,8 @@ window.STUDIO.push({
    "observed": "正对镜头，白胡两梢往上，脸颊挤到圆框，灯的方形倒影落在一侧。相较定妆的戒备，嘴没张开已经看出得意。",
    "issue": "原本要求一点泪光，图里更像纯粹高兴，耳后铅笔更短。用在喜剧尾声，别当含泪的反应。",
    "revision": "0b3a5a6740ed8526f3dfe4bcadf2553e57affb51fffeb296f517c20a59507fa3",
-   "version": 1
+   "version": 1,
+   "target": "C02-04"
   },
   {
    "no": 21,
@@ -1919,7 +1939,8 @@ window.STUDIO.push({
    "observed": "背面双夹在画左，铅笔在画右。左笼有银盘和橙带，红舱单窗，中央把手中立。雨、水反光和屋梁把空间分成三层。",
    "issue": "透视上双舱距人很远，右舱抵台后要有接驳桥。图中单轮与斜索只表示互锁关系，现场用棚内模型和分层画面表现。",
    "revision": "cec64d2110d0aed5d65d692d99f7778d7abcbc913b72c62bb5d4dee22aeaa56d",
-   "version": 1
+   "version": 1,
+   "target": "C-01"
   },
   {
    "no": 22,
@@ -1948,7 +1969,8 @@ window.STUDIO.push({
    "observed": "与 01 的正轴几乎重合，白杆向右，红舱已抬高，母带冲散。陆伸右臂，祝青没有碰杆，背面铅笔和双夹方向正确。",
    "issue": "红舱看起来略向右横移，钢索长度关系更像戏剧示意。模型排演按各自竖直轨道走，左侧浪花不宜提前淹掉橙带。",
    "revision": "1806f15b08d23c3a692bf6e9401809d4d6bb89eefc8182840723dce918dee94d",
-   "version": 1
+   "version": 1,
+   "target": "C-16"
   },
   {
    "no": 23,
@@ -1978,7 +2000,8 @@ window.STUDIO.push({
    "observed": "右臂夹片盒、左脚飞起、回看露出双夹，背面无补丁。纸张的暖底与靛蓝布的斜折清楚表现逆风和重心。",
    "issue": "跨步的近脚透视偏大，右手托片盒的指节有挤压。回头角度已到上限，真人表演把肩也带过去。",
    "revision": "e4fb4aaf08bf10edee4ed06b5cbb8f7ec83da162c1fee8cb831d06f6cc74bc4f",
-   "version": 1
+   "version": 1,
+   "target": "C01-05"
   },
   {
    "no": 24,
@@ -2008,7 +2031,8 @@ window.STUDIO.push({
    "observed": "重心低、两只皮鞋着地，转头看右，短铅笔、圆眼镜与白胡轮廓能接右侧脸。双手一高一低控制细水流，盆沿磨损很清楚。",
    "issue": "背后结比日常围裙夸张，左侧臀线轻微出框。与 C 案的直背带不同，定为演出时交叉系法。",
    "revision": "64f34db818e5c1bbbb08dfa32c6d8a1934285d712478472705a2d2cbb45348e7",
-   "version": 1
+   "version": 1,
+   "target": "C02-05"
   },
   {
    "no": 25,
@@ -2039,7 +2063,8 @@ window.STUDIO.push({
    "observed": "右耳已空，铅笔平尾正对话筒。低位圆镜和反射红点不遮眼，嘴型在发问中间。湿发和胡须保持定妆质感。",
    "issue": "发顶出画，手握笔位置更靠中段。话筒在台左侧的延长桌，接回全景宜以手势作过渡。",
    "revision": "2b28b5f2ea16f2340e6a331168ba84c50fd1559bbc2a69c1232c416f6f077e31",
-   "version": 1
+   "version": 1,
+   "target": "C-11"
   },
   {
    "no": 26,
@@ -2069,7 +2094,133 @@ window.STUDIO.push({
    "observed": "低处窄门缝伸出的黄胶手套和卷起的青袖清楚，雨滴与腕下的积水交代离水面的距离。没有提前给工人正脸。",
    "issue": "成图偏正式握手，未表现托肘。实拍从滑落与失力开始，这格只作抓牢后的落点。",
    "revision": "4fb6c1cc4f68af98701f0d05b9d249b595d79f728948f3fe7a09b49a6337c21d",
-   "version": 1
+   "version": 1,
+   "target": "C-18"
+  },
+  {
+   "no": 27,
+   "item": "A-16",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:38:58.348882Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Paint a new 16:9 widescreen medium shot in the SAME pier cinema on the same evening as images 1 and 2. View from just behind leftmost cinema row, raking across a dark wooden ledge toward stage. In LEFT foreground, in near profile facing RIGHT and looking down, the exact woman from image 3, indigo chore jacket, ivory shirt, orange thread and brass key, one tiny black wire earbud she has just removed held between right thumb and finger, ready to drop onto wooden ledge. Quiet expression of loss but relief. She is next to a small black camcorder on a tripod in CENTER of the frame pointing at the distant screen, recording lamp a tiny glowing red point. Keep the background SOFT and impressionistic; a handful of seated silhouettes and the blurred luminous screen in the boat shed. On the screen the monochrome dancer on left and warm-lit shadow of the elderly man on right now both bow separately, AFTER the dance. No people in front of screen. Twilight cobalt outside, ocher work light fading from the screen, image focused on her face and the tiny red tally lamp. Rich traditional gouache dry brush and navy pencil. No lettering, halos or graphics. One composition, one woman in foreground.",
+   "refs": [
+    "originals/A-01-v01.png",
+    "originals/A-14-v01.png",
+    "originals/C01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/A-16-v01.png",
+   "sha256": "4f586233cd74643b63880d53ef06f0bdcbfad5281135db077c4875dd8a65bc33",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2477274,
+   "returned_at": "2026-12-29T03:39:58Z",
+   "verified_at": "2026-12-29T03:39:59.016554Z",
+   "title": "代价 · 录制还在继续",
+   "observed": "她垂下眼，手中耳塞已经离耳。左银右金的谢幕、三脚架红点和监看屏中小号的鞠躬共同交代样片无法补救。",
+   "issue": "右侧脸也出现双夹与眼下痣，耳塞线像断了。保留这份反应稿，同时试一版无夹的近侧和完整细线。",
+   "revision": "4f586233cd74643b63880d53ef06f0bdcbfad5281135db077c4875dd8a65bc33",
+   "version": 1,
+   "target": "A-16"
+  },
+  {
+   "no": 28,
+   "item": "A-18",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:40:26.649200Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A single landscape 16:9 final shot of a short film. Frame consists of the shins and TWO PAIRS OF SHOES of the two adult workers in images 1 and 2 on rough sea-worn plank floor near the front of an empty boat shed cinema at blue dusk. Use image 1 ONLY for her shoes and trousers, image 2 ONLY for his shoes, trousers, bottom hem of apron if visible. Floor-level camera, lyrical tight crop with NO torsos visible. LEFT a pair of narrow dark blue canvas flats with white toe caps and cream socks, cuffed indigo trousers, right foot raised tentatively at heel trying to learn a step. RIGHT large worn oxblood leather laced work shoes, charcoal loose trouser legs, one brown shoe heel just lifting to teach her, toes of the two pairs angle slightly toward each other. Four normal feet ONLY, no taps, no stage shoes, no extra limbs or objects. A single parallelogram of honey light from a doorway crosses their feet. Rough boards lead to out-of-focus rows of empty chairs of image 3 with sea blue in the distance. Gesture of two people who decide to try again. Filmic gouache on rough paper, warm scumbled highlights on leather, blue violet shadows and spare dark pencil edges. No text.",
+   "refs": [
+    "originals/C01-02-v01.png",
+    "originals/C02-02-v01.png",
+    "originals/A-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/A-18-v01.png",
+   "sha256": "4cfd36845bfa630bffd5a9433fc7038c1fc6086b588e8fe48d43f117d5b334e0",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2620013,
+   "returned_at": "2026-12-29T03:41:35Z",
+   "verified_at": "2026-12-29T03:41:35.663787Z",
+   "title": "尾声 · 真正的两双脚",
+   "observed": "蓝帆布鞋与棕系带皮鞋、卷裤脚和围裙下摆贴合全身稿。靠内两脚抬跟高度不同，空椅与暮色交代散场。",
+   "issue": "祝青抬起的是画右的内侧脚，按正面看是她的左脚。实拍不执着提示里的右脚，优先留住内侧两脚呼应。",
+   "revision": "4cfd36845bfa630bffd5a9433fc7038c1fc6086b588e8fe48d43f117d5b334e0",
+   "version": 1,
+   "target": "A-18"
+  },
+  {
+   "no": 29,
+   "item": "C-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:41:47.492251Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Single landscape 16:9 cinematic INSERT in the same storm-flooded industrial movie water stage at midnight as reference 1. Camera has moved to the LEFT supply cage. Dramatic telephoto close view at the waterline, with weathered steel crossbars and a vertical ochre-orange canvas cargo strap on right third. Treasure is the row of analog open reel audio tape on metal spools and old brown cardboard sound tape boxes on the TOP SHELF with rainwater beading on the rims. A small curling old grayscale snapshot of a now-demolished shipyard's giant hanging brass bell is clipped to the most precious silver reel near the camera under the strap. The miniature black and white photograph of a BELL is the focus of the frame. The rest of the cage drops into shadow, danger of turquoise wavelets just beneath the cage floor. In the far distance at extreme right a sliver of the closed red prop cabin is defocused. Dim cold cyan shaft of light, thunderbolt white edge, slanting rain, burnt orange webbing, tight suspense. No people, no legible text of any kind. Same rich painterly gouache realism, rough tooth of paper, dark blue and vermilion accents.",
+   "refs": [
+    "originals/C-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C-04-v01.png",
+   "sha256": "87490557f9604eb8202570bc1d2129c1b450b6cb31730626cef4a69c91c66293",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3157437,
+   "returned_at": "2026-12-29T03:45:48Z",
+   "verified_at": "2026-12-29T03:45:48.841749Z",
+   "title": "赌注 · 被夹住的厂铃",
+   "observed": "银色盘上夹着黑白旧铃照，纸角确实卷起，粗橙织带和水滴的材质可分辨。右远处仍看得见红舱窗。",
+   "issue": "道具从上层移到靠外，橙带压盘而非纸。脚本改为铁夹固定，远景不用硬读这张小照片。",
+   "revision": "87490557f9604eb8202570bc1d2129c1b450b6cb31730626cef4a69c91c66293",
+   "version": 1,
+   "target": "C-04"
+  },
+  {
+   "no": 30,
+   "item": "C-08",
+   "attempt": 1,
+   "called_at": "2026-12-29T03:46:18.870623Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives night storm setting, image 2 gives woman and her indigo jacket. One widescreen 16:9 extreme close-up from the dry control platform. In lower RIGHT foreground the woman's bare, callused slender left hand in an indigo work jacket cuff is lightly touching the top of a horizontal wet, rusty dark steel guard rail with the pads of four fingertips, as if reading vibrations. One suspended tiny water droplet directly under the index finger, a SECOND droplet next to it breaking into several neat smaller beads from a mysterious knock. Focus like a macro photograph but handpainted. In the background OUT OF FOCUS to the right, still recognizable: the closed dark scarlet square prop cabin with the single foggy ROUND porthole from image 1 at water level. Empty porthole, no human shapes. Black and cyan rain in silky diagonal lines, a thin, hot red reflection along the rail, cold sky light on knuckles. One trembling tactile moment of uncanny suspense, expressive analog dry gouache and pencil as in the references. No extra hands, no illustration marks, no typography or subtitles.",
+   "refs": [
+    "originals/C-01-v01.png",
+    "originals/C01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C-08-v01.png",
+   "sha256": "1554d78ac647491371b7978e267bddb039023f314cbb3815b793222b0ac50c5d",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2500837,
+   "returned_at": "2026-12-29T03:47:31Z",
+   "verified_at": "2026-12-29T03:47:32.040771Z",
+   "title": "蛛丝马迹 · 栏杆跳水",
+   "observed": "靛蓝袖从右入，四根手指贴铁栏，下方一颗完整水珠和一串碎珠，可以把看不见的第四声拍出来。",
+   "issue": "近景重新取景后红舱偏画左，和广角正轴里的画右不同。用 C-07 的表针局部隔开，勿剪成双舱互换。",
+   "revision": "1554d78ac647491371b7978e267bddb039023f314cbb3815b793222b0ac50c5d",
+   "version": 1,
+   "target": "C-08"
   }
  ],
  "clock": {
@@ -2081,22 +2232,22 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 27,
+ "requests": 31,
  "limit": 100,
  "pending": [
   {
-   "no": 27,
-   "item": "A-16",
+   "no": 31,
+   "item": "C-15",
    "attempt": 1,
-   "called_at": "2026-12-29T03:38:58.348882Z",
+   "called_at": "2026-12-29T03:47:52.980249Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: illustration-story. Paint a new 16:9 widescreen medium shot in the SAME pier cinema on the same evening as images 1 and 2. View from just behind leftmost cinema row, raking across a dark wooden ledge toward stage. In LEFT foreground, in near profile facing RIGHT and looking down, the exact woman from image 3, indigo chore jacket, ivory shirt, orange thread and brass key, one tiny black wire earbud she has just removed held between right thumb and finger, ready to drop onto wooden ledge. Quiet expression of loss but relief. She is next to a small black camcorder on a tripod in CENTER of the frame pointing at the distant screen, recording lamp a tiny glowing red point. Keep the background SOFT and impressionistic; a handful of seated silhouettes and the blurred luminous screen in the boat shed. On the screen the monochrome dancer on left and warm-lit shadow of the elderly man on right now both bow separately, AFTER the dance. No people in front of screen. Twilight cobalt outside, ocher work light fading from the screen, image focused on her face and the tiny red tally lamp. Rich traditional gouache dry brush and navy pencil. No lettering, halos or graphics. One composition, one woman in foreground.",
+   "prompt": "Use case: illustration-story. Single landscape 16:9 film still. CLOSE INSERT, tight composition with the ivory-gripped dark steel lever central, fixed to a heavy wet black iron console from image 1 and strongly angled toward the RIGHT edge. Match the hands and clothing of the two people shown in images 2 and 3. From the LEFT, a single powerful stocky older man's veiny right forearm, wet pale celadon cuff rolled up, hand clenched forcefully around the ivory grip. On the extreme RIGHT in the background are only the lean woman's indigo-sleeved hands resting safely palm-down on her side of the desk, far from the lever. A single small caged RED alarm lamp glows on the left behind his wrist. No faces. Water drops leap from the base and over the knuckles. The sea below, stormy cyan reflections broken into painterly fragments. Tense, tactile, in a thunderstorm at midnight, strong vermilion and cobalt against blue-black shadows and bone white handle. Elegant hand-painted gouache on paper matching the references, no diagrams, no writing.",
    "refs": [
-    "originals/A-01-v01.png",
-    "originals/A-14-v01.png",
+    "originals/C-01-v01.png",
+    "originals/C02-01-v01.png",
     "originals/C01-01-v01.png"
    ],
    "transparent_background": false,

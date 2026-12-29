@@ -656,7 +656,7 @@
       "item": "A-16",
       "attempt": 1,
       "called_at": "2026-12-29T03:38:58.348882Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -667,11 +667,112 @@
         "originals/C01-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/A-16-v01.png",
+      "sha256": "4f586233cd74643b63880d53ef06f0bdcbfad5281135db077c4875dd8a65bc33",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2477274,
+      "returned_at": "2026-12-29T03:39:58Z",
+      "verified_at": "2026-12-29T03:39:59.016554Z"
+    },
+    {
+      "no": 28,
+      "item": "A-18",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:40:26.649200Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single landscape 16:9 final shot of a short film. Frame consists of the shins and TWO PAIRS OF SHOES of the two adult workers in images 1 and 2 on rough sea-worn plank floor near the front of an empty boat shed cinema at blue dusk. Use image 1 ONLY for her shoes and trousers, image 2 ONLY for his shoes, trousers, bottom hem of apron if visible. Floor-level camera, lyrical tight crop with NO torsos visible. LEFT a pair of narrow dark blue canvas flats with white toe caps and cream socks, cuffed indigo trousers, right foot raised tentatively at heel trying to learn a step. RIGHT large worn oxblood leather laced work shoes, charcoal loose trouser legs, one brown shoe heel just lifting to teach her, toes of the two pairs angle slightly toward each other. Four normal feet ONLY, no taps, no stage shoes, no extra limbs or objects. A single parallelogram of honey light from a doorway crosses their feet. Rough boards lead to out-of-focus rows of empty chairs of image 3 with sea blue in the distance. Gesture of two people who decide to try again. Filmic gouache on rough paper, warm scumbled highlights on leather, blue violet shadows and spare dark pencil edges. No text.",
+      "refs": [
+        "originals/C01-02-v01.png",
+        "originals/C02-02-v01.png",
+        "originals/A-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-18-v01.png",
+      "sha256": "4cfd36845bfa630bffd5a9433fc7038c1fc6086b588e8fe48d43f117d5b334e0",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2620013,
+      "returned_at": "2026-12-29T03:41:35Z",
+      "verified_at": "2026-12-29T03:41:35.663787Z"
+    },
+    {
+      "no": 29,
+      "item": "C-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:41:47.492251Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Single landscape 16:9 cinematic INSERT in the same storm-flooded industrial movie water stage at midnight as reference 1. Camera has moved to the LEFT supply cage. Dramatic telephoto close view at the waterline, with weathered steel crossbars and a vertical ochre-orange canvas cargo strap on right third. Treasure is the row of analog open reel audio tape on metal spools and old brown cardboard sound tape boxes on the TOP SHELF with rainwater beading on the rims. A small curling old grayscale snapshot of a now-demolished shipyard's giant hanging brass bell is clipped to the most precious silver reel near the camera under the strap. The miniature black and white photograph of a BELL is the focus of the frame. The rest of the cage drops into shadow, danger of turquoise wavelets just beneath the cage floor. In the far distance at extreme right a sliver of the closed red prop cabin is defocused. Dim cold cyan shaft of light, thunderbolt white edge, slanting rain, burnt orange webbing, tight suspense. No people, no legible text of any kind. Same rich painterly gouache realism, rough tooth of paper, dark blue and vermilion accents.",
+      "refs": [
+        "originals/C-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-04-v01.png",
+      "sha256": "87490557f9604eb8202570bc1d2129c1b450b6cb31730626cef4a69c91c66293",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3157437,
+      "returned_at": "2026-12-29T03:45:48Z",
+      "verified_at": "2026-12-29T03:45:48.841749Z"
+    },
+    {
+      "no": 30,
+      "item": "C-08",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:46:18.870623Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives night storm setting, image 2 gives woman and her indigo jacket. One widescreen 16:9 extreme close-up from the dry control platform. In lower RIGHT foreground the woman's bare, callused slender left hand in an indigo work jacket cuff is lightly touching the top of a horizontal wet, rusty dark steel guard rail with the pads of four fingertips, as if reading vibrations. One suspended tiny water droplet directly under the index finger, a SECOND droplet next to it breaking into several neat smaller beads from a mysterious knock. Focus like a macro photograph but handpainted. In the background OUT OF FOCUS to the right, still recognizable: the closed dark scarlet square prop cabin with the single foggy ROUND porthole from image 1 at water level. Empty porthole, no human shapes. Black and cyan rain in silky diagonal lines, a thin, hot red reflection along the rail, cold sky light on knuckles. One trembling tactile moment of uncanny suspense, expressive analog dry gouache and pencil as in the references. No extra hands, no illustration marks, no typography or subtitles.",
+      "refs": [
+        "originals/C-01-v01.png",
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C-08-v01.png",
+      "sha256": "1554d78ac647491371b7978e267bddb039023f314cbb3815b793222b0ac50c5d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2500837,
+      "returned_at": "2026-12-29T03:47:31Z",
+      "verified_at": "2026-12-29T03:47:32.040771Z"
+    },
+    {
+      "no": 31,
+      "item": "C-15",
+      "attempt": 1,
+      "called_at": "2026-12-29T03:47:52.980249Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Single landscape 16:9 film still. CLOSE INSERT, tight composition with the ivory-gripped dark steel lever central, fixed to a heavy wet black iron console from image 1 and strongly angled toward the RIGHT edge. Match the hands and clothing of the two people shown in images 2 and 3. From the LEFT, a single powerful stocky older man's veiny right forearm, wet pale celadon cuff rolled up, hand clenched forcefully around the ivory grip. On the extreme RIGHT in the background are only the lean woman's indigo-sleeved hands resting safely palm-down on her side of the desk, far from the lever. A single small caged RED alarm lamp glows on the left behind his wrist. No faces. Water drops leap from the base and over the knuckles. The sea below, stormy cyan reflections broken into painterly fragments. Tense, tactile, in a thunderstorm at midnight, strong vermilion and cobalt against blue-black shadows and bone white handle. Elegant hand-painted gouache on paper matching the references, no diagrams, no writing.",
+      "refs": [
+        "originals/C-01-v01.png",
+        "originals/C02-01-v01.png",
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "A-16",
+  "current": "C-15",
   "completed": [
     "C01-01",
     "C02-01",
@@ -698,26 +799,32 @@
     "C01-05",
     "C02-05",
     "C-11",
-    "C-18"
-  ],
-  "state": "ACTIVE",
-  "count": 27,
-  "phase": "PRODUCE",
-  "last_check": "2026-12-29T03:39:13.270200Z",
-  "unresolved": [
-    27
-  ],
-  "blocked": [
-    "A-16"
-  ],
-  "queue": [
+    "C-18",
+    "A-16",
     "A-18",
     "C-04",
-    "C-08",
-    "C-15",
+    "C-08"
+  ],
+  "state": "ACTIVE",
+  "count": 31,
+  "phase": "PRODUCE",
+  "last_check": "2026-12-29T03:49:17.531084Z",
+  "unresolved": [
+    31
+  ],
+  "blocked": [
+    "C-15"
+  ],
+  "queue": [
     "C01-06",
     "C02-06",
-    "C-20"
+    "C-20",
+    "C01-07",
+    "C02-07",
+    "B-18_r2",
+    "A-01_r2",
+    "A-04_r2",
+    "A-16_r2"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
@@ -971,6 +1078,44 @@
         "C-01"
       ],
       "input_sha256": "059bbec983b7161a5b9c91a6b2a0bc7438ee2ce39be88eb804ad60a64e9d6bbf"
+    },
+    "C01-07": {
+      "refs": [
+        "C01-01",
+        "C01-02"
+      ],
+      "input_sha256": "10a306f5423695bfe634bc9a74c2c692e50b783dc698f03ecc70db3ec4b9471e"
+    },
+    "C02-07": {
+      "refs": [
+        "C02-01",
+        "C02-02"
+      ],
+      "input_sha256": "a06286493f93bcb7cb41899dc28ca77b9d4812a6e62cb85f85488c3f97ba94dd"
+    },
+    "B-18_r2": {
+      "refs": [
+        "B-18"
+      ],
+      "input_sha256": "f63f231feb6bde7eaaae51b44e72c438e633d39ecbdfbd33c26e2de619017c7f"
+    },
+    "A-01_r2": {
+      "refs": [
+        "A-01"
+      ],
+      "input_sha256": "db0e6955dc1f952a8de02a76b8390c0129b31c6494709385b4e1f58c7e4e5848"
+    },
+    "A-04_r2": {
+      "refs": [
+        "A-04"
+      ],
+      "input_sha256": "a4db69903e8ebac46d8a1a3456ea98a4adfec4ffa1e1f58cf7cccf24032cf04f"
+    },
+    "A-16_r2": {
+      "refs": [
+        "A-16"
+      ],
+      "input_sha256": "b9140ebbb94051eefe2a038bfa8309769e9656082c35335251bb366345897464"
     }
   }
 }

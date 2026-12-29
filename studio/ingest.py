@@ -1,9 +1,9 @@
 """只接收内置工具的原始返回，解码、验尺寸、登记校验值。"""
 from pathlib import Path
-import fcntl, json, hashlib, os, sys
+import json, hashlib, sys
 from PIL import Image
-from dispatch import ROOT,now,locked,directory
-from timing import guard,utc,iso
+from dispatch import now,locked,directory
+from timing import guard,utc,iso,image_name
 
 def inspect_image(path):
     with Image.open(path) as img:
@@ -31,7 +31,7 @@ def finish(folder,no,source,returned):
         if any(x['sha256']==info['sha256'] for x in run['attempts']):
             raise ValueError('原图已存在，不可重复登记')
         suffix={'PNG':'png','JPEG':'jpg','WEBP':'webp'}[info['format']]
-        rel='originals/{}-v{:02d}.{}'.format(entry['item'],entry['attempt'],suffix)
+        rel='originals/'+image_name(entry['item'],suffix)
         dest=folder/rel
         if dest.exists() and inspect_image(dest)!=info:
             raise ValueError('原图路径冲突')

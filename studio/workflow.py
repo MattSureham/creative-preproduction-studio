@@ -16,7 +16,7 @@ def create(batch,brief,root=ROOT):
     parent.mkdir(parents=True,exist_ok=True)
     clock=schedule(now())
     run=dict(batch=batch,clock=clock,clock_digest=clock_digest(clock),state='ACTIVE',current='待选下一项',
-             limit=100,count=0,attempts=[],completed=[],plan={},checklist=[])
+             limit=100,count=0,attempts=[],completed=[],plan={},checklist=[],scope=dict(cast=[],stories=[],worlds=[]))
     tick(run,now())
     with tempfile.TemporaryDirectory(dir=parent) as tmp:
         work=Path(tmp)/batch

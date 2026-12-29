@@ -1,7 +1,8 @@
 """构建可直接从 file:// 浏览的审片索引，无需本地服务。"""
 from pathlib import Path
 import json, hashlib, os, re
-from dispatch import ROOT, write
+from dispatch import ROOT, checksum, check_id, clock_digest, atomic_text
+from timing import root_item,revision,image_name,utc,MAX_TRIES
 
 def read(path, default=None):
     if not path.exists() and default is not None:
@@ -18,7 +19,7 @@ def mark(data):
 
 def story_data(path):
     data=read(path)
-    sid=data['id']
+    sid=check_id(data['id'])
     require(sid==path.stem,'故事编号与文件不一致')
     lines=path.with_suffix('.shots').read_text(encoding='utf-8').strip().splitlines()
     require(lines[0]=='镜号|秒|景别|机位与运动|主体与空间|动作与表演|对白与声音|光线|衔接|连续性','分镜字段不匹配')
@@ -46,11 +47,17 @@ def build(folder,full=False,strict=False):
     project=read(folder/'project.json')
     notes=read(folder/'notes.json',{})
     scope=project['scope']
+    if 'clock_digest' in run: require(clock_digest(run['clock'])==run['clock_digest'],'时间表被更改')
+    if 'scope' in run and run.get('phase')!='PRODUCE':require(scope==run['scope'],'冻结范围变动')
     cast=[mark(read(p)) for p in sorted((folder/'cast').glob('*.json'))]
     stories=[story_data(p) for p in sorted((folder/'stories').glob('*.json'))]
     images=[]; paths=set();sha=set()
     castids=[p['id'] for p in cast]
     sids=[s['id'] for s in stories]
+    for entity in cast+stories:
+        check_id(entity['id'])
+        require(re.fullmatch(r'#[0-9a-fA-F]{6}',entity['accent']),'强调色格式错误')
+        require(type(entity['version'])==int and entity['version']>0,'版本号必须为正整数')
     shotids={sh['id'] for s in stories for sh in s['shots']}
     require(len(castids)==len(set(castids)) and set(castids)<=set(scope['cast']),'角色范围有误')
     require(len(sids)==len(set(sids)) and set(sids)<=set(scope['stories']),'故事范围有误')
@@ -59,13 +66,22 @@ def build(folder,full=False,strict=False):
     attempts=run['attempts']
     require(len(attempts)==run.get('count',0)<=min(100,run['limit']),'预算计数不一致')
     for i,entry in enumerate(attempts,1):
-        item=entry['item']
+        item=check_id(entry['item'])
+        require(utc(run['clock']['t0'])<=utc(entry['called_at'])<utc(run['clock']['stop']),'派发越过时间窗 '+item)
+        require(sum(root_item(x['item'])==root_item(item) for x in attempts[:i])<=MAX_TRIES,'超出改稿预算 '+item)
+        if 'plan' in run:
+            planned=run['plan'][item]
+            require(checksum(folder/'inputs'/(item+'.txt'))==planned['input_sha256'],'请求文件变化 '+item)
+            seen={row['item']:row['file'] for row in attempts[:i-1] if row['status']=='success'}
+            require([seen[r] for r in planned['refs']]==entry['refs'],'引用清单不符 '+item)
+        require(entry['status'] in ('success','failed','unknown'),'状态不符')
+        require(entry.get('tool')=='image_gen__imagegen' and entry.get('prompt','').strip(),'工具或提示词缺失')
         require(entry['no']==i and entry['attempt']==sum(x['item']==item for x in attempts[:i])<=3,'重试或顺序错误 '+item)
         require(all(r in paths for r in entry['refs']),'参考图不存在或晚于请求 '+item)
         if entry['status']!='success': continue
         path=folder/entry['file']
         require(path.is_file() and path.resolve().parent==(folder/'originals').resolve(),'缺失原图 '+item)
-        require(path.name==f"{item}-v{entry['attempt']:02}."+path.suffix[1:], '原图命名异常')
+        require(path.name==image_name(item,path.suffix[1:]), '原图命名异常')
         require(entry['sha256'] not in sha,'原图重复 '+item)
         if full:
             from ingest import inspect_image
@@ -75,10 +91,12 @@ def build(folder,full=False,strict=False):
         desc=notes.get(item,['待补观察','',''])
         if strict:
             require(item in notes and len(desc)==3 and all(desc),'缺逐图观察 '+item)
-            require(item in shotids or item.rsplit('-',1)[0] in castids,'未关联原图 '+item)
-        images.append(dict(entry,title=desc[0],observed=desc[1],issue=desc[2],revision=entry['sha256'],version=entry['attempt']))
+            require(root_item(item) in shotids or item.rsplit('-',1)[0] in castids,'未关联原图 '+item)
+        images.append(dict(entry,title=desc[0],observed=desc[1],issue=desc[2],revision=entry['sha256'],version=revision(item),target=root_item(item)))
     imageids={v['item'] for v in images}
     require(set(run['completed'])==imageids,'完工清单不一致')
+    for key,choice in project.get('display',{}).items():
+        require(key in shotids and choice in imageids and root_item(choice)==key,'展示版本不匹配 '+key)
     if strict:
         require(set(scope['cast'])==set(castids) and set(scope['stories'])==set(sids),'范围未完成')
         for p in cast:
@@ -94,5 +112,5 @@ def publish(folder,root=ROOT,**kwargs):
     out=folder/'catalog.js'
     val='window.STUDIO.push('+json.dumps(data,ensure_ascii=False,indent=1)+');\n'
     if not out.exists() or out.read_text()!=val:
-        tmp=out.with_suffix('.partial');tmp.write_text(val,encoding='utf-8');tmp.replace(out)
+        atomic_text(out,val)
     return data

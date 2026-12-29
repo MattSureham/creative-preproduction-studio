@@ -40,6 +40,12 @@ def wait_seconds(clock,at):
 def root_item(item):
     return item.split('_r',1)[0]
 
+def revision(item):
+    return int(item.split('_r',1)[1]) if '_r' in item else 1
+
+def image_name(item,suffix):
+    return f"{root_item(item)}-v{revision(item):02}.{suffix}"
+
 def worklist(run):
     attempts=run['attempts']
     done={x['item'] for x in attempts if x['status']=='success'}
@@ -78,7 +84,7 @@ def tick(run,at):
         if name in ('DRAIN','WRAP','EXIT') or run['state']!='ACTIVE' or count>=min(MAX_REQUESTS,run['limit']):
             run['cancelled']=[x for x in run.get('plan',{}) if x not in run['completed'] and x not in blocked]
     if name in ('WRAP','EXIT'):
-        run['gaps']=list(dict.fromkeys([k for k in run.get('plan',{}) if k not in run['completed']]+[a['item'] for a in outstanding]))
+        run['gaps']=list(dict.fromkeys(run.get('gaps',[])+[k for k in run.get('plan',{}) if k not in run['completed']]+[a['item'] for a in outstanding]))
         task=run.pop('active_unit',None)
         if task:run['gaps'].append(task['id'])
         run['current']='收尾与校验'
@@ -103,6 +109,7 @@ def guard(run,at,kind,item=None):
     if stage=='FREEZE' and (kind=='expand' or (kind=='image' and item not in run.get('plan',{}))):
         raise TimeoutError('范围冻结，仅补已选稿件')
     if kind=='image':
+        if run.get('active_unit'):raise ValueError('还有最小工作项未完')
         if run.get('image_hold'):raise ValueError('内置工具受限，生图已暂停')
         if len(run['attempts'])>=min(MAX_REQUESTS,run['limit']):raise ValueError('额度用尽')
         if run.get('unresolved'):raise ValueError('先查明待核实回执，不得盲发')
