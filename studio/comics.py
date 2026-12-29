@@ -41,6 +41,10 @@ def read_book(folder, project, run):
         for record in book[key]:
             record.setdefault("version", 1)
             require(record["version"] > 0, "资料版本号有误")
+            if key == "stories" and "viewpoint" in record:
+                # 共同物件或计时起点修改后，前版故事的决定不延用。
+                shared = by_id(book["series"], "系列").get(record["series"], {})
+                record["timeline"] = shared.get("timeline")
             mark(record)
     for key in ("sets", "props"):
         require(set(by_id(book[key], key)) == set(scope.get(key, [])), "场景或道具范围不符")
@@ -69,10 +73,50 @@ def read_book(folder, project, run):
             p["series"] in by_id(book["series"], "系列") and set(p["cast"]) <= set(scope["cast"]),
             p["id"] + " 创意归属错误",
         )
+    check_timelines(book)
     for item, plan in run["plan"].items():
         binding = asset_context(folder, run, item, plan["refs"], book=book, project=project)
         require(plan.get("context") == binding["context"], "计划上下文不符 " + item)
     return book
+
+
+def check_timelines(book):
+    """同一件事的多个视角各自成篇。接点必须同时落在相邻两篇内。"""
+    series = by_id(book["series"], "系列")
+    tracks = {}
+    for pitch in book["stories"]:
+        if "viewpoint" not in pitch:
+            continue
+        point = pitch["viewpoint"]
+        label = pitch["id"]
+        require(
+            series[pitch["series"]].get("timeline")
+            and pitch.get("beats")
+            and isinstance(point, dict)
+            and all(type(point.get(k)) is int for k in ("start", "cue"))
+            and all(isinstance(point.get(k), str) and point[k].strip() for k in ("place", "match")),
+            label + " 缺少共同时钟、片段或视角信息",
+        )
+        start, cue = point["start"], point["cue"]
+        end = start + sum(q["sec"] for q in pitch["beats"])
+        require(0 <= start <= cue < end, label + " 接点超出片段")
+        tracks.setdefault(pitch["series"], []).append((start, cue, end, label))
+    for key, group in series.items():
+        if "timeline" not in group:
+            continue
+        clock = group["timeline"]
+        lines = sorted(tracks.get(key, []))
+        require(
+            isinstance(clock, dict)
+            and all(
+                isinstance(clock.get(k), str) and clock[k].strip() for k in ("origin", "object")
+            )
+            and len(lines) >= 2
+            and lines[0][:2] == (0, 0),
+            key + " 共同时钟需有起点、参照和两个以上视角",
+        )
+        for left, right in zip(lines, lines[1:]):
+            require(left[1] < right[1] < left[2], right[3] + " 接点不在前一篇内")
 
 
 def episode_data(path, book, ctx, *, rendered=None, display=None):

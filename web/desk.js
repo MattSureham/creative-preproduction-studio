@@ -741,6 +741,9 @@
     if (ev.target.closest('a[href^="#/"]') && modal.open) modal.close();
     if (ev.target === modal) modal.close();
   });
+  document.addEventListener('input', ev => {
+    if (ev.target.id === 'sharedSecond') comics?.act('shared-time', ev.target.value);
+  });
   document.addEventListener('change', ev => {
     const el = ev.target;
     if (el.dataset.choice) {

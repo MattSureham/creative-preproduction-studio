@@ -715,6 +715,50 @@ def check_duets(p, data):
     print(f"QA · {len(ids)} 位住户全部两两核对，{len(pairs)} 组同框，横条与选图一致", flush=True)
 
 
+def check_timeline(p, data):
+    goto(p, "002", "ideas/WIND")
+    p.locator("a.timeLink").click()
+    p.wait_for_selector("main[data-view='timeline/WIND']")
+    draft = [x for x in data["book"]["stories"] if x["series"] == "WIND"]
+    seconds = {}
+    for x in draft:
+        start = x["viewpoint"]["start"]
+        for beat in x["beats"]:
+            for n in range(start, start + beat["sec"]):
+                seconds.setdefault(n, {})[x["id"]] = beat["action"]
+            start += beat["sec"]
+    slider = p.locator("#sharedSecond")
+    assert slider.input_value() == "15"
+    assert set(seconds) == set(range(53))
+    for n, expected in seconds.items():
+        seen = slider.evaluate(
+            """(el, n) => {
+            el.value=n;
+            el.dispatchEvent(new Event('input',{bubbles:true}));
+            return [...document.querySelectorAll('.eventCards article')].map(card=>
+                [card.dataset.pitch, card.querySelector('.eventMoment p').innerText])
+        }""",
+            n,
+        )
+        assert dict(seen) == expected, (n, seen)
+    slider.press("Home")
+    assert slider.input_value() == "0"
+    slider.press("ArrowRight")
+    assert p.locator(".eventScale output").inner_text() == "00:01"
+    for width in (320, 390, 768, 1366):
+        p.set_viewport_size(dict(width=width, height=844))
+        for i, x in enumerate(draft):
+            p.locator(".eventTrack").nth(i).click()
+            at = x["viewpoint"]["cue"]
+            assert slider.input_value() == str(at)
+            assert p.locator(".eventTrack[data-live=true]").count() == len(seconds[at])
+            assert p.locator(".eventCards .reviewBtn.state0").count() == len(seconds[at])
+            assert x["viewpoint"]["match"] in p.locator(".eventCards").inner_text()
+            decoded(p)
+    p.set_viewport_size(dict(width=1366, height=925))
+    print("QA · 53 秒共同时钟、四个视角、键盘与四档屏宽通过", flush=True)
+
+
 def inspect_real(browser, entry):
     source = ROOT / "batches/002"
     data = build(source)
@@ -756,6 +800,7 @@ def inspect_real(browser, entry):
     check_rehearsal(p, data)
     check_pairs(p, data)
     check_duets(p, data)
+    check_timeline(p, data)
     print("QA · 全卷翻页、单页打印、按秒试读和选版对照通过", flush=True)
     for person in data["cast"]:
         visit("cast/" + person["id"])

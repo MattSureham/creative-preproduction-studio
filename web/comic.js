@@ -19,8 +19,8 @@ window.makeComicDesk = function (api) {
   const finished=eps.filter(ready);
   const pages=eps.flatMap(s=>s.pages);
   const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
-  const section=view=>({duet:'cast',shots:'story',pair:'story',script:'story',ideas:'pitch',image:'shelf',proof:'shelf'}[view]||view);
-  const title=(view,id)=>((view==='duet'&&'同框对照') || (section(view)==='story'&&episodes.get(id)?.title) ||
+  const section=view=>({duet:'cast',shots:'story',pair:'story',script:'story',ideas:'pitch',timeline:'pitch',image:'shelf',proof:'shelf'}[view]||view);
+  const title=(view,id)=>((view==='duet'&&'同框对照') || (view==='timeline'&&series.get(id)?.name) || (section(view)==='story'&&episodes.get(id)?.title) ||
     (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
   const scopes=[[w.id,w.name],...[...b.sets,...b.props,...b.series].map(x=>[x.id,x.name])];
   const flag = (kind,x,caption='')=>reviewBtn(entry(kind,x.id),caption);
@@ -260,6 +260,84 @@ window.makeComicDesk = function (api) {
     return `<details class="ccBeats"><summary>试写片段　·　约 ${total} 秒</summary>
       <ol>${x.beats.map(b=>`<li><b>${b.sec} 秒</b>${esc(b.action)}</li>`).join('')}</ol></details>`;
   }
+  // 文字提案的并行时间轴，角色图只作为身份索引。所有区间含首秒、不含结束秒。
+  let liveTime, selectedTime=new Map();
+  function eventLink(group) {
+    return anchor('timeline/'+group.id,'对看《'+esc(group.name)+'》的不同视角 →','more timeLink');
+  }
+  function timeline(group) {
+    const tracks=b.stories.filter(x=>x.series===group.id&&x.viewpoint)
+      .sort((a,b)=>a.viewpoint.start-b.viewpoint.start||a.viewpoint.cue-b.viewpoint.cue)
+      .map(x=>{
+        let end=x.viewpoint.start;
+        const windows=x.beats.map(m=>{
+          const start=end;
+          end+=m.sec;
+          return {start,end,action:m.action};
+        });
+        return {x,...x.viewpoint, windows, end};
+      });
+    const stop=Math.max(...tracks.map(t=>t.end));
+    const pct=n=>(n*100/stop)+'%';
+    const second=selectedTime.get(group.id)??tracks[1].cue;
+    const active=(t,n)=>n>=t.start && n<t.end;
+    function track(t) {
+      const count=t.end-t.start;
+      const sub=esc(t.place)+'<span class="eventRange">'+tc(t.start)+' – '+tc(t.end)+'</span>';
+      return `<button type="button" class="eventTrack" data-do="shared-time" data-val="${t.cue}"
+        aria-label="看${esc(t.x.title)}在第 ${t.cue} 秒的接点" aria-pressed="${t.cue===second}" data-live="${active(t,second)}">
+        <span><b>${esc(t.x.title)}</b><small>${sub}</small></span>
+        <span class="eventLane"><span class="eventBar" style="left:${pct(t.start)};width:${pct(count)}">
+        ${t.windows.map(v=>`<i style="flex:${v.end-v.start}"></i>`).join('')}</span>
+        <span class="eventCue" style="left:${pct(t.cue)}"></span></span>
+      </button>`;
+    }
+    function cards(n){
+      return tracks.filter(t=>active(t,n)).map(t=>{
+        const beat=t.windows.find(v=>active(v,n)), x=t.x;
+        const roles=x.cast.map(id=>people.get(id)).filter(Boolean);
+        const faces=roles.map(p=>anchor('cast/'+p.id, still(reference(p.ref),p.name+' · 角色参考')+'<span>'+esc(p.name)+'</span>','eventActor')).join('');
+        return `<article data-pitch="${x.id}">
+          <div class="spread">${label(x.id+'　/　'+t.place)}${flag('pitch',x,'故事')}</div>
+          <h2>${anchor('pitch/'+x.id,esc(x.title)+' ↗')}</h2>
+          <div class="eventMoment"><div>
+          <small>${tc(beat.start)} – ${tc(beat.end)}　·　第 ${t.windows.indexOf(beat)+1} 段</small>
+          <p>${esc(beat.action)}</p></div>
+          ${faces?`<aside>${faces}<small>角色参考</small></aside>`:''}</div>
+          <p class="eventNote"><b>${tc(t.cue)}　接点</b>${esc(t.match)}</p>
+        </article>`;
+      }).join('');
+    }
+    liveTime=value=>{
+      const n=Math.max(0,Math.min(stop-1,Math.floor(Number(value)||0)));
+      const panel=document.querySelector('.eventDesk');
+      if(!panel)return;
+      selectedTime.set(group.id,n);
+      panel.style.setProperty('--at',pct(n));
+      panel.querySelector('output').textContent=tc(n);
+      panel.querySelector('input').value=n;
+      panel.querySelectorAll('.eventTrack').forEach((el,i)=>{
+        el.dataset.live=active(tracks[i],n);
+        el.setAttribute('aria-pressed',tracks[i].cue===n);
+      });
+      panel.querySelector('.eventCards').innerHTML=cards(n);
+    };
+    return head('文字提案　/　'+tracks.length+' 个视角　·　同一事件',group.name,
+        anchor('pitch/'+group.id,'读这组提案 ↗','outline')+anchor('pitch','回到故事库','lineLink'))+
+      `<section class="eventDesk" style="--at:${pct(second)}">
+      <p class="eventIntro">${esc(group.timeline.origin)}<br>${esc(group.timeline.object)}</p>
+      <div class="eventBoard">
+        <div class="eventScale" style="--span:${pct(stop-1)}">
+          <label for="sharedSecond"><output for="sharedSecond">${tc(second)}</output> / ${tc(stop)}</label>
+          <input id="sharedSecond" aria-label="对照同一秒的动作" type="range" min="0" max="${stop-1}" value="${second}" step="1">
+        </div>
+        ${tracks.map(track).join('')}
+      </div>
+      <p class="eventHint">拖动滑块，或点击篇名跳到红点。色块代表试写片段，竖线经过的故事在下方同时展开。</p>
+      <div class="eventCards" aria-live="polite">${cards(second)}</div>
+      <p class="eventHint">共用物件和时序只在本组试写中成立。插图来自角色库，各篇单独审阅。</p>
+      </section>`;
+  }
   function pitches(id,onlyIdeas=false) {
     const all=itemsOf(b.stories,id), drafts=all.filter(unmade), list=onlyIdeas?drafts:all;
     const focus=list.some(x=>x.id===id), by=series.get(id)||people.get(id);
@@ -269,6 +347,7 @@ window.makeComicDesk = function (api) {
     return head('故事候选　/　'+list.length+' 篇',focus?'故事提案':onlyIdeas?'文字提案':'故事库',
       toggle+anchor('story'+scope,'去漫画书架 →','outline'))+picker(onlyIdeas?'ideas':'pitch',id)+
       `${by?.description?`<p class="lead">${esc(by.description)}</p>`:''}
+      ${b.series.filter(s=>s.timeline&&list.some(x=>x.series===s.id&&x.viewpoint)).map(eventLink).join('')}
       <section class="ccPitches">${tag(list.map(x=>{
         const made=eps.filter(s=>s.sourceStory===x.id);
         return `<article><div class="spread">${label(x.id+'　'+series.get(x.series).name)}${flag('pitch',x,'故事')}</div>
@@ -389,6 +468,7 @@ function world(id) {
       if(id) requestAnimationFrame(()=>document.getElementById('record-'+id)?.scrollIntoView());
       return world(id)
     }
+    if(view==='timeline'&&series.get(id)?.timeline) return timeline(series.get(id));
     if(view==='pitch'||view==='ideas') return pitches(id,view==='ideas');
     if(view==='duet'&&cast.length>1) return duet(id,n);
     if(view==='cast') return id ? castPage(id) :
@@ -542,6 +622,10 @@ function world(id) {
   }
 
   function act(cmd,val) {
+    if(cmd==='shared-time') {
+      liveTime?.(val);
+      return true;
+    }
     if(cmd==='pace') {
       const [id,first]=val.split('|');
       rehearsal(episodes.get(id),Number(first));

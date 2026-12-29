@@ -250,6 +250,27 @@ class Productions(unittest.TestCase):
         self.assertEqual(counts["direct_all"] - 1, changed["direct_all"])
         self.assertEqual(counts["indirect_needed"] + 1, changed["indirect_needed"])
 
+    def test_linked_pitches_require_a_shared_instant(self):
+        from copy import deepcopy
+
+        from comics import check_timelines
+
+        baseline = self.graph["book"]
+        check_timelines(baseline)
+        for who, change in (
+            ("S25", {"start": 1}),
+            ("S26", {"cue": 17}),
+            ("S27", {"cue": 23}),
+            ("S27", {"place": "   "}),
+            ("S28", {"cue": True}),
+            ("S28", {"match": None}),
+        ):
+            book = deepcopy(baseline)
+            row = next(x for x in book["stories"] if x["id"] == who)
+            row["viewpoint"].update(change)
+            with self.assertRaises(ValueError):
+                check_timelines(book)
+
     def test_reader_check_detects_an_earlier_edition_without_updating_it(self):
         from catalog import reader_current
         from reader import reader
