@@ -201,6 +201,13 @@ window.STUDIO.push({
    ],
    "fps": 24,
    "seconds": 95,
+   "pair": {
+    "shots": [
+     1,
+     14
+    ],
+    "note": "盯住中缝。同一块右半幕，先是一片没人要的空白，等手指快碰上了才看出它留给谁。排练时记住舞者掌心的高度。"
+   },
    "shots": [
     {
      "id": "A-01",
@@ -509,7 +516,7 @@ window.STUDIO.push({
      "revision": "38764a0c01a0d4f30d58290e71d14ea3598ea4a1500fe057ad57ba401b014b33"
     }
    ],
-   "revision": "0db5a1f02352b19c556d8d80219d65eab846a99f4f06610127ed94e770a656aa"
+   "revision": "582d6a3100fb9b9051e551db41a3c41a842d8147dfe79a68ba34b2406735ed15"
   },
   {
    "id": "B",
@@ -593,6 +600,13 @@ window.STUDIO.push({
    ],
    "fps": 24,
    "seconds": 83,
+   "pair": {
+    "shots": [
+     12,
+     18
+    ],
+    "note": "先看一眼钥匙碰到的那个蓝圈，再去纸洞里找红帆。眼睛第二次出现时，鱼已经走了。"
+   },
    "shots": [
     {
      "id": "B-01",
@@ -901,7 +915,7 @@ window.STUDIO.push({
      "revision": "16635813a9703d5d5dba74375bae65c3bdfa8bda2bcb4f8c4ffed8343a22b292"
     }
    ],
-   "revision": "b08da2500ef5ca52ac0b921327fefbb4afe2d30bddc45ec20c095952fe121ca3"
+   "revision": "811b89713ea49c97b3298d190712aadd086493ee6c69f224b34c8faab7a377ab"
   },
   {
    "id": "C",
@@ -987,6 +1001,13 @@ window.STUDIO.push({
    ],
    "fps": 24,
    "seconds": 103,
+   "pair": {
+    "shots": [
+     1,
+     16
+    ],
+    "note": "把手挡在左笼上，先看右窗，再露出左半幅。两张画里窗户都没有人，陆在没有答案的时候已经把杆扳了。"
+   },
    "shots": [
     {
      "id": "C-01",
@@ -1329,7 +1350,7 @@ window.STUDIO.push({
      "revision": "6d3a166b93570ad738a65a318aca9f399222c3a656103dc3c43b79e16c326260"
     }
    ],
-   "revision": "87f312ff64849e849368d81ddb4df92b861754c10a0cf36a6863837c5cd8e766"
+   "revision": "ffbf0377534fa9ab667e43a618dfa7649e53ab525de00a4fcfc6d68bb42f1a41"
   },
   {
    "id": "D",
@@ -1373,10 +1394,10 @@ window.STUDIO.push({
     "空房地板 · 一片垫脚木",
     "搬家车后座 · 少给了两颗螺钉"
    ],
-   "money": "D-12 不切特写。父女各站窄木条一侧，帽子都摘了，两双脚踩同一块地板。车窗的横影从两个人头顶扫过，这一瞬，谁也没有勇气先转头看谁。",
+   "money": "D-10 先看见两双脚踩在同一块地板上。到 D-12 不再切特写。父女各站窄木条一侧，小寒已经摘了帽子。车窗的横影从两个人头顶扫过，这一瞬，谁也没有勇气先转头看谁。",
    "silent": "第一镜看女儿垫布护箱，后来她亲自把箱盖拆了。父亲在末镜拿出新合页，事先准备过的默契比一句道歉更容易看见。",
    "continuity": [
-    "北埠为平行篇。陆满潮是小寒的父亲，在旧家收拾拟音行头。门柱固定居中、女儿左、父亲右，院车在右。拿尺时只能沿原木条方向揭起，红线始终左，蓝线始终右。",
+    "北埠为平行篇。陆满潮是小寒的父亲，在旧家收拾拟音行头。门柱固定居中、女儿左、父亲右，院车在右。量身时关门，出门再打开。先退掉木条上、下两个固定螺钉，沿原方向揭起，红线始终左，蓝线始终右。",
     "小寒苔绿工装与莓红帽，量身高前摘帽，收箱时戴回。父亲上身为青衫围裙，出门才套棉袄。两人进屋穿袜量，鞋留在门边，室外重新穿好。",
     "窄条左红线由低到高，十七岁后中断。右蓝线由高到低，旧照两人差两公分，今年逆转两公分。红线用红木蜡笔，蓝线用蓝芯黄杆铅笔。",
     "两片各九十厘米，合页只钉在无刻痕的背面。旧件发暗，备用件黄亮。箱盖失去固定后以梅色围巾绑两圈，末镜新件没装上。"
@@ -1414,6 +1435,13 @@ window.STUDIO.push({
    ],
    "fps": 24,
    "seconds": 99,
+   "pair": {
+    "shots": [
+     14,
+     18
+    ],
+    "note": "看铜的颜色和两只手的先后。旧合页上的暗斑留在折尺上，父亲给她的是亮的。螺钉要一颗一颗地给。"
+   },
    "shots": [
     {
      "id": "D-01",
@@ -1540,16 +1568,16 @@ window.STUDIO.push({
      "scale": "双人中景",
      "camera": "45mm 中轴小幅推进",
      "where": "父在右背贴门框，小寒左侧解帽",
-     "action": "她摘掉帽子放到箱盖上，紧卷发弹起。父亲难得把圆眼镜推上去，抻直衣领",
+     "action": "她摘帽搁在箱盖，紧卷发弹起。父亲合上门，推高圆眼镜，抻直衣领",
      "sound": "小寒“顺手再来一次。”陆“行。”",
      "light": "粉墙暖光照颊，框边青绿",
      "cut": "眼神引到地面",
-     "match": "帽离头，围巾、折尺、耳钉保留",
+     "match": "门扇内侧刷成墙面同色。脱帽，围巾、折尺、耳钉保留",
      "number": 8,
      "start": 38,
      "version": 1,
      "story": "D",
-     "revision": "1de044e09e77a58c7c0f20846d0361c81d38943a56018336db2edcc1d97a8ff9"
+     "revision": "bf77068ba1285ee60e3099bb8398c58af9165afde647f2900e1096793cc0baf9"
     },
     {
      "id": "D-09",
@@ -1605,10 +1633,10 @@ window.STUDIO.push({
     {
      "id": "D-12",
      "sec": 8,
-     "scale": "中全景",
-     "camera": "50mm 与门框垂直，锁死不移",
+     "scale": "双人中景",
+     "camera": "50mm 从腰以上取景，正对门框锁死不移",
      "where": "窄木条在中线，两人背靠门柱相反两侧。左小寒短卷发无帽，右陆银发，两人同层地板",
-     "action": "先各自挺直，车窗横影扫过。她头顶略高。两人谁都不转头。陆悄悄抖一下肩抵她的背",
+     "action": "折尺横过两人头顶，压实卷发再落下。她略高。车窗横影扫过，两人谁都不转头。陆抖一下肩抵她的背",
      "sound": "停两秒。陆“超过啦。”小寒“……两公分。”",
      "light": "淡白横光先切发梢后落眉间",
      "cut": "停足尴尬半拍切锯",
@@ -1617,14 +1645,14 @@ window.STUDIO.push({
      "start": 56,
      "version": 1,
      "story": "D",
-     "revision": "c001d325e981552b93831302e4df347425ed3d3d73f555e037e675f5287ea5d7"
+     "revision": "24a946b76769702f06e074e90e360b99871594b079bcce4f6e0f0a8578ba3d71"
     },
     {
      "id": "D-13",
      "sec": 5,
      "scale": "中近景",
      "camera": "40mm 框边侧拍，跟窄条落下",
-     "where": "木条从暗扣上解下，落在房内两只旧木凳上，陆伸手要锯上段",
+     "where": "固定螺钉已取出，木条落在房内两只旧木凳上，陆伸手要锯上段",
      "action": "她接住锯，拿回黄折尺，在斜线处把两截尺合拢。尺轴卡了一下，她看见了箱盖",
      "sound": "车外“要关门了啊。”陆“别带我的了。”",
      "light": "落下时由蓝转暖",
@@ -1634,7 +1662,7 @@ window.STUDIO.push({
      "start": 64,
      "version": 1,
      "story": "D",
-     "revision": "08efb86bb2e1c0b71b43a285598210aab648a74a383d1dd8a7cbd8decd0eae1f"
+     "revision": "234c56c16ebde9849ff91f75d685f04a0dd22e1eb3a3334ccaa7ba0a787d39c6"
     },
     {
      "id": "D-14",
@@ -1692,7 +1720,7 @@ window.STUDIO.push({
      "sec": 5,
      "scale": "全景",
      "camera": "28mm 从 01 的门里向右跟摇",
-     "where": "雪院红车尾门开，两人斜着各提一头，路上留下两行脚印",
+     "where": "屋门重新打开，雪院红车尾门开，两人斜着各提一头，路上留下两行脚印",
      "action": "陆已套棉袄，步子慢。小寒放慢两步，等两人肩并肩才继续",
      "sound": "鞋底咯吱、怠速变急。陆兜里又叮一声",
      "light": "天粉，雪蓝，箱上梅色围巾",
@@ -1702,7 +1730,7 @@ window.STUDIO.push({
      "start": 86,
      "version": 1,
      "story": "D",
-     "revision": "64e5ee3b2848465422cc5865d0853b665b1a86ece7998d4ae686ac77072dfa03"
+     "revision": "8ab3d5af28cb077ae7413b919c14511b73ddc2a2ca0dee80e8d88f81b1570550"
     },
     {
      "id": "D-18",
@@ -1722,7 +1750,7 @@ window.STUDIO.push({
      "revision": "62c59b59bc4bbbfaced7d6816114943e506d510b8491f66f8f2c0485b9946988"
     }
    ],
-   "revision": "42e459f6dc697e66845cb1338264f84c0c1d39bb52dada7d215d7b25f6551c23"
+   "revision": "d6eb3d656fc27041bfb51cc755b13151a3f0755c618e5447fb21ed006c3c504b"
   }
  ],
  "images": [
@@ -2860,6 +2888,68 @@ window.STUDIO.push({
    "revision": "ef9a18a95f5631f315cacf41703f0977c724713252685355b5dfe0623ae70af6",
    "version": 1,
    "target": "D-01"
+  },
+  {
+   "no": 38,
+   "item": "C03-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:14:55.730909Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. A fresh, closely observed RIGHT profile, from the shoulders up, of the exact same 29 year old Chinese carpenter from the reference, as if a sculptor were matching her silhouette. Single portrait, vertical composition, the nose points to the RIGHT of the picture, only her nearer right eye visible. She has just removed the red cap. Show her ENTIRE bare head, springy very short and dense black curls in a close rounded shape, ear free, nape tapering to the neck. Preserve her strong square jaw, plump cheek, warm tan flushed skin, broad subtle upper lip, bold dark arched brow with a short sliver through its outer end, dark lively eyes and a small pale mint disc earring. A sober expression concentrating on a difficult measurement, the dimple has relaxed. Keep the deep plum scarf and weathered moss-green quilted shoulder. Raking blue snow-light from the right, warm rim to the left. The same layered opaque gouache, dark pencil and cold-press paper grain. Sparse dusty rose plaster wall. No hat in the image, no words, no grids, no props, no second view.",
+   "refs": [
+    "originals/C03-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-03-v01.png",
+   "sha256": "173172a847a231b66dca18ead58df9ae744885aa3b7417e2bddfdec3a66782a3",
+   "format": "PNG",
+   "width": 1086,
+   "height": 1448,
+   "mode": "RGB",
+   "bytes": 2905314,
+   "returned_at": "2026-12-29T04:15:43Z",
+   "verified_at": "2026-12-29T04:15:43.380984Z",
+   "title": "右侧脸 · 帽子摘掉以后",
+   "observed": "鼻尖朝右，宽下颌和饱满面颊在侧影里仍能辨认。断眉、耳钉、深梅围巾和苔绿棉衣衔接稳定。发卷在耳后收窄，额前反弹。",
+   "issue": "远眼还看得见一点，未到绝对正侧。眉尾像两道细缝，拍摄按一道处理。卷顶蓬松，量身要把尺轻轻压到发根。",
+   "revision": "173172a847a231b66dca18ead58df9ae744885aa3b7417e2bddfdec3a66782a3",
+   "version": 1,
+   "target": "C03-03"
+  },
+  {
+   "no": 39,
+   "item": "D-12",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:15:57.949646Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. The emotional heart of a family short, a beautifully composed single WIDE 16:9 painted still in the empty old room of image 3. EXACT ADULT DAUGHTER of image 1 at screen LEFT and her EXACT father of image 2 at RIGHT. They are standing upright BACK TO BACK, shoulder blades just touching. Left woman faces LEFT in profile, RIGHT man faces RIGHT in profile. Their backs align with a narrow vertical pale pine height-measuring strip fixed to a mint-green door jamb at the CENTER of the image, against a worn shell-pink plaster wall. Heads level and eyes straight ahead. His bald crown is only the SLIGHTEST BIT LOWER THAN HER CROWN, ALMOST DEAD EVEN. A THIN horizontal blade of pale light unites their brows, exposing this tiny difference. Carefully frame them from the waist up with extra breathing space above both exposed heads. On the left a sturdy 29 year old northern Chinese woman, tight cropped black curls, tiny pale mint stud, plum scarf, quilted moss work coat, NO HAT, a dimple just about to fade. On the right a stout 63 year old Chinese man, low round spectacles, white moustache, short silver fringe, yellow pencil on right ear, brown apron over pale celadon shirt, no basin. Both very still, smiling bravely without looking at one another, a small sadness in their eyes. Winter sunlight from the side, cool blue reflected snow balanced by apricot skin tones and an unadorned background. A few narrow red and blue pencil lines just above their head height etched on the thin measuring strip. Same physical gouache, dry brush and dark colored pencil line on grainy paper, mature proportions, quiet cinematic restraint. No text or readable numbers, no hat, no other people.",
+   "refs": [
+    "originals/C03-03-v01.png",
+    "originals/C02-01-v01.png",
+    "originals/D-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-12-v01.png",
+   "sha256": "4f2a3959ead9c0280eb505f0d3e3f8fcaea8e633f8337c27ae472b77178eb4f4",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2805124,
+   "returned_at": "2026-12-29T04:19:38Z",
+   "verified_at": "2026-12-29T04:19:38.242672Z",
+   "title": "比高 · 谁都没转头",
+   "observed": "小寒左、陆右，肩背相抵。横着的一线光划过两张侧脸，帽已摘，耳钉、围巾、圆镜和右耳铅笔可辨。两人下巴都不肯放松，视线朝两边。",
+   "issue": "女儿发顶稍高，卷发会夸大实际差值。画面露出她左颊一道浅窝，右颊酒窝更深才是基准。中间只画了三条横线，不能用图上的间距读实际尺寸。",
+   "revision": "4f2a3959ead9c0280eb505f0d3e3f8fcaea8e633f8337c27ae472b77178eb4f4",
+   "version": 1,
+   "target": "D-12"
   }
  ],
  "clock": {
@@ -2871,21 +2961,21 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 38,
+ "requests": 40,
  "limit": 100,
  "pending": [
   {
-   "no": 38,
-   "item": "C03-03",
+   "no": 40,
+   "item": "D-06",
    "attempt": 1,
-   "called_at": "2026-12-29T04:14:55.730909Z",
+   "called_at": "2026-12-29T04:19:43.831764Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: identity-preserve. A fresh, closely observed RIGHT profile, from the shoulders up, of the exact same 29 year old Chinese carpenter from the reference, as if a sculptor were matching her silhouette. Single portrait, vertical composition, the nose points to the RIGHT of the picture, only her nearer right eye visible. She has just removed the red cap. Show her ENTIRE bare head, springy very short and dense black curls in a close rounded shape, ear free, nape tapering to the neck. Preserve her strong square jaw, plump cheek, warm tan flushed skin, broad subtle upper lip, bold dark arched brow with a short sliver through its outer end, dark lively eyes and a small pale mint disc earring. A sober expression concentrating on a difficult measurement, the dimple has relaxed. Keep the deep plum scarf and weathered moss-green quilted shoulder. Raking blue snow-light from the right, warm rim to the left. The same layered opaque gouache, dark pencil and cold-press paper grain. Sparse dusty rose plaster wall. No hat in the image, no words, no grids, no props, no second view.",
+   "prompt": "Use case: illustration-story. A single macro insert shot in the room of image 1, a wide horizontal 16:9 film still. Fill the center third with the upper end of a vertical, light RAW PINE height-measuring strip of wood, fixed to the peeling mint-green door jamb of an old worker's flat. We look straight at the strip from close up, see the fibers and tiny age cracks as if under a lens. A simple pattern of HANDMADE measurement strokes holds the clue. A column of short RED horizontal pencil marks runs UP along the LEFT edge of the bare wood from below the picture, the lower ones faded and the highest more intense. ONLY NEAR THE TOP, on the RIGHT edge of that same wood are four short BLUE pencil lines that step downward over a short distance, faded pale blue at the very top and the BLUEST ONE lowest down. The LOWEST blue stroke lines up EXACTLY with the very HIGHEST red one, implying two grown people were of equal height. These marks are crude and uneven, all horizontal, no numbers or letters. A young carpenter's callused forefinger from a moss green cuff at lower left touches the uppermost red streak, not covering the blue marks. The blurred pink plaster at left, cool blue snow light at right. A rake of thin winter sun makes the incisions in the grain legible. Shot painted in tactile dry opaque gouache and waxy colored pencil, same style as reference. No faces, no diagrams, no text or numerals.",
    "refs": [
-    "originals/C03-01-v01.png"
+    "originals/D-01-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",

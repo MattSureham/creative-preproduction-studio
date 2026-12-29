@@ -534,9 +534,37 @@ small,
   font-size: 11px;
   padding: 3px 8px;
   color: #fff;
-  background: #102128cc;
+  background: #102128d9;
   border-radius: 3px;
-  pointer-events: none
+  z-index: 1
+}
+
+.frameNo:hover {
+  color: white;
+  background: var(--red)
+}
+
+.framePair {
+  margin: 0 0 22px;
+  padding: 12px 16px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 5px
+}
+
+.framePair summary {
+  color: var(--accent);
+  font-weight: 600
+}
+
+.framePair p {
+  font-size: 14px;
+  margin: 11px 0
+}
+
+.framePair select {
+  max-width: 88%;
+  text-overflow: ellipsis
 }
 
 .filmMeta {

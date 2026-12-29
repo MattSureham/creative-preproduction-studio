@@ -57,6 +57,16 @@ def inspect_real(browser, entry):
     assert page.locator(".storyCard").count() == len(d["stories"])
     assert page.locator(".reviewBtn:not(.state0)").count() == 0
     assert page.locator(".progress .count").inner_text().strip().startswith("0 /")
+    for badge in page.locator(".frameNo").all():
+        key = badge.inner_text().split()[0]
+        story_id, shot = key.rsplit("-", 1)
+        assert badge.get_attribute("href") == f"#/001/shots/{story_id}/{int(shot)}"
+    page.locator(".frameNo").first.click()
+    page.wait_for_selector(".shotNum")
+    assert page.locator(".shotNum").inner_text() == d["stories"][0]["cover"]
+    page.locator(".shotStage [data-do=source]").click()
+    page.wait_for_selector("#modal[open] .source[open]")
+    page.keyboard.press("Escape")
     for c in d["cast"]:
         goto(page, "001", "cast/" + c["id"])
         pics = [x for x in d["images"] if x["item"].startswith(c["id"] + "-")]
@@ -77,6 +87,24 @@ def inspect_real(browser, entry):
         assert page.locator(".boards .picture").count() == len(
             [x for x in s["shots"] if any(i["item"] == x["id"] for i in d["images"])]
         )
+        if s.get("pair"):
+            pair = [f"{sid}-{n:02d}" for n in s["pair"]["shots"]]
+            if all(any(i["item"] == k for i in d["images"]) for k in pair):
+                page.locator(".framePair summary").click()
+                decoded(page)
+                assert s["pair"]["note"] in page.locator(".framePair").inner_text()
+                for n, key in enumerate(pair):
+                    show = d["project"].get("display", {}).get(key, key)
+                    assert (
+                        page.locator(".framePair .picture").nth(n).get_attribute("data-val") == show
+                    )
+                select = page.locator('.framePair [data-frame-slot="1"]')
+                select.select_option(pair[0])
+                assert page.locator(".framePair .picture").last.get_attribute("data-val") == pair[0]
+                assert page.locator(".framePair[open]").count() == 1
+                page.locator(".framePair .picture").first.click()
+                page.wait_for_selector("#modal[open]")
+                page.keyboard.press("Escape")
         goto(page, "001", "script/" + sid)
         assert page.locator(".scripts article").count() == len(s["shots"])
         for t in s["shots"]:
@@ -97,11 +125,13 @@ def inspect_real(browser, entry):
             total += 1
         page.keyboard.press("ArrowLeft")
         page.wait_for_function(
-            "n=>document.querySelector('.shotNum').innerText===n", arg=s["shots"][-2]["id"]
+            "n=>document.querySelector('.shotNum').innerText===n",
+            arg=s["shots"][-2]["id"],
         )
         page.keyboard.press("ArrowRight")
         page.wait_for_function(
-            "n=>document.querySelector('.shotNum').innerText===n", arg=s["shots"][-1]["id"]
+            "n=>document.querySelector('.shotNum').innerText===n",
+            arg=s["shots"][-1]["id"],
         )
     goto(page, "001", "proof")
     links = page.locator('main a[href]:not([href^="#"])').evaluate_all(

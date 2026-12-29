@@ -928,7 +928,7 @@
       "item": "C03-03",
       "attempt": 1,
       "called_at": "2026-12-29T04:14:55.730909Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -937,11 +937,61 @@
         "originals/C03-01-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C03-03-v01.png",
+      "sha256": "173172a847a231b66dca18ead58df9ae744885aa3b7417e2bddfdec3a66782a3",
+      "format": "PNG",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGB",
+      "bytes": 2905314,
+      "returned_at": "2026-12-29T04:15:43Z",
+      "verified_at": "2026-12-29T04:15:43.380984Z"
+    },
+    {
+      "no": 39,
+      "item": "D-12",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:15:57.949646Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. The emotional heart of a family short, a beautifully composed single WIDE 16:9 painted still in the empty old room of image 3. EXACT ADULT DAUGHTER of image 1 at screen LEFT and her EXACT father of image 2 at RIGHT. They are standing upright BACK TO BACK, shoulder blades just touching. Left woman faces LEFT in profile, RIGHT man faces RIGHT in profile. Their backs align with a narrow vertical pale pine height-measuring strip fixed to a mint-green door jamb at the CENTER of the image, against a worn shell-pink plaster wall. Heads level and eyes straight ahead. His bald crown is only the SLIGHTEST BIT LOWER THAN HER CROWN, ALMOST DEAD EVEN. A THIN horizontal blade of pale light unites their brows, exposing this tiny difference. Carefully frame them from the waist up with extra breathing space above both exposed heads. On the left a sturdy 29 year old northern Chinese woman, tight cropped black curls, tiny pale mint stud, plum scarf, quilted moss work coat, NO HAT, a dimple just about to fade. On the right a stout 63 year old Chinese man, low round spectacles, white moustache, short silver fringe, yellow pencil on right ear, brown apron over pale celadon shirt, no basin. Both very still, smiling bravely without looking at one another, a small sadness in their eyes. Winter sunlight from the side, cool blue reflected snow balanced by apricot skin tones and an unadorned background. A few narrow red and blue pencil lines just above their head height etched on the thin measuring strip. Same physical gouache, dry brush and dark colored pencil line on grainy paper, mature proportions, quiet cinematic restraint. No text or readable numbers, no hat, no other people.",
+      "refs": [
+        "originals/C03-03-v01.png",
+        "originals/C02-01-v01.png",
+        "originals/D-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-12-v01.png",
+      "sha256": "4f2a3959ead9c0280eb505f0d3e3f8fcaea8e633f8337c27ae472b77178eb4f4",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2805124,
+      "returned_at": "2026-12-29T04:19:38Z",
+      "verified_at": "2026-12-29T04:19:38.242672Z"
+    },
+    {
+      "no": 40,
+      "item": "D-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:19:43.831764Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single macro insert shot in the room of image 1, a wide horizontal 16:9 film still. Fill the center third with the upper end of a vertical, light RAW PINE height-measuring strip of wood, fixed to the peeling mint-green door jamb of an old worker's flat. We look straight at the strip from close up, see the fibers and tiny age cracks as if under a lens. A simple pattern of HANDMADE measurement strokes holds the clue. A column of short RED horizontal pencil marks runs UP along the LEFT edge of the bare wood from below the picture, the lower ones faded and the highest more intense. ONLY NEAR THE TOP, on the RIGHT edge of that same wood are four short BLUE pencil lines that step downward over a short distance, faded pale blue at the very top and the BLUEST ONE lowest down. The LOWEST blue stroke lines up EXACTLY with the very HIGHEST red one, implying two grown people were of equal height. These marks are crude and uneven, all horizontal, no numbers or letters. A young carpenter's callused forefinger from a moss green cuff at lower left touches the uppermost red streak, not covering the blue marks. The blurred pink plaster at left, cool blue snow light at right. A rake of thin winter sun makes the incisions in the grain legible. Shot painted in tactile dry opaque gouache and waxy colored pencil, same style as reference. No faces, no diagrams, no text or numerals.",
+      "refs": [
+        "originals/D-01-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C03-03",
+  "current": "D-06",
   "completed": [
     "C01-01",
     "C02-01",
@@ -979,17 +1029,19 @@
     "C03-01",
     "C-20",
     "C03-02",
-    "D-01"
+    "D-01",
+    "C03-03",
+    "D-12"
   ],
   "state": "ACTIVE",
-  "count": 38,
+  "count": 40,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:15:12.258723Z",
+  "last_check": "2026-12-29T04:20:14.529607Z",
   "unresolved": [
-    38
+    40
   ],
   "blocked": [
-    "C03-03"
+    "D-06"
   ],
   "queue": [
     "C01-07",
@@ -998,9 +1050,10 @@
     "A-01_r2",
     "A-04_r2",
     "A-16_r2",
+    "C03-04",
     "C03-05",
     "C03-06",
-    "D-06",
+    "C03-07",
     "D-10",
     "D-14"
   ],

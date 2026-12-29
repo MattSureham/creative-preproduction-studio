@@ -158,7 +158,7 @@
   function storyCard(s) {
     const e = entry('story', s.id),
       i = frame(s.cover) || data.images.find(x => x.item.startsWith(s.id + '-'));
-    return `<article class="storyCard" style="--accent:${s.accent}"><div class="still">${picture(i,'wide',true)}${i?`<span class="frameNo">${i.item}</span>`:''}</div>
+    return `<article class="storyCard" style="--accent:${s.accent}"><div class="still">${picture(i,'wide',true)}${i?`${anchor('shots/'+s.id+'/'+Number(i.target.split('-').at(-1)),i.target+' ↗','frameNo')}`:''}</div>
  <div class="spread filmMeta"><span><b>${s.id}</b>　${esc(s.genre)}</span><span>${s.shots.length} 镜 · ${tc(s.seconds)}</span></div>
  <h2>${anchor(e.path,esc(s.title))}</h2>
  <p>${esc(s.pitch)}</p><div class="lens">${esc(s.difference)}</div>
@@ -209,6 +209,30 @@
  ${heading('02','对照阅读')}<div class="matrix">${[['矛盾',s=>s.tag],['转折',s=>s.beats[2][1]],['结局',s=>s.beats.at(-1)[1]],['无声信息',s=>s.silent]].map(([lab,get])=>`<div style="--num:${data.stories.length}"><h3>${lab}</h3>${data.stories.map(s=>`<p><b>${s.id}</b>　${esc(get(s))}</p>`).join('')}</div>`).join('')}</div>`;
   }
 
+
+  function compareFrames(s, open = false) {
+    if (!s.pair) return '';
+    const wanted = s.pair.shots.map(n => s.id + '-' + pad(n));
+    if (!wanted.every(id => frame(id))) return '';
+    const pool = s.shots.flatMap(t => alternatives(t.id));
+    const chosen = compare['pair/' + s.id] ||= wanted.map(id => frame(id).item);
+    const suggested = chosen.every((id, n) => im(id)?.target === wanted[n]);
+    const pane = (id, n) => {
+      const pic = im(id), t = s.shots.find(t => t.id === pic.target);
+      const opts = pool.map(i => `<option value="${i.item}" ${id===i.item?'selected':''}>${i.target} · ${version(i.version)}　${esc(i.title)}</option>`);
+      return `<div class="compareItem"><div class="spread">
+        <span class="folio">${n?'乙':'甲'}</span>
+        <select aria-label="镜头对照${n?'乙':'甲'}" data-story="${s.id}" data-frame-slot="${n}">${opts.join('')}</select>
+      </div>${picture(pic,'wide')}
+      <div class="spread under">${anchor('shots/'+s.id+'/'+t.number,t.id+'　'+tc(t.start)+' ↗','lineLink')}${reviewBtn(entry('image',id),'原图')}</div>
+      <p>${esc(t.action)}</p><p class="issue">${esc(pic.issue)}</p></div>`;
+    };
+    return `<details class="framePair" ${open?'open':''}>
+      <summary>两镜对照　${chosen.map(id=>im(id).target).join('　⇄　')}</summary>
+      <p>${suggested?esc(s.pair.note):'可任意选取两个镜头或同镜两版。原图与分镜分别审阅。'}</p>
+      <div class="two">${chosen.map(pane).join('')}</div></details>`;
+  }
+
   function storyPage(id) {
     const s = byId('stories', id);
     if (!s) return storyMenu();
@@ -223,7 +247,7 @@
  <aside><h3>世界规则</h3>${textList(s.rules)}<h3>关键场景</h3>${textList(s.scenes)}<div class="links">${s.cast.map(cid=>anchor('cast/'+cid,esc(byId('cast',cid).name)+' ↗','outline')).join('')}</div></aside></section>
  <section class="two notes"><div><h3>最值得拍　${anchor('shots/'+id+'/'+Number(s.highlight.split('-').pop()),s.highlight+' ↗','more')}</h3><p>${esc(s.money)}</p></div><div><h3>关掉声音也看得懂</h3><p>${esc(s.silent)}</p></div></section>
  ${heading('02','关键帧',anchor('shots/'+id+'/1','查看完整分镜 →','more'))}
- <section class="boards">${keys.map(t=>`<div>${picture(frame(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(frame(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',frame(t.id).item))}</div></div>`).join('')}</section>
+ ${compareFrames(s)}<section class="boards">${keys.map(t=>`<div>${picture(frame(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(frame(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',frame(t.id).item))}</div></div>`).join('')}</section>
  ${heading('03','连戏核对')}${textList(s.continuity)}
  <div class="actions">${anchor('shots/'+id+'/1','从第一镜开始 →','primary')}${anchor('story','换一个故事','outline')}</div></article>`
   }
@@ -244,7 +268,7 @@
  <div class="actions">${anchor('script/'+s.id,'通读脚本','outline')}${controls}</div></div>
  <div class="track" aria-label="镜号索引">${s.shots.map(x=>`<a style="--sec:${x.sec}" href="${route(url(x.number))}" class="${x===t?'current ':''}${im(x.id)?'hasImage ':''}state${state(entry('shot',x.id))}" title="${esc(x.id+' '+x.scale+' '+x.sec+' 秒'+(im(x.id)?' · 有图':''))}">${pad(x.number)}<i></i></a>`).join('')}</div>
  <div class="spread smallHelp"><span>短线标出关键帧　·　← → 切镜</span><span>${tc(t.start)} – ${tc(t.start+t.sec)}　/　${tc(s.seconds)}</span></div>
- <section class="shotStage"><div>${i?picture(i,'wide',true)+`<div class="spread under"><span>${esc(i.title)}　${btn('zoom',i.item,'原图与输入 ↗','textBtn')}</span>${reviewBtn(entry('image',i.item),'原图')}</div><p class="issue">${esc(i.issue)}</p>`:`<div class="scriptOnly"><span class="folio">${t.id}　/　文字镜头</span><p>${esc(t.action)}</p><div>${esc(t.sound)}</div></div>
+ <section class="shotStage"><div>${i?picture(i,'wide',true)+`<div class="spread under"><span>${esc(i.title)}　${btn('source',i.item,'原图与输入 ↗','textBtn')}</span>${reviewBtn(entry('image',i.item),'原图')}</div><p class="issue">${esc(i.issue)}</p>`:`<div class="scriptOnly"><span class="folio">${t.id}　/　文字镜头</span><p>${esc(t.action)}</p><div>${esc(t.sound)}</div></div>
  <div class="bridges">${[s.shots.slice(0,n-1).reverse().find(x=>im(x.id)),s.shots.slice(n).find(x=>im(x.id))].map((v,j)=>v?anchor(url(v.number),`<img alt="${v.id}" src="${src(frame(v.id))}"><small>${j?'下一帧':'上一帧'}　${v.id}</small>`):'').join('')}</div>`}
  </div><div class="shotSheet"><div class="spread"><b class="shotNum">${t.id}</b>${reviewBtn(item,'此镜')}</div>
  <div class="mono">${t.sec} 秒　/　${t.sec*s.fps} 帧　/　${esc(t.scale)}　/　${version(t.version)}</div>
@@ -278,7 +302,7 @@
     const group = values.filter(e => (!filter.kind || filter.kind === e.type) && (!filter.scope || filter.scope === e.scope));
     const list = group.filter(e => filter.status == null || filter.status === state(e));
     const rows = list.map(e => {
-      const p = e.type === 'shot' ? frame(e.preview) : im(e.preview),
+      const p = ['shot', 'story'].includes(e.type) ? frame(e.preview) : im(e.preview),
         rec = last(e);
       return `<article><span class="sheetID">${types[e.type]}<br>${version(e.obj.version)}</span>${p?picture(p,'tiny'):'<span class="mono">'+esc(e.id)+'</span>'}
   <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note?`<p class="comment">✎　${esc(rec.note)}</p>`:''}</div>${reviewBtn(e)}</article>`;
@@ -525,8 +549,10 @@
   function refresh() {
     const img = modal.open ? focusID : null,
       open = $('.source', modal)?.open;
-    const scroll = window.scrollY;
+    const scroll = window.scrollY,
+      pairOpen = $('.framePair')?.open;
     render(false);
+    if (pairOpen && $('.framePair')) $('.framePair').open = true;
     window.scrollTo(0, scroll);
     if (img) zoom(img, open);
   }
@@ -616,6 +642,13 @@
     if (el.dataset.filter) {
       filter[el.dataset.filter] = el.value;
       render(false)
+    }
+    if (el.dataset.frameSlot) {
+      const s = byId('stories', el.dataset.story),
+        box = el.closest('.framePair');
+      compare['pair/' + s.id][+el.dataset.frameSlot] = el.value;
+      box.outerHTML = compareFrames(s, true);
+      $('.framePair [data-frame-slot="' + el.dataset.frameSlot + '"]')?.focus({preventScroll: true});
     }
     if (el.dataset.compare) {
       compare[el.dataset.compare][+el.dataset.slot] = el.value;

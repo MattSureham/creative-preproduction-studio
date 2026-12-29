@@ -45,12 +45,17 @@ def story_data(path):
     for num, line in enumerate(lines[1:], 1):
         cells = line.split("|")
         require(
-            len(cells) == 10 and all(s.strip() for s in cells), "缺少镜头字段 " + sid + str(num)
+            len(cells) == 10 and all(s.strip() for s in cells),
+            "缺少镜头字段 " + sid + str(num),
         )
         row = dict(zip("id sec scale camera where action sound light cut match".split(), cells))
         require(row["id"] == f"{sid}-{num:02}", "镜号断点 " + row["id"])
         row.update(
-            sec=int(row["sec"]), number=num, start=duration, version=data["version"], story=sid
+            sec=int(row["sec"]),
+            number=num,
+            start=duration,
+            version=data["version"],
+            story=sid,
         )
         require(row["sec"] > 0, "镜时长必须为正")
         duration += row["sec"]
@@ -64,6 +69,14 @@ def story_data(path):
     ids = [s["id"] for s in shots]
     require(all(v in ids for v in (data["highlight"], data["cover"])), sid + " 主镜号错误")
     require(all(0 < x <= len(shots) for x in data["frames"]), sid + " 关键帧编号错误")
+    if "pair" in data:
+        pair = data["pair"]
+        require(
+            len(pair["shots"]) == len(set(pair["shots"])) == 2
+            and set(pair["shots"]) <= set(data["frames"])
+            and pair["note"].strip(),
+            sid + " 对照镜号或说明有误",
+        )
     data["shots"] = shots
     return mark(data)
 
@@ -87,12 +100,19 @@ def build(folder, full=False, strict=False):
     for entity in cast + stories:
         check_id(entity["id"])
         require(re.fullmatch(r"#[0-9a-fA-F]{6}", entity["accent"]), "强调色格式错误")
-        require(type(entity["version"]) == int and entity["version"] > 0, "版本号必须为正整数")
+        require(
+            type(entity["version"]) is int and entity["version"] > 0,
+            "版本号必须为正整数",
+        )
     shotids = {sh["id"] for s in stories for sh in s["shots"]}
     require(
-        len(castids) == len(set(castids)) and set(castids) <= set(scope["cast"]), "角色范围有误"
+        len(castids) == len(set(castids)) and set(castids) <= set(scope["cast"]),
+        "角色范围有误",
     )
-    require(len(sids) == len(set(sids)) and set(sids) <= set(scope["stories"]), "故事范围有误")
+    require(
+        len(sids) == len(set(sids)) and set(sids) <= set(scope["stories"]),
+        "故事范围有误",
+    )
     for s in stories:
         require(set(s["cast"]) <= set(castids), "存在未登记角色 " + s["id"])
     attempts = run["attempts"]
@@ -116,7 +136,10 @@ def build(folder, full=False, strict=False):
             seen = {
                 row["item"]: row["file"] for row in attempts[: i - 1] if row["status"] == "success"
             }
-            require([seen[r] for r in planned["refs"]] == entry["refs"], "引用清单不符 " + item)
+            require(
+                [seen[r] for r in planned["refs"]] == entry["refs"],
+                "引用清单不符 " + item,
+            )
         require(entry["status"] in ("success", "failed", "unknown"), "状态不符")
         require(
             entry.get("tool") == "image_gen__imagegen" and entry.get("prompt", "").strip(),
@@ -177,13 +200,15 @@ def build(folder, full=False, strict=False):
         )
     if strict:
         require(
-            set(scope["cast"]) == set(castids) and set(scope["stories"]) == set(sids), "范围未完成"
+            set(scope["cast"]) == set(castids) and set(scope["stories"]) == set(sids),
+            "范围未完成",
         )
         for p in cast:
             require({p["ref"], p["costumeRef"]} <= imageids, "缺角色基准")
         for s in stories:
             require(
-                {s["id"] + "-%02d" % i for i in s["frames"]} <= imageids, "关键帧未齐 " + s["id"]
+                {s["id"] + "-%02d" % i for i in s["frames"]} <= imageids,
+                "关键帧未齐 " + s["id"],
             )
         require(
             {
