@@ -37,6 +37,8 @@
     filter = {},
     focusID = '',
     toastTimer, saved = true;
+  // 存储受限时切换批次，尚未导出的意见继续留在这个标签页的内存中。
+  const unsaved = new Map();
   const keyOf = (type, id) => type + '/' + id;
   const entry = (type, id) => entries.get(keyOf(type, id));
   const im = id => data.images.find(i => i.item === id);
@@ -103,13 +105,8 @@
       show: () => render(false), keys: () => parts()
     }) : null;
     storeKey = 'chaosheng.desk.v1.' + batch + '.' + d.brief + (comics ? '.' + comics.key : '');
-    try {
-      history = JSON.parse(localStorage.getItem(storeKey) || '[]');
-      saved = true
-    } catch (e) {
-      history = [];
-      saved = false
-    }
+    history = unsaved.get(storeKey) || [];
+    readLog();
     selected.clear();
     filter = {};
     compare = {};
@@ -442,6 +439,7 @@
   }
 
   function openReview(keys) {
+    readLog();
     const items = keys.map(k => entries.get(k)).filter(Boolean);
     if (!items.length) return notify('先勾选要审的分镜');
     const single = items.length === 1,
@@ -450,6 +448,7 @@
         status: null,
         note: ''
       };
+    const initial = items.map(x => JSON.stringify(last(x)));
     const events = single ? history.filter(v => v.uid === e.uid).slice().reverse() : [];
     review.innerHTML = `<form id="reviewForm"><div class="spread"><span class="folio">${single?types[e.type]+'　/　'+e.id+'　/　'+version(e.obj.version):'跨镜审阅'}</span>${btn('dismiss','','关闭 ×','textBtn')}</div>
  <h2>${single?esc(e.title):'选中的 '+items.length+' 镜'}</h2>
@@ -480,36 +479,87 @@
       const choice = Number(form.elements.decision.value),
         note = form.elements.note.value.trim();
       if (!statusNames[choice] || (choice === 3 && !check.checked)) return;
-      const at = new Date().toISOString(),
-        itemsSaved = items.map(x => ({
-          uid: x.uid,
-          title: x.title,
-          at,
-          status: choice,
-          note: !single && !note ? last(x).note : note,
-          manualArchive: choice === 3,
-          ...((choice === 1 && $('#canon', form)?.checked) ? {canonical:true} : {})
-        }));
-      save([...history, ...itemsSaved]);
-      review.close();
-      selected.clear();
-      refresh();
-      notify(saved ? ('已保存 ' + items.length + ' 项 · ' + statusNames[choice]) : '存储受限，请立即导出审阅单');
+      updateLog(canWrite => {
+        if (!review.open || !form.isConnected) return;
+        const changed = items.filter((x,n) => initial[n] !== JSON.stringify(last(x)));
+        if (changed.length) {
+          const other = changed.slice(0, 3).map(x => {
+            const row = last(x);
+            return x.id + ' · ' + statusNames[row.status] + (row.canonical ? '（指定正式）' : '') +
+              '　' + (row.note.slice(0,160) || '未留文字') + (row.note.length>160 ? '…' : '');
+          }).join('\n');
+          if (!confirm('其他标签页已更新 ' + changed.length + ' 项。\n' + other +
+            '\n仍要追加本次决定吗？取消会保留当前输入，原有记录不会删除。')) return;
+        }
+        const at = new Date().toISOString(),
+          itemsSaved = items.map(x => ({
+            uid: x.uid,
+            title: x.title,
+            at,
+            status: choice,
+            note: !single && !note ? last(x).note : note,
+            manualArchive: choice === 3,
+            ...((choice === 1 && $('#canon', form)?.checked) ? {canonical:true} : {})
+          }));
+        save([...history, ...itemsSaved], canWrite);
+        review.close();
+        selected.clear();
+        refresh();
+        notify(saved ? ('已保存 ' + items.length + ' 项 · ' + statusNames[choice]) : '存储受限，请立即导出审阅单');
+      });
     };
     review.showModal();
   }
 
-  function save(rows) {
-    history = rows;
+  function merged(existing, next) {
+    const unique = new Map([...existing, ...next].map(x => [JSON.stringify(x), x]));
+    return Array.from(unique.values()).sort((a,b) => Date.parse(a.at) - Date.parse(b.at));
+  }
+
+  function readLog() {
     try {
-      localStorage.setItem(storeKey, JSON.stringify(history));
-      saved = true
+      const rows = JSON.parse(localStorage.getItem(storeKey) || '[]');
+      if (!Array.isArray(rows)) throw Error('存储内容无法识别');
+      saved = !unsaved.has(storeKey);
+      history = saved ? rows : merged(rows, unsaved.get(storeKey));
+      return true;
     } catch (e) {
-      saved = false
+      saved = false;
+      return false;
     }
   }
 
+  // 先取同一批次的最新记录，再一次性追加。无 Web Locks 时保留即时复读。
+  async function updateLog(write) {
+    const key = storeKey;
+    let started = false;
+    const update = () => {
+      started = true;
+      if (key === storeKey) write(readLog());
+    };
+    try {
+      if (navigator.locks?.request) return await navigator.locks.request(key, update);
+    } catch (e) {
+      if (started) throw e;
+    }
+    update();
+  }
+
+  function save(rows, canWrite) {
+    history = rows;
+    saved = false;
+    if (canWrite) {
+      try {
+        localStorage.setItem(storeKey, JSON.stringify(history));
+        saved = true;
+      } catch (e) { /* 仍可手动导出 */ }
+    }
+    if (saved) unsaved.delete(storeKey);
+    else unsaved.set(storeKey, rows);
+  }
+
   function exportLog() {
+    readLog();
     const latest = [...entries.values()].filter(e => history.some(r => r.uid === e.uid));
     const out = {
       format: 'chaosheng.review.1',
@@ -535,6 +585,7 @@
       const src = JSON.parse(await file.text());
       if (src.format !== 'chaosheng.review.1' || src.batch !== batch || src.brief !== data.brief || !Array.isArray(src.events)) throw Error('批次或委托不匹配');
       if (comics && !comics.matches(src.context)) throw Error('宇宙、分支或制作配置不匹配');
+      readLog();
       const existing = new Set(history.map(x => JSON.stringify(x)));
       const rows = src.events.map(x => {
         if (typeof x.uid !== 'string' || !Number.isInteger(x.status) || x.status < 0 || x.status > 3 || typeof x.note !== 'string' || typeof x.title !== 'string' ||
@@ -557,9 +608,11 @@
       });
       if (!rows.length) return notify('没有新的记录');
       if (!confirm('合并 ' + rows.length + ' 条人工记录（含 ' + rows.filter(r => r.status === 3).length + ' 条归档）？同一版本以较新的时间为准。')) return;
-      save(history.concat(rows).sort((a, b) => Date.parse(a.at) - Date.parse(b.at)));
-      refresh();
-      notify('已合并审阅记录');
+      await updateLog(canWrite => {
+        save(merged(history, rows), canWrite);
+        refresh();
+        notify(saved ? '已合并审阅记录' : '已合并到本页，存储受限，请立即导出');
+      });
     } catch (e) {
       notify('未导入 · ' + e.message)
     }
@@ -749,7 +802,7 @@
   });
   window.addEventListener('storage', ev => {
     if (ev.key === storeKey && ev.newValue) {
-      history = JSON.parse(ev.newValue);
+      readLog();
       if (!review.open) refresh();
       else notify('另一窗口有更新，保存前请核对意见');
     }

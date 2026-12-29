@@ -201,8 +201,96 @@ def check_workbooks(browser, root, folder):
     print("QA · 整卷手册可交叉查阅、按版本汇总并保留已有改动", flush=True)
 
 
+def check_shared_review(browser, root):
+    """两个标签页独立修改、同项修改、导出和重载都不能抹掉另一方的意见。"""
+    uri = (root / "index.html").as_uri() + "#/QACOMIC/story/B1"
+    ctx = browser.new_context(accept_downloads=True)
+    ctx.set_offline(True)
+    a = ctx.new_page()
+    errors = []
+    a.set_default_timeout(6500)
+    a.on("pageerror", lambda e: errors.append(str(e)))
+    a.goto(uri)
+    b = ctx.new_page()
+    b.on("pageerror", lambda e: errors.append(str(e)))
+    b.set_default_timeout(6500)
+    b.goto(uri)
+
+    def draft(tab, key, msg):
+        tab.locator(f'main .ccCell [data-do=review][data-val="shot/{key}"]').click()
+        tab.locator("#review[open] #note").fill(msg)
+
+    def submit(tab):
+        tab.locator("#review[open] #saveReview").click()
+        tab.wait_for_selector("#review[open]", state="detached")
+
+    def events(tab):
+        return tab.evaluate("JSON.parse(localStorage.getItem(localStorage.key(0)))")
+
+    draft(a, "B1-01", "甲改一")
+    draft(b, "B1-02", "乙改二")
+    submit(a)
+    assert [e["note"] for e in events(b)] == ["甲改一"]
+    assert b.locator("#note").input_value() == "乙改二"
+    submit(b)
+    assert [e["note"] for e in events(a)] == ["甲改一", "乙改二"], events(a)
+    # 同格已有人先提交，保留未提交文本，由人决定是否再追加。
+    draft(a, "B1-03", "甲改三")
+    draft(b, "B1-03", "乙改三")
+    submit(a)
+    seen = []
+
+    def alert(dialog):
+        seen.append(dialog.message)
+        if len(seen) == 1:
+            dialog.dismiss()
+        else:
+            dialog.accept()
+
+    b.on("dialog", alert)
+    b.locator("#saveReview").click()
+    assert seen and "其他标签页" in seen[0]
+    assert b.locator("#review[open] #note").input_value() == "乙改三"
+    assert len(events(a)) == 3
+    submit(b)
+    expected = ["甲改一", "乙改二", "甲改三", "乙改三"]
+    assert [e["note"] for e in events(a)] == expected
+    with a.expect_download() as info:
+        a.locator("footer [data-do=export]").click()
+    copy = root / "tabs.json"
+    info.value.save_as(copy)
+    assert [e["note"] for e in read_json(copy)["events"]] == expected
+    a.reload()
+    draft(a, "B1-03", "不提交")
+    assert "甲改三" in a.locator("#review").text_content()
+    assert "乙改三" in a.locator("#review").text_content()
+    a.keyboard.press("Escape")
+    # 暂占同一写锁，让两次保存都排在锁后，模拟同时提交不同画格。
+    draft(a, "B1-01", "甲并发")
+    draft(b, "B1-02", "乙并发")
+    a.evaluate("""() => new Promise(taken => {
+        navigator.locks.request(localStorage.key(0), () => new Promise(release => {
+            window.releaseTestLock = release;
+            taken(true);
+        }));
+    })""")
+    try:
+        a.locator("#saveReview").click()
+        b.locator("#saveReview").click()
+        assert a.locator("#review[open]").count() == b.locator("#review[open]").count() == 1
+    finally:
+        a.evaluate("window.releaseTestLock()")
+    for tab in (a, b):
+        tab.wait_for_selector("#review[open]", state="detached")
+    assert sorted(e["note"] for e in events(a)) == sorted(expected + ["甲并发", "乙并发"])
+    assert not errors, errors
+    a.context.close()
+    print("QA · 两个标签的独立意见、同格冲突确认、历史和导出通过", flush=True)
+
+
 def exercise(browser, root):
     d = fixture(root)
+    check_shared_review(browser, root)
     check_boards(browser, root, d)
     check_workbooks(browser, root, d)
     uri = (root / "index.html").as_uri() + "#/QACOMIC/"
@@ -409,6 +497,29 @@ def reuse(browser, root, source, report):
     p.locator("dialog[open] summary").first.click()
     assert "ref0001" in p.locator("dialog[open] .source").inner_text()
     assert p.evaluate("localStorage.length") == 0
+    assert not errors, errors
+    p.context.close()
+    # 在临时项目模拟浏览器不能写入或没有写锁。内存中只保存当前标签页的待导出意见。
+    p, errors = start(browser, (root / "index.html").as_uri() + "#/QACOMIC/story/B1")
+    p.evaluate("""() => {
+        Object.defineProperty(navigator, 'locks', {value:undefined});
+        Storage.prototype.setItem = () => {throw new Error('QA storage full')};
+    }""")
+    p.locator('main [data-do=review][data-val="shot/B1-02"]').click()
+    p.locator("#note").fill("仅存在本页的意见")
+    p.locator("#saveReview").click()
+    p.wait_for_selector("#review[open]", state="detached")
+    assert p.evaluate("localStorage.length") == 0
+    assert "存储受限" in p.locator("#flash").inner_text()
+    goto(p, dest.name, "shelf")
+    assert "仅存在本页的意见" not in p.locator("main").inner_text()
+    goto(p, "QACOMIC", "shelf")
+    assert "仅存在本页的意见" in p.locator("main").inner_text()
+    with p.expect_download() as info:
+        p.locator("main [data-do=export]").click()
+    copy = root / "memory.json"
+    info.value.save_as(copy)
+    assert [e["note"] for e in read_json(copy)["events"]] == ["仅存在本页的意见"]
     assert not errors, errors
     p.context.close()
     verify_seal(source)
