@@ -219,6 +219,52 @@ class Productions(unittest.TestCase):
         self.assertNotIn("E03-01-v01.png", html)
         self.assertIn('type="checkbox"', html)
 
+    def test_character_pack_matches_active_studies_and_performances(self):
+        import copy
+        import json
+        import zipfile
+        from unittest.mock import patch
+
+        import character
+        from handoff import add_paths
+
+        graph = copy.deepcopy(self.graph)
+        data = character.select(graph, "D03")
+        self.assertEqual(data["studies"][0], "D03-02")
+        self.assertFalse(set(graph["project"]["alternates"]) & set(data["assets"]))
+        self.assertNotIn("E03-02", set(data["studies"]))
+        self.assertIn("E03-01_r2", data["assets"])
+        self.assertTrue(all("D03" in x["cast"] for x in data["performances"]))
+        self.assertTrue(
+            all(ref in data["sources"] for img in data["assets"].values() for ref in img["refs"])
+        )
+        add_paths(self.folder, data, False)
+        data["actor"]["quote"] = "<em>原样</em>"
+        page = character.render(data)
+        self.assertIn("&lt;em&gt;", page)
+        self.assertIn("../../../batches/002/originals/D03-02-v01.png", page)
+        self.assertEqual(page.count("<img "), len(data["assets"]))
+        with self.assertRaises(ValueError):
+            character.select(graph, "NONE")
+        with (
+            tempfile.TemporaryDirectory(dir=ROOT) as tmp,
+            patch.object(character, "build", return_value=graph),
+        ):
+            bundle = character.export(self.folder, "D03", True, Path(tmp))
+            self.assertEqual(bundle, character.export(self.folder, "D03", True, Path(tmp)))
+            with zipfile.ZipFile(bundle) as z:
+                package = json.loads(z.read("character.json"))
+                self.assertEqual(package["review"], "AWAITING_HUMAN_REVIEW")
+                self.assertEqual(
+                    set(z.namelist()),
+                    {"index.html", "character.json"} | set(package["assetPaths"].values()),
+                )
+                self.assertNotIn(b"../", z.read("index.html"))
+                self.assertEqual(
+                    z.read("originals/D03-02-v01.png"),
+                    (self.folder / "originals/D03-02-v01.png").read_bytes(),
+                )
+
     def test_cut_sheet_is_separate_and_frame_accurate(self):
         import csv
         import io

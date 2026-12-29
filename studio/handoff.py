@@ -165,29 +165,45 @@ def handoff(folder, eid, media=False, root=ROOT):
     data = build(folder, full=True)
     require("book" in data, "只适用于漫画批次")
     spec, csv_data, subtitles = materials(data, check_id(eid))
+    add_paths(folder, spec, media)
+    entries = {
+        "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
+        "shots.csv": csv_data,
+        "dialogue.vtt": subtitles,
+    }
+    key = digest(dict(spec=spec, rows=csv_data.decode("utf-8"), lines=subtitles.decode("utf-8")))
+    return write_package(folder, root, eid, key, spec, entries)
+
+
+def add_paths(folder, spec, media):
+    """原始引用按批次路径保留，打包位置另列。"""
     from library import archive_name
 
     spec["mediaIncluded"] = media
     if media:
         spec["assetPaths"] = {k: archive_name(i) for k, i in spec["assets"].items()}
     spec["sourceRoot"] = "." if media else "../../../batches/" + folder.name
-    entries = {
-        "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
-        "shots.csv": csv_data,
-        "dialogue.vtt": subtitles,
-    }
+
+
+def write_package(folder, root, label, key, spec, entries):
+    """复用交接包的内容校验和原件直拷，不在批次内生成副本。"""
     destination = root / "review-data" / folder.name
     destination.mkdir(exist_ok=True, parents=True)
-    key = digest(dict(spec=spec, rows=csv_data.decode("utf-8"), lines=subtitles.decode("utf-8")))
-    path = destination / (eid + ("-media-" if media else "-data-") + key[:16] + ".zip")
-    media_files = {archive_name(v): v for v in spec["assets"].values()} if media else {}
+    media = spec["mediaIncluded"]
+    path = destination / (label + ("-media-" if media else "-data-") + key[:16] + ".zip")
+    media_files = {path: spec["assets"][k] for k, path in spec.get("assetPaths", {}).items()}
     expected = {n: v["sha256"] for n, v in media_files.items()}
+    require(not set(entries).intersection(expected), "交接文件名冲突")
 
     def verify(zipped):
         import hashlib
 
         with zipfile.ZipFile(zipped, "r") as pack:
-            require(set(pack.namelist()) == set(entries) | set(expected), "交接包缺项")
+            require(
+                len(pack.namelist()) == len(entries) + len(expected)
+                and set(pack.namelist()) == set(entries) | set(expected),
+                "交接包缺项或重名",
+            )
             for name, raw in entries.items():
                 require(pack.read(name) == raw, "已有交接资料不符")
             for name, sha in expected.items():

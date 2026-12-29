@@ -71,6 +71,9 @@ def parser():
     q = add("attach", "显式挂接另一封存漫画批次中由人工指定的正式资料")
     q.add_argument("source")
     q.add_argument("review", type=Path)
+    q = add("character", "生成单个角色的造型和表演工作册")
+    q.add_argument("actor")
+    q.add_argument("--media", action="store_true", help="附带定妆、补充造型和表演选段的原图")
     q = add("handoff", "生成单集分镜表、节奏字幕和引用清单")
     q.add_argument("episode")
     q.add_argument("--media", action="store_true", help="带入入选画格及其上游实际参考原件")
@@ -102,7 +105,9 @@ def main(argv=None):
                 tool=row["tool"],
                 prompt=row["prompt"],
                 transparent_background=False,
-                references=[(folder / k).resolve().relative_to(ROOT).as_posix() for k in row["refs"]],
+                references=[
+                    (folder / k).resolve().relative_to(ROOT).as_posix() for k in row["refs"]
+                ],
                 called_at=row["called_at"],
                 max_wait_seconds=wait_seconds(read_json(folder / "run.json")["clock"], now()),
             )
@@ -177,6 +182,10 @@ def main(argv=None):
         from library import attach
 
         output(attach(folder, directory(a.source), a.review))
+    elif a.cmd == "character":
+        from character import export
+
+        print(export(folder, a.actor, a.media).relative_to(ROOT))
     elif a.cmd == "handoff":
         from handoff import handoff
 
