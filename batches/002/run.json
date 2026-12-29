@@ -34,11 +34,13 @@
     ],
     "stories": [
       "E01",
-      "E02"
+      "E02",
+      "E03"
     ],
     "sets": [
       "L01",
-      "L02"
+      "L02",
+      "L03"
     ],
     "props": [
       "V01",
@@ -48,7 +50,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 14,
+  "count": 19,
   "attempts": [
     {
       "no": 1,
@@ -489,6 +491,171 @@
       "bytes": 2121578,
       "returned_at": "2026-12-29T07:28:39Z",
       "verified_at": "2026-12-29T07:28:40.103741Z"
+    },
+    {
+      "no": 15,
+      "item": "E02-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:28:57.689898Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is the exact tiny snail courier model. Preserve all features: pear green limbless foot, two tall eye stalks with heavy lids, three gold freckle dots on each cheek, burnt cinnamon shell with cream spiral, single teal woven strap and rectangular low brass roof rack. New scene: taking off at sunrise. A SINGLE very small cobalt blue glazed ceramic plant pot, straight sides and one slightly rolled lip, NO saucer, sits securely centered ON TOP of his brass rack. It is only a third as wide as the shell. Within the rim in plain view: fresh dark potting soil with one ivory sunflower seed lying on top. No leaves, no sprouts yet. High 3/4 camera angle from just ahead of him to see into the blue pot. He glides RIGHT along the honey-colored wooden window ledge, sly calm grin; one eye looking back up at the pot, the other forward. Complete silhouette in frame, clear triangular composition. Background of hazy foliage, a distant faded sea-green painted porch railing, dewy early morning side light from left. Big storytelling detail on seed. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E02-01-v01.png",
+      "sha256": "6e4bc394a981c341b331ea0e72ef54d683edcac399c62cd30bfac7235a9c9cc1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2423550,
+      "returned_at": "2026-12-29T07:30:23Z",
+      "verified_at": "2026-12-29T07:30:23.409452Z"
+    },
+    {
+      "no": 16,
+      "item": "E02-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:30:35.857743Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the exact little green snail courier's design; image 2 defines the miniature cobalt pot on his brass rack, scene layout and textures. Time jump: it is drizzling. Bring camera in very CLOSE, almost at the level of the pot. The PRIMARY FOCUS, on the left half, is NOW the tiny fresh green seedling with TWO little leaves that has pushed through the rich damp soil in that pot instead of the seed. One crystal clear raindrop weighing down a leaf. His SAME pear green face and EXACTLY TWO eye stalks are on the right side, both pupils watching the road ahead to frame right through half-closed lids, oblivious, patient. Keep both of his eyes fully in frame. The visible curled cinnamon shell, teal fabric belt and the corner of the brass rack below are naturally cropped at bottom. No limbs. Cool overcast rain light, soft mint railing dissolving in bokeh, wet wood. Selective focus with the little sprout crisp and legible. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/E02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E02-02-v01.png",
+      "sha256": "11e9c57c7d74d829d4b3efdfc2e97ba1e295eff81cb7e6263314b861d0ab541f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2504731,
+      "returned_at": "2026-12-29T07:31:51Z",
+      "verified_at": "2026-12-29T07:31:51.192583Z"
+    },
+    {
+      "no": 17,
+      "item": "E02-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:32:21.813414Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 is the snail courier's exact reference. Image 2 is his wooden path and luggage rack setup. Image 3 is the previous occasion in rain. New beat, later still: the rain has just STOPPED. Camera NOW medium full body from the SIDE, same snail still moving RIGHT along that honey wood. A SINGLE emerald stalk has grown out of the exact little blue ceramic pot on top of the brass rack, two small leaves, and ONE plump CLOSED yellow sunflower BUD (green sepals with only a hint of golden yellow) on its upper end, not yet a flower. The bud leans forward toward his face like a big question mark. Humor: BOTH long eye stalks, one slightly shorter than the other, now swivel back to look UP at the mysterious bud in surprise for the first time, one eye wide open, one half lidded. A tiny round puzzled mouth, yellow freckles, no limbs. Stage the bright cobalt pot rim and the new tall plant in clear silhouette in upper LEFT half, face on the right looking left up, cinnamon shell with ivory curl, grey teal woven strap. Low pink violet evening sky across the porch rail bokeh. Last drops cling to the leaves. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/E02-01-v01.png",
+        "originals/E02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E02-03-v01.png",
+      "sha256": "c330bc702d61cfbe12cad72a7eb5ad8c6d06f287c79ab77ea24b95d81d5ade75",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2479087,
+      "returned_at": "2026-12-29T07:33:47Z",
+      "verified_at": "2026-12-29T07:33:47.164917Z"
+    },
+    {
+      "no": 18,
+      "item": "E02-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:34:06.766462Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines the same snail courier character; image 2 defines the premises and his cargo. Image 3 was when the plant was still a bud. Now a time jump, wonderful payoff, pull camera back quite far for a NEW WIDE ESTABLISHING SHOT. A magnificent single fully OPEN huge SUNFLOWER the size of his entire shell faces us with one round brown center and rays of vivid sunny yellow petals. It is clearly supported on one tall waving green stem rising straight from the same tiny blue pot with rolled rim on his brass rack, with two broad leaves. Snail and flower ENTIRELY inside the square. Tiny green courier snail arrives on the honey wood at a white painted open window jamb on right, a triumphant proud smile and both eyes looking up expectantly INSIDE the window to frame right. His whole little body is dwarfed in the lower third by his delivery, the one beautiful sunflower up above him in the upper left. One cinnamon shell with ivory spiral, dull teal fabric strap, brass rack, exactly two eye stalks, yellow freckles, no limbs. Summer morning sun, motes, leaves and the same blurred green railing in the distance. Spontaneous joyful moment full of soft bounce light. No extra plants on his back, no falling seed. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/E02-01-v01.png",
+        "originals/E02-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E02-04-v01.png",
+      "sha256": "41e57c45a55e65948f6175ae69e46142625fd7fb79c4b9045803dcf693f3fc74",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2268206,
+      "returned_at": "2026-12-29T07:35:19Z",
+      "verified_at": "2026-12-29T07:35:19.587394Z"
+    },
+    {
+      "no": 19,
+      "item": "D03-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:35:46.229979Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 is the EXACT runner duckling character. Create his correct neutral symmetrical FULL LENGTH straight-on FRONT VIEW character reference. KEEP the same soft apricot down fluffy small head with ONE dark brown narrow curl sweeping toward the back, two tiny black bead eyes, wide slightly crooked orange duck bill, VERY long and narrow upright cream neck, same pear shaped cream tummy, both tucked cinnamon wings, BOTH slim orange legs next to one another. Correct feet: BOTH FEET planted firmly flat on the same level of the pale sage square tile floor. Webbing spreads like a hand fan on the ground, EACH FOOT with EXACTLY THREE FACING-FORWARD TOE TIPS, two shallow crescent notches in each webbed foot. Do NOT copy four front toes or kicking pose from the reference. Clear blue-grey strip between feet, no overlap. Small gentle smile, eyes curious and alert looking straight at camera. Soft even sunlight and blurred ivory cabinets. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/D03-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D03-02-v01.png",
+      "sha256": "b11b5607620ca50002c0ba7b4d4766577f5575e3e3e972c7a4410d2cdd75ed8a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1856835,
+      "returned_at": "2026-12-29T07:36:48Z",
+      "verified_at": "2026-12-29T07:36:48.453187Z"
     }
   ],
   "completed": [
@@ -505,7 +672,12 @@
     "H06-01",
     "G07-01",
     "T08-01",
-    "G07-01_r2"
+    "G07-01_r2",
+    "E02-01",
+    "E02-02",
+    "E02-03",
+    "E02-04",
+    "D03-02"
   ],
   "plan": {
     "M01-01": {
@@ -724,18 +896,79 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E02-03": {
+      "refs": [
+        "N02-01",
+        "E02-01",
+        "E02-02"
+      ],
+      "input_sha256": "e4f518083d58d6f4a60d2839555b22c8ea8c1f6572cbc7e50b6ee45c55fd26be",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E02-04": {
+      "refs": [
+        "N02-01",
+        "E02-01",
+        "E02-03"
+      ],
+      "input_sha256": "b46b3b29fcb8a3963188407efedef1e2db00a5ef6e53292b16a14749c1a2578d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "D03-02": {
+      "refs": [
+        "D03-01"
+      ],
+      "input_sha256": "78f673e948e79335c4033db61c666ec01186db8b6aa15923927633b69b52a46d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E03-01": {
+      "refs": [
+        "D03-02"
+      ],
+      "input_sha256": "d1f18e90a65de8b1069396e619dfaec1c23294ea158257dbb926e624ded02c49",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
     "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标",
-    "E01 你先睡 · 4 格连续性复核"
+    "E01 你先睡 · 4 格连续性复核",
+    "E02 一站直达 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T07:28:52.709912Z",
+  "last_check": "2026-12-29T07:37:43.637993Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "E02-01"
+    "E03-01"
   ],
   "current": "待选下一项"
 }

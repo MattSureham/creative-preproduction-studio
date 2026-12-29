@@ -16,7 +16,8 @@
     hour12: false
   });
   const statusNames = ['待审', '保留', '退回', '归档'];
-  const types = {
+  let comics, types;
+  const legacyTypes = {
     cast: '人物',
     story: '故事',
     shot: '分镜',
@@ -60,6 +61,13 @@
 
   function loadSet(d) {
     data = d;
+    document.body.classList.toggle('comicMode', !!d.book);
+    statusNames[1] = d.book ? '批准' : '保留';
+    statusNames[2] = d.book ? '拒绝' : '退回';
+    types = d.book ? {
+      cast:'角色', story:'单集', page:'漫画页', shot:'画格', image:'原图',
+      world:'宇宙', fact:'设定', pitch:'故事', place:'场景', prop:'道具'
+    } : legacyTypes;
     batch = d.batch;
     base = (document.documentElement.dataset.root || '') + 'batches/' + batch + '/';
     entries = new Map();
@@ -88,7 +96,12 @@
       const scope = i.item.split('-')[0];
       add('image', i.item, i.item + ' · ' + i.title, i, 'image/' + i.item, scope, i.observed, i.item);
     }
-    storeKey = 'chaosheng.desk.v1.' + batch + '.' + d.brief;
+    comics = d.book ? window.makeComicDesk({
+      data, base, add, entry, last, state, esc, pad, tc, textList, byId, btn, anchor, route, src, heading, crumb,
+      reviewBtn, picture, frame, alternatives, im, imageCaption, sourcePanel, castPage, shelf, proof,
+      show: () => render(false), keys: () => parts()
+    }) : null;
+    storeKey = 'chaosheng.desk.v1.' + batch + '.' + d.brief + (comics ? '.' + comics.key : '');
     try {
       history = JSON.parse(localStorage.getItem(storeKey) || '[]');
       saved = true
@@ -131,16 +144,16 @@
 
   function chrome(view) {
     const n = [...entries.values()].filter(e => state(e) > 0).length;
-    const nav = [
+    const nav = comics?.nav || [
       ['home', '总览'],
       ['cast', '角色'],
       ['story', '故事'],
       ['shots', '逐镜'],
       ['shelf', '审阅单']
     ];
-    $('#top').innerHTML = `<div class="rail"><a class="brand" href="${route('home')}"><span class="mark">映</span>${esc(data.project.name)}</a>
- <nav>${nav.map(([v,label])=>anchor(v,label,view===v?'active':'')).join('')}</nav>
- <div class="progress">${sets.length>1?`<select aria-label="切换批次" id="batch">${sets.map(x=>`<option value="${x.batch}" ${x===data?'selected':''}>批次 ${x.batch}</option>`).join('')}</select>`:`<span class="mono">批次 ${batch}</span>`}
+    $('#top').innerHTML = `<div class="rail"><a class="brand" href="${route('home')}"><span class="mark">${comics?'窗':'映'}</span>${esc(data.project.name)}</a>
+ <nav>${nav.map(([v,label])=>anchor(v,label,(comics?.section(view)||view)===v?'active':'')).join('')}</nav>
+ <div class="progress">${sets.length>1?`<select aria-label="切换宇宙与批次" id="batch">${sets.map(x=>`<option value="${x.batch}" ${x===data?'selected':''}>${x.batch} · ${esc(x.project.name)}</option>`).join('')}</select>`:`<span class="mono">批次 ${batch}</span>`}
  ${anchor('shelf',`<span class="meter"><i style="width:${Math.round(n/Math.max(1,entries.size)*100)}%"></i></span>${n} / ${entries.size} 已审`,'count')}</div></div>`;
     $('#foot').innerHTML = `<span>${esc(data.project.medium)}　·　${notices()}</span><div>${anchor('proof','制作记录')}　${btn('export','','导出审阅单','textBtn')}　${btn('import','','导入','textBtn')}</div>`;
   }
@@ -193,10 +206,10 @@
  <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${j.item}　${esc(j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
     return `<div class="spread">${crumb('角色手册')}${tabbar('cast',ps,p.id)}</div>
  <section class="bio" style="--accent:${p.accent}">${picture(im(p.ref),'bioCover',true)}
- <div><span class="folio">${p.id}　/　${esc(p.role)}　/　${p.age} 岁</span>
- <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,'人物')}</div><blockquote>“${esc(p.quote)}”</blockquote>
+ <div><span class="folio">${p.id}　/　${esc(p.role)}　/　${comics?esc(p.category):p.age+' 岁'}</span>
+ <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,comics?'角色':'人物')}</div><blockquote>“${esc(p.quote)}”</blockquote>
  <p>${esc(p.bio)}</p><dl class="facts">${[['所求',p.want],['盲点',p.blind],['代价',p.cost],['表演',p.performance]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
- <section class="two notes"><div><h3>固定锚点</h3>${textList(p.anchors)}</div><div><h3>允许变化</h3>${textList(p.variables)}</div></section>
+ ${comics?comics.profile(p):''}<section class="two notes"><div><h3>固定锚点</h3>${textList(p.anchors)}</div><div><h3>允许变化</h3>${textList(p.variables)}</div></section>
  ${pics.length ? `${heading('01','逐图对照','<small>临时参考　'+esc(p.ref)+'　·　换图不会改变审阅状态</small>')}
  <div class="two compare">${picks.map((v,n)=>col(im(v),n)).join('')}</div>
  ${heading('02','全部造型',`<small>${pics.length} 张独立原图</small>`)}
@@ -304,7 +317,7 @@
     const group = values.filter(e => (!filter.kind || filter.kind === e.type) && (!filter.scope || filter.scope === e.scope));
     const list = group.filter(e => filter.status == null || filter.status === state(e));
     const rows = list.map(e => {
-      const p = ['shot', 'story'].includes(e.type) ? frame(e.preview) : im(e.preview),
+      const p = ['shot', 'story', 'page'].includes(e.type) ? frame(e.preview) : im(e.preview),
         rec = last(e);
       return `<article><span class="sheetID">${types[e.type]}<br>${version(e.obj.version)}</span>${p?picture(p,'tiny'):'<span class="mono">'+esc(e.id)+'</span>'}
   <div>${anchor(e.path,esc(e.title)+' ↗','lineLink')}<p>${esc(e.caption)}</p>${rec.note?`<p class="comment">✎　${esc(rec.note)}</p>`:''}</div>${reviewBtn(e)}</article>`;
@@ -313,7 +326,7 @@
     return `${crumb('审阅单')}<div class="spread"><h1>审阅单</h1><div class="actions">${btn('import','','导入记录','outline')}${btn('export','','导出全部记录 ↓','primary')}</div></div>
  <p class="lead">${notices()}。此页只显示本批次。归档保留原件与历史，可随时重新标记。</p>
  <div class="filterbar"><div class="filters">${['全部',...statusNames].map((v,k)=>btn('status',k-1,v+' '+(k?group.filter(e=>state(e)===k-1).length:group.length),((filter.status??-1)===k-1?'chosen':'')+' filter')).join('')}</div>
- <div class="actions">${opts('kind',[['','全部类别'],...Object.entries(types)])}${opts('scope',[['','全部归属'],...data.cast.map(p=>[p.id,p.name]),...data.stories.map(s=>[s.id,s.title])])}</div></div>
+ <div class="actions">${opts('kind',[['','全部类别'],...Object.entries(types)])}${opts('scope',[['','全部归属'],...data.cast.map(p=>[p.id,p.name]),...data.stories.map(s=>[s.id,s.title]),...(comics?.scopes||[])])}</div></div>
  <div class="shelf">${rows||'<p class="empty">这个筛选条件下没有项目。</p>'}</div>
  ${old.length?`<details><summary>旧版本审阅记录（${old.length}）</summary>${old.map(r=>`<p>${esc(r.title)} · ${esc(r.uid.slice(0,22))} · ${badge(r.status)}　${esc(r.note)}</p>`).join('')}</details>`:''}`;
   }
@@ -357,6 +370,7 @@
       add('cast', e.scope);
       o.refs.forEach(r => add('image', data.images.find(i => i.file === r)?.item));
     }
+    if (comics) comics.relations(e, add);
     return links;
   }
 
@@ -418,17 +432,20 @@
  <h2>${single?esc(e.title):'选中的 '+items.length+' 镜'}</h2>
  <p class="subdued">${single?esc(e.caption):items.map(t=>esc(t.id)).join('、')}</p>
  <fieldset>${statusNames.map((st,n)=>`<label class="state${n}"><input type="radio" name="decision" required value="${n}" ${cur.status===n?'checked':''}><span>${st}</span></label>`).join('')}</fieldset>
- <label class="noteLabel" for="note">审阅意见</label>
+ ${comics && single && ['image','fact'].includes(e.type) ? `<label class="canonCheck" hidden><input type="checkbox" id="canon" ${cur.canonical?'checked':''}> 同时指定为正式${e.type==='fact'?'设定':'资产'}。只记录本版本，关联项不变。</label>` : ''}
+ <label class="noteLabel" for="note">${comics&&e.type==='shot'?'画格修改要求或审阅意见':'审阅意见'}</label>
  <textarea name="note" id="note" rows="4" maxlength="4000" placeholder="想留下哪一点，或希望怎么改？">${esc(cur.note)}</textarea>
  <p class="subdued">${single?'这次选择只作用于当前'+types[e.type]+'版本。':'每镜单独记一条。意见留空时保留每镜最近的文字。'}历史可追溯。</p>
  <label class="archiveCheck" hidden><input type="checkbox" id="confirmArchive"> 确认手动归档所选版本，保留原件与引用，关联项状态不变。</label>
  <div class="spread"><span class="subdued" id="reviewHint">${notices()}</span><button class="primary" id="saveReview" type="submit">保存决定</button></div>
- ${events.length?`<details><summary>历史记录 · ${events.length}</summary>${events.map(r=>`<p>${badge(r.status)}　${esc(dateFmt(r.at))}<br>${esc(r.note)}</p>`).join('')}</details>`:''}
+ ${events.length?`<details><summary>历史记录 · ${events.length}</summary>${events.map(r=>`<p>${badge(r.status)}${r.canonical?' · 正式':''}　${esc(dateFmt(r.at))}<br>${esc(r.note)}</p>`).join('')}</details>`:''}
  ${single?`<details><summary>版本与引用</summary><pre>${esc(e.uid)}</pre><p>${related(e).map(x=>types[x.type]+' '+esc(x.id)).join('　·　')||'无外部引用'}</p></details>`:''}</form>`;
     const form = $('#reviewForm'),
       check = $('#confirmArchive');
     const mode = () => {
       const archive = form.elements.decision.value === '3';
+      const canon = $('#canon', form);
+      if (canon) canon.parentElement.hidden = form.elements.decision.value !== '1';
       check.parentElement.hidden = !archive;
       check.required = archive;
       $('#saveReview').textContent = archive ? '确认归档' : '保存决定';
@@ -447,7 +464,8 @@
           at,
           status: choice,
           note: !single && !note ? last(x).note : note,
-          manualArchive: choice === 3
+          manualArchive: choice === 3,
+          ...((choice === 1 && $('#canon', form)?.checked) ? {canonical:true} : {})
         }));
       save([...history, ...itemsSaved]);
       review.close();
@@ -474,6 +492,7 @@
       format: 'chaosheng.review.1',
       batch,
       brief: data.brief,
+      ...(comics ? {context:data.project.comic} : {}),
       when: new Date().toISOString(),
       events: history,
       versions: latest.map(snapshot)
@@ -492,17 +511,20 @@
     try {
       const src = JSON.parse(await file.text());
       if (src.format !== 'chaosheng.review.1' || src.batch !== batch || src.brief !== data.brief || !Array.isArray(src.events)) throw Error('批次或委托不匹配');
+      if (comics && !comics.matches(src.context)) throw Error('宇宙、分支或制作配置不匹配');
       const existing = new Set(history.map(x => JSON.stringify(x)));
       const rows = src.events.map(x => {
         if (typeof x.uid !== 'string' || !Number.isInteger(x.status) || x.status < 0 || x.status > 3 || typeof x.note !== 'string' || typeof x.title !== 'string' ||
           typeof x.at !== 'string' || !Number.isFinite(Date.parse(x.at)) || (x.status === 3 && x.manualArchive !== true)) throw Error('审阅记录格式有误');
+        if (x.canonical && (!comics || x.status!==1 || !/^(fact|image)\//.test(x.uid) || x.canonical!==true)) throw Error('正式版本需要单独批准');
         return {
           uid: x.uid,
           title: x.title,
           at: x.at,
           status: x.status,
           note: x.note,
-          manualArchive: x.status === 3
+          manualArchive: x.status === 3,
+          ...(x.canonical? {canonical:true} : {})
         };
       }).filter(x => {
         const key = JSON.stringify(x);
@@ -532,15 +554,15 @@
     if (review.open) review.close();
     const v = view === 'script' ? 'shots' : view === 'proof' ? 'shelf' : view;
     chrome(v);
-    document.title = data.project.name + ' · ' + ({
+    document.title = data.project.name + ' · ' + (comics ? comics.title(view,id) : ({
       cast: '人物对照',
       story: '故事',
       shots: '逐镜预演',
       shelf: '审阅单',
       image: '原图'
-    } [v] || '审片室');
+    } [v] || '审片室'));
     if (view !== 'script' || [...selected].some(k => entries.get(k)?.scope !== id)) selected.clear();
-    page.innerHTML = view === 'cast' ? castPage(id) : view === 'story' ? storyPage(id) : view === 'shots' ? shotPage(id, num) : view === 'script' ? scriptPage(id) :
+    page.innerHTML = comics ? comics.render(view,id,num) : view === 'cast' ? castPage(id) : view === 'story' ? storyPage(id) : view === 'shots' ? shotPage(id, num) : view === 'script' ? scriptPage(id) :
       view === 'shelf' ? shelf() : view === 'proof' ? proof() : home();
     page.dataset.view = parts().slice(1).join('/') || 'home';
     if (jump) {
@@ -579,6 +601,7 @@
   }
 
   function action(cmd, val) {
+    if (comics?.act(cmd,val)) return;
     switch (cmd) {
       case 'review':
         return openReview([val]);
@@ -674,6 +697,11 @@
     if (modal.open) {
       ev.preventDefault();
       return photoStep(n)
+    }
+    if (comics) {
+      const target = page.querySelector('[data-step="'+n+'"]');
+      if (target) { ev.preventDefault(); target.click() }
+      return
     }
     if (parts()[1] === 'shots') {
       const arr = all('.shotHead .outline:not(.disabled)').filter(el => el.classList.contains('step'));

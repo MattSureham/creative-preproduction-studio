@@ -1,0 +1,267 @@
+'use strict';
+// 漫画阅读视图复用审片室的版本号、原图、意见与导入导出机制。
+window.makeComicDesk = function (api) {
+  const {data:d, base, add, entry, last, esc, pad, tc, textList, btn, anchor, route, src,
+    heading, crumb, reviewBtn, picture, frame, alternatives, im, imageCaption, sourcePanel,
+    castPage, shelf, proof, show} = api;
+  const b=d.book, w=b.universe, ctx=d.project.comic, cast=d.cast, eps=d.stories;
+  const key=JSON.stringify([ctx.universe,ctx.branch,ctx.style,ctx.production]);
+  const matches=x=>!!x && Object.keys(ctx).every(k=>ctx[k]===x[k]);
+  const map = xs => new Map(xs.map(x=>[x.id,x]));
+  const people=map(cast), series=map(b.series), episodes=map(eps), settings=map(b.sets), props=map(b.props);
+  const byfile=new Map(d.images.map(x=>[x.file,x]));
+  const group=id=>d.images.filter(i=>i.target.startsWith(id+'-'));
+  const ready=s=>s.shots.every(t=>frame(t.id));
+  const finished=eps.filter(ready);
+  const pages=eps.flatMap(s=>s.pages);
+  const nav=[['home','书架'], ['cast','住户'], ['story','漫画'], ['pitch','故事库'], ['world','世界观'], ['shelf','审阅单']];
+  const section=view=>({shots:'story',script:'story',image:'shelf',proof:'shelf'}[view]||view);
+  const title=(view,id)=>((section(view)==='story'&&episodes.get(id)?.title) ||
+    (view==='cast'&&people.get(id)?.name) || nav.find(i=>i[0]===section(view))?.[1] || '审阅室');
+  const scopes=[[w.id,w.name],...[...b.sets,...b.props,...b.series].map(x=>[x.id,x.name])];
+  const flag = (kind,x,caption='')=>reviewBtn(entry(kind,x.id),caption);
+  const isCanon = (kind,id)=>last(entry(kind,id)).canonical===true;
+  add('world',w.id,w.name,w,'world',w.id,w.description);
+  for (const x of b.facts) add('fact',x.id,x.title,x,'world/'+x.id,w.id,x.text);
+  for (const x of b.stories) add('pitch',x.id,x.title,x,'pitch/'+x.id,x.series,x.logline);
+  for (const [kind,items] of [['place',b.sets],['prop',b.props]]) {
+    for (const x of items) add(kind,x.id,x.name,x,'world/'+x.id,x.id,x.description,group(x.id)[0]?.item);
+  }
+  for (const pg of pages) {
+    const s=episodes.get(pg.episode);
+    add('page',pg.id,s.title+' · 第 '+pg.number+' 页',pg,'story/'+s.id+'/'+pg.number,s.id,pg.panels.join(' / '),pg.panels[0]);
+  }
+
+  function relations(e,link) {
+    const o=e.obj;
+    if(e.type==='world') b.facts.forEach(x=>link('fact',x.id));
+    if(e.type==='fact') link('world',w.id);
+    if(e.type==='pitch') {
+      o.cast.forEach(a=>link('cast',a));
+      eps.filter(s=>s.sourceStory===o.id).forEach(s=>link('story',s.id));
+    }
+    if(e.type==='story') {
+      link('pitch',o.sourceStory);
+      o.pages.forEach(p=>link('page',p.id));
+    }
+    if(e.type==='page') {
+      link('story',o.episode);
+      o.panels.forEach(id=>link('shot',id));
+    }
+    if(e.type==='shot') {
+      link('page',episodes.get(o.story).pages[o.page-1].id);
+      link('place',o.set);
+      o.cast.forEach(a=>link('cast',a));
+      o.props.forEach(a=>link('prop',a));
+    }
+    if(e.type==='image') {
+      link('place',e.scope);
+      link('prop',e.scope);
+    }
+    if(['place','prop'].includes(e.type)) {
+      group(o.id).forEach(i=>link('image',i.item));
+      eps.filter(s=>s.settings.includes(o.id)||s.props.includes(o.id)).forEach(s=>link('story',s.id));
+    }
+  }
+const names = (xs,source,sep='、')=>xs.map(id=>esc(source.get(id)?.name||id)).join(sep);
+  const castLinks = ids => ids.map(id=>anchor('cast/'+id,esc(people.get(id)?.name||id),'personLink')).join('　');
+  const label = (text,cls='')=>`<span class="ccLabel ${cls}">${esc(text)}</span>`;
+  const dl = list=>'<dl class="facts">'+list.filter(([,value])=>value).map(([name,value])=>`<dt>${name}</dt><dd>${value}</dd>`).join('')+'</dl>';
+  const still = (img,desc,eager=false)=>img ? `<img src="${src(img)}" alt="${esc(desc)}" width="${img.width}" height="${img.height}" decoding="async" loading="${eager?'eager':'lazy'}">` : label('尚无画面');
+  const jump = (path,by,text)=>`<a data-step="${by}" class="lineLink" href="${route(path)}">${esc(text)}</a>`;
+  const tag = (xs,empty)=>xs.length?xs.join(''):`<p class="empty">${empty}</p>`;
+  const cover=s=>frame(s.cover)||s.shots.map(x=>frame(x.id)).find(Boolean);
+  const meta=s=>`${s.pages.length} 页　·　${s.shots.length} 格　·　${s.seconds} 秒`;
+  const primary = s=>anchor('story/'+s.id,'读《'+esc(s.title)+'》 →','primary');
+  const head = (labelText,headline,trail='')=>`<div class="ccHead"><div>${label(labelText)}<h1>${esc(headline)}</h1></div><div class="actions">${trail}</div></div>`;
+
+  function tile(s,eager=false) {
+    const path='story/'+s.id;
+    return `<article class="storyTile">
+      ${anchor(path,still(cover(s),s.title,eager),'jacket')}
+      <div class="spread">${label(s.id+'　'+series.get(s.series).name)}${flag('story',s)}</div>
+      <h2>${anchor(path,esc(s.title))}</h2><p>${esc(s.pitch)}</p>
+      <div class="spread tileEnd">${anchor(path,ready(s)?'读漫画 →':'看进度 →','lineLink')}<small>${meta(s)}</small></div>
+    </article>`;
+  }
+  function actor(p,full) {
+    const n=eps.filter(s=>s.cast.includes(p.id)).length;
+    return `<article class="resident" style="--accent:${p.accent}">
+      ${anchor('cast/'+p.id,still(im(p.ref),p.name),'jacket')}
+      <div class="spread"><h2>${anchor('cast/'+p.id,esc(p.name))}</h2>${flag('cast',p)}</div>
+      ${label(p.role)}<p>${esc(p.logline)}</p>
+      ${full?`<div class="spread tileEnd">${anchor('cast/'+p.id,group(p.id).length+' 张造型 ↗','more')}${anchor('story/'+p.id,'参演 '+n+' 集 →','lineLink')}</div>`:''}
+    </article>`
+  }
+  function profile(p){
+    return `<section class="productionInfo">${dl([['比例',esc(p.scale)],['习惯',esc(p.habit)],['声音',esc(p.voice)],['能拍什么',esc(p.engine)]])}
+      <div class="links">${anchor('story/'+p.id,'按角色读漫画 ↗','outline')}${anchor('pitch/'+p.id,'相关创意 ↗','outline')}</div></section>`;
+  }
+  function home(){
+    const lead=finished[0]||eps[0], img=lead&&frame(lead.id+'-02')||lead&&cover(lead)||im(cast[0]?.ref);
+    const path=lead?'story/'+lead.id:'cast';
+    return `<section class="sillCover">
+      <div class="coverCopy">${label(d.project.edition+'　/　候选集')}
+      <h1>${esc(w.name)}</h1><p>${esc(w.tagline)}</p>
+      <div class="actions">${lead?primary(lead):''}${anchor('world','翻开设定集 ↗','lineLink')}</div>
+      <div class="ccStats">${cast.length} 位住户　/　${finished.length} 集漫画　/　${b.stories.length} 个故事</div></div>
+      ${anchor(path,still(img,lead?.title||w.name,true),'coverImage')}</section>
+      ${heading('01','窗边连载',anchor('story','全部漫画　→','more'))}
+      <div class="ccGrid">${tag(eps.filter(s=>s!==lead).slice(0,4).map(s=>tile(s)), lead?'点击封面，翻开第一篇。':'本批次暂未编排单集。')}</div>
+      ${heading('02','住在这里',anchor('cast','翻看角色手册　→','more'))}
+      <div class="ccGrid">${tag(cast.map(p=>actor(p)), '还没有住户。')}</div>
+      <div class="reminder"><strong>${esc(w.branchName)} · 候选分支</strong>　角色、单集、画格分别审阅。只有人工明确选定的设定与原图会列入正式库。${anchor('shelf','查看审阅单 →','more')}</div>`
+  }
+function picker(path,id){
+    return `<div class="ccSelect">
+      <div class="switches">${anchor(path,'全部',id?'':'chosen')}${b.series.map(s=>anchor(path+'/'+s.id,esc(s.name),id===s.id?'chosen':'')).join('')}</div>
+      <div class="actorFilter">${cast.map(p=>anchor(path+'/'+p.id,esc(p.name),id===p.id?'chosen':'')).join('')}</div></div>`
+  }
+  const itemsOf = (list,id)=>list.filter(s=> !id || s.series===id || s.id===id || s.cast.includes(id));
+  function directory(id) {
+    const group=itemsOf(eps,id), by=series.get(id)||people.get(id);
+    return head('全卷　/　'+group.length+' 集',by?.name||'四格漫画',
+      `<a href="${base}reader.html" class="outline" target="_blank" rel="noopener">连续阅读与打印 ↗</a>`)+
+      picker('story',id)+`<p class="lead">${esc(by?.description||by?.logline||'从左上到右下。点画面看高清，点格号看分镜。')}</p>
+      <div class="ccGrid">${tag(group.map((s,n)=>tile(s,n<2)),'这个选择还没有单集。')}</div>`;
+  }
+
+  function pitches(id) {
+    const list=itemsOf(b.stories,id),focus=list.some(x=>x.id===id);
+    return head('故事候选　/　'+list.length+' 篇',focus?'故事提案':'故事库',
+      anchor('story','去漫画书架 →','outline'))+picker('pitch',id)+
+      `<section class="ccPitches">${tag(list.map(x=>{
+        const made=eps.filter(s=>s.sourceStory===x.id);
+        return `<article><div class="spread">${label(x.id+'　'+series.get(x.series).name)}${flag('pitch',x,'故事')}</div>
+        <h2>${esc(x.title)}</h2><p>${esc(x.logline)}</p>
+        <div class="ccCrew">${castLinks(x.cast)}</div>
+        <details ${focus?'open':''}><summary>打开结局</summary><p>${esc(x.ending)}</p></details>
+        <div class="links">${made.map(s=>anchor('story/'+s.id,(ready(s)?'读漫画 ':'看制作进度 ')+s.id+' →','more')).join('')||label('仅有提案')}</div></article>`;
+      }),'暂时没有故事。')}</section>`;
+  }
+
+  function lines(t,layer=false) {
+    return `<div class="ccLines">${t.dialogue.map(l=>{
+      const name=people.get(l.speaker)?.name||l.speaker;
+      return `<p><b>${esc(l.kind==='拟声'?'音效':name+(l.kind==='独白'?' · 心声':''))}</b>${esc(l.text)}</p>`;
+    }).join('')||(!layer?'<i>无台词</i>':'')}</div>`;
+  }
+  let lettering=true;
+  function cell(t) {
+    const i=frame(t.id);
+    return `<figure class="ccCell" data-panel="${t.id}">
+      ${picture(i,'ccPanel',true)||'<div class="ccMissing">待画</div>'}
+      <figcaption>${lines(t,true)}
+        <div class="spread">${anchor('shots/'+t.story+'/'+t.number,pad(t.number)+'　分镜 ↗','lineLink')}${flag('shot',t)}</div>
+      </figcaption></figure>`;
+  }
+  function browse(s,pg){
+    const idx=pages.indexOf(pg);
+    const ref = (p,n)=>{
+      if(!p) return anchor('story',n<0?'← 目录':'回目录 →','lineLink');
+      const text=p.episode===s.id?(n<0?'上一页':'下一页'):episodes.get(p.episode).title;
+      return jump('story/'+p.episode+'/'+p.number,n,n<0?'← '+text:text+' →');
+    }
+    return `<nav class="ccNav">${ref(pages[idx-1],-1)}<span>第 ${pg.number} / ${s.pages.length} 页</span>${ref(pages[idx+1],1)}</nav>`;
+  }
+  function reader(s,n) {
+    const pg=s.pages[Number(n)-1]||s.pages[0];
+    return `<div class="reading">
+      <div class="spread">${anchor('story/'+s.series,'← '+esc(series.get(s.series).name),'lineLink')}${label(s.id+'　/　'+meta(s))}</div>
+      <div class="readHead"><h1>${esc(s.title)}</h1><div class="actions">
+       <button id="letters" class="outline" data-do="lettering" aria-pressed="${lettering}">${lettering?'隐藏台词':'显示台词'}</button>
+       ${flag('story',s,'单集')}</div></div>
+      <div class="ccPage ${lettering?'':'silent'}" data-page="${pg.id}">${s.shots.filter(t=>t.page===pg.number).map(cell).join('')}</div>
+      ${browse(s,pg)}
+      <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
+      <details class="ccDirector"><summary>本集假设、连戏与拍摄建议</summary>
+        ${dl([['仅本集',esc(s.assumption)],['演出',esc(s.direction)],['目检',esc(s.quality||'待连贯性复核')],['环境',names(s.settings,settings)],['道具',names(s.props,props)]])}
+        ${anchor('pitch/'+s.sourceStory,'查看故事提案 ↗','lineLink')}
+      </details>
+    </div>`
+  }
+function sourceSet(items) {
+    return `<div class="ccRefs">${tag(items.map(i=>`<article>${picture(i,'ccRef')}<p>${btn('source',i.item,esc(i.item+' · '+i.title)+' ↗','textBtn')}</p></article>`),'无外部图像引用。')}</div>`;
+  }
+  function shot(s,n) {
+    const t=s.shots[Number(n)-1]||s.shots[0], i=frame(t.id), variants=alternatives(t.id);
+    const note=last(entry('shot',t.id)).note;
+    const where=t=> 'shots/'+s.id+'/'+t.number;
+    const frames=`${tc(t.start)} – ${tc(t.start+t.sec)}　·　${t.sec} 秒　/　${t.sec*s.fps} 帧`;
+    return `<section class="ccShot">
+      <div class="spread">${anchor('story/'+s.id+'/'+t.page,'← 回《'+esc(s.title)+'》第 '+t.page+' 页','lineLink')}
+        <div class="actions">${t.number>1?jump(where(s.shots[t.number-2]),-1,'← 上格'):''}
+        ${t.number<s.shots.length?jump(where(s.shots[t.number]),1,'下格 →'):''}</div></div>
+      ${head(t.id+'　/　'+t.scale,t.purpose,flag('shot',t,'画格意见'))}
+      <div class="take">
+        <div>${picture(i,'ccPanel',true)||'<div class="ccMissing">待画</div>'}
+        <div class="ccTrack">${s.shots.map(x=>anchor(where(x),pad(x.number),x===t?'current':'')).join('')}</div>
+        ${i?`<div class="spread">${btn('source',i.item,'实际输入与原图 ↗','more')}${reviewBtn(entry('image',i.item),'原图')}</div>`:''}</div>
+        <div class="ccScript">
+        ${label(frames)}${lines(t)}${note?`<p class="comment">修改意见　${esc(note)}</p>`:''}
+        ${dl([['角色',castLinks(t.cast)||'空镜'],['场景',anchor('world/'+t.set,esc(settings.get(t.set).name),'lineLink')],['道具',t.props.map(p=>anchor('world/'+p,esc(props.get(p).name),'lineLink')).join('、')||'无'],
+          ['构图',esc(t.composition)],['机位',esc(t.scale+' · '+t.angle)],['运镜',esc(t.move)],['表演',esc(t.action)],['神态',esc(t.expression+' · '+t.emotion)],['环境声',esc(t.sound)],['连戏',esc(t.match)],['起帧',esc(t.entry)],['尾帧',esc(t.exit)]])}
+        </div></div>
+        ${i?`${heading('01','本格实际参考图',label('按传入顺序'))}${sourceSet(i.refs.map(p=>byfile.get(p)))}
+        ${heading('02','画面版本',label(variants.length+' 版'))}<section class="ccVariants">${variants.map(x=>`<article>${label(x===i?'排版选用 · 仍待人工决定':'另版备查')}${picture(x,'ccPanel')}${imageCaption(x)}${sourcePanel(x,false)}</article>`).join('')}</section>`:''}
+        <p class="lead">${esc(s.direction)}</p>
+      </section>`;
+  }
+function world(id) {
+    const canon=b.facts.filter(x=>isCanon('fact',x.id));
+    const pending=b.facts.filter(x=>!isCanon('fact',x.id));
+    const assets=d.images.filter(x=>isCanon('image',x.item));
+    const fact=x=>`<article class="ccNote" id="record-${x.id}"><div class="spread"><h3>${esc(x.title)}</h3>${flag('fact',x)}</div><p>${esc(x.text)}</p></article>`;
+    const entity=(kind,x)=>{
+      const refs=group(x.id);
+      const related=eps.filter(s=>(kind==='place'?s.settings:s.props).includes(x.id));
+      return `<article class="ccNote" id="record-${x.id}"><div class="spread"><h3>${esc(x.name)}</h3>${flag(kind,x)}</div><p>${esc(x.description)}</p>
+      ${refs.length?sourceSet(refs):label('文字设定')}
+      <div class="links">${related.map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','more')).join('')}</div></article>`
+    };
+    return `<section class="ccWorld">${head(w.id+'　/　'+w.branchName+' · 候选分支',w.name,flag('world',w,'宇宙'))}
+      <p class="lead">${esc(w.description)}</p>
+      <div class="two notes"><div><h3>活动范围</h3>${textList(w.bounds)}</div>
+        <div><h3>${esc(b.style.name)}　${label(ctx.style)}</h3>${textList(b.style.principles)}</div></div>
+      ${heading('01','正式库',label('只显示人工指定的当前版本'))}
+      <p>单独批准设定或原图时，勾选“同时指定为正式”才会出现在这里。角色和单集的选择互不影响。</p>
+      <div class="ccNotes">${tag(canon.map(fact),'尚未指定正式设定。')}</div>
+      ${assets.length?sourceSet(assets):'<p class="empty">尚未指定正式资产。</p>'}
+      ${heading('02','分支设定',label('仅供候选作品共享'))}
+      <div class="ccNotes">${tag(pending.map(fact),'没有其他设定。')}</div>
+      ${heading('03','场景与道具')}<div class="ccNotes">${b.sets.map(x=>entity('place',x)).join('')}${b.props.map(x=>entity('prop',x)).join('')}</div>
+      ${heading('04','单集假设',label('只在各自的故事里成立'))}
+      <dl class="ccAssumptions">${eps.map(s=>`<dt>${anchor('story/'+s.id,esc(s.title)+' ↗','more')}</dt><dd>${esc(s.assumption)}</dd>`).join('')}</dl>
+      ${heading('05',b.production.name,label(ctx.production))}
+      <p>${b.production.rows} × ${b.production.columns}　/　${b.production.width} × ${b.production.height} px　/　${b.production.fps} fps　/　${esc(b.production.reading)}</p>
+      <p>${esc(b.production.rationale)}</p></section>`;
+  }
+
+  function render(view,id,n){
+    if(view==='shelf'||view==='image')return shelf();
+    if(view==='proof')return proof();
+    if(view==='world') {
+      if(id) requestAnimationFrame(()=>document.getElementById('record-'+id)?.scrollIntoView());
+      return world(id)
+    }
+    if(view==='pitch') return pitches(id);
+    if(view==='cast') return id ? castPage(id) :
+      head(d.project.edition,'住户手册',anchor('world','场景与设定 ↗','outline'))+
+      `<div class="ccGrid">${cast.map(p=>actor(p,true)).join('')}</div>`;
+    const s=episodes.get(id);
+    if(view==='story')return s?reader(s,n):directory(id);
+    if(view==='shots'||view==='script')return s?shot(s,n):directory();
+    return home()
+  }
+
+  function act(cmd) {
+    if(cmd!=='lettering')return false;
+    lettering=!lettering;
+    const control=document.getElementById('letters');
+    document.querySelector('.ccPage').classList.toggle('silent',!lettering);
+    control.textContent=lettering?'隐藏台词':'显示台词';
+    control.setAttribute('aria-pressed',String(lettering));
+    return true;
+  }
+  return {key, matches, nav, section, scopes, profile, title, render, act, relations};
+}

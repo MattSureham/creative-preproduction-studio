@@ -269,4 +269,11 @@ def publish(folder, root=ROOT, **kwargs):
     out = folder / "catalog.js"
     if not index_current(folder, data):
         atomic_text(out, serialized(data))
+    if "book" in data:
+        from reader import reader
+
+        text = reader(data)
+        pages = folder / "reader.html"
+        if not pages.exists() or pages.read_text() != text:
+            atomic_text(pages, text)
     return data

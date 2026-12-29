@@ -18,7 +18,7 @@ from timing import now
 from workflow import archive, create, refresh
 
 
-def open_page(browser, path, width=1440):
+def open_page(browser, path, width=1440, fragment=""):
     page = browser.new_page(viewport={"width": width, "height": 925}, device_scale_factor=1)
     page.context.set_offline(True)
     errors = []
@@ -29,7 +29,7 @@ def open_page(browser, path, width=1440):
         lambda r: errors.append("发现远程请求") if r.url.startswith(("http:", "https:")) else None,
     )
     page.set_default_timeout(8500)
-    page.goto(path.resolve().as_uri())
+    page.goto(path.resolve().as_uri() + fragment)
     page.wait_for_selector(".folioHead")
     assert page.evaluate("localStorage.length") == 0
     return page, errors
@@ -59,7 +59,7 @@ def inspect_real(browser, entry):
     assert index_current(ROOT / "batches/001", d), (
         "有新回执或改稿，先运行 python3 run.py publish 001"
     )
-    page, errors = open_page(browser, entry)
+    page, errors = open_page(browser, entry, fragment="#/001/home")
     decoded(page)
     assert page.locator(".personCard").count() == len(d["cast"])
     assert page.locator(".storyCard").count() == len(d["stories"])
