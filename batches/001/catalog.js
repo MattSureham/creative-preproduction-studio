@@ -26,7 +26,10 @@ window.STUDIO.push({
   },
   "version": 1,
   "display": {
-   "B-18": "B-18_r2"
+   "B-18": "B-18_r2",
+   "A-16": "A-16_r2",
+   "A-01": "A-01_r2",
+   "A-04": "A-04_r2"
   }
  },
  "cast": [
@@ -2178,7 +2181,7 @@ window.STUDIO.push({
    "verified_at": "2026-12-29T03:09:37.185Z",
    "title": "高潮 · 跃过白墙",
    "observed": "人物压在左下。巨大红鱼朝右腾空，蓝瞳、双尾、朱墨负形和水珠串都在，地上留白，红绳已在祝青左手。",
-   "issue": "纸缩小得较明显，云在画左上沿被切。祝青可见侧的发夹疑似反向，头发略长。过墙前的尾部高度以此图为准。",
+   "issue": "放大后，领口还残留了第二把小钥匙，红夹也落在近侧。纸比首镜小。保留这版的跃起弧线和色彩，清理人物连戏时只留手里的绳与钥匙。",
    "revision": "c16f85d2fae4857cbadaca964bdce1e07ad7dab4d3749d27576b230111820b49",
    "version": 1,
    "target": "B-15"
@@ -3447,6 +3450,96 @@ window.STUDIO.push({
    "revision": "ba574794e341a71939a16e8f2eb1c087e46f18c8e185d4e310f65f83de06adfc",
    "version": 1,
    "target": "C02-07"
+  },
+  {
+   "no": 52,
+   "item": "A-16_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:47:58.458946Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Make one corrected widescreen film continuity still using image 1 as the edit target, preserving the exact camera angle, pose, desk, bowing figures on screen, lamps, camcorder, framing, gouache texture and color. Keep HER POSE and IDENTICAL facial structure. This view shows the RIGHT side of the woman's face. The visible temple here has plain black bobbed hair with NO red barrettes at all; the red clips are actually hidden on the far side. Remove the two red clips completely. Remove the single prominent dark mole below the visible eye only, leaving soft nose freckles untouched, as that mole belongs on her hidden left cheek. ONE further tiny change: the black earbud she is holding is wired; extend the fine black cable from between her fingers in a loose arc trailing down behind the wooden ledge. Keep the same small round brass key on the orange cord. Preserve EVERYTHING else as in image 1, including triangle patch at the edge of her far pocket and all negative space. No writing, no extra items, no mirrored composition.",
+   "refs": [
+    "originals/A-16-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/A-16-v02.png",
+   "sha256": "a6e6db81cd7d519e30d6d3180dbfd888331b77a0c94a12b6d629a4ff3c29d8d9",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2277964,
+   "returned_at": "2026-12-29T04:48:56Z",
+   "verified_at": "2026-12-29T04:48:56.852655Z",
+   "title": "代价 · 右耳终于空了",
+   "observed": "右侧头发上的两枚红夹与右眼下多余的痣已去掉，鼻梁雀斑还在。耳塞下有一根细线通到木栏，录像红点和幕上谢幕的两个人都保留。",
+   "issue": "与初版相比，鼻梁和眉毛的笔触略粗，耳塞上下的线像穿过耳塞，拍摄要让线从指间绕回桌后。取这版的右侧脸与低头停顿。",
+   "revision": "a6e6db81cd7d519e30d6d3180dbfd888331b77a0c94a12b6d629a4ff3c29d8d9",
+   "version": 2,
+   "target": "A-16"
+  },
+  {
+   "no": 53,
+   "item": "A-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:49:08.579622Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. Edit the original image, maintaining its exact wide 16:9 framing. Make ONLY a tiny continuity correction to the head of the black-haired projectionist in the lower-left foreground. She is facing AWAY from us. Move both short parallel RED HAIR CLIPS from the screen-right half of the back of her head to the screen-LEFT half of that SAME bob, close to its LEFT outer contour. Two clips on viewer LEFT of her head, NONE on viewer right; do not duplicate them. Preserve her silhouette, gaze, all stage and audience details, projector, red recording lamp, dancer on the LEFT half of the screen and EMPTY right half, twilight and painterly gouache colors exactly. No text, no additional objects. Do NOT flip the whole image.",
+   "refs": [
+    "originals/A-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/A-01-v02.png",
+   "sha256": "29ea087bf0026d2f9bb4cee203bc726d4e48d2482210b14e77c27a467b03e3e8",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2712783,
+   "returned_at": "2026-12-29T04:50:27Z",
+   "verified_at": "2026-12-29T04:50:28.020246Z",
+   "title": "开场 · 还空着的半张幕布",
+   "observed": "从背后看，两枚红夹都已挪到画左，右侧干净。投影与摄影机、五位观众、右侧后门和幕面的竖分界都留在原位，能与 A-14 顺接。",
+   "issue": "幕布纹理比第一版软，右半的褶皱略深。开灯前右区保持暗于 A-14，须让空白留够一轮动作。",
+   "revision": "29ea087bf0026d2f9bb4cee203bc726d4e48d2482210b14e77c27a467b03e3e8",
+   "version": 2,
+   "target": "A-01"
+  },
+  {
+   "no": 54,
+   "item": "A-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:50:35.284718Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: precise-object-edit. One strictly localized edit of this exact original 16:9 widescreen shot. Erase the yellow pencil above the visible ear of the man, leaving a natural short fringe of grey hair over that ear. The pencil would be hidden on the other side. Keep the eyeglass arm running to that ear. No visible pencil anywhere. Change NOTHING else. Keep all colors, exact hand and shoe placement, the same two tiny red tap shoes on hands, wooden plank and red inverted enamel bowl, face, flyaway white moustache, striped lighting, illuminated dancer's legs on the screen at left, gouache texture and framing exactly as in the reference. No added objects or text.",
+   "refs": [
+    "originals/A-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/A-04-v02.png",
+   "sha256": "c3ac9d2669e8a06cdc010b515623a7330e18f0eb4fe2220be92d5fb19c16c543",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2364297,
+   "returned_at": "2026-12-29T04:51:02Z",
+   "verified_at": "2026-12-29T04:51:02.708484Z",
+   "title": "机关 · 拟音桌的另一侧",
+   "observed": "可见左耳只剩眼镜腿，原来错侧的铅笔已经去掉。反扣盆上两只小鞋一落一抬，舞者的脚和手腕节拍能对上。手的位置和白织补都没变。",
+   "issue": "比初稿的皮肤和卷袖更像厚涂。幕后的脚影偏大，正式摆台时以幕前远景比例和脚落点为准，先对齐板上的两记声。",
+   "revision": "c3ac9d2669e8a06cdc010b515623a7330e18f0eb4fe2220be92d5fb19c16c543",
+   "version": 2,
+   "target": "A-04"
   }
  ],
  "clock": {
@@ -3458,21 +3551,21 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 52,
+ "requests": 55,
  "limit": 100,
  "pending": [
   {
-   "no": 52,
-   "item": "A-16_r2",
+   "no": 55,
+   "item": "B-15_r2",
    "attempt": 1,
-   "called_at": "2026-12-29T04:47:58.458946Z",
+   "called_at": "2026-12-29T04:51:15.213248Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: precise-object-edit. Make one corrected widescreen film continuity still using image 1 as the edit target, preserving the exact camera angle, pose, desk, bowing figures on screen, lamps, camcorder, framing, gouache texture and color. Keep HER POSE and IDENTICAL facial structure. This view shows the RIGHT side of the woman's face. The visible temple here has plain black bobbed hair with NO red barrettes at all; the red clips are actually hidden on the far side. Remove the two red clips completely. Remove the single prominent dark mole below the visible eye only, leaving soft nose freckles untouched, as that mole belongs on her hidden left cheek. ONE further tiny change: the black earbud she is holding is wired; extend the fine black cable from between her fingers in a loose arc trailing down behind the wooden ledge. Keep the same small round brass key on the orange cord. Preserve EVERYTHING else as in image 1, including triangle patch at the edge of her far pocket and all negative space. No writing, no extra items, no mirrored composition.",
+   "prompt": "Use case: precise-object-edit. Make just two minuscule continuity fixes to the little kneeling woman at the LOWER LEFT of this exact original wide 16:9 hand-painted illustration. 1. She took OFF her necklace. Erase the DUPLICATE small dark key and string currently painted on her chest at her neckline. Leave a plain cream T-shirt from her bare neck to her belt under the jacket. KEEP, completely unchanged, the ONE large gleaming brass key on the loose vermilion cord dangling from her clenched HAND in front of her bent knee. That is the ONLY key in the picture. 2. Erase the TWO tiny short red hair clips above her visible ear, restore plain dark windblown hair there. No barrettes visible in profile. Keep her face, pose, fingers, work jacket and yellow repair, elderly man, his raised red basin, the ENTIRE spectacular red brushstroke fish with its blue eye, all droplets, sky, paper on the floor, laundry and harbor IDENTICAL to the input. Match the original brilliant hand-painted dry brush texture of the red fish precisely. No new elements, do not crop, do not change composition or colors. One horizontal frame.",
    "refs": [
-    "originals/A-16-v01.png"
+    "originals/B-15-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",

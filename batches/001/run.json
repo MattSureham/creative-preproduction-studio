@@ -1277,7 +1277,7 @@
       "item": "A-16_r2",
       "attempt": 1,
       "called_at": "2026-12-29T04:47:58.458946Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -1286,11 +1286,83 @@
         "originals/A-16-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/A-16-v02.png",
+      "sha256": "a6e6db81cd7d519e30d6d3180dbfd888331b77a0c94a12b6d629a4ff3c29d8d9",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2277964,
+      "returned_at": "2026-12-29T04:48:56Z",
+      "verified_at": "2026-12-29T04:48:56.852655Z"
+    },
+    {
+      "no": 53,
+      "item": "A-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:49:08.579622Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Edit the original image, maintaining its exact wide 16:9 framing. Make ONLY a tiny continuity correction to the head of the black-haired projectionist in the lower-left foreground. She is facing AWAY from us. Move both short parallel RED HAIR CLIPS from the screen-right half of the back of her head to the screen-LEFT half of that SAME bob, close to its LEFT outer contour. Two clips on viewer LEFT of her head, NONE on viewer right; do not duplicate them. Preserve her silhouette, gaze, all stage and audience details, projector, red recording lamp, dancer on the LEFT half of the screen and EMPTY right half, twilight and painterly gouache colors exactly. No text, no additional objects. Do NOT flip the whole image.",
+      "refs": [
+        "originals/A-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-01-v02.png",
+      "sha256": "29ea087bf0026d2f9bb4cee203bc726d4e48d2482210b14e77c27a467b03e3e8",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2712783,
+      "returned_at": "2026-12-29T04:50:27Z",
+      "verified_at": "2026-12-29T04:50:28.020246Z"
+    },
+    {
+      "no": 54,
+      "item": "A-04_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:50:35.284718Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. One strictly localized edit of this exact original 16:9 widescreen shot. Erase the yellow pencil above the visible ear of the man, leaving a natural short fringe of grey hair over that ear. The pencil would be hidden on the other side. Keep the eyeglass arm running to that ear. No visible pencil anywhere. Change NOTHING else. Keep all colors, exact hand and shoe placement, the same two tiny red tap shoes on hands, wooden plank and red inverted enamel bowl, face, flyaway white moustache, striped lighting, illuminated dancer's legs on the screen at left, gouache texture and framing exactly as in the reference. No added objects or text.",
+      "refs": [
+        "originals/A-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/A-04-v02.png",
+      "sha256": "c3ac9d2669e8a06cdc010b515623a7330e18f0eb4fe2220be92d5fb19c16c543",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2364297,
+      "returned_at": "2026-12-29T04:51:02Z",
+      "verified_at": "2026-12-29T04:51:02.708484Z"
+    },
+    {
+      "no": 55,
+      "item": "B-15_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:51:15.213248Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Make just two minuscule continuity fixes to the little kneeling woman at the LOWER LEFT of this exact original wide 16:9 hand-painted illustration. 1. She took OFF her necklace. Erase the DUPLICATE small dark key and string currently painted on her chest at her neckline. Leave a plain cream T-shirt from her bare neck to her belt under the jacket. KEEP, completely unchanged, the ONE large gleaming brass key on the loose vermilion cord dangling from her clenched HAND in front of her bent knee. That is the ONLY key in the picture. 2. Erase the TWO tiny short red hair clips above her visible ear, restore plain dark windblown hair there. No barrettes visible in profile. Keep her face, pose, fingers, work jacket and yellow repair, elderly man, his raised red basin, the ENTIRE spectacular red brushstroke fish with its blue eye, all droplets, sky, paper on the floor, laundry and harbor IDENTICAL to the input. Match the original brilliant hand-painted dry brush texture of the red fish precisely. No new elements, do not crop, do not change composition or colors. One horizontal frame.",
+      "refs": [
+        "originals/B-15-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "A-16_r2",
+  "current": "B-15_r2",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1342,24 +1414,27 @@
     "C03-07",
     "B-18_r2",
     "C01-07",
-    "C02-07"
+    "C02-07",
+    "A-16_r2",
+    "A-01_r2",
+    "A-04_r2"
   ],
   "state": "ACTIVE",
-  "count": 52,
+  "count": 55,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:48:13.699645Z",
+  "last_check": "2026-12-29T04:51:29.764511Z",
   "unresolved": [
-    52
+    55
   ],
   "blocked": [
-    "A-16_r2"
+    "B-15_r2"
   ],
   "queue": [
-    "A-01_r2",
-    "A-04_r2",
     "D-12_r2",
     "D-01_r2",
-    "C01-07_r2"
+    "C01-07_r2",
+    "B-01_r2",
+    "B-18_r3"
   ],
   "clock_digest": "b442190e766f28efb2dceffeb24102f75bec3a3ab47b51c63ab7f47c6b84af53",
   "scope": {
@@ -1775,6 +1850,24 @@
         "C01-07"
       ],
       "input_sha256": "b19f7b261231ba720f11fb34be2888285b0e68806df11bbfb1bf37ce27f463a4"
+    },
+    "B-15_r2": {
+      "refs": [
+        "B-15"
+      ],
+      "input_sha256": "df90ab0125d05acc2a2befaeaa1775e926e0afd77f45bef06b6a48eff4e9e671"
+    },
+    "B-01_r2": {
+      "refs": [
+        "B-01"
+      ],
+      "input_sha256": "15f64dadc26e2bf7ca42cf9bb20ac45f9987c5cb74a173d358a39a8835b79200"
+    },
+    "B-18_r3": {
+      "refs": [
+        "B-18_r2"
+      ],
+      "input_sha256": "7ce6fc5283bcc2a6f3d43240920a53cd4a2d8739a9d09fd6a7484831d628c09a"
     }
   }
 }
