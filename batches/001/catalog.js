@@ -208,6 +208,20 @@ window.STUDIO.push({
     ],
     "note": "盯住中缝。同一块右半幕，先是一片没人要的空白，等手指快碰上了才看出它留给谁。排练时记住舞者掌心的高度。"
    },
+   "studies": {
+    "A-02": [
+     "C01-06",
+     "钥匙的齿形与挂绳结法"
+    ],
+    "A-06": [
+     "C01-03",
+     "左夹只在远侧，对讲耳塞戴在右耳"
+    ],
+    "A-08": [
+     "C02-03",
+     "低镜框上沿与默数的口型"
+    ]
+   },
    "shots": [
     {
      "id": "A-01",
@@ -241,7 +255,11 @@ window.STUDIO.push({
      "start": 7,
      "version": 1,
      "story": "A",
-     "revision": "62360c74f6b6ce8b4a94102b9a4b1f7314363d4da935d1f6c0290ef9e4ef5c45"
+     "study": {
+      "item": "C01-06",
+      "purpose": "钥匙的齿形与挂绳结法"
+     },
+     "revision": "3d6cb32b8702ca4c8ee462809087136d1c577552e43b3e8c673e91fdde8f31b0"
     },
     {
      "id": "A-03",
@@ -309,7 +327,11 @@ window.STUDIO.push({
      "start": 26,
      "version": 1,
      "story": "A",
-     "revision": "eb53d3c9dd8ac4a22f70398750399ecfbfd1c4988d9584ebe3b0ad9b0c57ff6e"
+     "study": {
+      "item": "C01-03",
+      "purpose": "左夹只在远侧，对讲耳塞戴在右耳"
+     },
+     "revision": "f17842f1a6cbfe4ac88194476944331e3dfec8c1abde3d8aba2945f1ab36ed98"
     },
     {
      "id": "A-07",
@@ -343,7 +365,11 @@ window.STUDIO.push({
      "start": 37,
      "version": 1,
      "story": "A",
-     "revision": "15ed768669b9c8403e0f68fb97dffb6f91ae445b46b2c634c7ff1e7cb0e2eb09"
+     "study": {
+      "item": "C02-03",
+      "purpose": "低镜框上沿与默数的口型"
+     },
+     "revision": "c245fc3d842ff678a92bc0d6d6af5feda37bf4358eb713f61d583c379756c516"
     },
     {
      "id": "A-09",
@@ -516,7 +542,7 @@ window.STUDIO.push({
      "revision": "38764a0c01a0d4f30d58290e71d14ea3598ea4a1500fe057ad57ba401b014b33"
     }
    ],
-   "revision": "582d6a3100fb9b9051e551db41a3c41a842d8147dfe79a68ba34b2406735ed15"
+   "revision": "2274003569aa012ead8e73a4d1251ddaab9d96488cedbe10b6d2a1e87377b6a7"
   },
   {
    "id": "B",
@@ -607,6 +633,20 @@ window.STUDIO.push({
     ],
     "note": "先看一眼钥匙碰到的那个蓝圈，再去纸洞里找红帆。眼睛第二次出现时，鱼已经走了。"
    },
+   "studies": {
+    "B-04": [
+     "C02-06",
+     "盆沿的磕瓷和大缺口位置"
+    ],
+    "B-11": [
+     "C01-06",
+     "把短柄翻到钥匙齿尖朝下"
+    ],
+    "B-16": [
+     "C01-04",
+     "想到剪纸前，先放松眼睑"
+    ]
+   },
    "shots": [
     {
      "id": "B-01",
@@ -674,7 +714,11 @@ window.STUDIO.push({
      "start": 14,
      "version": 1,
      "story": "B",
-     "revision": "8f272cf5087497f747a72df44fcd4a526a6d160373f3ac8c7cea5ae3101b26eb"
+     "study": {
+      "item": "C02-06",
+      "purpose": "盆沿的磕瓷和大缺口位置"
+     },
+     "revision": "80ea7254e8547c73e8384a8a3e57539d56b8ac08ca0e3f7648a1678f4dede02f"
     },
     {
      "id": "B-05",
@@ -793,7 +837,11 @@ window.STUDIO.push({
      "start": 45,
      "version": 1,
      "story": "B",
-     "revision": "aa00e23243bcccc0c961b762ef3a7f1d007f021b1862b99d7973565b21424644"
+     "study": {
+      "item": "C01-06",
+      "purpose": "把短柄翻到钥匙齿尖朝下"
+     },
+     "revision": "fe61551e0eda634cf2d8bba32041ff846e0653559f87af23b131003903a153af"
     },
     {
      "id": "B-12",
@@ -878,7 +926,11 @@ window.STUDIO.push({
      "start": 66,
      "version": 1,
      "story": "B",
-     "revision": "c949c90ca580aaffa0d5e3432413deea082fcdee58868dd088ae18d951bdf3a3"
+     "study": {
+      "item": "C01-04",
+      "purpose": "想到剪纸前，先放松眼睑"
+     },
+     "revision": "6213e133cc0e2c1350b2bc019e7505679d34483e1075fd49372dc9afa4f97a8c"
     },
     {
      "id": "B-17",
@@ -915,7 +967,7 @@ window.STUDIO.push({
      "revision": "16635813a9703d5d5dba74375bae65c3bdfa8bda2bcb4f8c4ffed8343a22b292"
     }
    ],
-   "revision": "48b3fc8f0d0cb18679e2948c4a890b3b094cc659514fddeb4f5ea8b2922be549"
+   "revision": "d92760fd3b4610b7611d82d686298bbd0e25f2add58b8218429fa4e858dd2819"
   },
   {
    "id": "C",
@@ -1008,6 +1060,20 @@ window.STUDIO.push({
     ],
     "note": "把手挡在左笼上，先看右窗，再露出左半幅。两张画里窗户都没有人，陆在没有答案的时候已经把杆扳了。"
    },
+   "studies": {
+    "C-03": [
+     "C02-01",
+     "看右耳的铅笔位置，红盆不进水棚"
+    ],
+    "C-06": [
+     "C02-03",
+     "侧脸的鼻尖、胡梢和镜腿轮廓"
+    ],
+    "C-13": [
+     "C01-01",
+     "认准左侧双夹，听筒放右侧"
+    ]
+   },
    "shots": [
     {
      "id": "C-01",
@@ -1058,7 +1124,11 @@ window.STUDIO.push({
      "start": 11,
      "version": 1,
      "story": "C",
-     "revision": "f389a914a1c3f8e70747465af337a4d4c2e41baf3b1a10762163e78d3a5270c5"
+     "study": {
+      "item": "C02-01",
+      "purpose": "看右耳的铅笔位置，红盆不进水棚"
+     },
+     "revision": "6c75a5481df1629d937592c584cfad9450fe4e89a51e727fd6027a59e91e5ed2"
     },
     {
      "id": "C-04",
@@ -1109,7 +1179,11 @@ window.STUDIO.push({
      "start": 25,
      "version": 1,
      "story": "C",
-     "revision": "9a30f0f3ec0f8dd19a8931190405b785667fea6a4b8081ac00b21c7acf76f50f"
+     "study": {
+      "item": "C02-03",
+      "purpose": "侧脸的鼻尖、胡梢和镜腿轮廓"
+     },
+     "revision": "d2fd1eabe7d06a0fd4a38e19560d88d13e8482078f78b1356d893f86c16ed660"
     },
     {
      "id": "C-07",
@@ -1228,7 +1302,11 @@ window.STUDIO.push({
      "start": 58,
      "version": 1,
      "story": "C",
-     "revision": "746371698efa6b87671fca8f00edc3e28d2b1755926b83709f2e137736763d20"
+     "study": {
+      "item": "C01-01",
+      "purpose": "认准左侧双夹，听筒放右侧"
+     },
+     "revision": "36bcbd930107f2c251659e42a6f1b93083f6bdeb0e3a1c117ab2387561c058dd"
     },
     {
      "id": "C-14",
@@ -1350,7 +1428,7 @@ window.STUDIO.push({
      "revision": "6d3a166b93570ad738a65a318aca9f399222c3a656103dc3c43b79e16c326260"
     }
    ],
-   "revision": "ffbf0377534fa9ab667e43a618dfa7649e53ab525de00a4fcfc6d68bb42f1a41"
+   "revision": "5b519c8e5ec013854c3ae4fb441779eaf16d54ab2ff168a2a3c824b7f1d36e19"
   },
   {
    "id": "D",
@@ -1442,6 +1520,28 @@ window.STUDIO.push({
     ],
     "note": "看铜的颜色和两只手的先后。旧合页上的暗斑留在折尺上，父亲给她的是亮的。螺钉要一颗一颗地给。"
    },
+   "studies": {
+    "D-03": [
+     "C03-01",
+     "说少算头发时，眼珠先斜过来"
+    ],
+    "D-04": [
+     "C03-06",
+     "看黄漆和短折尺转轴，量箱时展开六节"
+    ],
+    "D-08": [
+     "C03-03",
+     "摘帽后的发卷在耳后收紧"
+    ],
+    "D-11": [
+     "C03-04",
+     "笑意先退，右颊酒窝还留半秒"
+    ],
+    "D-17": [
+     "C03-02",
+     "看靴口和外套长度，围巾已换到箱上"
+    ]
+   },
    "shots": [
     {
      "id": "D-01",
@@ -1492,7 +1592,11 @@ window.STUDIO.push({
      "start": 12,
      "version": 1,
      "story": "D",
-     "revision": "f8a1576bb85756d4defd01929e13521b9a28058eaa4a6846cb3f02578bd0ce7a"
+     "study": {
+      "item": "C03-01",
+      "purpose": "说少算头发时，眼珠先斜过来"
+     },
+     "revision": "c4eb5c98f2724af03a196f7ad31894c01ccb44497c1d09b6e5fbaabd52145671"
     },
     {
      "id": "D-04",
@@ -1509,7 +1613,11 @@ window.STUDIO.push({
      "start": 17,
      "version": 1,
      "story": "D",
-     "revision": "c3945a7583cb9116c553b72dced07b4a83738d82119cf881f166951722c4f07f"
+     "study": {
+      "item": "C03-06",
+      "purpose": "看黄漆和短折尺转轴，量箱时展开六节"
+     },
+     "revision": "588fd71972eec292e5d156aa5e3c6bc42668a2182481d0732049010418a29718"
     },
     {
      "id": "D-05",
@@ -1577,7 +1685,11 @@ window.STUDIO.push({
      "start": 38,
      "version": 1,
      "story": "D",
-     "revision": "a8cf30b2c5936d176f95db9d302bc8c71225c5879e5c9ae74689a51258a1d58f"
+     "study": {
+      "item": "C03-03",
+      "purpose": "摘帽后的发卷在耳后收紧"
+     },
+     "revision": "521c7716d54452e8fe9706c420db958d5b64577b76ff3674e0d7aa032235821f"
     },
     {
      "id": "D-09",
@@ -1628,7 +1740,11 @@ window.STUDIO.push({
      "start": 52,
      "version": 1,
      "story": "D",
-     "revision": "74adc4d5f18d0e0669443faa410d5a98ca5fc673bc75e571dbb7cd56b11feb8f"
+     "study": {
+      "item": "C03-04",
+      "purpose": "笑意先退，右颊酒窝还留半秒"
+     },
+     "revision": "9e5b4da9ac801af40e7af4d0f77ad38f1e2d5502493d56451fb42315045bfbba"
     },
     {
      "id": "D-12",
@@ -1730,7 +1846,11 @@ window.STUDIO.push({
      "start": 86,
      "version": 1,
      "story": "D",
-     "revision": "8ab3d5af28cb077ae7413b919c14511b73ddc2a2ca0dee80e8d88f81b1570550"
+     "study": {
+      "item": "C03-02",
+      "purpose": "看靴口和外套长度，围巾已换到箱上"
+     },
+     "revision": "53bdb5df5c36318c07006209123066c536807741db8dcf9ef5034ca5b374a63a"
     },
     {
      "id": "D-18",
@@ -1750,7 +1870,7 @@ window.STUDIO.push({
      "revision": "62c59b59bc4bbbfaced7d6816114943e506d510b8491f66f8f2c0485b9946988"
     }
    ],
-   "revision": "23412bba81a22207720f380723844b9910f078f3df88511027e1d6dd2a51c531"
+   "revision": "49b251bd04fb20560ff7e1f1031c5935f7f2ab700f3f498e4f356707ebc5a02b"
   }
  ],
  "images": [
@@ -3105,6 +3225,99 @@ window.STUDIO.push({
    "revision": "ddd22f9b257cf1efa6722133f7c653e6b056eaac0ac4e395aee83e35cd2ffd0a",
    "version": 1,
    "target": "D-10"
+  },
+  {
+   "no": 45,
+   "item": "C03-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:27:08.959785Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. Single HORIZONTAL cinematic close-up capturing an extremely subtle shift in expression, as in a dramatic film held a beat before a cut. Lu Xiaohan, the same adult carpenter from image 1, with her hat removed as in image 2. Use the exact head and features of this woman. Turn the face only a few degrees to screen right; eyes still aimed towards the lower right at someone's feet, chin still. The faint twitch of a dimple on HER RIGHT cheek as if she had a joke ready, but her lips have shut and her eyes are just turning glassy. One lower lid glints. No falling tears, no open mouth, no sobbing. Head left of center, room to look to the right. Short dense tight black curls, strong arched brows with the small break in the outer right brow, mint green earring, flushed tan skin, a hint of plum scarf and moss coat. One cold slanted stripe of light reflected by snow crosses her face below the eyes, muted pink plaster and a soft mint door jamb behind her. Gorgeously restrained tactile gouache and colored pencil on fibrous paper, matched to her portraits. No text, other people, hat or panels.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "originals/C03-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-04-v01.png",
+   "sha256": "db1f38bddb8c081f20608a1975fb4b92c934c588bead2610893d5808b10077af",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2911541,
+   "returned_at": "2026-12-29T04:32:15Z",
+   "verified_at": "2026-12-29T04:32:15.288212Z",
+   "title": "微表情 · 把玩笑咽下去",
+   "observed": "右眉的细缝、浅青耳钉、低垂的目光都与侧脸相连。下眼睑有一线水光，嘴唇压住了，右侧酒窝还没来得及退。可以参看 D-11 刚要屈膝的半秒。",
+   "issue": "发顶被切，鼻梁上的雪光比预想亮。眉梢的断口仍有两道，很近时要合成一道。深梅围巾上两颗星形白点可当织纹。",
+   "revision": "db1f38bddb8c081f20608a1975fb4b92c934c588bead2610893d5808b10077af",
+   "version": 1,
+   "target": "C03-04"
+  },
+  {
+   "no": 46,
+   "item": "C03-05",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:32:24.651127Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: identity-preserve. One lively new action study, a wide 3:2 landscape illustration. The exact 29 year old woman from image 1, proportions and costume from image 2, seen from behind at three quarters as a carpenter. A strong woman bending her knees with a very wide stance, balancing a ONE-PIECE very LONG narrow strip of unpainted wood like a pole as she steps sideways out of a small pale mint door into snow. Strip is as long as her entire height, BOTH hands spaced far apart hold it horizontally, her spine twists and she looks over her shoulder toward us with intent. Frame all of her dark brown laced boots, slush footprints and entire silhouette. Preserve the cropped cranberry knit cap over dark tight curls, pale mint ear stud, plum scarf, faded dark moss quilted work coat, roomy cinnamon work trousers. The door catches a streak of warm light. Very simple planes of shell-pink limewash, blue reflected snow and her moving shadow for background. Use her reference's broken dry opaque paint and precise dark colored pencil on toothy paper. No other people, no box, no type or diagrams. Standalone movement test, one instant of balance.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "originals/C03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-05-v01.png",
+   "sha256": "3579f0e3ecdf792a6ea7314b2a0d1cc0e519c83a6c0de0c7f742c61ee161de5d",
+   "format": "PNG",
+   "width": 1536,
+   "height": 1024,
+   "mode": "RGB",
+   "bytes": 3116374,
+   "returned_at": "2026-12-29T04:33:46Z",
+   "verified_at": "2026-12-29T04:33:46.612847Z",
+   "title": "背面动作 · 侧身出门",
+   "observed": "莓红帽下有一圈逆光卷发，透出青耳钉和右侧酒窝。绗缝随拧身一道道堆起，背后没有折尺。前后两脚分别陷进雪里，长木条的方向交代了门口有多窄。",
+   "issue": "步幅比真实搬运大，肩胯反拧得像在舞木棍，木条也略过长。仅取雪地换重心和棉衣背褶，D-17 出门仍是父女抬箱。",
+   "revision": "3579f0e3ecdf792a6ea7314b2a0d1cc0e519c83a6c0de0c7f742c61ee161de5d",
+   "version": 1,
+   "target": "C03-05"
+  },
+  {
+   "no": 47,
+   "item": "C03-06",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:34:00.971362Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single tactile character prop study. Use images 1 & 2 for exact colors, brushwork, fabrics and the timber toolbox. A close horizontal 4:3 painting looking down along the grain of a well-used honey pine toolbox lid. On it, her YELLOW WOODEN FOLDING CARPENTER'S RULE, several narrow flat bands nested together at the far end, one extended halfway to a RIGHT ANGLE. Small evenly spaced black measurement tick marks along each wooden segment and a round, worn brass pivot at the bend. In the foreground, the thumb and index finger of her strong, warm tan right hand from a moss green quilted cuff are opening the top stick. A sliver of the dark leather handle and a dull brass catch on the box. A lustrous stripe of low winter sun on the thickness of each layer, blue reflected snow in shadow. Rich textured hand-painted gouache and colored pencil on paper, restrained color palette. No printed text or logo, no readable numerals, no tape measure, no pencils, no other figures, no face, no extra ruler.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "originals/C03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-06-v01.png",
+   "sha256": "6b249ed70d867b0a6617e21506c7c6d77d1f19ebda7c6aef25c33648ca46aae4",
+   "format": "PNG",
+   "width": 1448,
+   "height": 1086,
+   "mode": "RGB",
+   "bytes": 3287225,
+   "returned_at": "2026-12-29T04:35:37Z",
+   "verified_at": "2026-12-29T04:35:37.876410Z",
+   "title": "道具 · 黄木折尺",
+   "observed": "黑色短刻痕、黄漆掉角、圆铜轴与箱盖上皮提手的蜡线看得很清楚。旧尺和松木色不同，戴着梅色毛衫袖口的手只捏最上边一节。",
+   "issue": "近处两片和后方尺叠的连接关系不清，刻痕不等距。按六节连续铆接的实物排，完全展开再量，不能按此画面读数。",
+   "revision": "6b249ed70d867b0a6617e21506c7c6d77d1f19ebda7c6aef25c33648ca46aae4",
+   "version": 1,
+   "target": "C03-06"
   }
  ],
  "clock": {
@@ -3116,19 +3329,19 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 45,
+ "requests": 48,
  "limit": 100,
  "pending": [
   {
-   "no": 45,
-   "item": "C03-04",
+   "no": 48,
+   "item": "C03-07",
    "attempt": 1,
-   "called_at": "2026-12-29T04:27:08.959785Z",
+   "called_at": "2026-12-29T04:35:46.612040Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: identity-preserve. Single HORIZONTAL cinematic close-up capturing an extremely subtle shift in expression, as in a dramatic film held a beat before a cut. Lu Xiaohan, the same adult carpenter from image 1, with her hat removed as in image 2. Use the exact head and features of this woman. Turn the face only a few degrees to screen right; eyes still aimed towards the lower right at someone's feet, chin still. The faint twitch of a dimple on HER RIGHT cheek as if she had a joke ready, but her lips have shut and her eyes are just turning glassy. One lower lid glints. No falling tears, no open mouth, no sobbing. Head left of center, room to look to the right. Short dense tight black curls, strong arched brows with the small break in the outer right brow, mint green earring, flushed tan skin, a hint of plum scarf and moss coat. One cold slanted stripe of light reflected by snow crosses her face below the eyes, muted pink plaster and a soft mint door jamb behind her. Gorgeously restrained tactile gouache and colored pencil on fibrous paper, matched to her portraits. No text, other people, hat or panels.",
+   "prompt": "Use case: identity-preserve. One upright 3:4 full seated figure study, a quiet off-duty costume option for the identical 29 year old Chinese female carpenter in image 1, her uncovered tight curls as in image 2. Short springy black curls, strong broad jaw, tiny split in right eyebrow, small pale mint ear stud each side, dimpling with an unguarded crooked grin. No hat or scarf. A new deep mulberry wool sweater with sleeves pushed back and oatmeal darned elbows, mustard-brown canvas work trousers lightly coated with fine shavings, cream wool socks. Sit her loosely on the end of a low weathered pine carpentry bench, one leg drawn up, one foot dangling, one loose curl of wood shaving hooked around her right index finger held near eye level as she tries to see through its spiral. The familiar worn yellow folding wooden measure closed on the bench to one side. Soft warm indirect winter light across the workroom, quiet pools of cool shadow on plaster. Intimate mature narrative gouache realism, layered strokes and pencil on cold-press paper like the references. No other people, no lettering, one single moment, no grid.",
    "refs": [
     "originals/C03-01-v01.png",
     "originals/C03-03-v01.png"

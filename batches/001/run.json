@@ -1103,7 +1103,7 @@
       "item": "C03-04",
       "attempt": 1,
       "called_at": "2026-12-29T04:27:08.959785Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -1113,11 +1113,86 @@
         "originals/C03-03-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/C03-04-v01.png",
+      "sha256": "db1f38bddb8c081f20608a1975fb4b92c934c588bead2610893d5808b10077af",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2911541,
+      "returned_at": "2026-12-29T04:32:15Z",
+      "verified_at": "2026-12-29T04:32:15.288212Z"
+    },
+    {
+      "no": 46,
+      "item": "C03-05",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:32:24.651127Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. One lively new action study, a wide 3:2 landscape illustration. The exact 29 year old woman from image 1, proportions and costume from image 2, seen from behind at three quarters as a carpenter. A strong woman bending her knees with a very wide stance, balancing a ONE-PIECE very LONG narrow strip of unpainted wood like a pole as she steps sideways out of a small pale mint door into snow. Strip is as long as her entire height, BOTH hands spaced far apart hold it horizontally, her spine twists and she looks over her shoulder toward us with intent. Frame all of her dark brown laced boots, slush footprints and entire silhouette. Preserve the cropped cranberry knit cap over dark tight curls, pale mint ear stud, plum scarf, faded dark moss quilted work coat, roomy cinnamon work trousers. The door catches a streak of warm light. Very simple planes of shell-pink limewash, blue reflected snow and her moving shadow for background. Use her reference's broken dry opaque paint and precise dark colored pencil on toothy paper. No other people, no box, no type or diagrams. Standalone movement test, one instant of balance.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "originals/C03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-05-v01.png",
+      "sha256": "3579f0e3ecdf792a6ea7314b2a0d1cc0e519c83a6c0de0c7f742c61ee161de5d",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 3116374,
+      "returned_at": "2026-12-29T04:33:46Z",
+      "verified_at": "2026-12-29T04:33:46.612847Z"
+    },
+    {
+      "no": 47,
+      "item": "C03-06",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:34:00.971362Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single tactile character prop study. Use images 1 & 2 for exact colors, brushwork, fabrics and the timber toolbox. A close horizontal 4:3 painting looking down along the grain of a well-used honey pine toolbox lid. On it, her YELLOW WOODEN FOLDING CARPENTER'S RULE, several narrow flat bands nested together at the far end, one extended halfway to a RIGHT ANGLE. Small evenly spaced black measurement tick marks along each wooden segment and a round, worn brass pivot at the bend. In the foreground, the thumb and index finger of her strong, warm tan right hand from a moss green quilted cuff are opening the top stick. A sliver of the dark leather handle and a dull brass catch on the box. A lustrous stripe of low winter sun on the thickness of each layer, blue reflected snow in shadow. Rich textured hand-painted gouache and colored pencil on paper, restrained color palette. No printed text or logo, no readable numerals, no tape measure, no pencils, no other figures, no face, no extra ruler.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "originals/C03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-06-v01.png",
+      "sha256": "6b249ed70d867b0a6617e21506c7c6d77d1f19ebda7c6aef25c33648ca46aae4",
+      "format": "PNG",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "bytes": 3287225,
+      "returned_at": "2026-12-29T04:35:37Z",
+      "verified_at": "2026-12-29T04:35:37.876410Z"
+    },
+    {
+      "no": 48,
+      "item": "C03-07",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:35:46.612040Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. One upright 3:4 full seated figure study, a quiet off-duty costume option for the identical 29 year old Chinese female carpenter in image 1, her uncovered tight curls as in image 2. Short springy black curls, strong broad jaw, tiny split in right eyebrow, small pale mint ear stud each side, dimpling with an unguarded crooked grin. No hat or scarf. A new deep mulberry wool sweater with sleeves pushed back and oatmeal darned elbows, mustard-brown canvas work trousers lightly coated with fine shavings, cream wool socks. Sit her loosely on the end of a low weathered pine carpentry bench, one leg drawn up, one foot dangling, one loose curl of wood shaving hooked around her right index finger held near eye level as she tries to see through its spiral. The familiar worn yellow folding wooden measure closed on the bench to one side. Soft warm indirect winter light across the workroom, quiet pools of cool shadow on plaster. Intimate mature narrative gouache realism, layered strokes and pencil on cold-press paper like the references. No other people, no lettering, one single moment, no grid.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "originals/C03-03-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "C03-04",
+  "current": "C03-07",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1162,17 +1237,20 @@
     "D-14",
     "D-18",
     "D-16",
-    "D-10"
+    "D-10",
+    "C03-04",
+    "C03-05",
+    "C03-06"
   ],
   "state": "ACTIVE",
-  "count": 45,
+  "count": 48,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:27:28.399790Z",
+  "last_check": "2026-12-29T04:36:04.832486Z",
   "unresolved": [
-    45
+    48
   ],
   "blocked": [
-    "C03-04"
+    "C03-07"
   ],
   "queue": [
     "C01-07",
@@ -1181,9 +1259,6 @@
     "A-01_r2",
     "A-04_r2",
     "A-16_r2",
-    "C03-05",
-    "C03-06",
-    "C03-07",
     "D-12_r2",
     "D-01_r2"
   ],
@@ -1214,7 +1289,10 @@
     "三位人物定妆与小传",
     "四个完整故事与 74 镜脚本，核对 380 秒",
     "前三案 22 个镜号关键帧与逐张观察",
-    "隔离测试验证审阅持久化、归档、恢复和模拟超时"
+    "隔离测试验证审阅持久化、归档、恢复和模拟超时",
+    "A/B/C/D 四案共 29 个独立关键镜号，建立、选择与后果均有图",
+    "三人各有定妆、全身、侧脸、表情、动作与道具六张原图",
+    "首页、逐镜与两镜对照在断网环境通过 Chrome 核验"
   ],
   "plan": {
     "C01-01": {
