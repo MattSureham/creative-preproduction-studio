@@ -253,6 +253,24 @@ def check_pins(browser, root, d):
     assert abs(point["y"] - pic["height"] / 2 + 1) <= 3
     assert old["item"] == "B1-01" and old["sha256"] == by["B1-01"]["sha256"]
     reviewed_versions(d, report)
+    from feedback import export
+
+    excerpt = export(d, report, root)
+    assert export(d, report, root) == excerpt
+    panel, previous = read_json(excerpt)["pending"]
+    assert panel["pin"] == point and panel["original"]["item"] == "B1-01_r2"
+    assert panel["original"]["selectedFor"] == "B1-01"
+    assert panel["continuity"]["previous"] is None and panel["continuity"]["next"]["id"] == "B1-02"
+    assert previous["pin"] == old and previous["original"]["alternate"]
+    assert previous["original"]["selectedFor"] is None
+    assert previous["continuity"]["selected"]["item"] == "B1-01_r2"
+    assert "B1-01_r2" in previous["directlyUsedBy"]
+    excerpt.write_text("QA · 不得覆盖")
+    try:
+        export(d, report, root)
+        raise AssertionError("意见文件发生覆盖")
+    except ValueError:
+        assert excerpt.read_text() == "QA · 不得覆盖"
     assert not errors, errors
     p.context.close()
     p, errors = start(browser, uri + "shelf", 320)
@@ -486,6 +504,20 @@ def exercise(browser, root):
     p.context.close()
     log = read_json(report)
     assert len(log["events"]) == 7
+    from feedback import extract
+
+    feedback = extract(d, report)
+    assert [x["id"] for x in feedback["pending"]] == ["B1-01"]
+    assert [x["id"] for x in feedback["rejected"]] == ["B1"]
+    assert feedback["otherVersions"] == []
+    past = root / "prior.json"
+    edited = dict(log["events"][1], at="2030-01-01T12:00:00Z", note="")
+    previous = dict(edited, uid=edited["uid"] + "-previous", note="不应用到新版")
+    write(past, dict(log, events=log["events"] + [edited, previous]))
+    changed = extract(d, past)
+    assert changed["pending"] == []
+    assert changed["otherVersions"] == [previous["uid"]]
+    assert "不应用到新版" not in str(changed) and "指定参考" not in str(changed)
     manifest = read_json(canonical_manifest(d, report, root))
     assert [i["content"]["id"] for i in manifest["canonicalFacts"]] == ["F1"]
     assert [i["content"]["item"] for i in manifest["canonicalAssets"]] == ["A1-01"]

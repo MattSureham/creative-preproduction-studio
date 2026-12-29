@@ -79,6 +79,9 @@ def parser():
     q = add("handoff", "生成单集图文分镜、镜头表、节奏字幕和引用清单")
     q.add_argument("episode")
     q.add_argument("--media", action="store_true", help="带入入选画格及其上游实际参考原件")
+    add("feedback", "提取当前待审意见及拒绝记录，核对原图和相邻画格").add_argument(
+        "review", type=Path
+    )
     add("canon", "从人工审阅单提取明确指定的正式设定和资产").add_argument("review", type=Path)
     add("archive", "仅按人工导出审阅单打包已归档版本及引用").add_argument("review", type=Path)
     return p
@@ -204,6 +207,10 @@ def main(argv=None):
         from handoff import handoff
 
         print(handoff(folder, a.episode, a.media).relative_to(ROOT))
+    elif a.cmd == "feedback":
+        import feedback
+
+        print(feedback.export(folder, a.review).relative_to(ROOT))
     elif a.cmd == "canon":
         print(canonical_manifest(folder, a.review).relative_to(ROOT))
     elif a.cmd == "archive":
