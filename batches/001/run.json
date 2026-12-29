@@ -1027,7 +1027,7 @@
       "item": "D-18",
       "attempt": 1,
       "called_at": "2026-12-29T04:23:38.175030Z",
-      "status": "unknown",
+      "status": "success",
       "tool": "image_gen__imagegen",
       "model": "unknown",
       "seed": "unknown",
@@ -1038,11 +1038,86 @@
         "originals/D-14-v01.png"
       ],
       "transparent_background": false,
+      "file": "originals/D-18-v01.png",
+      "sha256": "d22304895a5730f4d7378d156bc59ab6ab90a36a4d005a9341f4bb526e93b87d",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 2674969,
+      "returned_at": "2026-12-29T04:24:42Z",
+      "verified_at": "2026-12-29T04:24:42.855851Z"
+    },
+    {
+      "no": 43,
+      "item": "D-16",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:24:49.390808Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. One wide landscape 16:9 quiet film still, gouache and colored pencil on rough paper. Oblique bird's-eye close-up of the ENTIRE now OPEN, long horizontal honey pine toolbox of image 3 sitting on bare pale floorboards in winter daylight, its separated lid set on the floor behind it. It's just long enough for the one thing saved from the house. Neatly INSIDE the box is the old narrow unpainted height stick from image 1 cut in TWO EQUAL LENGTHS and folded double, face outward. It is like a giant closed wooden two-fold rule. TWO perfectly long straight slim wooden layers lie flat ON TOP OF EACH OTHER, exactly fitting end-to-end inside the box. Near the left end of the TOP layer are small horizontal red and blue hand-drawn hashmarks at right angles to its length. At the right end see the rolled knuckle of the one old oxidized brass hinge from image 2 now joining the layers, concealed between them. A small folded yellow carpenter's rule lies lengthwise NEXT TO the two-layer stick for scale, it's about one quarter of its length. At the bottom left a hint of a hand in a moss quilted sleeve about to draw a soft dark plum knitted scarf under the box to tie the lid back on. Light falling at a low angle so every centimeter of wood has texture, restrained composition and warm pathos. No numbers, no letters, no faces, no unrelated objects, no right-angle bend or yardstick emerging out of the box.",
+      "refs": [
+        "originals/D-06-v01.png",
+        "originals/D-14-v01.png",
+        "originals/C03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-16-v01.png",
+      "sha256": "011027fadc4732e1d2ac0fccc86578c976608850be47a5644f54a7402d3cc2aa",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3089000,
+      "returned_at": "2026-12-29T04:25:32Z",
+      "verified_at": "2026-12-29T04:25:32.359920Z"
+    },
+    {
+      "no": 44,
+      "item": "D-10",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:25:52.396697Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A single wide horizontal 16:9 insert from a gentle family film, floor-level closeup of SOCKED FEET and a tiny wooden shim on pale worn floorboards in this same empty winter apartment. Camera an inch from the floor looking along the boards, only below the ankle. On the left side of frame a woman's cream wool sock on her foot under a rolled cinnamon brown trouser leg, big toe just catching the thin end of ONE small flat pale wedge of pine wood lying on the floor. On the RIGHT, the raised grey wool socked HEEL of an elderly man under charcoal trousers, suspended an inch off the floor having just flicked this scrap of wood BACK toward her. His toes point away to the right. A few pale wood shavings, a thin shaft of sunlight and blue shadows, an out-of-focus hint of flaking mint door trim at the back. Tactile knits, wood grain and ordinary scuffs, detailed dark pencil cross hatching and layered gouache on grainy paper as in the reference. Warm pink winter sunlight and cold blue bounce from snow. No faces, NO shoes, no bare skin, no hands, no extra props, no text or symbols.",
+      "refs": [
+        "originals/D-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D-10-v01.png",
+      "sha256": "ddd22f9b257cf1efa6722133f7c653e6b056eaac0ac4e395aee83e35cd2ffd0a",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "bytes": 3122378,
+      "returned_at": "2026-12-29T04:27:02Z",
+      "verified_at": "2026-12-29T04:27:02.468323Z"
+    },
+    {
+      "no": 45,
+      "item": "C03-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T04:27:08.959785Z",
+      "status": "unknown",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: identity-preserve. Single HORIZONTAL cinematic close-up capturing an extremely subtle shift in expression, as in a dramatic film held a beat before a cut. Lu Xiaohan, the same adult carpenter from image 1, with her hat removed as in image 2. Use the exact head and features of this woman. Turn the face only a few degrees to screen right; eyes still aimed towards the lower right at someone's feet, chin still. The faint twitch of a dimple on HER RIGHT cheek as if she had a joke ready, but her lips have shut and her eyes are just turning glassy. One lower lid glints. No falling tears, no open mouth, no sobbing. Head left of center, room to look to the right. Short dense tight black curls, strong arched brows with the small break in the outer right brow, mint green earring, flushed tan skin, a hint of plum scarf and moss coat. One cold slanted stripe of light reflected by snow crosses her face below the eyes, muted pink plaster and a soft mint door jamb behind her. Gorgeously restrained tactile gouache and colored pencil on fibrous paper, matched to her portraits. No text, other people, hat or panels.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "originals/C03-03-v01.png"
+      ],
+      "transparent_background": false,
       "file": "unknown",
       "sha256": "unknown"
     }
   ],
-  "current": "D-18",
+  "current": "C03-04",
   "completed": [
     "C01-01",
     "C02-01",
@@ -1084,17 +1159,20 @@
     "C03-03",
     "D-12",
     "D-06",
-    "D-14"
+    "D-14",
+    "D-18",
+    "D-16",
+    "D-10"
   ],
   "state": "ACTIVE",
-  "count": 42,
+  "count": 45,
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T04:24:06.130248Z",
+  "last_check": "2026-12-29T04:27:28.399790Z",
   "unresolved": [
-    42
+    45
   ],
   "blocked": [
-    "D-18"
+    "C03-04"
   ],
   "queue": [
     "C01-07",
@@ -1103,12 +1181,9 @@
     "A-01_r2",
     "A-04_r2",
     "A-16_r2",
-    "C03-04",
     "C03-05",
     "C03-06",
     "C03-07",
-    "D-10",
-    "D-16",
     "D-12_r2",
     "D-01_r2"
   ],

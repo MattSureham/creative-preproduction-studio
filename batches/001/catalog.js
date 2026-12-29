@@ -1397,7 +1397,7 @@ window.STUDIO.push({
    "money": "D-10 先看见两双脚踩在同一块地板上。到 D-12 不再切特写。父女各站窄木条一侧，小寒已经摘了帽子。车窗的横影从两个人头顶扫过，这一瞬，谁也没有勇气先转头看谁。",
    "silent": "第一镜看女儿垫布护箱，后来她亲自把箱盖拆了。父亲在末镜拿出新合页，事先准备过的默契比一句道歉更容易看见。",
    "continuity": [
-    "北埠为平行篇。陆满潮是小寒的父亲，在旧家收拾拟音行头。门柱固定居中、女儿左、父亲右，院车在右。量身时关门，出门再打开。先退掉木条上、下两个固定螺钉，沿原方向揭起，红线始终左，蓝线始终右。",
+    "北埠为平行篇。陆满潮是小寒的父亲，在旧家收拾拟音行头。门柱固定居中、女儿左、父亲右，院车在右。D-11 末关门，出门再打开。先退掉木条上、下两个固定螺钉，沿原方向揭起，红线始终左，蓝线始终右。",
     "小寒苔绿工装与莓红帽，量身高前摘帽，收箱时戴回。父亲上身为青衫围裙，出门才套棉袄。两人进屋穿袜量，鞋留在门边，室外重新穿好。",
     "窄条左红线由低到高，十七岁后中断。右蓝线由高到低，旧照两人差两公分，今年逆转两公分。红线用红木蜡笔，蓝线用蓝芯黄杆铅笔。",
     "两片各九十厘米，合页只钉在无刻痕的背面。旧件发暗，备用件黄亮。蝶形件有四孔，门柱上退下的两颗短钉和旧箱的两颗一起钉上新尺。另两颗旧钉留给箱子，所以修箱还缺两颗。箱盖失去固定后以梅色围巾绑两圈，末镜新件没装上。"
@@ -1498,18 +1498,18 @@ window.STUDIO.push({
      "id": "D-04",
      "sec": 5,
      "scale": "特写",
-     "camera": "50mm 俯拍沿箱内长边小移",
-     "where": "黄折尺展开贴九十二厘米内壁，木条还钉在框上",
-     "action": "她伸开两截尺比了一下箱子，啪地合上一半。陆在木条腰上划斜线",
+     "camera": "50mm 俯拍沿箱内长边小移，跟尺端摇向门框",
+     "where": "开箱俯见整只工具内托。箱内净长九十二厘米，木条还固定在框上",
+     "action": "她把工具连内托端出去，展开折尺贴箱底，啪地合上一半。陆在木条腰上划斜线",
      "sound": "陆“锯这儿。带小的那半截就行。”",
      "light": "日光从冷转淡橙",
      "cut": "尺的折点匹配斜线",
-     "match": "标记在九十厘米，错开两列刻度",
+     "match": "标记在九十厘米，错开两列刻度。内托预备随工具包另装",
      "number": 4,
      "start": 17,
      "version": 1,
      "story": "D",
-     "revision": "fad192060b6974749963af62063570e52dad4eeb855a02a72c6148ee92ac7d5d"
+     "revision": "c3945a7583cb9116c553b72dced07b4a83738d82119cf881f166951722c4f07f"
     },
     {
      "id": "D-05",
@@ -1568,16 +1568,16 @@ window.STUDIO.push({
      "scale": "双人中景",
      "camera": "45mm 中轴小幅推进",
      "where": "父在右背贴门框，小寒左侧解帽",
-     "action": "她摘帽搁在箱盖，紧卷发弹起。父亲合上门，推高圆眼镜，抻直衣领",
+     "action": "她摘帽搁在箱盖，紧卷发弹起。父亲站到门边，推高圆眼镜，抻直衣领",
      "sound": "小寒“顺手再来一次。”陆“行。”",
      "light": "粉墙暖光照颊，框边青绿",
      "cut": "眼神引到地面",
-     "match": "门扇内侧刷成墙面同色。脱帽，围巾、折尺、耳钉保留",
+     "match": "门仍开着。脱帽，围巾、折尺、耳钉保留",
      "number": 8,
      "start": 38,
      "version": 1,
      "story": "D",
-     "revision": "bf77068ba1285ee60e3099bb8398c58af9165afde647f2900e1096793cc0baf9"
+     "revision": "a8cf30b2c5936d176f95db9d302bc8c71225c5879e5c9ae74689a51258a1d58f"
     },
     {
      "id": "D-09",
@@ -1620,15 +1620,15 @@ window.STUDIO.push({
      "camera": "85mm 面部平视，极轻推",
      "where": "小寒在左，视线从右下地面抬到右方父亲",
      "action": "眉梢先扬一下，忍住笑，又马上压回去。她想屈膝，被他用尺碰了碰膝盖",
-     "sound": "陆“你也站好。”黄尺片合起一声",
+     "sound": "陆“你也站好。”门合上，黄尺啪地打开",
      "light": "右脸酒窝在侧光里一闪",
-     "cut": "合尺声带入双人镜",
-     "match": "父亲右手握着她的黄尺，帽仍在箱上",
+     "cut": "她向左转身，开尺声带入双人镜",
+     "match": "父亲持黄尺，门内侧与墙同色，帽在箱上",
      "number": 11,
      "start": 52,
      "version": 1,
      "story": "D",
-     "revision": "1b28430e49c91ee3f92deb755778127f6e86824b8ebb5a921252b4b7ca5d30fb"
+     "revision": "74adc4d5f18d0e0669443faa410d5a98ca5fc673bc75e571dbb7cd56b11feb8f"
     },
     {
      "id": "D-12",
@@ -1750,7 +1750,7 @@ window.STUDIO.push({
      "revision": "62c59b59bc4bbbfaced7d6816114943e506d510b8491f66f8f2c0485b9946988"
     }
    ],
-   "revision": "ab31512d5ea4429bdc6ed7939ba6b2b4b3075fb35a26feb0650c1c15f3e044c7"
+   "revision": "23412bba81a22207720f380723844b9910f078f3df88511027e1d6dd2a51c531"
   }
  ],
  "images": [
@@ -3011,6 +3011,100 @@ window.STUDIO.push({
    "revision": "9cd672584a7482d32a1419c8e3754094f4d907eaf75528f91686a37b248b78c7",
    "version": 1,
    "target": "D-14"
+  },
+  {
+   "no": 42,
+   "item": "D-18",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:23:38.175030Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A single WIDE 16:9 cinematic close-up, the last beat of an original quiet winter drama. Inside the back seat of an old moving truck in motion, focus on TWO HANDS foreground. From screen LEFT the open, upward-facing palm of the 29 year old woman in reference 1 extends from her faded moss quilted work sleeve. Resting on her palm is a single small beautiful BRAND NEW gleaming golden brass butterfly cabinet hinge, a polished pristine replacement of the little worn hinge from reference 3, and ONE loose tiny gold slotted screw. At screen RIGHT, an older man's weathered right hand, broad tan fingertips, emerging from a thick navy winter jacket cuff, gingerly places a SECOND small loose screw next to the hinge in her hand. The human gesture and glint of new metal tell the whole story. In the soft out-of-focus background at the top of frame just a hint of the daughter's smiling cheek with dimple on the left (tight dark curls under cranberry knit cap, NO SCARF), and the father's white moustache and dark navy padded jacket collar on the right, faces mostly out of frame. An impression of horizontal pink and icy blue winter snowfields passing outside, golden bar of street light on their hands. Preserve the original design and hand painted gouache realism of these two adults from images 1 and 2. Tangible pencil hatch and dry brush texture. No additional hands, extra screws or objects, no text, panels or diagrams.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "originals/C02-01-v01.png",
+    "originals/D-14-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-18-v01.png",
+   "sha256": "d22304895a5730f4d7378d156bc59ab6ab90a36a4d005a9341f4bb526e93b87d",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 2674969,
+   "returned_at": "2026-12-29T04:24:42Z",
+   "verified_at": "2026-12-29T04:24:42.855851Z",
+   "title": "补齐 · 最后一颗螺钉",
+   "observed": "新件仍是四孔蝶形，旧铜变亮铜。一颗已躺在掌心，父亲捏着第二颗。小寒重新戴帽、解去围巾，右侧酒窝、耳钉和父亲的白胡都留在画内。",
+   "issue": "新合页轴节比旧件稍密，掌上的螺钉稍短。安排为同孔距的新配件，旧钉用在箱体那一侧。窗外已是田野，门框退场的动作放在本镜开头。",
+   "revision": "d22304895a5730f4d7378d156bc59ab6ab90a36a4d005a9341f4bb526e93b87d",
+   "version": 1,
+   "target": "D-18"
+  },
+  {
+   "no": 43,
+   "item": "D-16",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:24:49.390808Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. One wide landscape 16:9 quiet film still, gouache and colored pencil on rough paper. Oblique bird's-eye close-up of the ENTIRE now OPEN, long horizontal honey pine toolbox of image 3 sitting on bare pale floorboards in winter daylight, its separated lid set on the floor behind it. It's just long enough for the one thing saved from the house. Neatly INSIDE the box is the old narrow unpainted height stick from image 1 cut in TWO EQUAL LENGTHS and folded double, face outward. It is like a giant closed wooden two-fold rule. TWO perfectly long straight slim wooden layers lie flat ON TOP OF EACH OTHER, exactly fitting end-to-end inside the box. Near the left end of the TOP layer are small horizontal red and blue hand-drawn hashmarks at right angles to its length. At the right end see the rolled knuckle of the one old oxidized brass hinge from image 2 now joining the layers, concealed between them. A small folded yellow carpenter's rule lies lengthwise NEXT TO the two-layer stick for scale, it's about one quarter of its length. At the bottom left a hint of a hand in a moss quilted sleeve about to draw a soft dark plum knitted scarf under the box to tie the lid back on. Light falling at a low angle so every centimeter of wood has texture, restrained composition and warm pathos. No numbers, no letters, no faces, no unrelated objects, no right-angle bend or yardstick emerging out of the box.",
+   "refs": [
+    "originals/D-06-v01.png",
+    "originals/D-14-v01.png",
+    "originals/C03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-16-v01.png",
+   "sha256": "011027fadc4732e1d2ac0fccc86578c976608850be47a5644f54a7402d3cc2aa",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3089000,
+   "returned_at": "2026-12-29T04:25:32Z",
+   "verified_at": "2026-12-29T04:25:32.359920Z",
+   "title": "收箱 · 两把折尺",
+   "observed": "大木条折成等长两层，轴头在右，最上面一笔红恰好接住最低的蓝。小黄尺在旁边，皮提手、双锁扣、榫头和完全取下的箱盖都很清楚。梅色围巾从左下进入。",
+   "issue": "蓝色短线少了一道，木条左端也多出一个像螺钉的圆点。刻痕数按 D-06，拆钉后只留旧孔。箱内过空，其他工具需在开箱时先清出。",
+   "revision": "011027fadc4732e1d2ac0fccc86578c976608850be47a5644f54a7402d3cc2aa",
+   "version": 1,
+   "target": "D-16"
+  },
+  {
+   "no": 44,
+   "item": "D-10",
+   "attempt": 1,
+   "called_at": "2026-12-29T04:25:52.396697Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A single wide horizontal 16:9 insert from a gentle family film, floor-level closeup of SOCKED FEET and a tiny wooden shim on pale worn floorboards in this same empty winter apartment. Camera an inch from the floor looking along the boards, only below the ankle. On the left side of frame a woman's cream wool sock on her foot under a rolled cinnamon brown trouser leg, big toe just catching the thin end of ONE small flat pale wedge of pine wood lying on the floor. On the RIGHT, the raised grey wool socked HEEL of an elderly man under charcoal trousers, suspended an inch off the floor having just flicked this scrap of wood BACK toward her. His toes point away to the right. A few pale wood shavings, a thin shaft of sunlight and blue shadows, an out-of-focus hint of flaking mint door trim at the back. Tactile knits, wood grain and ordinary scuffs, detailed dark pencil cross hatching and layered gouache on grainy paper as in the reference. Warm pink winter sunlight and cold blue bounce from snow. No faces, NO shoes, no bare skin, no hands, no extra props, no text or symbols.",
+   "refs": [
+    "originals/D-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/D-10-v01.png",
+   "sha256": "ddd22f9b257cf1efa6722133f7c653e6b056eaac0ac4e395aee83e35cd2ffd0a",
+   "format": "PNG",
+   "width": 1672,
+   "height": 941,
+   "mode": "RGB",
+   "bytes": 3122378,
+   "returned_at": "2026-12-29T04:27:02Z",
+   "verified_at": "2026-12-29T04:27:02.468323Z",
+   "title": "作弊 · 退回来的垫脚木",
+   "observed": "左边褐裤与米白袜、右边灰裤与深灰袜一眼分开。灰脚跟还悬着，木楔已经滑到小寒袜尖。大块空地让踢回去的方向非常清楚。",
+   "issue": "两只脚尖都朝右。这是站直前的动作，小寒还需向左转身。门后仍见亮雪，关门声顺延到 11 末。灰袜体积偏大，不按图量比例。",
+   "revision": "ddd22f9b257cf1efa6722133f7c653e6b056eaac0ac4e395aee83e35cd2ffd0a",
+   "version": 1,
+   "target": "D-10"
   }
  ],
  "clock": {
@@ -3022,23 +3116,22 @@ window.STUDIO.push({
   "hard": "2026-12-29T07:50:56Z"
  },
  "state": "ACTIVE",
- "requests": 42,
+ "requests": 45,
  "limit": 100,
  "pending": [
   {
-   "no": 42,
-   "item": "D-18",
+   "no": 45,
+   "item": "C03-04",
    "attempt": 1,
-   "called_at": "2026-12-29T04:23:38.175030Z",
+   "called_at": "2026-12-29T04:27:08.959785Z",
    "status": "unknown",
    "tool": "image_gen__imagegen",
    "model": "unknown",
    "seed": "unknown",
-   "prompt": "Use case: illustration-story. A single WIDE 16:9 cinematic close-up, the last beat of an original quiet winter drama. Inside the back seat of an old moving truck in motion, focus on TWO HANDS foreground. From screen LEFT the open, upward-facing palm of the 29 year old woman in reference 1 extends from her faded moss quilted work sleeve. Resting on her palm is a single small beautiful BRAND NEW gleaming golden brass butterfly cabinet hinge, a polished pristine replacement of the little worn hinge from reference 3, and ONE loose tiny gold slotted screw. At screen RIGHT, an older man's weathered right hand, broad tan fingertips, emerging from a thick navy winter jacket cuff, gingerly places a SECOND small loose screw next to the hinge in her hand. The human gesture and glint of new metal tell the whole story. In the soft out-of-focus background at the top of frame just a hint of the daughter's smiling cheek with dimple on the left (tight dark curls under cranberry knit cap, NO SCARF), and the father's white moustache and dark navy padded jacket collar on the right, faces mostly out of frame. An impression of horizontal pink and icy blue winter snowfields passing outside, golden bar of street light on their hands. Preserve the original design and hand painted gouache realism of these two adults from images 1 and 2. Tangible pencil hatch and dry brush texture. No additional hands, extra screws or objects, no text, panels or diagrams.",
+   "prompt": "Use case: identity-preserve. Single HORIZONTAL cinematic close-up capturing an extremely subtle shift in expression, as in a dramatic film held a beat before a cut. Lu Xiaohan, the same adult carpenter from image 1, with her hat removed as in image 2. Use the exact head and features of this woman. Turn the face only a few degrees to screen right; eyes still aimed towards the lower right at someone's feet, chin still. The faint twitch of a dimple on HER RIGHT cheek as if she had a joke ready, but her lips have shut and her eyes are just turning glassy. One lower lid glints. No falling tears, no open mouth, no sobbing. Head left of center, room to look to the right. Short dense tight black curls, strong arched brows with the small break in the outer right brow, mint green earring, flushed tan skin, a hint of plum scarf and moss coat. One cold slanted stripe of light reflected by snow crosses her face below the eyes, muted pink plaster and a soft mint door jamb behind her. Gorgeously restrained tactile gouache and colored pencil on fibrous paper, matched to her portraits. No text, other people, hat or panels.",
    "refs": [
     "originals/C03-01-v01.png",
-    "originals/C02-01-v01.png",
-    "originals/D-14-v01.png"
+    "originals/C03-03-v01.png"
    ],
    "transparent_background": false,
    "file": "unknown",
