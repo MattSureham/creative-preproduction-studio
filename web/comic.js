@@ -150,7 +150,7 @@ function picker(path,id){
       return `<p><b>${esc(l.kind==='拟声'?'音效':name+(l.kind==='独白'?' · 心声':''))}</b>${esc(l.text)}</p>`;
     }).join('')||(!layer?'<i>无台词</i>':'')}</div>`;
   }
-  let lettering=true;
+  let lettering=true, fitted=true;
   function cell(t) {
     const i=frame(t.id);
     return `<figure class="ccCell" data-panel="${t.id}">
@@ -170,9 +170,10 @@ function picker(path,id){
   }
   function reader(s,n) {
     const pg=s.pages[Number(n)-1]||s.pages[0];
-    return `<div class="reading">
+    return `<div class="reading ${fitted?'fit':''}">
       <div class="spread">${anchor('story/'+s.series,'← '+esc(series.get(s.series).name),'lineLink')}${label(s.id+'　/　'+meta(s))}</div>
       <div class="readHead"><h1>${esc(s.title)}</h1><div class="actions">
+       <button id="fit" class="outline" data-do="fit" aria-pressed="${fitted}">${fitted?'放大排版':'整页适配'}</button>
        <button id="letters" class="outline" data-do="lettering" aria-pressed="${lettering}">${lettering?'隐藏台词':'显示台词'}</button>
        ${flag('story',s,'单集')}</div></div>
       <div class="ccPage ${lettering?'':'silent'}" data-page="${pg.id}">${s.shots.filter(t=>t.page===pg.number).map(cell).join('')}</div>
@@ -207,7 +208,7 @@ function sourceSet(items) {
           ['构图',esc(t.composition)],['机位',esc(t.scale+' · '+t.angle)],['运镜',esc(t.move)],['表演',esc(t.action)],['神态',esc(t.expression+' · '+t.emotion)],['环境声',esc(t.sound)],['连戏',esc(t.match)],['起帧',esc(t.entry)],['尾帧',esc(t.exit)]])}
         </div></div>
         ${i?`${heading('01','本格实际参考图',label('按传入顺序'))}${sourceSet(i.refs.map(p=>byfile.get(p)))}
-        ${heading('02','画面版本',label(variants.length+' 版'))}<section class="ccVariants">${variants.map(x=>`<article>${label(x===i?'排版选用 · 仍待人工决定':'另版备查')}${picture(x,'ccPanel')}${imageCaption(x)}${sourcePanel(x,false)}</article>`).join('')}</section>`:''}
+        ${heading('02','画面版本',label(variants.length+' 版'))}<section class="ccVariants">${variants.map(x=>`<article>${label(x===i?'本页选用':'另版备查')}${picture(x,'ccPanel')}${imageCaption(x)}${sourcePanel(x,false)}</article>`).join('')}</section>`:''}
         <p class="lead">${esc(s.direction)}</p>
       </section>`;
   }
@@ -261,6 +262,15 @@ function world(id) {
   }
 
   function act(cmd) {
+    if(cmd==='fit'){
+      fitted=!fitted;
+      const control=document.getElementById('fit');
+      document.querySelector('.reading').classList.toggle('fit',fitted);
+      control.textContent=fitted?'放大排版':'整页适配';
+      control.setAttribute('aria-pressed',String(fitted));
+      window.scrollTo(0,0);
+      return true
+    }
     if(cmd!=='lettering')return false;
     lettering=!lettering;
     const control=document.getElementById('letters');

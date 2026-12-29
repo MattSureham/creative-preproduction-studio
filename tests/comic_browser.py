@@ -1,6 +1,7 @@
 """离线核对真实漫画。所有模拟审阅仅限独立临时 QA 批次和空白浏览器配置。"""
 
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -278,6 +279,38 @@ def reuse(browser, root, source, report):
     print("QA · 同分支引用只读且不重复计费，跨风格拒绝，来源与正式设定可见", flush=True)
 
 
+def printed_pages(p):
+    # Chromium 输出的页对象独立于页面内容流。只在内存中计数，不另存作品。
+    return len(re.findall(rb"/Type\s*/Page\b", p.pdf(format="A4", prefer_css_page_size=True)))
+
+
+def check_navigation(p, data):
+    pages = [(s["id"], pg) for s in data["stories"] for pg in s["pages"]]
+    if not pages:
+        return
+    eid, first = pages[0]
+    goto(p, "002", "story/" + eid + "/1")
+    control = p.locator("#fit")
+    assert control.get_attribute("aria-pressed") == "true"
+    small = p.locator(".ccPage").bounding_box()["width"]
+    control.click()
+    assert control.get_attribute("aria-pressed") == "false"
+    assert p.locator(".ccPage").bounding_box()["width"] > small
+    control.click()
+    assert printed_pages(p) == 1
+    p.set_viewport_size(dict(width=1280, height=720))
+    for step, seq in (("ArrowRight", pages), ("ArrowLeft", pages[::-1])):
+        for idx, (_, pg) in enumerate(seq):
+            if idx:
+                p.keyboard.press(step)
+            p.wait_for_selector(f'.ccPage[data-page="{pg["id"]}"]')
+            decoded(p)
+            assert p.locator(".ccPage").evaluate(
+                "e=>e.getBoundingClientRect().bottom<=innerHeight+1"
+            ), pg["id"]
+    p.set_viewport_size(dict(width=1366, height=925))
+
+
 def inspect_real(browser, entry):
     source = ROOT / "batches/002"
     data = build(source)
@@ -302,6 +335,7 @@ def inspect_real(browser, entry):
         assert not p.locator(".reviewBtn:not(.state0)").count()
         p.select_option("#batch", "002")
         p.wait_for_selector(".sillCover")
+    check_navigation(p, data)
     for person in data["cast"]:
         visit("cast/" + person["id"])
         amount = len([k for k in keys if k.startswith(person["id"] + "-")])
@@ -416,6 +450,7 @@ def inspect_real(browser, entry):
         if all(t["art"]["item"] in files for t in s["shots"])
     )
     assert p.locator("figure").count() == p.locator(".grid").count() * 4
+    assert printed_pages(p) == p.locator(".grid").count()
     p.locator("label[for=clean]").click()
     assert p.locator("figcaption:visible").count() == 0
     assert not errors, errors

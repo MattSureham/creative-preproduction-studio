@@ -187,3 +187,30 @@
   .readHead { justify-content:center; margin:0 auto 5mm }
   .readHead h1 { font-size:20pt }
 }
+#fit { display:none }
+@media screen and (min-width:1000px) {
+  #fit { display:inline-block }
+  .reading.fit {
+    display:grid;
+    width:100%;
+    justify-content:center;
+    grid-template-columns:minmax(0,min(calc(100% - 400px),clamp(420px,100dvh - var(--page-tools,267px),850px))) minmax(340px,365px);
+    grid-template-rows:repeat(5,auto) 1fr;
+    column-gap:clamp(30px,3vw,48px);
+    align-items:start;
+    align-content:start
+  }
+  .reading.fit:has(.ccLines p+p) { --page-tools:295px }
+  .reading.fit:has(.silent) { --page-tools:200px }
+  .reading.fit>.ccPage { grid-column:1; grid-row:1/7; gap:12px 15px }
+  .reading.fit>:not(.ccPage) { grid-column:2 }
+  .reading.fit .ccCell figcaption { padding-top:6px }
+  .reading.fit .ccCell .ccLines { font-size:15px }
+  .reading.fit .readHead { display:grid; justify-content:start; margin:16px 0 8px }
+  .reading.fit .ccNav { margin:20px 0; gap:6px; font-size:13px }
+  .reading.fit .ccNav a { font-size:13px; border-bottom:none }
+  .reading.fit .spread { flex-wrap:wrap; gap:8px }
+  .reading.fit .ccDirector .facts { gap:8px 16px; font-size:14px }
+  .reading.fit .actions { gap:12px }
+  .reading.fit .outline { padding:6px 13px }
+}
