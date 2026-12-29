@@ -23,22 +23,32 @@
       "SILL"
     ],
     "cast": [
-      "M01"
+      "M01",
+      "N02",
+      "D03",
+      "P04",
+      "F05",
+      "H06",
+      "G07",
+      "T08"
     ],
     "stories": [
-      "E01"
+      "E01",
+      "E02"
     ],
     "sets": [
-      "L01"
+      "L01",
+      "L02"
     ],
     "props": [
-      "V01"
+      "V01",
+      "V02"
     ]
   },
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 6,
+  "count": 14,
   "attempts": [
     {
       "no": 1,
@@ -231,6 +241,254 @@
       "bytes": 1971887,
       "returned_at": "2026-12-29T07:08:25Z",
       "verified_at": "2026-12-29T07:08:26.044207Z"
+    },
+    {
+      "no": 7,
+      "item": "N02-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:09:01.837897Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. NEW original character in the same tiny kitchen universe. Image 1 is ONLY a reference for the high-end 3D rendering craft and warmth, do NOT use any aspect of that character. No moth, hair, feathers, limbs, wings or crescents. A single appealing, extremely unhurried little GARDEN SNAIL, entire silhouette from a slight front three-quarter side view GLIDING TO THE RIGHT on a sunlit honey oak ledge. An elongated low mint-jade sea-glass soft snail foot with a tapered tail, gently bent upright neck. A LARGE narrow cinnamon-orange snail shell on his back, with one bold spiral of ivory like a cinnamon roll, realistic fine ridges across the natural amber shell. No limbs. Two tall flexible mint stalks ending in white eyeballs with small dark round pupils and amused lazy half-shut eyelids. One stalk leans in farther than the other as if pondering an important question. NO additional eyes on his face! A small wavy sideways smile and three yellow freckles on each cheek. His shell has a tiny flat brass luggage rack with two thin bars across the very top, attached with a muted teal woven strap around the shell, a distinctive little rooftop parcel carrier. Nothing on that rack yet. Lovely warm sun through leaves, diffuse soft green and ivory kitchen blur with shallow depth. Clean ground-level view with soft contact shadow, character isolated at 75% of frame width, show tip to tail. No other objects. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/N02-01-v01.png",
+      "sha256": "04b92d11e50e54c6e2e3590b70da30c287c10cb8d748d9a61676a02b30c2a56b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2186695,
+      "returned_at": "2026-12-29T07:10:31Z",
+      "verified_at": "2026-12-29T07:10:31.679196Z"
+    },
+    {
+      "no": 8,
+      "item": "D03-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:11:54.302368Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 is for the warm tactile character rendering and material polish ONLY. Replace the moth entirely, no antennae, wings of insects, fur collar or crescent. A small and decidedly UPRIGHT young Indian runner DUCKLING. Slim stretched pear silhouette with a very long elegant neck, two comically oversized tangerine webbed feet and wide slightly crooked orange bill. Cream body, downy pale apricot head with a tiny DARK chestnut COWLICK like a single backward hook. Two little cinnamon-brown flipper wings folded on his sides. Small round glossy black bead eyes, his left leg raised in an extremely precise high military goose step with toes fanned, his neck stretched proudly up, utterly earnest. In side three quarter looking to frame LEFT. Sunlight on golden edges of the soft down. On pale sage glazed kitchen floor tiles against a blurred warm off-white kitchen plinth. No clothes, no other props, clean full body animated character model beauty shot. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/D03-01-v01.png",
+      "sha256": "22337e8b876ef02d7a85ff227a1ceba88d45bba8f981db5f2347b852c531d64e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1875556,
+      "returned_at": "2026-12-29T07:13:58Z",
+      "verified_at": "2026-12-29T07:13:58.319858Z"
+    },
+    {
+      "no": 9,
+      "item": "P04-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:14:05.816114Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. An utterly earnest sentient CORAL-RED WOODEN SPRING CLOTHESPIN, standing upright on its own two long handles. A real strong clothespeg silhouette is everything. Two parallel elongated, tapered pieces of painted red beech wood, parted at the bottom like an inverted narrow V, touching at their clamping jaws at the top, one chunky silver metal coil spring around the narrow waist, shown in partial side view so it reads clearly. The two handles themselves form the feet, flat on the shelf. A single dry, skeptical FACE on the upper flat, wider front surface of the near slat, ABOVE the spring: two small narrow black inlaid oval eyes with one raised painted brow, tiny straight wry recessed smile. NO additional limbs, no arms or hands or legs or clothes. Like a grumpy little foreman with an improbable poker face, leaning slightly forward. Show a few chipped edges with blonde wood underneath. Show its whole structure uncluttered, three quarter from its front, full body on sunlit honey oak shelf, lush mint and sky blue laundry blur in the distance. Cinematic animated feature quality in the textures and emotional acting, distinctive, warm and funny. Beautiful sunlight, ample depth. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/P04-01-v01.png",
+      "sha256": "afbe6dec3b1e790242090416d62c0766478b7441ddd6ed78b3c9cd12706010ef",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2031929,
+      "returned_at": "2026-12-29T07:15:54Z",
+      "verified_at": "2026-12-29T07:15:54.422513Z"
+    },
+    {
+      "no": 10,
+      "item": "F05-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:18:17.126474Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Invent a new species of tiny domestic weather spirit swimming along wet window glass. A very distinctive asymmetrical manta-like silhouette, soft translucent pale aqua gelatinous membrane like a clear water droplet flattened in flight, with two broad triangular flexible fins curling up and one long thin gracefully S-shaped tapering tail. A SINGLE little luminous apricot-orange sphere visibly suspended INSIDE the very END of its transparent tail like a miniature sunset. A rounded friendly face integrated in the front rim of its wider manta body, TWO small curved delighted eye slits of deep navy and a tiny open laughing mouth. Soft blue translucency, hints of beautiful refracted colors, little dew beads pearling on its top. Show inertia in how the manta fins flow, one sweeping high, one low. No feet, limbs, ears, horns or clothes. Beautifully sculptural, a 3D animated miniature, flying leftward just above the glass with its shy playful gaze towards the viewer, whole creature in clear focus, completely readable silhouette. Actual macro glistening raindrops on the vertical pane behind, blurry sage plants and hazy apricot early morning sunshine through a window, rich warm backlight and soft caustics. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/F05-01-v01.png",
+      "sha256": "d3fd73d924e098013106b92dddb47649dca3b112c2a8552e99ebdf494c441a87",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2243457,
+      "returned_at": "2026-12-29T07:20:59Z",
+      "verified_at": "2026-12-29T07:20:59.215639Z"
+    },
+    {
+      "no": 11,
+      "item": "H06-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:21:03.075931Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image one is only a warm 3D rendering reference. No moth features. A tiny plump cream and smoky-brown striped dwarf hamster who lives in a pantry, viewed from slightly below, seated upright, facing us on a pale oatmeal-speckled counter in morning window light. Distinct asymmetrical silhouette: one cheek pouch completely puffed out like a dumpling on the LEFT of image, other cheek small, face squeezed up on one side. A patch of dark coffee brown fur over ONLY the small ear on the right of the image, a narrow stripe of mocha from forehead back. Two tiny round black eyes, minuscule salmon nose and four fine whiskers, one visible ivory tooth, short pink hands tucked protectively around ONE enormous green pumpkin seed. Fluffy tactile fine short fur. Very innocent but sly look as if denying having taken anything. No clothing, no human appendages. Muted buttery kitchen, warm oak and bokeh in background. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/M01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/H06-01-v01.png",
+      "sha256": "e06b3000b7582d4aaf952b432052fb89f889bf682d00308b5903fd79043765bc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2259209,
+      "returned_at": "2026-12-29T07:23:24Z",
+      "verified_at": "2026-12-29T07:23:24.518224Z"
+    },
+    {
+      "no": 12,
+      "item": "G07-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:23:29.741249Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. A shy tiny sleepy house gecko, original highly expressive stylized creature. Very flat long lilac-grey body, velvet pebbled skin with three distinct tangerine saddle stripes across back, long flexible tapering lavender tail coiled into one question-mark loop. Broad triangular head, a small lopsided grin with one corner sticking up. Carefully placed almond shaped golden eyes with vertical dark pupils, not round cartoon dots. Four splayed soft feet with expanded lemon-yellow sticky toe pads like tiny fans. All four feet visible. Clinging SIDEWAYS, looking down, close to a clean pale aqua wall tile, paws adhered to tile. Head points down to frame left, tail curls up and right, diagonal asymmetric graceful silhouette, very specific intelligent gaze as if he has a secret. Slightly oblique from above so we see distinct orange back bars AND his smile. A soft tiny shadow at his feet. Sunrise through a kitchen window on cool glazed tiles, background dissolves behind him. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/G07-01-v01.png",
+      "sha256": "1393c0f209d6726e00301a0429e9a3443d2275382a7af80b850e01a96926f6f4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2267081,
+      "returned_at": "2026-12-29T07:25:40Z",
+      "verified_at": "2026-12-29T07:25:40.215280Z"
+    },
+    {
+      "no": 13,
+      "item": "T08-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:25:46.504467Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. A single new original recurring animated character. A sentient short retractable tape measure on a kitchen windowsill with a mischievous optimistic face. Small blocky pocket-size rounded-square mustard-yellow enamel case with a broad deep ocean-blue rubber outer bumper, a single dark blue thumb brake button on top. Two inset dark navy eyes shaped like thick expressive short high arches and a sunken wide off-center smile in the plain mustard yellow side panel. From its actual LOW front slot a short length of warm ivory measuring tape with small precise black hash ticks, absolutely NO NUMBERS, extends like a playful elephant trunk and curls upwards on its very tip, finished with one small silver L-shaped metal hook. It inspects its own hooked nose in delight. No feet, no arms or legs. Clear 3/4 view of wide face on left and one tape emerging at right, entire item. Late afternoon sideways sunlight, suggest a blurred sewing basket with teal yarn in the far background, sharp beech wood grain underneath. Attractive believable, small scuffs, dimensional highlights, no branding. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [],
+      "transparent_background": false,
+      "file": "originals/T08-01-v01.png",
+      "sha256": "9c89c8e2ea78459b55b23ddedba6272032ea9213ec3621317e2850b5fabb60a8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2156312,
+      "returned_at": "2026-12-29T07:26:20Z",
+      "verified_at": "2026-12-29T07:26:20.938414Z"
+    },
+    {
+      "no": 14,
+      "item": "G07-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T07:27:27.299077Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: precise-object-edit. Correct ONLY two feet of the original lavender gecko on the mint tile. Each foot should have FIVE exactly matching tiny splayed tips with yellow round pads. The front foot at UPPER LEFT and rear foot near UPPER RIGHT now have only four yellow pads each: add ONE matching distinct yellow-tipped toe to each of these two upper feet. Both of the two lower feet already have five toes, leave them alone. Total FOUR feet, FIVE fingertips on EACH. Keep all the rest of this beautiful animation still, identical anatomy, diagonal pose, sleepy gold vertical-pupil eyes, smile, size, curled tail, exact THREE tangerine stripes, lighting, tile edges, camera, background. Keep it a single square text-free tactile stylized 3D animation image.",
+      "refs": [
+        "originals/G07-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/G07-01-v02.png",
+      "sha256": "9a5d8f818e447112be7add1ce3201cb94d77d0e168ab7c0d7205240a34e5727e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2121578,
+      "returned_at": "2026-12-29T07:28:39Z",
+      "verified_at": "2026-12-29T07:28:40.103741Z"
     }
   ],
   "completed": [
@@ -239,7 +497,15 @@
     "E01-01",
     "E01-02",
     "E01-03",
-    "E01-04"
+    "E01-04",
+    "N02-01",
+    "D03-01",
+    "P04-01",
+    "F05-01",
+    "H06-01",
+    "G07-01",
+    "T08-01",
+    "G07-01_r2"
   ],
   "plan": {
     "M01-01": {
@@ -325,6 +591,139 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "N02-01": {
+      "refs": [
+        "M01-01"
+      ],
+      "input_sha256": "f23050a4b3839dfab33c1bb9251d8c09805decb4b9d33f89d8aef049c9c5484f",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "D03-01": {
+      "refs": [
+        "M01-01"
+      ],
+      "input_sha256": "a30c86ca7dc0ca4c90536e904d42ceac2d3993d02fb8424cd57e4856e8733375",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "P04-01": {
+      "refs": [],
+      "input_sha256": "ee9a770fae57d4df6edf5f1650da3abbf6cfe921f0d71bd9232b60d68025744b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "F05-01": {
+      "refs": [],
+      "input_sha256": "006740f16d5108a587b4702c21908c4af16e849d9044da46006f220324b90e50",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "H06-01": {
+      "refs": [
+        "M01-01"
+      ],
+      "input_sha256": "34ff61d6643b1168a07b204fa020e88223c087aac6ca2c7ff4610d3ef70df3dc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "G07-01": {
+      "refs": [],
+      "input_sha256": "2a4f50156f6bb2554f012e4d1cb1735097fd7b1e53cdb99ddb62bc548fac0a8e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "T08-01": {
+      "refs": [],
+      "input_sha256": "4eae4da38f3e188e77ac2b5fc095bc2d1878d1b84403bc75ef621358c44ce0f4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E02-01": {
+      "refs": [
+        "N02-01"
+      ],
+      "input_sha256": "2d7078207cc1a4f702b79617c58953319130af44a4b8e5c3609a1e683b916ea5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E02-02": {
+      "refs": [
+        "N02-01",
+        "E02-01"
+      ],
+      "input_sha256": "43a3984a79f0d1fb5fed9b74e28612563fdd0ab69da22f49d1875d0f5d7bda64",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "G07-01_r2": {
+      "refs": [
+        "G07-01"
+      ],
+      "input_sha256": "d1f00324a7544d25b5f23e392abd4b23b87579f50b04c9284c2409e8ae8e8c55",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -332,9 +731,11 @@
     "E01 你先睡 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T07:08:44.667086Z",
+  "last_check": "2026-12-29T07:28:52.709912Z",
   "unresolved": [],
   "blocked": [],
-  "queue": [],
+  "queue": [
+    "E02-01"
+  ],
   "current": "待选下一项"
 }

@@ -11,16 +11,26 @@
       "SILL"
     ],
     "cast": [
-      "M01"
+      "M01",
+      "N02",
+      "D03",
+      "P04",
+      "F05",
+      "H06",
+      "G07",
+      "T08"
     ],
     "stories": [
-      "E01"
+      "E01",
+      "E02"
     ],
     "sets": [
-      "L01"
+      "L01",
+      "L02"
     ],
     "props": [
-      "V01"
+      "V01",
+      "V02"
     ]
   },
   "comic": {
@@ -31,5 +41,8 @@
     "production": "SQ4-1",
     "definition": "book.json"
   },
-  "display": {}
+  "display": {},
+  "alternates": [
+    "G07-01"
+  ]
 }
