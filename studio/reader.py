@@ -77,6 +77,8 @@ def reader(data):
         toc.append(f'<li><a href="#{eid}-P01"><b>{eid}</b>{esc(ep["title"])}</a></li>')
         for pg in ep["pages"]:
             which = pg["number"]
+            total = len(pg["panels"])
+            size = f"　·　{total} 格" if total != 4 else ""
             cells = []
             for t in shots[(which - 1) * 4 : which * 4]:
                 x = lookup[choices.get(t["id"], t["id"])]
@@ -95,7 +97,7 @@ def reader(data):
                 )
             sections.append(
                 f'<section id="{pg["id"]}"><h2>{esc(ep["title"])}'
-                f"<small>{eid}　·　{which} / {len(ep['pages'])}</small></h2>"
+                f"<small>{eid}　·　{which} / {len(ep['pages'])}{size}</small></h2>"
                 f'<div class="grid">{"".join(cells)}</div>'
                 f'<footer><a href="#start">↑ 目录</a><span>{esc(series[ep["series"]])}</span>'
                 f'<a href="{home}story/{eid}/{which}">审阅与分镜 ↗</a></footer></section>'

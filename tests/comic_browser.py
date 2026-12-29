@@ -454,7 +454,7 @@ def inspect_real(browser, entry):
         for pg in s["pages"]:
             visit("story/" + eid + "/" + str(pg["number"]))
             cells = p.locator(".ccCell")
-            assert cells.count() == 4
+            assert cells.count() == len(pg["panels"])
             assert cells.evaluate_all("els=>els.map(e=>e.dataset.panel)") == pg["panels"]
             assert (
                 p.locator(".ccPage").evaluate(
@@ -576,20 +576,21 @@ def inspect_real(browser, entry):
     p.context.close()
     p, errors = start(browser, (source / "reader.html").as_uri(), 390)
     decoded(p)
-    assert p.locator(".grid").count() == sum(
-        len(s["pages"])
-        for s in data["stories"]
-        if all(t["art"]["item"] in files for t in s["shots"])
-    )
-    assert p.locator("figure").count() == p.locator(".grid").count() * 4
+    printed_stories = [
+        s for s in data["stories"] if all(t["art"]["item"] in files for t in s["shots"])
+    ]
+    assert p.locator(".grid").count() == sum(len(s["pages"]) for s in printed_stories)
+    panels = [t["id"] for s in printed_stories for t in s["shots"]]
+    assert p.locator("figure").evaluate_all("els=>els.map(e=>e.dataset.panel)") == panels
     print("QA · 已核对真实版面与图源，检查整卷打印", flush=True)
-    assert printed_pages(p) == p.locator(".grid").count()
+    printed = printed_pages(p)
+    assert printed == p.locator(".grid").count()
     p.locator("label[for=clean]").click()
     assert p.locator("figcaption:visible").count() == 0
     assert not errors, errors
     p.context.close()
     print(
-        f"{entry.name} · {completed} 完整集，{count} 个分页，{shots} 格，{len(keys)} 张原图，{total} 个待审版本，正式库为空。",
+        f"{entry.name} · {completed} 完整集，印刷 {printed} 页，含制作中 {count} 个分页，已出图 {shots} 格，{len(keys)} 张原图，{total} 个待审版本，正式库为空。",
         flush=True,
     )
 

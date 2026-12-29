@@ -209,15 +209,46 @@ class Productions(unittest.TestCase):
         self.assertEqual(counts["indirect_needed"] + 1, changed["indirect_needed"])
 
     def test_reader_has_four_independent_targets_per_page(self):
-        from comics import stats
         from reader import reader
 
         html = reader(self.graph)
-        figures = stats(self.graph)
-        self.assertEqual(html.count("<figure "), figures["pages"] * 4)
+        rendered = {i["item"] for i in self.graph["images"]}
+        ready = [
+            s
+            for s in self.graph["stories"]
+            if all(t["art"]["item"] in rendered for t in s["shots"])
+        ]
+        self.assertTrue(all(len(page["panels"]) == 4 for s in ready for page in s["pages"]))
+        self.assertEqual(html.count("<figure "), sum(len(s["shots"]) for s in ready))
         self.assertIn("E03-01-v02.png", html)
         self.assertNotIn("E03-01-v01.png", html)
         self.assertIn('type="checkbox"', html)
+
+    def test_intentional_short_last_page_never_pads_or_loses_a_panel(self):
+        from comics import episode_data
+        from reader import reader
+
+        def assemble(path):
+            return episode_data(path, self.graph["book"], self.ledger["context"])
+
+        template = read_json(self.folder / "stories/E09.json")
+        with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+            path = Path(tmp) / "E09.json"
+            for n in (1, 2, 3):
+                panels = template["panels"][: 4 + n]
+                sample = {**template, "panels": panels, "seconds": sum(p["sec"] for p in panels)}
+                for wrong in (None, 4, False, n + 1):
+                    write(path, sample if wrong is None else dict(sample, lastPageSize=wrong))
+                    with self.assertRaisesRegex(ValueError, "lastPageSize"):
+                        assemble(path)
+                write(path, dict(sample, lastPageSize=n))
+                story = assemble(path)
+                self.assertEqual([len(pg["panels"]) for pg in story["pages"]], [4, n])
+                html = reader({**self.graph, "stories": [story]})
+                self.assertEqual(html.count("<figure "), 4 + n)
+                self.assertIn(f"{n} 格</small>", html)
+                for panel in panels:
+                    self.assertEqual(html.count(f'data-panel="{panel["id"]}"'), 1)
 
     def test_character_pack_matches_active_studies_and_performances(self):
         import copy

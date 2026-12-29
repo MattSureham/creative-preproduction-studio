@@ -103,7 +103,12 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
     )
     require(data["assumption"].strip() and data["direction"].strip(), "缺少临时假设或导演提示")
     shots = data.pop("panels")
-    require(shots and len(shots) % 4 == 0, "每页需要四个独立画格")
+    # 默认按四格验收。显式声明短尾页，避免漏写末格时被误判为有意留白。
+    last = data.get("lastPageSize", 4)
+    require(
+        shots and type(last) is int and last == (len(shots) % 4 or 4),
+        "标准页需要四格，短尾页的 lastPageSize 须与实际格数相符",
+    )
     duration = 0
     for n, t in enumerate(shots, 1):
         key = f"{eid}-{n:02}"
@@ -257,9 +262,12 @@ def inspect_comic(data, run, notes, strict):
                         "不能跨场景或道具引用画格",
                     )
     for s in data["stories"]:
-        for page in s["pages"]:
+        require(len(s["pages"]) == (len(s["shots"]) + 3) // 4, "漫画页数错误")
+        for j, page in enumerate(s["pages"]):
+            expected = [t["id"] for t in s["shots"][4 * j : 4 * j + 4]]
+            require(page["panels"] == expected, "漫画与分镜页序不符 " + page["id"])
             keys = [display.get(k, k) for k in page["panels"]]
-            require(len(set(keys)) == 4, "页面不得复用同一张图")
+            require(len(set(keys)) == len(expected), "页面不得复用同一张图")
             if strict:
                 require(set(keys) <= pics.keys(), "缺少画格 " + page["id"])
     if strict:

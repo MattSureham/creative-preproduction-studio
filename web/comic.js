@@ -200,7 +200,7 @@ window.makeComicDesk = function (api) {
       const text=p.episode===s.id?(n<0?'上一页':'下一页'):episodes.get(p.episode).title;
       return jump('story/'+p.episode+'/'+p.number,n,n<0?'← '+text:text+' →');
     }
-    return `<nav class="ccNav">${ref(pages[idx-1],-1)}<span>第 ${pg.number} / ${s.pages.length} 页</span>${ref(pages[idx+1],1)}</nav>`;
+    return `<nav class="ccNav">${ref(pages[idx-1],-1)}<span>第 ${pg.number} / ${s.pages.length} 页${pg.panels.length===4?'':' · '+pg.panels.length+' 格'}</span>${ref(pages[idx+1],1)}</nav>`;
   }
   function reader(s,n) {
     const pg=s.pages[Number(n)-1]||s.pages[0];
