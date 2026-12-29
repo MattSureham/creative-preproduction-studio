@@ -1,0 +1,46 @@
+{
+  "batch": "002",
+  "clock": {
+    "t0": "2026-12-29T06:49:25Z",
+    "freeze": "2026-12-29T23:49:25Z",
+    "stop": "2026-12-30T00:19:25Z",
+    "abandon": "2026-12-30T00:34:25Z",
+    "exit_target": "2026-12-30T00:44:25Z",
+    "hard": "2026-12-30T00:49:25Z"
+  },
+  "clock_digest": "692b5142cf427e34258e63d743c21f2bccfde408f416ecc22915f707f723691e",
+  "mode": "comic",
+  "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+  },
+  "scope": {
+    "worlds": [
+      "SILL"
+    ],
+    "cast": [
+      "M01"
+    ],
+    "stories": []
+  },
+  "state": "ACTIVE",
+  "review": "AWAITING_HUMAN_REVIEW",
+  "limit": 160,
+  "count": 0,
+  "attempts": [],
+  "completed": [],
+  "plan": {},
+  "checklist": [
+    "首辑封存文件和 14 项原有测试通过，确认新批次与私有目标"
+  ],
+  "phase": "PRODUCE",
+  "last_check": "2026-12-29T06:54:04.666754Z",
+  "unresolved": [],
+  "blocked": [],
+  "queue": [],
+  "current": "待选下一项"
+}

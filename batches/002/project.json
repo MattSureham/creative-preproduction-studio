@@ -1,0 +1,27 @@
+{
+  "name": "窗沿小事",
+  "edition": "卷一 · 临窗住户",
+  "intro": "窗台这么宽，正好住下一个星期。",
+  "approach": "在同一扇窗的两边，各过各的日子。",
+  "medium": "触感三维卡通 · 方格漫画",
+  "palette": "木头、薄荷釉、蛋黄与暮蓝",
+  "version": 1,
+  "scope": {
+    "worlds": [
+      "SILL"
+    ],
+    "cast": [
+      "M01"
+    ],
+    "stories": []
+  },
+  "comic": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+  },
+  "display": {}
+}
