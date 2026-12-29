@@ -152,7 +152,7 @@
  ${picture(im(p.ref),'portrait',true)}
  <div class="pCopy"><div class="spread"><span class="folio">${p.id}　/　${allpics.length} 张</span>${reviewBtn(e)}</div>
  <h2>${anchor(e.path,esc(p.name))}<span>${esc(p.role)} · ${p.age} 岁</span></h2>
- <p>${esc(p.logline)}</p>${anchor(e.path,'人物小传与图像对照　↗','more')}</div></article>`
+ <p>${esc(p.logline)}</p>${anchor(e.path,allpics.length?'人物小传与图像对照　↗':'人物小传　↗','more')}</div></article>`
   }
 
   function storyCard(s) {
@@ -197,11 +197,12 @@
  <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,'人物')}</div><blockquote>“${esc(p.quote)}”</blockquote>
  <p>${esc(p.bio)}</p><dl class="facts">${[['所求',p.want],['盲点',p.blind],['代价',p.cost],['表演',p.performance]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
  <section class="two notes"><div><h3>固定锚点</h3>${textList(p.anchors)}</div><div><h3>允许变化</h3>${textList(p.variables)}</div></section>
- ${heading('01','逐图对照','<small>临时参考　'+esc(p.ref)+'　·　换图不会改变审阅状态</small>')}
+ ${pics.length ? `${heading('01','逐图对照','<small>临时参考　'+esc(p.ref)+'　·　换图不会改变审阅状态</small>')}
  <div class="two compare">${picks.map((v,n)=>col(im(v),n)).join('')}</div>
  ${heading('02','全部造型',`<small>${pics.length} 张独立原图</small>`)}
  <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.title)}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
- ${heading('03','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
+ `:'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
+ ${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
   }
 
   function storyMenu() {
@@ -237,17 +238,17 @@
     const s = byId('stories', id);
     if (!s) return storyMenu();
     const e = entry('story', id),
-      c = frame(s.cover),
-      keys = s.shots.filter(t => im(t.id));
+      keys = s.shots.filter(t => im(t.id)),
+      c = frame(s.cover) || frame(keys[0]?.id);
     return `<div class="spread">${crumb(s.id,anchor('story','故事对照')+'<b>／</b>')}${tabbar('story',data.stories,id)}</div>
- <article class="film" style="--accent:${s.accent}"><section class="filmHero"><div>${picture(c,'wide',true)}<div class="spread under"><span>${esc(s.cover)}　·　${esc(c?.title)}</span>${c?reviewBtn(entry('image',c.item),'原图'):''}</div></div>
+ <article class="film" style="--accent:${s.accent}"><section class="filmHero">${c?`<div>${picture(c,'wide',true)}<div class="spread under"><span>${esc(c.target)}　·　${esc(c.title)}</span>${reviewBtn(entry('image',c.item),'原图')}</div></div>`:''}
  <div><span class="folio">${s.id}　/　${esc(s.genre)}　/　${tc(s.seconds)}</span><h1>${esc(s.title)}</h1><p class="lead">${esc(s.pitch)}</p><div class="actions">${anchor('shots/'+id+'/1','看 '+s.shots.length+' 镜 →','primary')}${reviewBtn(e,'故事')}</div></div></section>
  ${heading('01','故事全文',`<small>${esc(s.tag)}</small>`)}
  <section class="read"><div class="beats">${s.beats.map(([k,v],n)=>`<div><b>${esc(k)}</b><p>${esc(v)}</p>${s.blocks[n]?anchor('shots/'+id+'/'+s.blocks[n][1],pad(s.blocks[n][1])+' – '+pad(s.blocks[n][2])+'　↗','more'):''}</div>`).join('')}</div>
  <aside><h3>世界规则</h3>${textList(s.rules)}<h3>关键场景</h3>${textList(s.scenes)}<div class="links">${s.cast.map(cid=>anchor('cast/'+cid,esc(byId('cast',cid).name)+' ↗','outline')).join('')}</div></aside></section>
  <section class="two notes"><div><h3>最值得拍　${anchor('shots/'+id+'/'+Number(s.highlight.split('-').pop()),s.highlight+' ↗','more')}</h3><p>${esc(s.money)}</p></div><div><h3>关掉声音也看得懂</h3><p>${esc(s.silent)}</p></div></section>
  ${heading('02','关键帧',anchor('shots/'+id+'/1','查看完整分镜 →','more'))}
- ${compareFrames(s)}<section class="boards">${keys.map(t=>`<div>${picture(frame(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(frame(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',frame(t.id).item))}</div></div>`).join('')}</section>
+ ${keys.length?'':'<p class="lead">暂无关键帧，所有文字分镜可逐镜浏览。</p>'}${compareFrames(s)}<section class="boards">${keys.map(t=>`<div>${picture(frame(t.id),'wide')}<div class="spread under">${anchor('shots/'+id+'/'+t.number,t.id+'　'+esc(frame(t.id).title)+' ↗','lineLink')}${reviewBtn(entry('image',frame(t.id).item))}</div></div>`).join('')}</section>
  ${heading('03','连戏核对')}${textList(s.continuity)}
  <div class="actions">${anchor('shots/'+id+'/1','从第一镜开始 →','primary')}${anchor('story','换一个故事','outline')}</div></article>`
   }

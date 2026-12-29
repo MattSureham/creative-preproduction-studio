@@ -201,7 +201,7 @@ def inspect_real(browser, entry):
     )
 
 
-def fixture(root):
+def fixture(root, images=True):
     # 每轮全新的物理目录、委托散列、测试 ID、审阅存储和浏览器上下文。
     for f in ["index.html"]:
         shutil.copy2(ROOT / f, root / f)
@@ -212,7 +212,8 @@ def fixture(root):
     f = root / "batches/QA"
     meta = read_json(f / "project.json")
     meta.update(name="隔离审阅演练", scope=dict(cast=["T01"], stories=["Z"], worlds=["测试"]))
-    meta["display"] = {"Z-01": "Z-01_r2"}
+    if images:
+        meta["display"] = {"Z-01": "Z-01_r2"}
     write(f / "project.json", meta)
     person = dict(
         id="T01",
@@ -262,6 +263,9 @@ def fixture(root):
         "镜号|秒|景别|机位与运动|主体与空间|动作与表演|对白与声音|光线|衔接|连续性\n"
         + "".join(f"Z-0{k}|3|近景|固定|左|测试{k}|无|亮|切|左\n" for k in range(1, 4))
     )
+    if not images:
+        refresh(f, root)
+        return f
     notes = {}
     for key, ref, raw in [
         ("T01-01", [], "C01-01"),
@@ -279,6 +283,23 @@ def fixture(root):
 
 
 def exercise(browser, root):
+    fallback = root / "text-only"
+    fallback.mkdir()
+    fixture(fallback, images=False)
+    page, errors = open_page(browser, fallback / "index.html", width=390)
+    assert not page.locator("img").count()
+    goto(page, "QA", "cast/T01")
+    assert "暂无实图" in page.locator("main").inner_text()
+    goto(page, "QA", "story/Z")
+    assert "暂无关键帧" in page.locator("main").inner_text()
+    goto(page, "QA", "shots/Z/1")
+    assert page.locator(".scriptOnly").count() == 1
+    goto(page, "QA", "shelf")
+    assert page.locator(".shelf article").count() == 5
+    assert not errors, errors
+    page.close()
+    print("QA · 仅文字时可读人物、故事和逐镜脚本，未加载任何图片。", flush=True)
+
     f = fixture(root)
     entry = root / "index.html"
     p, errors = open_page(browser, entry)

@@ -2049,6 +2049,12 @@ textarea {
   }
 }
 
+.personCard:not(:has(.portrait)) .pCopy,
+.bio:not(:has(.picture))>div,
+.filmHero:not(:has(.picture))>div {
+  grid-column: 1/-1
+}
+
 @media print {
   body {
     background: white;
