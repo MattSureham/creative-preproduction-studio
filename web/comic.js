@@ -161,8 +161,10 @@ function picker(path,id){
   }
 
   function lines(t,layer=false) {
-    return `<div class="ccLines">${t.dialogue.map(l=>{
+    return `<div class="ccLines">${t.dialogue.map((l,n)=>{
       const name=people.get(l.speaker)?.name||l.speaker;
+      const prev=t.dialogue[n-1];
+      if(prev?.speaker===l.speaker && prev.kind===l.kind) return `<p>${esc(l.text)}</p>`;
       return `<p><b>${esc(l.kind==='拟声'?'音效':name+(l.kind==='独白'?' · 心声':''))}</b>${esc(l.text)}</p>`;
     }).join('')||(!layer?'<i>无台词</i>':'')}</div>`;
   }

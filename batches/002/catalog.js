@@ -30,7 +30,8 @@ window.STUDIO.push({
     "E05",
     "E06",
     "E07",
-    "E08"
+    "E08",
+    "E09"
    ],
    "sets": [
     "L01",
@@ -40,7 +41,8 @@ window.STUDIO.push({
     "L05",
     "L06",
     "L07",
-    "L08"
+    "L08",
+    "L09"
    ],
    "props": [
     "V01",
@@ -2095,6 +2097,7 @@ window.STUDIO.push({
    "direction": "隔着桌上一条木纹看两轴的距离。直到第一声咔哒以前，全靠钩子的路线告诉观众尺半在做什么。",
    "highlight": "E08-01",
    "seconds": 16,
+   "quality": "以左绿右红和窗影为基准，四格可以不读字就看到间距从很宽变成零。钩子实际绕到下圈棉线上，第三格弹起刹车、盒子歪了。动画用同一幅尺带贴图，明确松钩再回卷，补一拍红轴滑向绿轴。两个线轴本身不长脸。",
    "pitch": "两只木线轴隔着一段木纹站着，尺半伸尺帮它们挑一个合适的间距。",
    "accent": "#187362",
    "fps": 24,
@@ -2153,9 +2156,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E08-01",
-      "sha256": null
+      "sha256": "ce86bef9544124d5c2a597404836e98d0a688cc88e35eadceed28dcf355da950"
      },
-     "revision": "3f6ae243f60a444838516f9188bcd1aa35bb50eca78632ddbd5995dde602d624"
+     "revision": "18fa70c8f08f09f3de68a90e6d1a55fb9be6954ec0be083978a07cb6b838d07f"
     },
     {
      "id": "E08-02",
@@ -2172,7 +2175,7 @@ window.STUDIO.push({
      "scale": "局部特写",
      "angle": "轴脚平齐",
      "move": "跟银钩折向外缘",
-     "action": "尺头绕到珊瑚轴的外侧咬住木沿",
+     "action": "尺头绕到珊瑚轴的外侧，贴着木沿勾住下圈线",
      "expression": "只有工具末端入画，停一下再收紧",
      "emotion": "等回答",
      "dialogue": [
@@ -2183,7 +2186,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "金属在木头上划了两下",
-     "match": "单带无数字，银钩必须能挂住木边",
+     "match": "单带无数字，银钩卡在木边上方",
      "entry": "软尺滑过来",
      "exit": "带面绷紧",
      "version": 1,
@@ -2202,9 +2205,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E08-02",
-      "sha256": null
+      "sha256": "9bccc35764ddda38a8246dba9139d6fdd37040eded6e6c1a9b35e794452a77ea"
      },
-     "revision": "8e78bc0b777695bc2f8d0d3547fa5f1ca6a09cf3cb016f9ba3add06bafcb5bde"
+     "revision": "979ce34c1be937f93c3264cf63287d36873905c8be7a6cfc7565e8ab91f3b80d"
     },
     {
      "id": "E08-03",
@@ -2251,9 +2254,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E08-03",
-      "sha256": null
+      "sha256": "99bd4911c113c1ac92e5ab629a24c30d68f8bcbe2798d5b5fd5f4b471898affa"
      },
-     "revision": "2d603eb15df5ac537d9ffa063be9340a7dda7e4e8bd1e44c71519bb40c8115a6"
+     "revision": "2377e08b220906e7cf455589b17e45ffca71069913d60a0a766fa2a77a7206a5"
     },
     {
      "id": "E08-04",
@@ -2300,9 +2303,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E08-04",
-      "sha256": null
+      "sha256": "81c6657a1157b54bbeab43c3959de6090ef9ee0461f92e3cef86e919b6cd8062"
      },
-     "revision": "49863d7ad56315574ef1549fec9e8ed3e3f1d4cefeb4d9b2204d72292eda11c1"
+     "revision": "1612e548d66d6e44ea9d3ed56cde858559445e32f81e6c15200bdd6525cfe066"
     }
    ],
    "frames": [
@@ -2324,15 +2327,478 @@ window.STUDIO.push({
       "E08-04"
      ],
      "sources": [
-      "3f6ae243f60a444838516f9188bcd1aa35bb50eca78632ddbd5995dde602d624",
-      "8e78bc0b777695bc2f8d0d3547fa5f1ca6a09cf3cb016f9ba3add06bafcb5bde",
-      "2d603eb15df5ac537d9ffa063be9340a7dda7e4e8bd1e44c71519bb40c8115a6",
-      "49863d7ad56315574ef1549fec9e8ed3e3f1d4cefeb4d9b2204d72292eda11c1"
+      "18fa70c8f08f09f3de68a90e6d1a55fb9be6954ec0be083978a07cb6b838d07f",
+      "979ce34c1be937f93c3264cf63287d36873905c8be7a6cfc7565e8ab91f3b80d",
+      "2377e08b220906e7cf455589b17e45ffca71069913d60a0a766fa2a77a7206a5",
+      "1612e548d66d6e44ea9d3ed56cde858559445e32f81e6c15200bdd6525cfe066"
      ],
-     "revision": "83c42b47f424bd570f0fb9809cf3edaec18a421ff3f83d8f07c1785eee97b441"
+     "revision": "0df5279fd94fabdb6337d371a840f4e96406cb54858542a85bff35bc363e3a16"
     }
    ],
-   "revision": "d1fae9ea78a19d3890b6782d3b1f91a9ef1d9d7884697ce7c321999468eea724"
+   "revision": "e1338686f55884ebe38a4124e645304c360f0412d7cfda6f7216a9c767c381b4"
+  },
+  {
+   "id": "E09",
+   "title": "这盏灯会跑",
+   "version": 1,
+   "sourceStory": "S09",
+   "series": "NITE",
+   "cast": [
+    "M01",
+    "F05"
+   ],
+   "settings": [
+    "L01",
+    "L09"
+   ],
+   "props": [
+    "V01"
+   ],
+   "assumption": "窗外的屋顶和日出只在这一篇的清晨出现。呵气尾泡的亮度足以被误认成一颗小灯。",
+   "direction": "第一页从熄灯到笑话，翻到下一页再让人安静下来。飞蛾在左，水鳐在右，窗雾隔开冷暖。第六格到末格逐步去掉声音。",
+   "highlight": "E09-03",
+   "seconds": 34,
+   "pitch": "绒灯追着一颗乱跑的橙灯喊交班。呵气拐个弯，她才看清那是一条尾巴。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E09-03",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E09-01",
+     "cast": [
+      "M01"
+     ],
+     "set": "L01",
+     "props": [
+      "V01"
+     ],
+     "sec": 4,
+     "purpose": "第一次可以提前收工",
+     "composition": "薄荷绿灯座近在画左，绒灯在它右边伸了个懒腰，窗外仍蓝",
+     "scale": "中景",
+     "angle": "桌高略仰",
+     "move": "贴台右移",
+     "action": "指示灯灭了，绒灯刚要合上眼",
+     "expression": "打哈欠，眉尖舒开",
+     "emotion": "如释重负",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "这一排，齐了。"
+      }
+     ],
+     "sound": "开关轻响，远处冰箱停机",
+     "match": "台灯已经不亮，窗外蓝色留一线紫",
+     "entry": "琥珀灯熄",
+     "exit": "窗边映起一抹橙",
+     "version": 1,
+     "story": "E09",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-01",
+      "sha256": null
+     },
+     "revision": "60461eb47353423d59dd40a0cb31928d21640b89f76aaf18b41a7d6ddd30b7f4"
+    },
+    {
+     "id": "E09-02",
+     "cast": [
+      "M01",
+      "F05"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 3,
+     "purpose": "又一盏灯迟到",
+     "composition": "左边是绒灯刚睁开的眼，右上方水珠中一颗橙光，尾线通到画外",
+     "scale": "大特写",
+     "angle": "从窗台往上看",
+     "move": "把焦点从眼睫移向水珠",
+     "action": "两根触角还没碰上就急急分开",
+     "expression": "愣住，嘴里还含着半个哈欠",
+     "emotion": "难以置信",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "还有一位。"
+      }
+     ],
+     "sound": "极轻的水擦玻璃声",
+     "match": "呵气只露透明尾泡，完整身形不进画面。禁止第二个灯",
+     "entry": "光点擦过触角",
+     "exit": "绒灯的视线跟上",
+     "version": 1,
+     "story": "E09",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-02",
+      "sha256": null
+     },
+     "revision": "0cbd6390f2b3c3b9b3592a560bca8ed00a15fdc6b631b2a12e0c4ebb5ddbef98"
+    },
+    {
+     "id": "E09-03",
+     "cast": [
+      "M01",
+      "F05"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 4,
+     "purpose": "认真追上一个误会",
+     "composition": "莓粉飞蛾横切过夜蓝，右边一线尾须拖着暖色光点",
+     "scale": "全景",
+     "angle": "从室内侧看向玻璃",
+     "move": "向右跟飞再略落后",
+     "action": "绒灯腾空，伸手想叫住光点",
+     "expression": "眉毛向内，张嘴喊",
+     "emotion": "着急但客气",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "小灯，交班啦！"
+      }
+     ],
+     "sound": "急促振翅，尾泡响一声",
+     "match": "同一颗橙光沿玻璃向右，飞蛾在近处，双脚离开窗台",
+     "entry": "翅膀抬过头顶",
+     "exit": "尾巴猛地停住",
+     "version": 1,
+     "story": "E09",
+     "number": 3,
+     "start": 7,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-03",
+      "sha256": null
+     },
+     "revision": "8bfaa0682914c6c177c8bc068853827e100040ef6f51eb7d85c78fef666dca07"
+    },
+    {
+     "id": "E09-04",
+     "cast": [
+      "M01",
+      "F05"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 4,
+     "purpose": "称呼叫错了",
+     "composition": "水鳐拐回来正对左边，露出亮点连在自己身上，绒灯悬在左下",
+     "scale": "双人中景",
+     "angle": "平视微俯",
+     "move": "停住让眼神相遇",
+     "action": "呵气朝自己的尾巴回望一下，鳍尖抬起",
+     "expression": "短弧眼一高一低，绒灯怔住",
+     "emotion": "好奇",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "F05",
+       "text": "你叫我尾巴？"
+      }
+     ],
+     "sound": "一声水泡，翅声戛然而止",
+     "match": "尾泡归呵气，不能浮在两人中间；绒灯伸手不接触",
+     "entry": "水鳐的脸探进来",
+     "exit": "飞蛾的手落下去",
+     "version": 1,
+     "story": "E09",
+     "number": 4,
+     "start": 11,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-04",
+      "sha256": null
+     },
+     "revision": "df117737ae9b72cc29c0c270ea32e3185c726bdf8628d1c22f0836ccff479e05"
+    },
+    {
+     "id": "E09-05",
+     "cast": [
+      "M01"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 5,
+     "purpose": "笑话过后看见疲惫",
+     "composition": "绒灯落在窗台边沿，半身入画，领毛挤上脸颊",
+     "scale": "近景",
+     "angle": "从玻璃一侧看向她",
+     "move": "小幅推近",
+     "action": "绒灯试图交代工作，哈欠先跑出来",
+     "expression": "歪嘴，眼角一颗困出的泪",
+     "emotion": "难为情",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "我……下班了。"
+      }
+     ],
+     "sound": "哈欠拖长，窗外一只早鸟",
+     "match": "尾泡在画外，眼边只有一抹暖色反光；冷色开始转紫",
+     "entry": "低头收翅",
+     "exit": "目光抬向画右",
+     "version": 1,
+     "story": "E09",
+     "number": 5,
+     "start": 15,
+     "page": 2,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-05",
+      "sha256": null
+     },
+     "revision": "4561fb1a850d65c822db07ca80cc4c49ba44957af2a43a61c3108fb5c3af93f4"
+    },
+    {
+     "id": "E09-06",
+     "cast": [
+      "F05"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 4,
+     "purpose": "换一次值班的方式",
+     "composition": "呵气沿一圈凝露绕行，清出来的洞口还只是浅紫和桃红的天",
+     "scale": "中远景",
+     "angle": "对着雾玻璃",
+     "move": "侧移半圆停下",
+     "action": "尾泡擦开最后一小段雾，呵气用右鳍拍一道干净的边",
+     "expression": "眯起两眼，有点得意",
+     "emotion": "邀请",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "F05",
+       "text": "那就坐这儿。"
+      }
+     ],
+     "sound": "鳍尖扫出一个滑音，鸟声更近",
+     "match": "圆口下边是远屋顶，太阳没有出头。雾外保留水珠",
+     "entry": "尾泡绕过下沿",
+     "exit": "鳍尖轻轻招一下",
+     "version": 1,
+     "story": "E09",
+     "number": 6,
+     "start": 20,
+     "page": 2,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-06",
+      "sha256": null
+     },
+     "revision": "a2390de41db5f8e029cfdb8ca19e49861f4831bd50bad16928b5ed530e29b059"
+    },
+    {
+     "id": "E09-07",
+     "cast": [
+      "M01"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 4,
+     "purpose": "赶上第一缕光",
+     "composition": "一双琥珀眼睛占满画面，金色从下眼睑漫上脸",
+     "scale": "大特写",
+     "angle": "稍高于绒灯眼高",
+     "move": "慢推，停止在第一颗高光",
+     "action": "下巴慢慢从绒领里抬起来，瞳孔顺光缩小",
+     "expression": "眉梢放软，嘴忘了合上",
+     "emotion": "惊喜",
+     "dialogue": [],
+     "sound": "翅声消失，只剩吸气声",
+     "match": "橙光来自屋顶方向，手和脚均在画外",
+     "entry": "第一道暖边扫过眼睫",
+     "exit": "哈欠的泪亮了一下",
+     "version": 1,
+     "story": "E09",
+     "number": 7,
+     "start": 24,
+     "page": 2,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-07",
+      "sha256": null
+     },
+     "revision": "eca0b7ae1622e34a88cca78cde91bba711a3b0d86a58571254ffa862ff07b987"
+    },
+    {
+     "id": "E09-08",
+     "cast": [
+      "M01",
+      "F05"
+     ],
+     "set": "L09",
+     "props": [],
+     "sec": 6,
+     "purpose": "她头一次有空打声招呼",
+     "composition": "背向镜头的绒灯在左下，水鳐在右，视线之间是一整轮小太阳",
+     "scale": "环境全景",
+     "angle": "从两位背后看向院子",
+     "move": "镜头慢慢退开",
+     "action": "绒灯靠近玻璃，两位安静看着那一点金色升起来",
+     "expression": "看不到正脸，触角慢慢靠拢",
+     "emotion": "放松",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "M01",
+       "text": "早啊。"
+      }
+     ],
+     "sound": "院子里第一辆自行车的铃声",
+     "match": "尾泡是近处的小橘点，远处的太阳更大，轮廓不相交。下沿坐回木框",
+     "entry": "太阳露出屋脊",
+     "exit": "触角点头似的一碰",
+     "version": 1,
+     "story": "E09",
+     "number": 8,
+     "start": 28,
+     "page": 2,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E09-08",
+      "sha256": null
+     },
+     "revision": "684b74e0a62afa02a760be194a72acfb43b603d6ed86c4d97a455475d3378430"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "pages": [
+    {
+     "id": "E09-P01",
+     "version": 1,
+     "episode": "E09",
+     "number": 1,
+     "panels": [
+      "E09-01",
+      "E09-02",
+      "E09-03",
+      "E09-04"
+     ],
+     "sources": [
+      "60461eb47353423d59dd40a0cb31928d21640b89f76aaf18b41a7d6ddd30b7f4",
+      "0cbd6390f2b3c3b9b3592a560bca8ed00a15fdc6b631b2a12e0c4ebb5ddbef98",
+      "8bfaa0682914c6c177c8bc068853827e100040ef6f51eb7d85c78fef666dca07",
+      "df117737ae9b72cc29c0c270ea32e3185c726bdf8628d1c22f0836ccff479e05"
+     ],
+     "revision": "ab131867cdccbcb7fbf2f5c2ddccbc92e338273519a69a5a3e095ece1dccd8d7"
+    },
+    {
+     "id": "E09-P02",
+     "version": 1,
+     "episode": "E09",
+     "number": 2,
+     "panels": [
+      "E09-05",
+      "E09-06",
+      "E09-07",
+      "E09-08"
+     ],
+     "sources": [
+      "4561fb1a850d65c822db07ca80cc4c49ba44957af2a43a61c3108fb5c3af93f4",
+      "a2390de41db5f8e029cfdb8ca19e49861f4831bd50bad16928b5ed530e29b059",
+      "eca0b7ae1622e34a88cca78cde91bba711a3b0d86a58571254ffa862ff07b987",
+      "684b74e0a62afa02a760be194a72acfb43b603d6ed86c4d97a455475d3378430"
+     ],
+     "revision": "d5e18c17dcd396e2b5e20cfbde6169b90b70e807d126e4c6787f998285c5b686"
+    }
+   ],
+   "revision": "da6e219b16aebdb8613c845fabb75ec3263c4664f24aadf1f53acf631a6360fb"
   }
  ],
  "images": [
@@ -4220,6 +4686,201 @@ window.STUDIO.push({
    "revision": "3ad4bb3f0ba9961c4680ea59e2944dffe1f66f9e22567c3b81d93c9212c762c7",
    "version": 1,
    "target": "E07-04"
+  },
+  {
+   "no": 51,
+   "item": "T08-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:41:41.012445Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. New side acting reference. Idle mode with the tape completely RETRACTED. Only the tiny metallic hook rests flush against the opening at the lower RIGHT corner of the FRONT face. NO extended tape at all. Camera from the other side, so we see the deep navy thickness of his RIGHT side as well as his yellow face. Single navy eyes curved down in worry and mouth makes a little lopsided frown, brake button still. Anxiously waiting to be needed. Full still pose with plenty of space on the same honey wood window ledge and sewing basket background, soft overcast light and cool shadows. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/T08-02-v01.png",
+   "sha256": "c8379523f0d6083d669b7268b82042ee5f8d7eb0793ed3d4c3b8116b2694b921",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2066845,
+   "returned_at": "2026-12-29T08:43:07Z",
+   "verified_at": "2026-12-29T08:43:07.997054Z",
+   "title": "反侧面 · 没活了",
+   "observed": "另一侧的三分之四角度，出带口仍在正面右下，铆钉紧靠外壳。眼弧和嘴角一起向下，刹车没动。",
+   "issue": "针线篮和窗户随视点换了边。此图只引用忧虑表情和收尺结构；工作场景以正面图为准。",
+   "revision": "c8379523f0d6083d669b7268b82042ee5f8d7eb0793ed3d4c3b8116b2694b921",
+   "version": 1,
+   "target": "T08-02"
+  },
+  {
+   "no": 52,
+   "item": "E08-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:43:15.348923Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. A wider shot to establish this same sewing corner: warm honey oak near a sunny window on right side, soft focus woven basket with teal ball of yarn behind on the left. New composition and action. There are now two SMALL plain wooden sewing spools with wooden rims standing upright spaced FAR APART in the foreground. One spool wound in deep teal thread at far LEFT, the other in salmon CORAL pink thread at far RIGHT. Each spool about HALF the height of this 5cm character. Plain wood spool tops, one central hole each, no labels or faces on spools, no strands. Character just BEHIND and nearly touching the left teal spool. See all THREE objects in full. Camera above their eye level looking slightly down. Our proud yellow tape measure smiles encouragingly and extends the little flexible tape from his low slot a short way, curving out into the empty space between the two spools. Silver hook is not yet touching anything. Early afternoon with golden sunlight and window shadows. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E08-01-v01.png",
+   "sha256": "ce86bef9544124d5c2a597404836e98d0a688cc88e35eadceed28dcf355da950",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2253244,
+   "returned_at": "2026-12-29T08:44:01Z",
+   "verified_at": "2026-12-29T08:44:01.431143Z",
+   "title": "客户 · 留点距离",
+   "observed": "绿、红线轴在两侧，出带方向、钢钩和笑弧保留。两轴间木纹有足够的空白交代距离。",
+   "issue": "左轴在尺半左前侧，后续要靠钩子拉回右轴，外壳不能穿过左轴。",
+   "revision": "ce86bef9544124d5c2a597404836e98d0a688cc88e35eadceed28dcf355da950",
+   "version": 1,
+   "target": "E08-01"
+  },
+  {
+   "no": 53,
+   "item": "E08-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:44:15.542390Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A detail shot of the RIGHT spool and the extended tape from image 1. Image 2 identifies the tiny steel end and single rivet on this character's measuring tape. Extreme macro from just above the table, crop in so that ONLY the upright tiny wooden spool of coral salmon pink thread and the end of a measuring tape are visible, everything else out of shot (no case, no face, no green spool, no hands). Show the SINGLE cream tape coming from the LEFT edge and passing HORIZONTALLY across the LOWER third of the coral spool, near the base. Its very end, a bent silver metal L-shaped hook with one round rivet, visibly catches snugly around the outermost RIGHT edge of the spool so the tape can pull the spool to the left. The tape is narrow, has fine black alternating long and short ruler marks along its edges but no numbers. Strong tangibility: polished golden oak desk, real soft twisted threads and brushed steel, lovely warm afternoon light from the upper right of image 1. Focus on that precise mechanical contact. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E08-01-v01.png",
+    "originals/T08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E08-02-v01.png",
+   "sha256": "9bccc35764ddda38a8246dba9139d6fdd37040eded6e6c1a9b35e794452a77ea",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2378972,
+   "returned_at": "2026-12-29T08:45:02Z",
+   "verified_at": "2026-12-29T08:45:02.443923Z",
+   "title": "尺头 · 抓住了",
+   "observed": "单铆钉贴着线轴右侧，钢钩顺着珊瑚线绕回去，接触位置在下圈木沿之上。丝线、尺带和木纤维可分辨。",
+   "issue": "钩头比空载时弧度大，视频化应让软尺也参与绕行，不能让金属自行变长。",
+   "revision": "9bccc35764ddda38a8246dba9139d6fdd37040eded6e6c1a9b35e794452a77ea",
+   "version": 1,
+   "target": "E08-02"
+  },
+  {
+   "no": 54,
+   "item": "E08-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:45:13.352665Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 2 establishes the golden afternoon setting and the teal thread spool at front left, image 3 shows how the eyes can droop into expressive downward curves without eyeballs (NOT that reversed background or the retracted hook). Cut in on the character's startled face, close, slightly low. The brake on his top has just popped up high, eyes suddenly two little downward-sloping navy arcs, his left-side mouth a surprised small round O. His box leans sharply to the RIGHT, the bottom left corner just lifting from the wooden table. Show a single straight taut length of flat ivory measuring tape with black ticks emerging from the lower right slot and continuing OUT OF SHOT at the RIGHT edge toward the unseen coral spool. NO hook visible in shot. Slice of the small teal spool with wood rim visible slightly defocused in foreground on LEFT. Preserve single continuous tape width. Play up the surprise, no text, no numbers, no added marks or swooshes. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png",
+    "originals/E08-01-v01.png",
+    "originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E08-03-v01.png",
+   "sha256": "99bd4911c113c1ac92e5ab629a24c30d68f8bcbe2798d5b5fd5f4b471898affa",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2252803,
+   "returned_at": "2026-12-29T08:46:40Z",
+   "verified_at": "2026-12-29T08:46:40.976440Z",
+   "title": "刹车 · 被拽走",
+   "observed": "顶端按钮突出，外壳确实歪了，左下角落不到桌上。替换了眼弧和口型之后仍然是尺半。",
+   "issue": "尺带从两排刻线变为一排主刻线。动画道具统一贴图，刻度不能拿来真量尺寸。",
+   "revision": "99bd4911c113c1ac92e5ab629a24c30d68f8bcbe2798d5b5fd5f4b471898affa",
+   "version": 1,
+   "target": "E08-03"
+  },
+  {
+   "no": 55,
+   "item": "E08-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T08:46:53.380196Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 2 establishes the two tiny spools of teal and coral thread, their size, the golden light, wood table, sewing basket left and window right. New medium close front view of the cheerful result. Now BOTH spools are right next to each other in the center foreground with their wooden rims TOUCHING. No space between the spools at all. Same little upright deep teal spool LEFT touches same little upright salmon coral spool RIGHT, both half his height. The tape-measure character is now nestled against both spools, directly behind their meeting point, standing upright and beaming with a huge lopsided smile and two happy raised curved navy eyes exactly like image 1. His lower face is partly hidden BEHIND the tops of the two spools. Tape has completely snapped back into the slot like image 3 and is now occluded by the coral spool, no exposed tape. Make this feel like a warm spontaneous group portrait. The two spools themselves are simple lifeless objects with wood rims and central hole, no faces, no limbs anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png",
+    "originals/E08-01-v01.png",
+    "originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E08-04-v01.png",
+   "sha256": "81c6657a1157b54bbeab43c3959de6090ef9ee0461f92e3cef86e919b6cd8062",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2296408,
+   "returned_at": "2026-12-29T08:47:30Z",
+   "verified_at": "2026-12-29T08:47:30.189405Z",
+   "title": "合影 · 零",
+   "observed": "木边碰木边，两轴并排挡住出带口，黄色大嘴和两条向上的眼弧居中。背景与第一格吻合。",
+   "issue": "角度使深绿轴桌面阴影变短，出带口被挡。第三格到此格要补钩子松开的一瞬。",
+   "revision": "81c6657a1157b54bbeab43c3959de6090ef9ee0461f92e3cef86e919b6cd8062",
+   "version": 1,
+   "target": "E08-04"
   }
  ],
  "clock": {
@@ -4231,7 +4892,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 50,
+ "requests": 55,
  "limit": 160,
  "pending": [
   {
@@ -4459,6 +5120,13 @@ window.STUDIO.push({
      "T08-01"
     ],
     "revision": "ea9cc2823d6f2652ff66d97b7fe955e81731d7042a6ef7773eba3719a442203e"
+   },
+   {
+    "id": "L09",
+    "name": "天快亮的玻璃",
+    "description": "夜窗台往上，同一扇窗内侧的凝露区。下沿见蜂蜜木框，远处的屋顶比树梢低。黎明时分先紫后金。",
+    "version": 1,
+    "revision": "0cf499462d29ba8ec1045e4dafe967a7019d789fc1202bf16ea1f69c23a6ed03"
    }
   ],
   "props": [
@@ -4543,7 +5211,11 @@ window.STUDIO.push({
     "name": "两只线轴",
     "description": "两只原木色小线轴，高度约为尺盒的一半。左边绕深湖绿棉线，右边是浅珊瑚红。",
     "version": 1,
-    "revision": "080713e8a9b64609a0aae017eae332eaf69ca2c6e3b0571a503b934c241e3867"
+    "guides": [
+     "E08-01",
+     "E08-02"
+    ],
+    "revision": "8cb6b2afa83fd08426a84a2689c89ca152f90c27fcaa6551f85dc80dbe99b7de"
    }
   ],
   "stories": [
@@ -4877,6 +5549,18 @@ window.STUDIO.push({
      "panel": "E07-02",
      "label": "一口气",
      "direction": "鼓起腮，收小嘴，金色瞳孔挤成细线。吹完要把脸收回原来那片扁三角。"
+    }
+   ],
+   "T08": [
+    {
+     "panel": "E08-02",
+     "label": "用钩子开口",
+     "direction": "看不见脸也能说话。钢钩先停一下再勾住线轴，尺面绷直表示收到了回答。"
+    },
+    {
+     "panel": "E08-03",
+     "label": "说快了",
+     "direction": "先听到按钮弹起来，盒子往右歪，张圆嘴。把这两条眼弧压低就够了。"
     }
    ]
   }

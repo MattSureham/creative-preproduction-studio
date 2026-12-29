@@ -81,9 +81,13 @@ def reader(data):
             for t in shots[(which - 1) * 4 : which * 4]:
                 x = lookup[choices.get(t["id"], t["id"])]
                 words = ""
+                previous = None
                 for line in t["dialogue"]:
                     speaker = names[line["speaker"]] + (" · 心声" if line["kind"] == "独白" else "")
-                    words += f"<p><b>{esc(speaker)}</b>{esc(line['text'])}</p>"
+                    who = (line["speaker"], line["kind"])
+                    label = f"<b>{esc(speaker)}</b>" if who != previous else ""
+                    words += f"<p>{label}{esc(line['text'])}</p>"
+                    previous = who
                 cells.append(
                     f'<figure data-panel="{t["id"]}"><a href="{esc(x["file"])}" target="_blank" rel="noopener">'
                     f'<img src="{esc(x["file"])}" width="{x["width"]}" height="{x["height"]}" alt="{esc(t["action"])}">'

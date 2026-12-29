@@ -40,7 +40,8 @@
       "E05",
       "E06",
       "E07",
-      "E08"
+      "E08",
+      "E09"
     ],
     "sets": [
       "L01",
@@ -50,7 +51,8 @@
       "L05",
       "L06",
       "L07",
-      "L08"
+      "L08",
+      "L09"
     ],
     "props": [
       "V01",
@@ -66,7 +68,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 50,
+  "count": 55,
   "attempts": [
     {
       "no": 1,
@@ -1686,6 +1688,171 @@
       "bytes": 1752605,
       "returned_at": "2026-12-29T08:41:24Z",
       "verified_at": "2026-12-29T08:41:24.264916Z"
+    },
+    {
+      "no": 51,
+      "item": "T08-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:41:41.012445Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. New side acting reference. Idle mode with the tape completely RETRACTED. Only the tiny metallic hook rests flush against the opening at the lower RIGHT corner of the FRONT face. NO extended tape at all. Camera from the other side, so we see the deep navy thickness of his RIGHT side as well as his yellow face. Single navy eyes curved down in worry and mouth makes a little lopsided frown, brake button still. Anxiously waiting to be needed. Full still pose with plenty of space on the same honey wood window ledge and sewing basket background, soft overcast light and cool shadows. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/T08-02-v01.png",
+      "sha256": "c8379523f0d6083d669b7268b82042ee5f8d7eb0793ed3d4c3b8116b2694b921",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2066845,
+      "returned_at": "2026-12-29T08:43:07Z",
+      "verified_at": "2026-12-29T08:43:07.997054Z"
+    },
+    {
+      "no": 52,
+      "item": "E08-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:43:15.348923Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. A wider shot to establish this same sewing corner: warm honey oak near a sunny window on right side, soft focus woven basket with teal ball of yarn behind on the left. New composition and action. There are now two SMALL plain wooden sewing spools with wooden rims standing upright spaced FAR APART in the foreground. One spool wound in deep teal thread at far LEFT, the other in salmon CORAL pink thread at far RIGHT. Each spool about HALF the height of this 5cm character. Plain wood spool tops, one central hole each, no labels or faces on spools, no strands. Character just BEHIND and nearly touching the left teal spool. See all THREE objects in full. Camera above their eye level looking slightly down. Our proud yellow tape measure smiles encouragingly and extends the little flexible tape from his low slot a short way, curving out into the empty space between the two spools. Silver hook is not yet touching anything. Early afternoon with golden sunlight and window shadows. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E08-01-v01.png",
+      "sha256": "ce86bef9544124d5c2a597404836e98d0a688cc88e35eadceed28dcf355da950",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2253244,
+      "returned_at": "2026-12-29T08:44:01Z",
+      "verified_at": "2026-12-29T08:44:01.431143Z"
+    },
+    {
+      "no": 53,
+      "item": "E08-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:44:15.542390Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. A detail shot of the RIGHT spool and the extended tape from image 1. Image 2 identifies the tiny steel end and single rivet on this character's measuring tape. Extreme macro from just above the table, crop in so that ONLY the upright tiny wooden spool of coral salmon pink thread and the end of a measuring tape are visible, everything else out of shot (no case, no face, no green spool, no hands). Show the SINGLE cream tape coming from the LEFT edge and passing HORIZONTALLY across the LOWER third of the coral spool, near the base. Its very end, a bent silver metal L-shaped hook with one round rivet, visibly catches snugly around the outermost RIGHT edge of the spool so the tape can pull the spool to the left. The tape is narrow, has fine black alternating long and short ruler marks along its edges but no numbers. Strong tangibility: polished golden oak desk, real soft twisted threads and brushed steel, lovely warm afternoon light from the upper right of image 1. Focus on that precise mechanical contact. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E08-01-v01.png",
+        "originals/T08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E08-02-v01.png",
+      "sha256": "9bccc35764ddda38a8246dba9139d6fdd37040eded6e6c1a9b35e794452a77ea",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2378972,
+      "returned_at": "2026-12-29T08:45:02Z",
+      "verified_at": "2026-12-29T08:45:02.443923Z"
+    },
+    {
+      "no": 54,
+      "item": "E08-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:45:13.352665Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 2 establishes the golden afternoon setting and the teal thread spool at front left, image 3 shows how the eyes can droop into expressive downward curves without eyeballs (NOT that reversed background or the retracted hook). Cut in on the character's startled face, close, slightly low. The brake on his top has just popped up high, eyes suddenly two little downward-sloping navy arcs, his left-side mouth a surprised small round O. His box leans sharply to the RIGHT, the bottom left corner just lifting from the wooden table. Show a single straight taut length of flat ivory measuring tape with black ticks emerging from the lower right slot and continuing OUT OF SHOT at the RIGHT edge toward the unseen coral spool. NO hook visible in shot. Slice of the small teal spool with wood rim visible slightly defocused in foreground on LEFT. Preserve single continuous tape width. Play up the surprise, no text, no numbers, no added marks or swooshes. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png",
+        "originals/E08-01-v01.png",
+        "originals/T08-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E08-03-v01.png",
+      "sha256": "99bd4911c113c1ac92e5ab629a24c30d68f8bcbe2798d5b5fd5f4b471898affa",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2252803,
+      "returned_at": "2026-12-29T08:46:40Z",
+      "verified_at": "2026-12-29T08:46:40.976440Z"
+    },
+    {
+      "no": 55,
+      "item": "E08-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T08:46:53.380196Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 2 establishes the two tiny spools of teal and coral thread, their size, the golden light, wood table, sewing basket left and window right. New medium close front view of the cheerful result. Now BOTH spools are right next to each other in the center foreground with their wooden rims TOUCHING. No space between the spools at all. Same little upright deep teal spool LEFT touches same little upright salmon coral spool RIGHT, both half his height. The tape-measure character is now nestled against both spools, directly behind their meeting point, standing upright and beaming with a huge lopsided smile and two happy raised curved navy eyes exactly like image 1. His lower face is partly hidden BEHIND the tops of the two spools. Tape has completely snapped back into the slot like image 3 and is now occluded by the coral spool, no exposed tape. Make this feel like a warm spontaneous group portrait. The two spools themselves are simple lifeless objects with wood rims and central hole, no faces, no limbs anywhere. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/T08-01-v01.png",
+        "originals/E08-01-v01.png",
+        "originals/T08-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E08-04-v01.png",
+      "sha256": "81c6657a1157b54bbeab43c3959de6090ef9ee0461f92e3cef86e919b6cd8062",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2296408,
+      "returned_at": "2026-12-29T08:47:30Z",
+      "verified_at": "2026-12-29T08:47:30.189405Z"
     }
   ],
   "completed": [
@@ -1737,7 +1904,12 @@
     "E07-02",
     "E07-03",
     "E07-03_r2",
-    "E07-04"
+    "E07-04",
+    "T08-02",
+    "E08-01",
+    "E08-02",
+    "E08-03",
+    "E08-04"
   ],
   "plan": {
     "M01-01": {
@@ -2462,6 +2634,109 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E08-01": {
+      "refs": [
+        "T08-01"
+      ],
+      "input_sha256": "ff0033c751282a8ffa14dc55cce232957e93d86f635d19eddbdfb2a0edc59771",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "M01-02": {
+      "refs": [
+        "M01-01"
+      ],
+      "input_sha256": "aed23229e469484f0828b5dea14da6687133b658176e8a6c036b039604cbd631",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "M01-03": {
+      "refs": [
+        "M01-01"
+      ],
+      "input_sha256": "7ac5e07ab99895838c9f086e4afb1a4d6487673fc32588bba6624708267ff02b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "N02-02": {
+      "refs": [
+        "N02-01"
+      ],
+      "input_sha256": "65d3ff0a68a024d3074edd1d6ac90797223185631be406305968d7701209a5d1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E08-02": {
+      "refs": [
+        "E08-01",
+        "T08-01"
+      ],
+      "input_sha256": "0f6aab3f4f6cb3eded4e8ddab03eb74f15269e0a30c65ee01ed1c90fdbe451e8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E08-03": {
+      "refs": [
+        "T08-01",
+        "E08-01",
+        "T08-02"
+      ],
+      "input_sha256": "f9c1024fb7babfb00e8bbd6b207393a4d441a428e0ff32da331e4fd9bf65d8c6",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E08-04": {
+      "refs": [
+        "T08-01",
+        "E08-01",
+        "T08-02"
+      ],
+      "input_sha256": "481ab4e66a1954911d8a382f9582a2cdc371eaf90e762ed1cc77e962bc19a8ed",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -2472,14 +2747,17 @@
     "E04 明天那份 · 4 格连续性复核",
     "E05 借过一下 · 4 格连续性复核",
     "E06 松一口 · 4 格连续性复核",
-    "E07 地上那朵云 · 4 格连续性复核"
+    "E07 地上那朵云 · 4 格连续性复核",
+    "E08 得再近一点 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T08:41:36.394219Z",
+  "last_check": "2026-12-29T08:47:44.755406Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "T08-02"
+    "M01-02",
+    "M01-03",
+    "N02-02"
   ],
   "current": "待选下一项"
 }
