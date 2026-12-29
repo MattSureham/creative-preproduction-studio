@@ -92,7 +92,7 @@
   "state": "ACTIVE",
   "review": "AWAITING_HUMAN_REVIEW",
   "limit": 160,
-  "count": 129,
+  "count": 137,
   "attempts": [
     {
       "no": 1,
@@ -4398,6 +4398,281 @@
       "bytes": 2696923,
       "returned_at": "2026-12-29T10:43:55Z",
       "verified_at": "2026-12-29T10:43:55.700489Z"
+    },
+    {
+      "no": 130,
+      "item": "N02-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:44:21.441918Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. Acting silhouette study: each eye has a different job! APPROACH CAMERA in a NEW three-quarter front view. The eyestalk nearest screen LEFT is bent gently and deeply DOWN toward the ground on our LEFT like a fishing rod, the pupil on that side looking intently at the ground on the left. The other eyestalk is standing tall, leaning upwards toward SCREEN RIGHT with the pupil looking straight up and out to the RIGHT. The two stalks point as far apart in height and direction as possible. His one little mouth still makes a relaxed asymmetric smile. Image 2 for how his EMPTY brass cargo rack, blue-green strap, and narrow snail body are constructed, image 3 ONLY for the mouth and 3 golden cheek freckles per side. Do NOT broaden shell or duplicate strap. Show one rounded Cinnamon roll white spiral on one side. Keep tapered glistening green tail of his single long gastropod foot dragging along on the wood. Keep body slim. Two eyes attached high and low, no antennae besides the two eyestalks, no arms or legs or shoes. Full body, enough space to the left for his low peering eye. On a sunlit, just rained-on wooden walkway with out of focus turquoise railing, no cargo, no plants or objects close. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-01-v01.png",
+        "originals/N02-03-v02.png",
+        "originals/N02-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/N02-04-v01.png",
+      "sha256": "4fbbaf041b03e19a3775558e4fe8c5ceeab74218d15bac6035689480e57f29e7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2319611,
+      "returned_at": "2026-12-29T10:45:14Z",
+      "verified_at": "2026-12-29T10:45:14.764132Z"
+    },
+    {
+      "no": 131,
+      "item": "V17-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:45:38.108408Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: stylized-concept. PROP STUDY, extremely close MACRO photography in a tactile stylized 3D world. Use two images ONLY for the wet sunlit wooden sill and soft painted teal balcony railing. REMOVE the snail and pot and all traces of them. One perfectly clear, very round large bead of rainwater, supported on the varnished wood. Camera at the level of this water drop and sharply focused on its CURVED interior. The clear raindrop acts as a real tiny convex lens; INSIDE THE DROPLET an unmistakable MINIATURE INVERTED REFRACTED IMAGE of a low terracotta rectangular window planter full of white daisies with yellow centers. Crucial RELATIONSHIP: inside the water drop the orange planter is UPSIDE DOWN, toward the TOP of the bead, base up, and white daisies with green stems growing DOWNWARD toward its bottom. Behind it the real full-sized terracotta window box with the same white daisies is very far out of focus with blooms pointing up, railing soft turquoise and cool green foliage beyond. Droplet centered low and large enough to fill 55 percent of frame width, its contact patch slightly flattened, no stem, no base, no glass ball. Morning sun glint on its top left edge and a beautiful concentrated pool of light on wood just to the right. Very simple depth, clean elegant visual joke of an upside down garden. No snail, no pot of other color or other items on the wood. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E02-01-v01.png",
+        "originals/E02-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/V17-01-v01.png",
+      "sha256": "461e4856b15936d7a23f72eb68909aeea3103e3d9992d0c5cfc2bbafd4675f4a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2037415,
+      "returned_at": "2026-12-29T10:46:22Z",
+      "verified_at": "2026-12-29T10:46:22.518418Z"
+    },
+    {
+      "no": 132,
+      "item": "E17-01",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:46:38.703214Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. New FULL BODY comedy shot of this exact snail on a damp honey-colored wooden outdoor sill in the morning after rain. Exactly the split eyestalk pose of image 1. His head and slim smile are slightly to RIGHT of frame center. ONE eye stalk bent DOWN AND LEFT over his own shell towards the foreground to inspect something on the LEFT. The other STRETCHED very high, pointed diagonally UP to the right to see the daisy window box in the upper RIGHT background. Facial and shell proportions as in image 2. A SINGLE small crystal-clear squat domed RAINDROP, about as big as one of his eyes, flattened at its base, sitting ON THE WOOD in lower LEFT, very close under the lower stalk, like image 3. Not a crystal ball. He hasn't noticed the inverted reflection of the flowers yet; at this distance and low angle, just little white glints in it. Leave a gap of a full eyeball between his lowered eye and the raindrop. Morning sun from upper left. In the shallow focus background to upper RIGHT a glimpse of real terracotta window box with bright little white daisies and yellow centers, aqua railing and sunlit foliage from image 3. Image 4 is just for location; leave his brass rack completely EMPTY, no cargo, no pots or plants ON him. A sweet ordinary morning. Generous space all around, do not cut any part off. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-04-v01.png",
+        "originals/N02-01-v01.png",
+        "originals/V17-01-v01.png",
+        "originals/E02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-01-v01.png",
+      "sha256": "9f702f5e65bf2e152ee190abf482685a09d084be34468246b9f0b8d5955690c3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2301479,
+      "returned_at": "2026-12-29T10:47:47Z",
+      "verified_at": "2026-12-29T10:47:47.702754Z"
+    },
+    {
+      "no": 133,
+      "item": "E17-02",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:48:08.472831Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. A surprising NEW POSE. His two long flexible eye stalks have CROSSED OVER ONE ANOTHER in an X shape, like crossing your fingers. DIRECT CONTINUATION of image 3, but a new tighter PORTRAIT. Close frontal shot full of the expression of conflicting thoughts. Base at top left of his head SWINGS UP DIAGONALLY RIGHT to the eyeball above on our RIGHT, the other stalk begins on his head at the right and goes up diagonally LEFT IN FRONT of the first, ending with the eyeball on our LEFT. ONE CLEARLY VISIBLE OVERLAP halfway up forms a slender X, like two crossed blades of grass. Both single stems uninterrupted and connected. The two heads of the eyestalks are close to one another, one a little higher. Each separate pupil trying to see what the other one sees: one eyelid squints in frustration, one eye wide with interest; both looking down and left. Let this be funny, not painful. A tiny sideways O mouth like he has just stopped speaking. Keep the three golden dots on each cheek and no limbs. Image 2 for face only. See just part of his spiral shell with that teal strap on the left, a sliver of brass rack blurred behind. Bright wet wood under him and the flattened little bead of water blurred and PARTLY cropped in extreme foreground bottom LEFT. Very out of focus cream daisies top right in distance. Sunlight coming from upper left. Do not repeat pose in image 1, make sure the two stalks CROSS. EXACTLY two stalks, two eyes, no spare eyes on face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-04-v01.png",
+        "originals/N02-02-v01.png",
+        "originals/E17-01-v01.png",
+        "originals/N02-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-02-v01.png",
+      "sha256": "f68e7b52092201c1548f499efd9b2e8e44ac37b9514c316965604e81d2015bc3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2108900,
+      "returned_at": "2026-12-29T10:49:06Z",
+      "verified_at": "2026-12-29T10:49:06.298553Z"
+    },
+    {
+      "no": 134,
+      "item": "E17-02_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:49:22.054579Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Precise tiny local EDIT to image 1 only. Keep the entire photo in image 1 exactly the same, ONLY restore one missing golden freckle. At the viewer's LEFT cheek (screen left of his little mouth, by the shell), there is presently a horizontal PAIR of golden yellow raised dots. ADD ONE SMALL YELLOW DOT IMMEDIATELY BELOW AND MIDWAY BETWEEN THOSE TWO on the smooth green cheek so they are a downward pointing triangle of THREE freckles as in images 2 and 3. The new dot's center should be at about 36% of image width and 63% image height. Match material, gloss and size of the others. Leave the existing three golden freckles on the opposite RIGHT cheek untouched. Total six little golden freckles, three left and three right. NO other changes, same exact X shaped crossed eyestalks and the two different eyelids and lowered pupils, shell, mouth, droplet in lower left, sunlight and blurred daisies. Reference 2 and 3 are only for his cheek freckles, do not change the expressive crossed pose of image 1. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E17-02-v01.png",
+        "originals/N02-04-v01.png",
+        "originals/E17-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-02-v02.png",
+      "sha256": "94d5f40e1d780a92ff7771403c11250531742fa80603273dfd90909c67f0c445",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2065935,
+      "returned_at": "2026-12-29T10:50:22Z",
+      "verified_at": "2026-12-29T10:50:22.232319Z"
+    },
+    {
+      "no": 135,
+      "item": "E17-03",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:50:33.585489Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. NO CREATURE. This is a NEW extreme MACRO shot from the low eyeline of the small creature in image 2, of just the rounded rainwater bead sitting on the wood at lower left in image 2. He moves his gaze DOWN to discover the inverted flower garden. USE THE PROP design of IMAGE 1 and REFRAME to a considerably CLOSER and slightly diagonal perspective. Shallow dome of water takes up almost 80% of frame width and 52% height, flat across its bottom where it meets the wet wood, shape midway between round bead in image 1 and flatter droplet of image 2. AS A LENS the water bead reveals a dazzling little UPSIDE-DOWN terracotta rectangular planter of tiny white daisies with bright yellow centers in full focus INSIDE the drop, just like in image 1. Distinctive sunlight glint with spectral prism sparkles on its upper LEFT curve. Refraction casts a little honey-coloured ellipse of light on wood in foreground, with some tiny beads of rain. The very edge of the teal railing above the upside-down planter should be distinctly curved by the lens. Behind, a fully blurred sliver of the real terracotta pot upright with the bright white daisies at top right and faded teal railing across the background of image 2. Darkness under the leaves on left and a warm morning sun shaft from top left. Give it the incredible feeling of a whole world much closer than you thought. No snail, no shell, no animal parts or people. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/V17-01-v01.png",
+        "originals/E17-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-03-v01.png",
+      "sha256": "ae3e48d62bd894dc8efa4c9dfe593534e90a0bc0cb185e721191dde5b4536a80",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2142138,
+      "returned_at": "2026-12-29T10:51:36Z",
+      "verified_at": "2026-12-29T10:51:36.475980Z"
+    },
+    {
+      "no": 136,
+      "item": "E17-04",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:51:51.443331Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. This is the newly composed FINAL SHOT of this scene, a portrait from a slightly higher three-quarter angle. Same snail from Image 1, in the same position on the right with empty brass rack, AFTER he has untwisted the crossed stems of Image 3 and seen a tiny inverted garden (Image 4) in the single droplet on his LEFT in image 2. He is taking a very long break to look into it. A new, unusual pose: his TWO very flexible green eyestalks are UNcrossed, BOTH bent all the way DOWN TOGETHER, tucked very close side by side JUST ABOVE THE WOOD on the LEFT half of the frame looking adoringly DOWN into the water droplet! Two slightly staggered round eyeballs side by side, the left a little higher than the right, heavy relaxed green lids and two warm brown pupils both visibly aimed towards one point between and below them. Absolutely no touching of the droplet. His neck leans to the left, with a self-satisfied asymmetrical close-lipped smile between three yellow freckles on each cheek. His brass frame and teal woven strap settle on the cinnamon shell as in image 5. The tiny rain bead to the left of his belly is on the wood as in image 2 and contains a hint of a little upside down terra-cotta box with white flowers just visible, like image 4 but scaled to no bigger than his eyeball! Full body. The pale teal railing and the soft focus bright daisies above in a planter behind, a drizzle of yellow morning sunshine through leaves from upper left. Show a SINGLE little lime green leaf drifting by on the wind just ABOVE and BEHIND the two eye stalks in the CLEAR space in upper left. Mood of peace and amusement. NO more than two eyes, two uncrossed long eye stalks, no antennae or extra eyes in face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/N02-04-v01.png",
+        "originals/E17-01-v01.png",
+        "originals/E17-02-v02.png",
+        "originals/E17-03-v01.png",
+        "originals/N02-03-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-04-v01.png",
+      "sha256": "f20ea53ac24e8734c833aae2aa4d5a4bfea239511a916a818e184e952dd127ee",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2319819,
+      "returned_at": "2026-12-29T10:53:06Z",
+      "verified_at": "2026-12-29T10:53:06.228347Z"
+    },
+    {
+      "no": 137,
+      "item": "E17-04_r2",
+      "attempt": 1,
+      "called_at": "2026-12-29T10:53:32.498760Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Use case: illustration-story. EXTREMELY PRECISE CHANGE TO IMAGE 1. USE IMAGE 1 EXACTLY AS BASE. The joke is he hasn't moved even one millimeter! Keep his entire body in the exact pose of Image 1, head still on RIGHT facing RIGHT, spiral shell still on LEFT in the exact spot with brass rack and teal strap, pointed tail tip at far LEFT, facing the same direction. Match image 1's exact spatial layout, sunlight, wooden ledge, framing, leaf cover, railing, far-away daisies and water drop. Image 2 is the exact same pose of this character for reference. Only make the following three changes to image 1. First: lower his rightmost tall eye stalk ALL THE WAY OVER THE SHELL to look at the drop TOGETHER with the other eye. Make eyes SIDE BY SIDE like two green fishing rods, both arching LEFT in a long gentle curve ABOVE and IN FRONT OF his brown shell with two stalks connected to the face on the right, both looking down at the one tiny raindrop to the LEFT of his pointed tail. Image 3 only demonstrates how these TWO eyes should look at the drop side by side, DO NOT FLIP BODY or reorient the shell like Image 3! Two eyes only. Keep the two triangles of 3 golden freckles around his sweet smiling mouth. Second: add a TINY reflection of the upside down orange planter and white daisies of image 4 INSIDE the little flattened drop at lower left of image 1. Third: add a very small fresh green leaf sailing by on the breeze at upper left of image 1 above the pair of low eyes. Body NOT MOVING, craning his eyes left, NO upper eye stalk remaining, no additional eyes. Critical his head remains TO THE RIGHT OF THE SHELL and body remains exactly as image 1. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+      "refs": [
+        "originals/E17-01-v01.png",
+        "originals/N02-04-v01.png",
+        "originals/E17-04-v01.png",
+        "originals/E17-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/E17-04-v02.png",
+      "sha256": "30ade682dccf48a399df3bd2983a1d6a470064dbf7dce4baf52d0e640cf057d0",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2225492,
+      "returned_at": "2026-12-29T10:55:59Z",
+      "verified_at": "2026-12-29T10:55:59.848947Z"
     }
   ],
   "completed": [
@@ -4528,7 +4803,15 @@
     "E16-05",
     "E16-06",
     "E16-07",
-    "E16-08"
+    "E16-08",
+    "N02-04",
+    "V17-01",
+    "E17-01",
+    "E17-02",
+    "E17-02_r2",
+    "E17-03",
+    "E17-04",
+    "E17-04_r2"
   ],
   "plan": {
     "M01-01": {
@@ -6612,6 +6895,106 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "E17-01": {
+      "refs": [
+        "N02-04",
+        "N02-01",
+        "V17-01",
+        "E02-01"
+      ],
+      "input_sha256": "49000cd73581f542a599d5a33c1f756bcb0feb944aa6b50ae4813b28fc4ea8e3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E17-02": {
+      "refs": [
+        "N02-04",
+        "N02-02",
+        "E17-01",
+        "N02-01"
+      ],
+      "input_sha256": "a94457903b2ce5ba145a29628c259bd6d1a34e31a40b3a3885d4b42d7d4c6420",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E17-03": {
+      "refs": [
+        "V17-01",
+        "E17-01"
+      ],
+      "input_sha256": "bbed847b9343cb4853dfa762223556697a8a47eaa691f82835a98e08e535c9e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E17-02_r2": {
+      "refs": [
+        "E17-02",
+        "N02-04",
+        "E17-01"
+      ],
+      "input_sha256": "2d54ebb2e835b366a18d6ce74ba85cf020a51f6ea39ba2ce54de65b624c29567",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E17-04": {
+      "refs": [
+        "N02-04",
+        "E17-01",
+        "E17-02_r2",
+        "E17-03",
+        "N02-03_r2"
+      ],
+      "input_sha256": "b0098ce22a730092480e0bd51baacdb8a06c3d48ed17e8a84de437ac99fd359c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "E17-04_r2": {
+      "refs": [
+        "E17-01",
+        "N02-04",
+        "E17-04",
+        "E17-03"
+      ],
+      "input_sha256": "3c470f49cd8ada310d04a9bb74187b33222cd2d7b64e0fc2e865b74709ebacf3",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [
@@ -6631,15 +7014,14 @@
     "E13 就停在这儿 · 4 格连续性复核",
     "E14 一口有多大 · 8 格连续性复核",
     "E15 乱了拍子 · 4 格连续性复核",
-    "E16 隔着一毫米 · 8 格连续性复核"
+    "E16 隔着一毫米 · 8 格连续性复核",
+    "E17 分头行动 · 4 格连续性复核"
   ],
   "phase": "PRODUCE",
-  "last_check": "2026-12-29T10:44:15.922461Z",
+  "last_check": "2026-12-29T10:56:20.999105Z",
   "unresolved": [],
   "blocked": [],
   "queue": [
-    "N02-04",
-    "V17-01",
     "V18-01",
     "M01-05",
     "V19-01",

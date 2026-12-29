@@ -94,7 +94,9 @@ window.STUDIO.push({
    "E06-03": "E06-03_r2",
    "E07-03": "E07-03_r2",
    "E09-04": "E09-04_r2",
-   "E11-02": "E11-02_r2"
+   "E11-02": "E11-02_r2",
+   "E17-02": "E17-02_r2",
+   "E17-04": "E17-04_r2"
   },
   "alternates": [
    "G07-01",
@@ -107,7 +109,9 @@ window.STUDIO.push({
    "E09-04",
    "N02-03",
    "G07-02",
-   "E11-02"
+   "E11-02",
+   "E17-02",
+   "E17-04"
   ],
   "featured": [
    "E09",
@@ -1430,7 +1434,7 @@ window.STUDIO.push({
     ],
     "note": "隔着两层水汽，最初看不清的一块黄色和最后迎上来的是同一种颜色。"
    },
-   "pitch": "浓雾挡住了窗外的花。呵气在玻璃上游出一块刚好够看一只眼睛的空白。",
+   "pitch": "浓雾挡住了窗外的花。呵气在玻璃上游出一个小小的圆，刚够凑上一只眼睛。",
    "accent": "#187362",
    "fps": 24,
    "cover": "E05-02",
@@ -1643,7 +1647,7 @@ window.STUDIO.push({
      "revision": "9a4d99ceecdda8f969b3e64a2a730da959ec270407be23c4ff0b70f9923f9fbf"
     }
    ],
-   "revision": "19c374dbe986a461b5db7a9624df4cdfc76a1b2299f0e9a0b132c4f88247f031"
+   "revision": "8e1582c09292acc61f92c23c84e77e49eafd0d1f5abe4fc574d4fa6c0fe09f04"
   },
   {
    "id": "E06",
@@ -1672,7 +1676,7 @@ window.STUDIO.push({
     ],
     "note": "认准夹口和手帕的白线，再把画面在心里转半圈。风从哪边来？"
    },
-   "pitch": "夹生在绳上看守一块小方巾。风把布拉得笔直，他死也不肯松。",
+   "pitch": "夹生在绳上看守一块小方巾。风把布拉得笔直，连他的眉毛也扯平了。",
    "accent": "#187362",
    "fps": 24,
    "cover": "E06-02",
@@ -1903,7 +1907,7 @@ window.STUDIO.push({
      "revision": "77bbeb08cf88e2a821f0df6958ab28896481f07d70d5618a95495ddb1b8e7907"
     }
    ],
-   "revision": "18e06cd76daa3eaaab5abd657714d3aa970ff2ad3404e53fd5a8a95e258a24b7"
+   "revision": "8ee5621c1fbac407b31a9157595c2929d8734345bdf625c915ef73e9dd7126af"
   },
   {
    "id": "E07",
@@ -5392,6 +5396,7 @@ window.STUDIO.push({
     ],
     "note": "看两根眼柄的落点。花箱很远，他最后把身子往前挪了多少？"
    },
+   "quality": "用花箱、木沿上的雨珠和架子定位。两只眼先分工，再争着换位，最后一起看水里的倒花。第二格修订补回左颊下方一颗雀斑，末格修订保住身体方向。首末并看铜架、壳、尾尖都没有动。第三格的折射刻意清楚，末格两根眼柄根部较近，未来做运动时要拆开前后层次。",
    "pitch": "逗号让两只眼睛分头认路。左眼想看对面花箱，右眼惦记路边那一小滴水。",
    "accent": "#187362",
    "fps": 24,
@@ -5450,9 +5455,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E17-01",
-      "sha256": null
+      "sha256": "9f702f5e65bf2e152ee190abf482685a09d084be34468246b9f0b8d5955690c3"
      },
-     "revision": "a2aa5ac85105508b70e7520b82646e1e0f8c5ac8ae7d56af3927679334dd8993"
+     "revision": "bf1fee8ee1eeadb819c18604845e82473cf72574bd7bfe0feda281936a4c1cb6"
     },
     {
      "id": "E17-02",
@@ -5470,13 +5475,13 @@ window.STUDIO.push({
      "angle": "平视，正对嘴角",
      "move": "轻推到两眼交叉",
      "action": "两只眼抢着换地方看，眼柄在根部上方交成一个叉，腰还没往前挪",
-     "expression": "一边眼皮不服气地压下来，另一边瞪圆",
+     "expression": "一边眼皮不服气地压下来，另一边瞪圆，嘴缩成一个小圆",
      "emotion": "忙得挪不动",
      "dialogue": [
       {
        "kind": "独白",
        "speaker": "N02",
-       "text": "往这儿。那儿。这……"
+       "text": "往这边。那边。哎，别挤。"
       }
      ],
      "sound": "一声很轻的橡皮摩擦，啪",
@@ -5498,10 +5503,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E17-02",
-      "sha256": null
+      "item": "E17-02_r2",
+      "sha256": "94d5f40e1d780a92ff7771403c11250531742fa80603273dfd90909c67f0c445"
      },
-     "revision": "9e23d2fd375dccd64e967f5be468cfd911be62b3d0d7efd89f1b14953f36c91c"
+     "revision": "f7971b52ec50ca51cf92cf7cbfb0b5133cf2197d8ee1645651734a9a616f394e"
     },
     {
      "id": "E17-03",
@@ -5540,9 +5545,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E17-03",
-      "sha256": null
+      "sha256": "ae3e48d62bd894dc8efa4c9dfe593534e90a0bc0cb185e721191dde5b4536a80"
      },
-     "revision": "b61023c4760c74e4d854866d66de51b4245364504d6ee0fc6ab8e7bdf351c64c"
+     "revision": "0ce4591fbcdda488f41a2298a40167073e70ba9d1428b18fa85154023ee7590e"
     },
     {
      "id": "E17-04",
@@ -5557,8 +5562,8 @@ window.STUDIO.push({
      "purpose": "让风先过",
      "composition": "两只眼整整齐齐趴在低处看水珠。身后的一片小叶子从右向左掠过",
      "scale": "侧前近景",
-     "angle": "齐腹足，正对水珠",
-     "move": "沿木纹慢慢后退",
+     "angle": "齐腹足，与首格同方向",
+     "move": "镜头回到第一格，等叶子出画才收",
      "action": "逗号总算把两只眼睛送到了同一个地方，腹足安稳地收在壳底下",
      "expression": "两边眼皮都低下来，一边嘴角笑得更高",
      "emotion": "礼让、舍不得走",
@@ -5570,7 +5575,7 @@ window.STUDIO.push({
       }
      ],
      "sound": "短短一阵风，接着只剩屋檐滴水的声音",
-     "match": "同一滴水在左，空黄铜行李架朝上，眼柄已经松开",
+     "match": "同一滴水在左，空铜架朝上，眼柄同时从画右伸到尾尖后面。壳、尾尖和架子都不移位",
      "entry": "先是其中一只看清楚了",
      "exit": "叶子先出了画，逗号留在原地",
      "version": 1,
@@ -5588,10 +5593,10 @@ window.STUDIO.push({
       "definition": "book.json"
      },
      "art": {
-      "item": "E17-04",
-      "sha256": null
+      "item": "E17-04_r2",
+      "sha256": "30ade682dccf48a399df3bd2983a1d6a470064dbf7dce4baf52d0e640cf057d0"
      },
-     "revision": "8944936305ddaee2f8e39029937405d56e3d00ff54286a624e1e415706a60d82"
+     "revision": "b48751b61ab3d3032b5bfd1235904f8e4025347cc388fcaba8c790e3c5578941"
     }
    ],
    "frames": [
@@ -5613,15 +5618,15 @@ window.STUDIO.push({
       "E17-04"
      ],
      "sources": [
-      "a2aa5ac85105508b70e7520b82646e1e0f8c5ac8ae7d56af3927679334dd8993",
-      "9e23d2fd375dccd64e967f5be468cfd911be62b3d0d7efd89f1b14953f36c91c",
-      "b61023c4760c74e4d854866d66de51b4245364504d6ee0fc6ab8e7bdf351c64c",
-      "8944936305ddaee2f8e39029937405d56e3d00ff54286a624e1e415706a60d82"
+      "bf1fee8ee1eeadb819c18604845e82473cf72574bd7bfe0feda281936a4c1cb6",
+      "f7971b52ec50ca51cf92cf7cbfb0b5133cf2197d8ee1645651734a9a616f394e",
+      "0ce4591fbcdda488f41a2298a40167073e70ba9d1428b18fa85154023ee7590e",
+      "b48751b61ab3d3032b5bfd1235904f8e4025347cc388fcaba8c790e3c5578941"
      ],
-     "revision": "f63ff103acd2b8bbfd7334377aea6a2b4b84ec9ab1d3b988d10d02f202aca474"
+     "revision": "926b3c5dcfe01139ded9cd4e4a478d3b3778850abefe2225610191df947f59eb"
     }
    ],
-   "revision": "ff73e94fe070828a0439cbbd8e445260998ad5234cf0f81d95c2b105fb02e73a"
+   "revision": "4abf70714e10984f8a7479b7266e1fc068ab7ededb7ff28b4dd396d2d0f13aca"
   },
   {
    "id": "E18",
@@ -11469,6 +11474,329 @@ window.STUDIO.push({
    "revision": "e20c86eacbf37ca5ccf14ca08e291c07bd355e6d0ad85fbe1c150c6b31413b94",
    "version": 1,
    "target": "E16-08"
+  },
+  {
+   "no": 130,
+   "item": "N02-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:44:21.441918Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. Acting silhouette study: each eye has a different job! APPROACH CAMERA in a NEW three-quarter front view. The eyestalk nearest screen LEFT is bent gently and deeply DOWN toward the ground on our LEFT like a fishing rod, the pupil on that side looking intently at the ground on the left. The other eyestalk is standing tall, leaning upwards toward SCREEN RIGHT with the pupil looking straight up and out to the RIGHT. The two stalks point as far apart in height and direction as possible. His one little mouth still makes a relaxed asymmetric smile. Image 2 for how his EMPTY brass cargo rack, blue-green strap, and narrow snail body are constructed, image 3 ONLY for the mouth and 3 golden cheek freckles per side. Do NOT broaden shell or duplicate strap. Show one rounded Cinnamon roll white spiral on one side. Keep tapered glistening green tail of his single long gastropod foot dragging along on the wood. Keep body slim. Two eyes attached high and low, no antennae besides the two eyestalks, no arms or legs or shoes. Full body, enough space to the left for his low peering eye. On a sunlit, just rained-on wooden walkway with out of focus turquoise railing, no cargo, no plants or objects close. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-01-v01.png",
+    "originals/N02-03-v02.png",
+    "originals/N02-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/N02-04-v01.png",
+   "sha256": "4fbbaf041b03e19a3775558e4fe8c5ceeab74218d15bac6035689480e57f29e7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2319611,
+   "returned_at": "2026-12-29T10:45:14Z",
+   "verified_at": "2026-12-29T10:45:14.764132Z",
+   "title": "两只眼 · 分头认路",
+   "observed": "一高一低两根眼柄几乎指向对角。画左压低的一只反折到壳边，一只伸到右上角，三颗雀斑和嘴角都留在原地。铜架有四个落点，青织带居中。",
+   "issue": "眼柄比空架定妆伸得更长，按极限姿势用。前后眼都还在眼皮下，顶端余量很窄。",
+   "revision": "4fbbaf041b03e19a3775558e4fe8c5ceeab74218d15bac6035689480e57f29e7",
+   "version": 1,
+   "target": "N02-04"
+  },
+  {
+   "no": 131,
+   "item": "V17-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:45:38.108408Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. PROP STUDY, extremely close MACRO photography in a tactile stylized 3D world. Use two images ONLY for the wet sunlit wooden sill and soft painted teal balcony railing. REMOVE the snail and pot and all traces of them. One perfectly clear, very round large bead of rainwater, supported on the varnished wood. Camera at the level of this water drop and sharply focused on its CURVED interior. The clear raindrop acts as a real tiny convex lens; INSIDE THE DROPLET an unmistakable MINIATURE INVERTED REFRACTED IMAGE of a low terracotta rectangular window planter full of white daisies with yellow centers. Crucial RELATIONSHIP: inside the water drop the orange planter is UPSIDE DOWN, toward the TOP of the bead, base up, and white daisies with green stems growing DOWNWARD toward its bottom. Behind it the real full-sized terracotta window box with the same white daisies is very far out of focus with blooms pointing up, railing soft turquoise and cool green foliage beyond. Droplet centered low and large enough to fill 55 percent of frame width, its contact patch slightly flattened, no stem, no base, no glass ball. Morning sun glint on its top left edge and a beautiful concentrated pool of light on wood just to the right. Very simple depth, clean elegant visual joke of an upside down garden. No snail, no pot of other color or other items on the wood. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E02-01-v01.png",
+    "originals/E02-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V17-01-v01.png",
+   "sha256": "461e4856b15936d7a23f72eb68909aeea3103e3d9992d0c5cfc2bbafd4675f4a",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2037415,
+   "returned_at": "2026-12-29T10:46:22Z",
+   "verified_at": "2026-12-29T10:46:22.518418Z",
+   "title": "雨滴 · 另一座花箱",
+   "observed": "木面水珠正面有一座倒过来的陶花箱，花朝下，栏杆在上方。后景同一花箱是正的。左上叶尖也吊着雨水。",
+   "issue": "水珠几乎是球形，边缘偏硬，有玻璃弹珠感。入画要保留底部压平处和周围散水，侧面稍放扁。",
+   "revision": "461e4856b15936d7a23f72eb68909aeea3103e3d9992d0c5cfc2bbafd4675f4a",
+   "version": 1,
+   "target": "V17-01"
+  },
+  {
+   "no": 132,
+   "item": "E17-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:46:38.703214Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. New FULL BODY comedy shot of this exact snail on a damp honey-colored wooden outdoor sill in the morning after rain. Exactly the split eyestalk pose of image 1. His head and slim smile are slightly to RIGHT of frame center. ONE eye stalk bent DOWN AND LEFT over his own shell towards the foreground to inspect something on the LEFT. The other STRETCHED very high, pointed diagonally UP to the right to see the daisy window box in the upper RIGHT background. Facial and shell proportions as in image 2. A SINGLE small crystal-clear squat domed RAINDROP, about as big as one of his eyes, flattened at its base, sitting ON THE WOOD in lower LEFT, very close under the lower stalk, like image 3. Not a crystal ball. He hasn't noticed the inverted reflection of the flowers yet; at this distance and low angle, just little white glints in it. Leave a gap of a full eyeball between his lowered eye and the raindrop. Morning sun from upper left. In the shallow focus background to upper RIGHT a glimpse of real terracotta window box with bright little white daisies and yellow centers, aqua railing and sunlit foliage from image 3. Image 4 is just for location; leave his brass rack completely EMPTY, no cargo, no pots or plants ON him. A sweet ordinary morning. Generous space all around, do not cut any part off. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-04-v01.png",
+    "originals/N02-01-v01.png",
+    "originals/V17-01-v01.png",
+    "originals/E02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-01-v01.png",
+   "sha256": "9f702f5e65bf2e152ee190abf482685a09d084be34468246b9f0b8d5955690c3",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2301479,
+   "returned_at": "2026-12-29T10:47:47Z",
+   "verified_at": "2026-12-29T10:47:47.702754Z",
+   "title": "分工 · 路在右水在左",
+   "observed": "一只瞳仁盯水，一只对着画右的雏菊。右眼回弯到壳边，水滴小于眼球，压成半圆。铜架空、两颊各三点。",
+   "issue": "留足了眼柄上方的空间。下眼与水滴隔半眼高，角度低还看不出里面的花箱。左上叶缘也有水滴，辨认主水滴请找木面。",
+   "revision": "9f702f5e65bf2e152ee190abf482685a09d084be34468246b9f0b8d5955690c3",
+   "version": 1,
+   "target": "E17-01"
+  },
+  {
+   "no": 133,
+   "item": "E17-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:48:08.472831Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. A surprising NEW POSE. His two long flexible eye stalks have CROSSED OVER ONE ANOTHER in an X shape, like crossing your fingers. DIRECT CONTINUATION of image 3, but a new tighter PORTRAIT. Close frontal shot full of the expression of conflicting thoughts. Base at top left of his head SWINGS UP DIAGONALLY RIGHT to the eyeball above on our RIGHT, the other stalk begins on his head at the right and goes up diagonally LEFT IN FRONT of the first, ending with the eyeball on our LEFT. ONE CLEARLY VISIBLE OVERLAP halfway up forms a slender X, like two crossed blades of grass. Both single stems uninterrupted and connected. The two heads of the eyestalks are close to one another, one a little higher. Each separate pupil trying to see what the other one sees: one eyelid squints in frustration, one eye wide with interest; both looking down and left. Let this be funny, not painful. A tiny sideways O mouth like he has just stopped speaking. Keep the three golden dots on each cheek and no limbs. Image 2 for face only. See just part of his spiral shell with that teal strap on the left, a sliver of brass rack blurred behind. Bright wet wood under him and the flattened little bead of water blurred and PARTLY cropped in extreme foreground bottom LEFT. Very out of focus cream daisies top right in distance. Sunlight coming from upper left. Do not repeat pose in image 1, make sure the two stalks CROSS. EXACTLY two stalks, two eyes, no spare eyes on face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-04-v01.png",
+    "originals/N02-02-v01.png",
+    "originals/E17-01-v01.png",
+    "originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-02-v01.png",
+   "sha256": "f68e7b52092201c1548f499efd9b2e8e44ac37b9514c316965604e81d2015bc3",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2108900,
+   "returned_at": "2026-12-29T10:49:06Z",
+   "verified_at": "2026-12-29T10:49:06.298553Z",
+   "title": "争执 · 初版叉形",
+   "observed": "两根眼柄一前一后完整交叉，眼皮一边压低，另一边睁大，视线落向下方那一滴。",
+   "issue": "画面左边的脸颊只有两粒金色雀斑，缺下方一粒。保留这次交叉表演，局部修补。",
+   "revision": "f68e7b52092201c1548f499efd9b2e8e44ac37b9514c316965604e81d2015bc3",
+   "version": 1,
+   "target": "E17-02"
+  },
+  {
+   "no": 134,
+   "item": "E17-02_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:49:22.054579Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Precise tiny local EDIT to image 1 only. Keep the entire photo in image 1 exactly the same, ONLY restore one missing golden freckle. At the viewer's LEFT cheek (screen left of his little mouth, by the shell), there is presently a horizontal PAIR of golden yellow raised dots. ADD ONE SMALL YELLOW DOT IMMEDIATELY BELOW AND MIDWAY BETWEEN THOSE TWO on the smooth green cheek so they are a downward pointing triangle of THREE freckles as in images 2 and 3. The new dot's center should be at about 36% of image width and 63% image height. Match material, gloss and size of the others. Leave the existing three golden freckles on the opposite RIGHT cheek untouched. Total six little golden freckles, three left and three right. NO other changes, same exact X shaped crossed eyestalks and the two different eyelids and lowered pupils, shell, mouth, droplet in lower left, sunlight and blurred daisies. Reference 2 and 3 are only for his cheek freckles, do not change the expressive crossed pose of image 1. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E17-02-v01.png",
+    "originals/N02-04-v01.png",
+    "originals/E17-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-02-v02.png",
+   "sha256": "94d5f40e1d780a92ff7771403c11250531742fa80603273dfd90909c67f0c445",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2065935,
+   "returned_at": "2026-12-29T10:50:22Z",
+   "verified_at": "2026-12-29T10:50:22.232319Z",
+   "title": "交换差事 · 三颗雀斑",
+   "observed": "画左脸颊下方补回第三点，和画右一样呈三角。两根眼柄在画心相交，一眼睁一眼眯，嘴巴仍然是小小的圆。",
+   "issue": "前后眼柄没有穿透，单支铜脚被眼柄局部挡住。相对初版，脸上反光稍暖，不影响接回木沿。",
+   "revision": "94d5f40e1d780a92ff7771403c11250531742fa80603273dfd90909c67f0c445",
+   "version": 2,
+   "target": "E17-02"
+  },
+  {
+   "no": 135,
+   "item": "E17-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:50:33.585489Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. NO CREATURE. This is a NEW extreme MACRO shot from the low eyeline of the small creature in image 2, of just the rounded rainwater bead sitting on the wood at lower left in image 2. He moves his gaze DOWN to discover the inverted flower garden. USE THE PROP design of IMAGE 1 and REFRAME to a considerably CLOSER and slightly diagonal perspective. Shallow dome of water takes up almost 80% of frame width and 52% height, flat across its bottom where it meets the wet wood, shape midway between round bead in image 1 and flatter droplet of image 2. AS A LENS the water bead reveals a dazzling little UPSIDE-DOWN terracotta rectangular planter of tiny white daisies with bright yellow centers in full focus INSIDE the drop, just like in image 1. Distinctive sunlight glint with spectral prism sparkles on its upper LEFT curve. Refraction casts a little honey-coloured ellipse of light on wood in foreground, with some tiny beads of rain. The very edge of the teal railing above the upside-down planter should be distinctly curved by the lens. Behind, a fully blurred sliver of the real terracotta pot upright with the bright white daisies at top right and faded teal railing across the background of image 2. Darkness under the leaves on left and a warm morning sun shaft from top left. Give it the incredible feeling of a whole world much closer than you thought. No snail, no shell, no animal parts or people. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/V17-01-v01.png",
+    "originals/E17-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-03-v01.png",
+   "sha256": "ae3e48d62bd894dc8efa4c9dfe593534e90a0bc0cb185e721191dde5b4536a80",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2142138,
+   "returned_at": "2026-12-29T10:51:36Z",
+   "verified_at": "2026-12-29T10:51:36.475980Z",
+   "title": "贴着雨滴 · 倒着开花",
+   "observed": "同一朵雏菊在水滴外朝上、在水滴内朝下。弯曲的栏杆悬在花箱底下，木纹上有一块亮光。叶尖的雨滴也和首格取景连得上。",
+   "issue": "水珠改成低而宽的半球，贴木面，比道具图更像刚落下的雨。顶面有极少数小水珠没有并入，折射按卡通方式夸大。",
+   "revision": "ae3e48d62bd894dc8efa4c9dfe593534e90a0bc0cb185e721191dde5b4536a80",
+   "version": 1,
+   "target": "E17-03"
+  },
+  {
+   "no": 136,
+   "item": "E17-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:51:51.443331Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 gives the exact original snail courier. Preserve his tender pear-green limbless foot, exactly two tall flexible eye stalks with heavy green eyelids covering the top of large cream sclera and deep brown pupils. Three golden freckle dots on each cheek. Low horizontal burnt cinnamon oval shell with creamy white spiral, single teal woven strap and low rectangular old brass cargo rack. This is the newly composed FINAL SHOT of this scene, a portrait from a slightly higher three-quarter angle. Same snail from Image 1, in the same position on the right with empty brass rack, AFTER he has untwisted the crossed stems of Image 3 and seen a tiny inverted garden (Image 4) in the single droplet on his LEFT in image 2. He is taking a very long break to look into it. A new, unusual pose: his TWO very flexible green eyestalks are UNcrossed, BOTH bent all the way DOWN TOGETHER, tucked very close side by side JUST ABOVE THE WOOD on the LEFT half of the frame looking adoringly DOWN into the water droplet! Two slightly staggered round eyeballs side by side, the left a little higher than the right, heavy relaxed green lids and two warm brown pupils both visibly aimed towards one point between and below them. Absolutely no touching of the droplet. His neck leans to the left, with a self-satisfied asymmetrical close-lipped smile between three yellow freckles on each cheek. His brass frame and teal woven strap settle on the cinnamon shell as in image 5. The tiny rain bead to the left of his belly is on the wood as in image 2 and contains a hint of a little upside down terra-cotta box with white flowers just visible, like image 4 but scaled to no bigger than his eyeball! Full body. The pale teal railing and the soft focus bright daisies above in a planter behind, a drizzle of yellow morning sunshine through leaves from upper left. Show a SINGLE little lime green leaf drifting by on the wind just ABOVE and BEHIND the two eye stalks in the CLEAR space in upper left. Mood of peace and amusement. NO more than two eyes, two uncrossed long eye stalks, no antennae or extra eyes in face. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/N02-04-v01.png",
+    "originals/E17-01-v01.png",
+    "originals/E17-02-v02.png",
+    "originals/E17-03-v01.png",
+    "originals/N02-03-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-04-v01.png",
+   "sha256": "f20ea53ac24e8734c833aae2aa4d5a4bfea239511a916a818e184e952dd127ee",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2319819,
+   "returned_at": "2026-12-29T10:53:06Z",
+   "verified_at": "2026-12-29T10:53:06.228347Z",
+   "title": "俯身 · 首版",
+   "observed": "两眼并在一起看水里的倒花，一张脸笑得歪过去。两颊各三颗雀斑，小叶子已经飘到眼柄上方。",
+   "issue": "木沿方向和花箱相同，壳却换到了头的右后方，腹足最细的一头留在头前，像趁着空镜移了位。试着用第一格的姿势作底。",
+   "revision": "f20ea53ac24e8734c833aae2aa4d5a4bfea239511a916a818e184e952dd127ee",
+   "version": 1,
+   "target": "E17-04"
+  },
+  {
+   "no": 137,
+   "item": "E17-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:53:32.498760Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. EXTREMELY PRECISE CHANGE TO IMAGE 1. USE IMAGE 1 EXACTLY AS BASE. The joke is he hasn't moved even one millimeter! Keep his entire body in the exact pose of Image 1, head still on RIGHT facing RIGHT, spiral shell still on LEFT in the exact spot with brass rack and teal strap, pointed tail tip at far LEFT, facing the same direction. Match image 1's exact spatial layout, sunlight, wooden ledge, framing, leaf cover, railing, far-away daisies and water drop. Image 2 is the exact same pose of this character for reference. Only make the following three changes to image 1. First: lower his rightmost tall eye stalk ALL THE WAY OVER THE SHELL to look at the drop TOGETHER with the other eye. Make eyes SIDE BY SIDE like two green fishing rods, both arching LEFT in a long gentle curve ABOVE and IN FRONT OF his brown shell with two stalks connected to the face on the right, both looking down at the one tiny raindrop to the LEFT of his pointed tail. Image 3 only demonstrates how these TWO eyes should look at the drop side by side, DO NOT FLIP BODY or reorient the shell like Image 3! Two eyes only. Keep the two triangles of 3 golden freckles around his sweet smiling mouth. Second: add a TINY reflection of the upside down orange planter and white daisies of image 4 INSIDE the little flattened drop at lower left of image 1. Third: add a very small fresh green leaf sailing by on the breeze at upper left of image 1 above the pair of low eyes. Body NOT MOVING, craning his eyes left, NO upper eye stalk remaining, no additional eyes. Critical his head remains TO THE RIGHT OF THE SHELL and body remains exactly as image 1. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E17-01-v01.png",
+    "originals/N02-04-v01.png",
+    "originals/E17-04-v01.png",
+    "originals/E17-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E17-04-v02.png",
+   "sha256": "30ade682dccf48a399df3bd2983a1d6a470064dbf7dce4baf52d0e640cf057d0",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2225492,
+   "returned_at": "2026-12-29T10:55:59Z",
+   "verified_at": "2026-12-29T10:55:59.848947Z",
+   "title": "等风先走 · 原地修订",
+   "observed": "腹足末端、空架和壳都回到第一格的位置。两只眼挨着看水滴里倒立的小花箱，一片叶子先飘了过去。",
+   "issue": "眼柄折回靠得很近，根部几乎重合，动起来要让远眼先绕过去。首末对看，水珠下面的木纹没有挪位。",
+   "revision": "30ade682dccf48a399df3bd2983a1d6a470064dbf7dce4baf52d0e640cf057d0",
+   "version": 2,
+   "target": "E17-04"
   }
  ],
  "clock": {
@@ -11480,7 +11808,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 129,
+ "requests": 137,
  "limit": 160,
  "pending": [
   {
@@ -11928,7 +12256,11 @@ window.STUDIO.push({
     "version": 1,
     "name": "装着花箱的水珠",
     "description": "木沿上一颗圆滚滚的雨滴。远处长陶花箱里有白雏菊。贴近水珠能看见花箱在里面倒了过来，白花的花心都朝下。",
-    "revision": "12acf0bfbfa6ffdfbdc05fac45d18fde9fb087e55d1730ed0d071e99237a986e"
+    "guides": [
+     "V17-01",
+     "E17-03"
+    ],
+    "revision": "6a69942d614d5bce79b422dfd0d09356f363ebfcc9ab76e631f9417a26fcd889"
    },
    {
     "id": "V18",
@@ -12008,10 +12340,10 @@ window.STUDIO.push({
      "F05"
     ],
     "title": "借过一下",
-    "logline": "浓雾挡住了窗外的花。呵气在玻璃上游出一块刚好够看一只眼睛的空白。",
+    "logline": "浓雾挡住了窗外的花。呵气在玻璃上游出一个小小的圆，刚够凑上一只眼睛。",
     "ending": "她转到里面偷看。花正好从外面凑了上来，把整个小窗口堵成一轮金黄。",
     "version": 1,
-    "revision": "73044e2994f9c5494cc5f8079817299ca08dfadbcb96231260798f8aaabfe4f7"
+    "revision": "d5927eab0dac1f0e8d0383c600742efb9839c9d38f2d79377613e2ba98015c9a"
    },
    {
     "id": "S06",
@@ -12020,10 +12352,10 @@ window.STUDIO.push({
      "P04"
     ],
     "title": "松一口",
-    "logline": "夹生在绳上看守一块小方巾。风把布拉得笔直，他死也不肯松。",
+    "logline": "夹生在绳上看守一块小方巾。风把布拉得笔直，连他的眉毛也扯平了。",
     "ending": "风停了，方巾贴过来给他擦了擦额头。夹生客气地说了声谢谢。",
     "version": 1,
-    "revision": "75ccd37777d75aa0047becb62158f6379430b9587c2a0ef3f8f60eac53ac0236"
+    "revision": "6f60713f71af5257a8f61615f882e659f734d2e5c030f51bde397f570fc7c63a"
    },
    {
     "id": "S07",
@@ -12121,9 +12453,9 @@ window.STUDIO.push({
     ],
     "title": "一口有多大",
     "logline": "晚点把半块饼干许给了明天。尺半主动帮忙量，晚点问能不能改用「一口」当单位。",
-    "ending": "她咬掉半块。尺半量过缺口，宣布还剩一口。晚点点点鼓起来的右脸，又指指空着的左脸。刚才量的是右边。这边，得重测。",
+    "ending": "她咬掉半块。尺半量了量，宣布还剩一口。晚点托起右颊，又指指空着的左颊。刚才，是右边的一口。这边，得重测。",
     "version": 1,
-    "revision": "bc296f83f7cfb47e44cf3f8c6286aaa1eeede67438c57a204a02179683b3a993"
+    "revision": "f4cf625c3430ea74757845378b94d49c65412f94e739760817cc1d41e8df274f"
    },
    {
     "id": "S15",
@@ -12207,7 +12539,7 @@ window.STUDIO.push({
      "T08"
     ],
     "title": "弹簧二重奏",
-    "logline": "人一出门，抽屉深处响起一长一短的两声。夹生开合弹簧，尺半伸缩钢尺，各自想等对方停下再练琴。",
+    "logline": "人一出门，抽屉深处响起一长一短的两声。夹生开合弹簧，尺半收放尺带。两位都想等对方停下再练琴。",
     "ending": "两个越让越快，抽屉快被敲开了。终于合上最后一拍。安静里，最里头一枚回形针慢悠悠地滚下来，叮。",
     "version": 1,
     "beats": [
@@ -12228,7 +12560,7 @@ window.STUDIO.push({
       "action": "一短一长的拍子忽然合上。光缝震宽了一点。都停。等一拍，回形针滑进亮处，叮。"
      }
     ],
-    "revision": "b7a00b76674e019a4288f0811c7a43db8b814e4dfd2cee827441eaaa5a775395"
+    "revision": "5a360dfb97ad3710f619480b7c6495dbd4e5eeefbff1292ce25ccb3f9c7f4e6e"
    },
    {
     "id": "S22",
@@ -12329,7 +12661,7 @@ window.STUDIO.push({
     ],
     "title": "尾巴留给谁",
     "logline": "三点钟，窗被推开了。夹生在红围巾上发现一根跳得很凶的线头。他不明白，为什么越把它往回拽，围巾就越短。",
-    "ending": "线头从他嘴边滑进厨房，他扑过去，一口咬紧围巾开线的地方。这回，跑出去的那一截只有巴掌长。",
+    "ending": "夹生转头夹住开线的那一针。线头绷断，飞进厨房的那一截只有巴掌长。",
     "version": 1,
     "beats": [
      {
@@ -12338,18 +12670,18 @@ window.STUDIO.push({
      },
      {
       "sec": 4,
-      "action": "夹生斜过去咬住线头，「归队。」他退后一步，织纹散了一排。"
+      "action": "夹生斜过来夹住线头，「归队。」往绳上挪了一点，织纹散了一排。"
      },
      {
       "sec": 4,
-      "action": "再退一步，又少一排。他看看嘴边长出来的线，再看看空出来的绳子。"
+      "action": "再往回拽，又少一排。他看看夹口长出来的线，再看看空出来的绳子。"
      },
      {
       "sec": 5,
       "action": "他把夹口移到开线的那一针。线头绷断，断下来的半截飞进窗。他含混地补一句，「大头保住了。」"
      }
     ],
-    "revision": "ace6b3bedaca1c557ca5924a5ca732a287028de8a385cff6a23a93d489516c66"
+    "revision": "af259efd6713d7e3996035aa16658e7546ff491bdb7ff2c1cb41596b8cf1f2fa"
    },
    {
     "id": "S26",
@@ -12491,6 +12823,16 @@ window.STUDIO.push({
      "panel": "E10-07",
      "label": "一眼先回头",
      "direction": "想走的眼睛别眨，另一边的眼皮一下抬起来。等两只眼睛都回头了，再带动身体。"
+    },
+    {
+     "panel": "E17-02",
+     "label": "别挤",
+     "direction": "眼柄一前一后错身。抢先那一只把眼睁圆，另一只眼皮压平。嘴张成小圆，到「挤」才抿一下。"
+    },
+    {
+     "panel": "E17-04",
+     "label": "双眼停车",
+     "direction": "两根眼柄并着停在水上。近眼先到，远眼略高。拐了这么大一个弯，自己的嘴角不用跟着转。"
     }
    ],
    "D03": [
