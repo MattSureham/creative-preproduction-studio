@@ -218,3 +218,35 @@
 .ccActing h3 { font-size:18px; margin:12px 0 2px; line-height:1.4 }
 .ccActing .picture { border-radius:8px }
 .ccActing .more { font-size:13px }
+/* 逐格静帧和对白试排。 */
+.ccPace { width:min(94vw, max(520px,94dvh - 172px)); background:#122a2d; color:#fffaf1 }
+.pacePane { display:grid; grid-template-columns: minmax(0,1fr); padding:0 20px 18px }
+.pacePane header, .paceTime, .paceButtons { display:flex; align-items:center; gap:14px; justify-content:space-between }
+.pacePane header { padding:13px 0 10px; font-size:17px }
+.pacePane button, .pacePane a { color:inherit; padding:5px 8px; font-size:14px; border-radius:5px }
+.pacePane button:hover, .pacePane a:hover { background:#345458 }
+.pacePane button:disabled { cursor:default; opacity:.45 }
+.pacePane button:focus-visible, .pacePane a:focus-visible { outline:2px solid #ffca75 }
+.pacePane small, .paceTime { font-size:13px; color:#c5d7d4 }
+.pacePane small { margin-right:auto }
+.paceView { height:clamp(180px,94dvh - 218px,76vw); min-width:0 }
+.paceView img { width:100%; height:100%; object-fit:contain }
+.paceView img[hidden] { display:none }
+.paceWords { min-height:55px; font:16px/1.6 var(--sans); text-align:center; margin-top:12px }
+.paceWords .ccLines { color:inherit }
+.paceWords .ccLines b, .pacePane .paceLink { color:#ffca86 }
+.paceTime { font:13px/1.5 var(--mono); margin-bottom:9px }
+.paceProgress { flex:1; height:24px; padding:0; min-width:0; cursor:pointer; accent-color:#f9ba6f }
+.paceButtons { justify-content:center; gap:10px }
+.paceButtons .paceText { margin-left:auto }
+.pacePane .paceToggle { background:#ffca86; color:#182f31; min-width:5em; font-weight:650 }
+.pacePane .paceToggle:hover { background:#fbddaa }
+@media (max-width:560px) {
+  .pacePane { padding:0 10px 12px }
+  .pacePane header { gap:7px; font-size:15px }
+  .pacePane small { font-size:11px }
+  .paceButtons { gap:4px }
+  .pacePane button,.pacePane a { padding:6px; font-size:13px }
+  .paceButtons .paceToggle { min-width:4em }
+  .paceWords { font-size:15px; min-height:60px }
+}

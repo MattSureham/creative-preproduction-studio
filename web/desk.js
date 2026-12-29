@@ -698,7 +698,7 @@
     }
   });
   document.addEventListener('keydown', ev => {
-    if (review.open || ev.target.closest('input,textarea,select') || ev.metaKey || ev.altKey || ev.ctrlKey) return;
+    if (review.open || document.querySelector('.ccPace[open]') || ev.target.closest('input,textarea,select') || ev.metaKey || ev.altKey || ev.ctrlKey) return;
     if (!['ArrowLeft', 'ArrowRight'].includes(ev.key)) return;
     const n = ev.key === 'ArrowLeft' ? -1 : 1;
     if (modal.open) {

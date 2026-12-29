@@ -196,7 +196,7 @@ function picker(path,id){
        ${flag('story',s,'单集')}</div></div>
       <div class="ccPage ${lettering?'':'silent'}" data-page="${pg.id}">${s.shots.filter(t=>t.page===pg.number).map(cell).join('')}</div>
       ${browse(s,pg)}
-      <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
+      <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${ready(s)?btn('pace',s.id+'|1','按秒试读','textBtn'):''}${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
       <details class="ccDirector"><summary>本集假设、连戏与拍摄建议</summary>
         ${dl([['仅本集',esc(s.assumption)],['演出',esc(s.direction)],['目检',esc(s.quality||'待连贯性复核')],['环境',names(s.settings,settings)],['道具',names(s.props,props)]])}
         ${anchor('pitch/'+s.sourceStory,'查看故事提案 ↗','lineLink')}
@@ -213,7 +213,7 @@ function sourceSet(items) {
     const frames=`${tc(t.start)} – ${tc(t.start+t.sec)}　·　${t.sec} 秒　/　${t.sec*s.fps} 帧`;
     return `<section class="ccShot">
       <div class="spread">${anchor('story/'+s.id+'/'+t.page,'← 回《'+esc(s.title)+'》第 '+t.page+' 页','lineLink')}
-        <div class="actions">${t.number>1?jump(where(s.shots[t.number-2]),-1,'← 上格'):''}
+        <div class="actions">${ready(s)?btn('pace',s.id+'|'+t.number,'从这格试读','textBtn'):''}${t.number>1?jump(where(s.shots[t.number-2]),-1,'← 上格'):''}
         ${t.number<s.shots.length?jump(where(s.shots[t.number]),1,'下格 →'):''}</div></div>
       ${head(t.id+'　/　'+t.scale,t.purpose,flag('shot',t,'画格意见'))}
       <div class="take">
@@ -279,7 +279,146 @@ function world(id) {
     return home()
   }
 
-  function act(cmd) {
+  // 本地按时间表翻静帧，不读写审阅表，也不合成视频。
+  function rehearsal(s, startAt) {
+    if (!s || !ready(s) || document.querySelector('.ccPace[open]')) return;
+    const modal=document.createElement('dialog');
+    modal.className='ccPace';
+    modal.setAttribute('aria-label','分镜试读 · '+s.title);
+    const total=s.seconds*s.fps;
+    const first=s.shots.find(t=>t.number===startAt)||s.shots[0];
+    let at=first.start*s.fps, index=-1, running=false, origin=0, loop=0, captions=lettering;
+    let startWhenReady=true;
+    const events=new AbortController();
+    const one=key=>modal.querySelector('.'+key);
+    modal.innerHTML=`<div class="pacePane">
+      <header>
+        <b>${esc(s.title)}</b>
+        <small>静帧试读　·　无声</small>
+        <button class="paceExit" aria-label="关闭试读">关闭 ×</button>
+      </header>
+      <div class="paceView">
+        ${s.shots.map(t=>`<img hidden src="${src(frame(t.id))}" alt="${esc(t.action)}" data-id="${t.id}">`).join('')}
+      </div>
+      <div class="paceWords" aria-live="polite"></div>
+      <div class="paceTime">
+        <span class="paceCounter"></span>
+        <input aria-label="分镜时间线" class="paceProgress" type="range" min="0" max="${total}" step="1">
+        <span>${tc(s.seconds)}</span>
+      </div>
+      <div class="paceButtons">
+        <button class="paceBefore" aria-label="上一格">←</button>
+        <button class="paceToggle" autofocus disabled>载入</button>
+        <button class="paceNext" aria-label="下一格">→</button>
+        <button class="paceText"></button>
+        <a class="paceLink"></a>
+      </div>
+    </div>`;
+    document.body.append(modal);
+    const images=[...modal.querySelectorAll('img')];
+    const play=one('paceToggle'), slider=one('paceProgress'), words=one('paceWords');
+    function paint() {
+      const time=Math.min(at,total-1)/s.fps;
+      const n=s.shots.findIndex(t=>t.start+t.sec>time);
+      const t=s.shots[n];
+      if(index!==n) {
+        if(index>=0) images[index].hidden=true;
+        images[n].hidden=false;
+        index=n;
+        one('paceLink').textContent=pad(t.number)+' 分镜 ↗';
+        one('paceLink').href=route('shots/'+s.id+'/'+t.number);
+        one('paceBefore').disabled=n===0;
+        one('paceNext').disabled=n===images.length-1;
+      }
+      const k=Math.floor((time-t.start)/t.sec*t.dialogue.length);
+      const text=captions && t.dialogue.length ? lines({dialogue:[t.dialogue[k]]},true) : '';
+      if(text!==words.dataset.html) {
+        words.innerHTML=text;
+        words.dataset.html=text;
+      }
+      slider.value=String(at);
+      slider.setAttribute('aria-valuetext','第'+t.number+'格　'+tc(Math.floor(at/s.fps)));
+      one('paceCounter').textContent=tc(Math.floor(at/s.fps));
+      if(!play.disabled) play.textContent=running?'暂停':at===total?'重播':'播放';
+    }
+    function pause() {
+      startWhenReady=false;
+      running=false;
+      cancelAnimationFrame(loop);
+      paint();
+    }
+    function step() {
+      if(!running || !modal.open) return;
+      const tick=Math.max(0,Math.min(total,Math.floor((performance.now()-origin)*s.fps/1000)));
+      if(tick!==at) {
+        at=tick;
+        if(at===total) return pause();
+        paint();
+      }
+      loop=requestAnimationFrame(step);
+    }
+    function toggle() {
+      if(play.disabled) return;
+      if(running) return pause();
+      if(at===total) at=0;
+      origin=performance.now()-at*1000/s.fps;
+      running=true;
+      paint();
+      step();
+    }
+    function seek(n) {
+      if(s.shots[n]) at=s.shots[n].start*s.fps;
+      pause();
+    }
+    function letteringControl() {
+      one('paceText').textContent=captions?'隐藏台词':'显示台词';
+      one('paceText').setAttribute('aria-pressed',String(captions));
+      paint();
+    }
+    play.onclick=toggle;
+    one('paceExit').onclick=()=>modal.close();
+    one('paceLink').onclick=()=>modal.close();
+    one('paceBefore').onclick=()=>seek(index-1);
+    one('paceNext').onclick=()=>seek(index+1);
+    one('paceText').onclick=()=>{captions=!captions; letteringControl()};
+    slider.oninput=()=>{at=Number(slider.value); pause()};
+    modal.onclick=e=>{if(e.target===modal) modal.close()};
+    modal.onkeydown=e=>{
+      e.stopPropagation();
+      if(e.target===slider || e.altKey || e.ctrlKey || e.metaKey) return;
+      if(e.key==='ArrowLeft' || e.key==='ArrowRight') {
+        e.preventDefault();
+        seek(index+(e.key==='ArrowLeft'?-1:1));
+      }
+    };
+    window.addEventListener('hashchange',()=>modal.close(),{signal:events.signal});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()},{signal:events.signal});
+    modal.onclose=()=>{
+      running=false;
+      cancelAnimationFrame(loop);
+      events.abort();
+      modal.remove();
+    };
+    letteringControl();
+    modal.showModal();
+    Promise.all(images.map(img=>img.decode())).then(()=>{
+      if(!modal.open) return;
+      play.disabled=false;
+      paint();
+      if(startWhenReady && !document.hidden) toggle();
+    }).catch(()=>{
+      if(!modal.open) return;
+      play.textContent='缺图';
+      words.textContent='有原图无法载入，请检查本地批次目录。';
+    });
+  }
+
+  function act(cmd,val) {
+    if(cmd==='pace') {
+      const [id,first]=val.split('|');
+      rehearsal(episodes.get(id),Number(first));
+      return true;
+    }
     if(cmd==='fit'){
       fitted=!fitted;
       const control=document.getElementById('fit');

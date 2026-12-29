@@ -284,6 +284,52 @@ def printed_pages(p):
     return len(re.findall(rb"/Type\s*/Page\b", p.pdf(format="A4", prefer_css_page_size=True)))
 
 
+def check_rehearsal(p, data):
+    # 用真实分镜验证逐帧进度、选用版本、同格两句和隐藏字幕。
+    for story in data["stories"]:
+        if not story.get("quality"):
+            continue
+        sid, fps = story["id"], story["fps"]
+        goto(p, "002", "story/" + sid + "/1")
+        p.locator("button[data-do=pace]").click()
+        p.wait_for_function('document.querySelector(".paceToggle").textContent==="暂停"')
+        p.locator(".paceToggle").click()
+        box = p.locator(".ccPace")
+        track = box.locator(".paceProgress")
+        assert int(track.get_attribute("max")) == story["seconds"] * fps
+        for n, t in enumerate(story["shots"]):
+            if n:
+                p.keyboard.press("ArrowRight")
+                assert int(track.input_value()) == t["start"] * fps
+            img = box.locator("img:visible")
+            assert img.get_attribute("data-id") == t["id"]
+            asset = t["art"]["item"]
+            art = next(i for i in data["images"] if i["item"] == asset)
+            assert img.get_attribute("src").endswith(art["file"])
+            lines = t["dialogue"]
+            for ix, line in enumerate(lines):
+                # 将滑杆拖到每一句的中间，按真实试排时长断言。
+                tick = round(fps * (t["start"] + t["sec"] * (ix + 0.5) / len(lines)))
+                track.evaluate("(e,n)=>{e.value=n;e.dispatchEvent(new Event('input'))}", tick)
+                assert line["text"] in box.locator(".paceWords").inner_text()
+            if not lines:
+                assert not box.locator(".paceWords").inner_text()
+        box.locator(".paceText").click()
+        assert not box.locator(".paceWords").inner_text()
+        track.evaluate("e=>{e.value=e.max;e.dispatchEvent(new Event('input'))}")
+        assert box.locator(".paceToggle").inner_text() == "重播"
+        p.keyboard.press("Escape")
+        box.wait_for(state="detached")
+    goto(p, "002", "shots/E01/3")
+    p.locator("button[data-do=pace]").click()
+    p.wait_for_selector(".ccPace img[data-id='E01-03']:visible")
+    p.locator(".paceNext").click()
+    p.locator(".paceLink").click()
+    p.wait_for_selector("main[data-view='shots/E01/4']")
+    p.locator(".ccPace").wait_for(state="detached")
+    assert p.evaluate("localStorage.length") == 0
+
+
 def check_navigation(p, data):
     pages = [(s["id"], pg) for s in data["stories"] for pg in s["pages"]]
     if not pages:
@@ -336,6 +382,7 @@ def inspect_real(browser, entry):
         p.select_option("#batch", "002")
         p.wait_for_selector(".sillCover")
     check_navigation(p, data)
+    check_rehearsal(p, data)
     for person in data["cast"]:
         visit("cast/" + person["id"])
         amount = len([k for k in keys if k.startswith(person["id"] + "-")])
