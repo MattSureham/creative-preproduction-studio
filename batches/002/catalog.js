@@ -36,7 +36,8 @@ window.STUDIO.push({
     "E11",
     "E12",
     "E13",
-    "E14"
+    "E14",
+    "E15"
    ],
    "sets": [
     "L01",
@@ -63,7 +64,8 @@ window.STUDIO.push({
     "V12",
     "V10",
     "V13",
-    "V14"
+    "V14",
+    "V15"
    ]
   },
   "comic": {
@@ -4173,9 +4175,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-01",
-      "sha256": null
+      "sha256": "4d07d6ecbdcfd801ae7bfe37bd533f9f3e1e0d64f3fb3403a7b81db146edfa55"
      },
-     "revision": "16a3a34deb8540e77703510f16327c2373389a9bd92a297fb22169530312afe9"
+     "revision": "ace502e1a7312bc82e90c1546c3cdf72c3ab1b5a4a0ac9f499e6f9d9d370ec70"
     },
     {
      "id": "E14-02",
@@ -4193,7 +4195,7 @@ window.STUDIO.push({
      "angle": "侧前略低",
      "move": "跟着钩尖移",
      "action": "尺半按一下刹车，等人报单位",
-     "expression": "两笔弧眼一高一低，嘴往左撇",
+     "expression": "两笔弧眼左低右高，小嘴张开",
      "emotion": "公事公办",
      "dialogue": [
       {
@@ -4222,9 +4224,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-02",
-      "sha256": null
+      "sha256": "88661c2a60a414348bd7323fdac9f1b5e8ec153474c5d5f8a4c86b3bb89fae0c"
      },
-     "revision": "730983e2625f6f97c631e5fae130d75249ea2a43c7cfbb899285b0044a44804b"
+     "revision": "b32cdd7f4a2139eb836dff70d19ab7a7bd89c3dbf02bb84ea7c7717ffd415c82"
     },
     {
      "id": "E14-03",
@@ -4271,9 +4273,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-03",
-      "sha256": null
+      "sha256": "e6bb589f670eb613b67eec650518e586ed8022792a597f75e33a7e59c71baa29"
      },
-     "revision": "51547d2cedb248f2754fff6a06f2ae712e3b8cdfd182cd5d3c7dd8786aacbe68"
+     "revision": "47fcffc3b0f996d204e5c7e49b443cc6a2478626e9000c23a25ffd1223b006cc"
     },
     {
      "id": "E14-04",
@@ -4286,11 +4288,11 @@ window.STUDIO.push({
      ],
      "sec": 4,
      "purpose": "订立测量办法",
-     "composition": "从上面看，尺带和饼的长边平行。左边的尺半按住刹车",
+     "composition": "从上面看尺带在饼的长边外平行拉开，左边的尺半仰头请教",
      "scale": "俯拍特写",
      "angle": "正上方偏正面",
      "move": "锁定",
-     "action": "尺半对准两端，比到一半忽然停住",
+     "action": "尺半从左往右对准两端，中间顿一下，钩子滑到饼的右端",
      "expression": "张口等示范",
      "emotion": "认真请教",
      "dialogue": [
@@ -4302,7 +4304,7 @@ window.STUDIO.push({
      ],
      "sound": "房间安静一拍，尾音接咔嚓",
      "match": "整块横放且未断，尺带只一根，保持台面为空",
-     "entry": "金属钩滑过槽",
+     "entry": "金属钩滑过中间的槽",
      "exit": "硬切到下页，声音先走",
      "version": 1,
      "story": "E14",
@@ -4320,9 +4322,9 @@ window.STUDIO.push({
      },
      "art": {
       "item": "E14-04",
-      "sha256": null
+      "sha256": "ac7af6451bed70a055f5418fcfc4805133149b97d8312d77e48bfef08f2a0cbd"
      },
-     "revision": "5d5e505cc04bce81348468bf022c7ea1c625b47b22ed3612535129ff49eae074"
+     "revision": "5a5a2ea7da137640d257e497c5013642e39c0ad21641a1660a3f9ed69b6e91b2"
     },
     {
      "id": "E14-05",
@@ -4537,12 +4539,12 @@ window.STUDIO.push({
       "E14-04"
      ],
      "sources": [
-      "16a3a34deb8540e77703510f16327c2373389a9bd92a297fb22169530312afe9",
-      "730983e2625f6f97c631e5fae130d75249ea2a43c7cfbb899285b0044a44804b",
-      "51547d2cedb248f2754fff6a06f2ae712e3b8cdfd182cd5d3c7dd8786aacbe68",
-      "5d5e505cc04bce81348468bf022c7ea1c625b47b22ed3612535129ff49eae074"
+      "ace502e1a7312bc82e90c1546c3cdf72c3ab1b5a4a0ac9f499e6f9d9d370ec70",
+      "b32cdd7f4a2139eb836dff70d19ab7a7bd89c3dbf02bb84ea7c7717ffd415c82",
+      "47fcffc3b0f996d204e5c7e49b443cc6a2478626e9000c23a25ffd1223b006cc",
+      "5a5a2ea7da137640d257e497c5013642e39c0ad21641a1660a3f9ed69b6e91b2"
      ],
-     "revision": "c793cfd8ec64194e9943fcef014cba9bbe53af33ffe96bf88e616d695690ab78"
+     "revision": "1713e8cf0cde5c45a38fe5969738e90ba87bef894013ddaf7bd7bc345edf44a2"
     },
     {
      "id": "E14-P02",
@@ -4564,7 +4566,265 @@ window.STUDIO.push({
      "revision": "dfe92a67269847faeb0718b91d87bf1214cfc0438a896faad7822512605d4d4c"
     }
    ],
-   "revision": "a3e663cd73c2d9b1d616f5d97ce1e0cb8bb56d6f5cbd7f454609d19161760051"
+   "revision": "19ff12a4773b7a453400a9bc6121d30f4632127de5d408706e77082b8af09274"
+  },
+  {
+   "id": "E15",
+   "title": "乱了拍子",
+   "version": 1,
+   "sourceStory": "S15",
+   "series": "FLOOR",
+   "cast": [
+    "D03"
+   ],
+   "settings": [
+    "L03"
+   ],
+   "props": [
+    "V15"
+   ],
+   "assumption": "踏踏把水滴敲铁盆当成有人在报数。只要他把队伍交给雨点带，踩错的那一步也能继续往下跳。",
+   "direction": "让铁盆先响，脚板后响。前两格每次只闻一响，第三格密到踩不过来，第四格空一拍才放开翅膀。窗光透过雨，地砖只湿一小片。",
+   "highlight": "E15-02",
+   "seconds": 17,
+   "pitch": "滴答，滴答。水从伞尖往铁盆里落，踏踏觉得终于有谁能跟上自己的脚步了。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "E15-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "E15-01",
+     "cast": [
+      "D03"
+     ],
+     "set": "L03",
+     "props": [
+      "V15"
+     ],
+     "sec": 4,
+     "purpose": "先听到新队员的第一声",
+     "composition": "左边一滴水砸在盆里，右边伸进一只倒歪的鸭头。喙尖离水纹只有一点",
+     "scale": "双主体特写",
+     "angle": "靠着盆沿看",
+     "move": "焦点从伞尖落到眼睛",
+     "action": "踏踏把耳朵凑近，等铁盆再敲一次",
+     "expression": "勾毛立起，一只小眼睛朝水面",
+     "emotion": "好奇",
+     "dialogue": [
+      {
+       "kind": "拟声",
+       "speaker": "声",
+       "text": "叮。"
+      }
+     ],
+     "sound": "一滴水敲出很长的尾音",
+     "match": "深青伞尖在盆上方，踏踏从右边过来",
+     "entry": "伞尖蓄满一滴",
+     "exit": "水纹碰到盆沿",
+     "version": 1,
+     "story": "E15",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E15-01",
+      "sha256": null
+     },
+     "revision": "b1d47de43b220f5eea3d351b7bfc04dfae0504862c3c860141a992c5fc738cc0"
+    },
+    {
+     "id": "E15-02",
+     "cast": [
+      "D03"
+     ],
+     "set": "L03",
+     "props": [
+      "V15"
+     ],
+     "sec": 4,
+     "purpose": "报一声走一步",
+     "composition": "左盆右鸭，脚抬到盆沿的高度。喙和抬起的脚都朝向左边",
+     "scale": "全景",
+     "angle": "一块砖远的低机位",
+     "move": "微微后退让出长脖子",
+     "action": "踏踏挺胸，高抬一只脚，另一只脚站稳，等下一声落脚",
+     "expression": "昂头，翅尖贴腹",
+     "emotion": "终于有人跟得上",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "一、二！"
+      }
+     ],
+     "sound": "叮，啪。叮，啪",
+     "match": "画左伞尖又掉下一滴，盆不挪位，鸭脚三趾向前",
+     "entry": "下巴先抬起来",
+     "exit": "脚板啪地贴上地砖",
+     "version": 1,
+     "story": "E15",
+     "number": 2,
+     "start": 4,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E15-02",
+      "sha256": null
+     },
+     "revision": "249e21d3fa8b9e13c3f27b8d61d9c775d58e15d4d5ef686419a6e7042e21557f"
+    },
+    {
+     "id": "E15-03",
+     "cast": [
+      "D03"
+     ],
+     "set": "L03",
+     "props": [
+      "V15"
+     ],
+     "sec": 4,
+     "purpose": "水滴密得没法报数",
+     "composition": "盆边迸起一串小水珠。踏踏低下头看自己的脚，翅膀半开",
+     "scale": "中景",
+     "angle": "略微俯拍",
+     "move": "连摆两次就停",
+     "action": "两只脚来不及轮班，挪到了一条缝上，腰先歪了",
+     "expression": "眉头拧紧，嘴来不及合上",
+     "emotion": "手忙脚乱",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "一二、一二一……哎？"
+      }
+     ],
+     "sound": "水声挤成一串，脚蹼在釉面上打滑，短短吱了一声",
+     "match": "盆左脚右。湿地反光随水滴变亮，脚不要踏进盆里",
+     "entry": "只落了一只脚",
+     "exit": "另一脚擦着地面扫开",
+     "version": 1,
+     "story": "E15",
+     "number": 3,
+     "start": 8,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E15-03",
+      "sha256": null
+     },
+     "revision": "1cac79a7c1cc3ce4cba639151f4aa5bd81c5d124e1b2537bab26f73db8797d3f"
+    },
+    {
+     "id": "E15-04",
+     "cast": [
+      "D03"
+     ],
+     "set": "L03",
+     "props": [
+      "V15"
+     ],
+     "sec": 5,
+     "purpose": "让雨点领一回队",
+     "composition": "盆还在左边，右边小鸭拉开两翅，单脚踮起，脚边甩起扇形水花",
+     "scale": "低机位全景",
+     "angle": "迎着侧窗光看",
+     "move": "顺着翅尖划半个弧",
+     "action": "他随水声乱跳一串，转过头向领队喊口令",
+     "expression": "闭眼笑开，勾毛跟着弹起来",
+     "emotion": "放松、尽兴",
+     "dialogue": [
+      {
+       "kind": "对白",
+       "speaker": "D03",
+       "text": "你带队！"
+      }
+     ],
+     "sound": "先静半拍，然后是清脆的一片水鼓，和两声大笑",
+     "match": "伞口仍在左侧，浅水花从脚边甩开，背后还是奶油色地柜",
+     "entry": "身体被脚带向上方",
+     "exit": "最后一个脚印落在两条缝之间",
+     "version": 1,
+     "story": "E15",
+     "number": 4,
+     "start": 12,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "E15-04",
+      "sha256": null
+     },
+     "revision": "d9718324ee8584e27c7be174d3d83baca86883734b259a31289f51ab7502d189"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "E15-P01",
+     "version": 1,
+     "episode": "E15",
+     "number": 1,
+     "panels": [
+      "E15-01",
+      "E15-02",
+      "E15-03",
+      "E15-04"
+     ],
+     "sources": [
+      "b1d47de43b220f5eea3d351b7bfc04dfae0504862c3c860141a992c5fc738cc0",
+      "249e21d3fa8b9e13c3f27b8d61d9c775d58e15d4d5ef686419a6e7042e21557f",
+      "1cac79a7c1cc3ce4cba639151f4aa5bd81c5d124e1b2537bab26f73db8797d3f",
+      "d9718324ee8584e27c7be174d3d83baca86883734b259a31289f51ab7502d189"
+     ],
+     "revision": "314e69a01a30e9065cea91c09c03a88eccd65d721d23925237e5fab4e894b30a"
+    }
+   ],
+   "revision": "f306ed9dbc07791ee92045cb7bad95b575e1e0f0fb7c5ca2170b9b48717a6007"
   }
  ],
  "images": [
@@ -8399,6 +8659,246 @@ window.STUDIO.push({
    "revision": "16ec7c71789f25a5f22db32ab5beba7c90084e92d85cba275296c67cb287b3e2",
    "version": 1,
    "target": "E13-04"
+  },
+  {
+   "no": 100,
+   "item": "V14-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T09:59:20.775842Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A quiet product shot of ONE small butter cookie. Image 1 for the creamy tan speckled STONE KITCHEN COUNTER in the real setting, window and glass jars and cutting board blurred in the soft early morning light ONLY. Remove all the characters and the dish and green seed. On a clear patch of this counter one SINGLE pristine flat buttery shortbread biscuit. Long horizontal rectangular, twice as wide as tall, warm baked gold with gently scalloped edges around the perimeter. Vertical SHALLOW SCORED SEAM down its exact middle divides its left and right halves into equal SQUARES, still ONE continuous unbroken biscuit. Each half has 4 little pinholes like four corners of a square. Close slightly elevated three-quarter product view, biscuit lies horizontally, natural low shadows and subtle flaky baked crumb at the edges. No cookies besides that one whole biscuit, no plate, topping, creature, seeds or designs. No inscriptions or numbering. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/E10-05-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/V14-01-v01.png",
+   "sha256": "aed210e6f188bdb8ca5a2351aa42766a3758c0be8c6e6acaf6250045cd9059ad",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2079326,
+   "returned_at": "2026-12-29T09:59:49Z",
+   "verified_at": "2026-12-29T09:59:49.141039Z",
+   "title": "黄油饼 · 断之前",
+   "observed": "浅槽正好在中间，整块左右各四孔。后方玻璃罐、小窗、砧板和奶油瓷罐保留了早餐台的位置。",
+   "issue": "饼边起伏不完全等距，不拿花边当刻度。半块保持接近正方形，以孔数和断面认方向。",
+   "revision": "aed210e6f188bdb8ca5a2351aa42766a3758c0be8c6e6acaf6250045cd9059ad",
+   "version": 1,
+   "target": "V14-01"
+  },
+  {
+   "no": 101,
+   "item": "T08-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:00:34.659417Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: stylized-concept. A single new original recurring animated character. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. A NEW acting reference. THREE-QUARTER TOP VIEW to clearly show the mechanics of measuring an object. He stands on the left of the composition. His only narrow ivory fabric ruler tape with plain BLACK TICK MARKS of varying lengths but NO DIGITS projects from its small square outlet at the lower RIGHT hand side of the front yellow panel as in image 1, lies absolutely flat and stretched STRAIGHT OUT on the table towards screen RIGHT, parallel to the bottom edge of the frame. SINGLE steel silver L shaped hook with one rivet folded down at the very end, visible in full. Exposed tape is about one case width long. Two navy arc eyes, one held higher, a tiny sideways pursed mouth deep in thought (he is counting). Same case thickness, navy rubber top brake and chipped plastic detail from image 2. One character, no other objects. On pale speckled oatmeal countertop, warm morning light. Entire silhouette visible at its own eye height, soft contact shadows, uncluttered background and space all around. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-01-v01.png",
+    "originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/T08-03-v01.png",
+   "sha256": "86c757a24100efe3c9216bedc66cca53f819c3045afa78dd81ab4c226c9ece4d",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2227353,
+   "returned_at": "2026-12-29T10:01:18Z",
+   "verified_at": "2026-12-29T10:01:19.057849Z",
+   "title": "计数 · 尺面摊平",
+   "observed": "顶上是起纹刹车，右下带槽和左边抿嘴分开得很清楚。一枚铆钉和向下折的银钩撑住了没有数字的尺面。",
+   "issue": "带子离台面有一钩高，投影看得见。刻线可以辨别大格，间隔不完全均匀，不适合拿来读真实长度。",
+   "revision": "86c757a24100efe3c9216bedc66cca53f819c3045afa78dd81ab4c226c9ece4d",
+   "version": 1,
+   "target": "T08-03"
+  },
+  {
+   "no": 102,
+   "item": "E14-01",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:01:27.308997Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. A NEW two-character scene in a single shot of an original animated feature. ONE soft cream dwarf hamster like Image 1, with chocolate forehead stripe, darker brown ear on screen RIGHT, salmon pink nose, tiny glistening black eyes, one skew front tooth. Her tiny furred arms end in short pink digits. Both hamster cheek pouches are still EMPTY, equal size and small. She stands a touch right of center behind the cookie. She leans down with a tiny amused smile, one paw precisely on the middle seam of the biscuit as if promising to save a half and the other resting on the edge. She looks to screen LEFT where the shorter character stands. Image 2: A miniature yellow rounded-square measuring tape with navy bumper standing upright, dark blue brake on top, two simple navy arc eyes with NO pupils and a little smile on the LEFT. No limbs. A single metal hook at the end of an ivory ruler tape with fine black ticks without numbers emerging only from one slot low on the RIGHT of his yellow face. Use the RETRACTED steel end of image 4 for his starting position, with hook flush against the case, slightly tilted eagerly toward the biscuit. Left character is only 2/3 the height of the hamster and stands LEFT of her. Image 3 EXACT kitchen countertop, morning light and exact biscuit. ONE perfectly intact HORIZONTAL golden butter biscuit with gently scalloped edges. Twice as wide as long, a single shallow VERTICAL score dividing two connected square halves. EIGHT pinholes exactly, four per half in a two by two pattern, just like the reference. Place the biscuit flat front and center, in front of the hamster, right edge just below the hamster's right side of mouth, the left edge almost touching the tape's silver tip. Cookie length about the width of the hamster, nothing else on the clear counter. A quiet slightly elevated medium two shot with the same soft morning sun from behind glass jars on left. Keep BOTH faces clear and biscuit in full view. No basket or wool or pumpkin seed. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. Only these TWO specific characters. No human, no extra figure, no mixing their appearances.",
+   "refs": [
+    "originals/H06-02-v01.png",
+    "originals/T08-01-v01.png",
+    "originals/V14-01-v01.png",
+    "originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-01-v01.png",
+   "sha256": "4d07d6ecbdcfd801ae7bfe37bd533f9f3e1e0d64f3fb3403a7b81db146edfa55",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2284888,
+   "returned_at": "2026-12-29T10:02:19Z",
+   "verified_at": "2026-12-29T10:02:19.691186Z",
+   "title": "分一半 · 指在中线",
+   "observed": "晚点一只爪压在饼的浅槽上，另一只扶着右端，眼神先瞥向画左的尺半。大门牙偏在嘴角，耳斑朝右。银钩已收进盒。",
+   "issue": "饼干比尺盒宽将近一倍，四加四孔能数清。爪下的槽浅，一只后脚被饼挡住。后页保持画左半块。",
+   "revision": "4d07d6ecbdcfd801ae7bfe37bd533f9f3e1e0d64f3fb3403a7b81db146edfa55",
+   "version": 1,
+   "target": "E14-01"
+  },
+  {
+   "no": 103,
+   "item": "E14-02",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:02:41.114769Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. Image 2 for his shy open mouth. Image 3 is the cookie and scale setting, image 4 texture and exact hole pattern of the unbroken biscuit. NEW LOW MACRO CLOSE-UP OF THE TAPE ONLY, a little from the side, at biscuit edge height. The other character is entirely out of frame. We now see the yellow measuring tape most of the frame on left. He pokes a SHORT tongue-length of measuring tape (say a quarter of the case width) gently out of the lower-right slot, silver hook down like in image 1, to touch the leftmost corner of the biscuit, and tilts himself as he asks a matter of fact question. Two navy single strokes for eyes, one high curving upwards, one lower curving down, mouth on left a little open in curiosity. Only the scalloped LEFT edge of that golden shortbread with a couple holes appears cropped in the foreground right, biscuit originally twice the width of the tape measure housing. Golden rim light from the kitchen window, same warm speckled counter and softly blurred jars as image 3. This is the shot before the ruler is fully unrolled, no more than ONE QUARTER of case width exposed. No animals, seeds, yarn or extra objects. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/T08-01-v01.png",
+    "originals/E14-01-v01.png",
+    "originals/V14-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-02-v01.png",
+   "sha256": "88661c2a60a414348bd7323fdac9f1b5e8ec153474c5d5f8a4c86b3bb89fae0c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2242129,
+   "returned_at": "2026-12-29T10:03:44Z",
+   "verified_at": "2026-12-29T10:03:44.138408Z",
+   "title": "先探一下 · 量什么",
+   "observed": "尺半占了大半格，左弧低，右弧高，嘴小小张开。正好有一枚圆铆钉，尺钩真正挨到了饼边。",
+   "issue": "两眼弯的方向相同，靠高度差在问。背景罐子在窗右，第一格在左，宜用浅景深处理背景。",
+   "revision": "88661c2a60a414348bd7323fdac9f1b5e8ec153474c5d5f8a4c86b3bb89fae0c",
+   "version": 1,
+   "target": "E14-02"
+  },
+  {
+   "no": 104,
+   "item": "E14-03",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:03:55.743846Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. ONE soft cream dwarf hamster like Image 1, with chocolate forehead stripe, darker brown ear on screen RIGHT, salmon pink nose, tiny glistening black eyes, one skew front tooth. Her tiny furred arms end in short pink digits. Both hamster cheek pouches are still EMPTY, equal size and small. Images 2 and 3 are the setting, materials and scale to match exactly. Dramatic LOW CLOSE-UP of just the hamster, no tape measure in this shot. Cookie in lower foreground and the mischievous expression filling most of frame. She has crouched and laid her fluffy chin right against the top of the horizontal biscuit's RIGHT half on the counter. That one skew tooth is tantalizingly poised over the crust, not biting. She squints up with her eyes to a friend OUT OF FRAME on her LEFT (screen LEFT), raising her eyebrows like she's asking a very small favor, trying too hard to look innocent. Her tiny paws just on the far side of the cookie, and her salmon pink nose turned in the air. Both cheeks equally EMPTY, brown patch at ear on screen right. Her face just above cookie height. ONE perfectly intact HORIZONTAL golden butter biscuit with gently scalloped edges. Twice as wide as long, a single shallow VERTICAL score dividing two connected square halves. EIGHT pinholes exactly, four per half in a two by two pattern, just like the reference. Shot at the level of the back edge of the biscuit, cropping the left end if necessary. Creamy backlight wraps fine hairs. Soft kitchen sunlight at the jars from behind screen left. NO tape, seed, crumbs, plate or anything else on the table. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/H06-02-v01.png",
+    "originals/E14-01-v01.png",
+    "originals/V14-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-03-v01.png",
+   "sha256": "e6bb589f670eb613b67eec650518e586ed8022792a597f75e33a7e59c71baa29",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2363107,
+   "returned_at": "2026-12-29T10:05:02Z",
+   "verified_at": "2026-12-29T10:05:02.909062Z",
+   "title": "一口行吗 · 眼睛向左上角找人",
+   "observed": "下巴压在饼上，牙齿停在浅槽稍右，旁边八个孔还完好。耳朵深色在画右，两爪够到上沿，眉眼在讨价还价。",
+   "issue": "少量下颌毛挡了槽的末端。歪门牙从正面接近居中，连戏以第一格朝向为准。",
+   "revision": "e6bb589f670eb613b67eec650518e586ed8022792a597f75e33a7e59c71baa29",
+   "version": 1,
+   "target": "E14-03"
+  },
+  {
+   "no": 105,
+   "item": "E14-04",
+   "attempt": 1,
+   "called_at": "2026-12-29T10:05:13.971655Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Use case: illustration-story. Image 1 defines this original little measuring-tape character: worn deep navy blue rubber bumper and dark navy ridged brake button on top. Bright yellow rounded square face, two single navy curved strokes for eyes (no pupils), mouth on LEFT of face, separate narrow slot LOWER RIGHT on the FRONT of face for a single cream tape with black ticks and a single riveted steel L hook. No numbers. No arms, legs or antennae. CONTINUATION of Image 2, ONLY the measuring tape and the single biscuit, no animals. NEW CAMERA HIGH OVERHEAD THREE QUARTER SHOT from above and in front, STEEP angle about 60 degrees so we see the top of the entire biscuit and still some of the tape's face. Clear diagram-like composition in cinematic light. EXACT COOKIE like Image 3: ONE perfectly intact HORIZONTAL golden butter biscuit with gently scalloped edges. Twice as wide as long, a single shallow VERTICAL score dividing two connected square halves. EIGHT pinholes exactly, four per half in a two by two pattern, just like the reference. Here he is trying to measure ACROSS its entire width. Measuring tape housing at LEFT slightly tilted UP at unseen friend asking a question, little open mouth. The case width is half the biscuit width. The ruler extends from his yellow face at its BOTTOM RIGHT, lying utterly STRAIGHT and HORIZONTAL stretched rightward, just in FRONT of and parallel to the LONG HORIZONTAL edge of this rectangular cookie. ONE silver steel hook down at the right end very near the right edge of the biscuit. NO loops, no bending at all, tape with black scale ticks and no numbers. The biscuit is flat on the counter to the RIGHT of him and just behind the ruler, never covered by it. ONE piece, no cracks or bites, no fragments yet. Reference 4 only for precise proportions and warm sunlight in patches on oatmeal speckled stone countertop. NO hamster in view. One full-bleed SQUARE 1:1 single cinematic still, exquisite tactile stylized 3D animation, rich soft shadows, believable macro scale and hand-crafted material detail. No lettering, dialogue, symbols, captions, frames, comic grids, labels, brand marks, logos, or watermark. No human or other characters.",
+   "refs": [
+    "originals/T08-03-v01.png",
+    "originals/E14-02-v01.png",
+    "originals/V14-01-v01.png",
+    "originals/E14-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/E14-04-v01.png",
+   "sha256": "ac7af6451bed70a055f5418fcfc4805133149b97d8312d77e48bfef08f2a0cbd",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2446987,
+   "returned_at": "2026-12-29T10:06:02Z",
+   "verified_at": "2026-12-29T10:06:02.816851Z",
+   "title": "示范开始前 · 摊开量",
+   "observed": "尺带平行于饼的长边，银钩正守着画右边角。俯视还能看到表情。两组各四个孔，浅槽没有贯穿。",
+   "issue": "刻度间隔细节有变化，尺盒离饼干左端多了一小段余量。以银钩与边缘的相对位置表现回卷。",
+   "revision": "ac7af6451bed70a055f5418fcfc4805133149b97d8312d77e48bfef08f2a0cbd",
+   "version": 1,
+   "target": "E14-04"
   }
  ],
  "clock": {
@@ -8410,7 +8910,7 @@ window.STUDIO.push({
   "hard": "2026-12-30T00:49:25Z"
  },
  "state": "ACTIVE",
- "requests": 99,
+ "requests": 105,
  "limit": 160,
  "pending": [
   {
@@ -8814,7 +9314,18 @@ window.STUDIO.push({
     "name": "两格黄油饼",
     "version": 1,
     "description": "一块长方烤饼，中间有一道浅直槽，正好分成相等的两个小方块。表面每一半有四个小孔，边缘呈小波浪。掰断后露出蜂窝状浅色内芯。",
-    "revision": "ea07e3a70cddfbdef86be055031336990f608f1791ea7207173915875d15262e"
+    "guides": [
+     "V14-01",
+     "E14-01"
+    ],
+    "revision": "e4c6ae5c8e9dd9835ef165480e5580781e9199fb27c431cfc88d4b0f8ce87738"
+   },
+   {
+    "id": "V15",
+    "version": 1,
+    "name": "接雨的盆",
+    "description": "一只浅银灰色小铁盆，卷边，左边略磕瘪。乳白反光里有一层很浅的积水。上方悬着收起的深青雨伞，伞尖正对盆底。盆口约一块砖半宽。",
+    "revision": "bca0df1d826053e99b60598be45a0e116b35e3093ed3a3eb9ae7a4274b4c344c"
    }
   ],
   "stories": [
@@ -9400,6 +9911,11 @@ window.STUDIO.push({
      "panel": "E10-06",
      "label": "掰开",
      "direction": "两只爪子朝反方向拉，胡须跟着绷紧。等手已经分开了才算好要给谁。"
+    },
+    {
+     "panel": "E14-03",
+     "label": "先商量",
+     "direction": "下巴压住一小撮毛，门牙停好别动。眼睛先找人，再悄悄转向食物。"
     }
    ],
    "F05": [
@@ -9478,6 +9994,16 @@ window.STUDIO.push({
      "panel": "E08-03",
      "label": "说快了",
      "direction": "先听到按钮弹起来，盒子往右歪，张圆嘴。把这两条眼弧压低就够了。"
+    },
+    {
+     "panel": "E14-02",
+     "label": "问单位",
+     "direction": "两笔弧眼错开一点高度，嘴收小，探出一截钩子轻点饼边。"
+    },
+    {
+     "panel": "E14-04",
+     "label": "摊尺",
+     "direction": "露出顶端刹车，带子跟着长边拉直。钩子落在右端以后才开口。"
     }
    ]
   }
