@@ -87,6 +87,8 @@ def story_data(path):
 
 
 def build(folder, full=False, strict=False):
+    # 实图和跨卷引用都按绝对父目录校验，保留后续的符号链接检查。
+    folder = folder.absolute()
     run = read(folder / "run.json")
     project = read(folder / "project.json")
     notes = read(folder / "notes.json", {})

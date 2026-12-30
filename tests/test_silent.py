@@ -136,3 +136,77 @@ class Casting(Workspace):
         write(self.path, self.book)
         write(self.story, dict(self.ep, cast=["A", "C"], panels=[dict(id="E-01", cast=["A", "C"])]))
         self.assertEqual(plan_request(self.folder, "E-01", ["A-01", "C-01", "P-01"]), "已登记")
+
+
+class Timing(unittest.TestCase):
+    def setUp(self):
+        from motion import compile_pose
+
+        self.compile = compile_pose
+        self.episode = dict(id="E", fps=24, cameras={"A": "侧", "B": "正"})
+        self.beats = [
+            dict(camera=c, stage=s, frames=f, action="动", sound="静")
+            for c, s, f in [("A", "发力", 7), ("A", "停顿", 9), ("B", "反应", 8)]
+        ]
+        self.art = dict(item="P-11", offset=16, note="翻面")
+        self.motion = dict(
+            beats=self.beats,
+            offset=7,
+            gaze="指尖",
+            vector="右",
+            state="未落",
+            bridge="起势",
+            studies=[self.art],
+        )
+        self.panel = dict(id="E-01", start=1, sec=1, dialogue=[], cast=["P"], motion=self.motion)
+
+    def test_key_and_extra_pose(self):
+        from motion import check_silent
+
+        self.assertEqual(self.compile(self.panel, self.episode, None, {"P-11": "A"}), "B")
+        self.assertEqual([b["cut"] for b in self.beats], ["起镜", "接拍", "切入"])
+        self.assertEqual(self.motion["keyFrame"], 31)
+        self.assertEqual(
+            (self.art["camera"], self.art["frame"], self.art["sha256"]), ("B", 40, "A")
+        )
+        self.assertEqual(self.beats[-1]["endFrameExclusive"], 48)
+        pause = self.episode["pauseTest"] = dict(panel=1, beat=2, alternate=13)
+        check_silent(self.episode, [self.panel])
+        self.assertEqual(pause["delta"], 4)
+        self.assertEqual(self.beats[1]["frames"], 9)
+        pause["beat"] = 3
+        with self.assertRaisesRegex(ValueError, "只可改变停顿"):
+            check_silent(self.episode, [self.panel])
+
+    def test_timing_errors(self):
+        for bad in [dict(item="X-11"), dict(offset=7), dict(offset=24), dict(offset=-1)]:
+            self.motion["studies"] = [dict(self.art, **bad)]
+            with self.assertRaisesRegex(ValueError, "补姿"):
+                self.compile(self.panel, self.episode, None)
+        self.motion["studies"] = []
+        with self.assertRaisesRegex(ValueError, "台词"):
+            self.compile(dict(self.panel, dialogue=["字"]), self.episode, None)
+        self.beats[-1]["frames"] += 1
+        with self.assertRaisesRegex(ValueError, "格长"):
+            self.compile(self.panel, self.episode, None)
+
+    def test_delivery_and_readback(self):
+        from motion import check_reading
+
+        self.compile(self.panel, self.episode, None, {"P-11": "A"})
+        self.panel["art"] = {"item": "E-01_r2"}
+        fields = "chain risk keep gap page pace choice".split()
+        report = dict.fromkeys(fields, "自检")
+        session = dict(versions=["E-01"], text="初版盲读")
+        report.update(versions=["E-01_r2"], blind=[session])
+        self.episode.update(shots=[self.panel], reading=report)
+        pics = {"P-11": dict(width=1254, height=1254, sha256="A"), "E-01": dict(target="E-01")}
+        check_reading(self.episode, pics, set(), 1254)
+        with self.assertRaisesRegex(ValueError, "过渡姿势"):
+            check_reading(self.episode, pics, {"P-11"}, 1254)
+        session["versions"] = ["X-01"]
+        with self.assertRaisesRegex(ValueError, "盲读"):
+            check_reading(self.episode, pics, set(), 1254)
+        report["versions"] = ["E-01"]
+        with self.assertRaisesRegex(ValueError, "目检"):
+            check_reading(self.episode, pics, set(), 1254)

@@ -809,7 +809,10 @@ window.STUDIO.push({
        {
         "item": "P04-11",
         "offset": 21,
-        "note": "钢圈以上，珠子与木边刚有一线天色。留住得意的脸，木颚别再开。"
+        "note": "钢圈以上，珠子与木边刚有一线天色。留住得意的脸，木颚别再开。",
+        "frame": 93,
+        "camera": "C",
+        "sha256": "3fcff3421cc8c3dbdd2ab22316f57d639e118f8e215c58957451a59c64b4a3fb"
        }
       ],
       "keyFrame": 88
@@ -832,7 +835,7 @@ window.STUDIO.push({
       "item": "C01-03_r2",
       "sha256": "0be41d04fb06b76780c66e608c0e41f097f207c6c5166b33de0565477e2cabcc"
      },
-     "revision": "173cc7c1d11bddad6897c1170c3e186306d4569652ae128f92f7112018fc7bae"
+     "revision": "d7c3e0f8b6605d5ee5bcc2d6a471be9a413229d99c147297ce5c19a9ff9568e8"
     },
     {
      "id": "C01-04",
@@ -942,13 +945,13 @@ window.STUDIO.push({
      "sources": [
       "409061ac2c673a7a07e90ad6a18eda007a109912663aaab3c559b70fe2bdcca1",
       "aec2d65c80f3f9f14a47859bf040e6220efd16804bac3d5b7a6f50ecb7102f44",
-      "173cc7c1d11bddad6897c1170c3e186306d4569652ae128f92f7112018fc7bae",
+      "d7c3e0f8b6605d5ee5bcc2d6a471be9a413229d99c147297ce5c19a9ff9568e8",
       "acc04ca6aa0bad84823bbd874605aa29cf4880786eb62cb5f2134cfd0cb4cbea"
      ],
-     "revision": "ff722067f980f837da448f14535dd753ea7fa356d2306044b913ce9c486789a8"
+     "revision": "994ddbab964314c4f04d9d4fe68c55d7258f0c57c0ae2e496ef68e16060c74fb"
     }
    ],
-   "revision": "80170e3b615faa2e1c7cb518edca63c2000afb9cee9f9a71946df26b5e1499c5"
+   "revision": "c0f9fda3538cf5391b2fdc962e3f63e4bbc5c12e4b205f0abfe8fb2bdba12947"
   },
   {
    "id": "C02",
@@ -1722,7 +1725,10 @@ window.STUDIO.push({
        {
         "item": "H06-11",
         "offset": 39,
-        "note": "白滚边被挤了一个窝，放手前先让织纹恢复。接下一格的脚。"
+        "note": "白滚边被挤了一个窝，放手前先让织纹恢复。接下一格的脚。",
+        "frame": 159,
+        "camera": "B",
+        "sha256": "a939a4bcc3fe8aedb4e3401532fa95e1dfc1996f494591a1021ec3c046a38c68"
        }
       ],
       "keyFrame": 144
@@ -1745,7 +1751,7 @@ window.STUDIO.push({
       "item": "C03-03",
       "sha256": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b"
      },
-     "revision": "81eb08470fae38a010b22f7d63e7b1b1355506714c3ee4f6d04b62027db42024"
+     "revision": "ae3dd9bf222cb16d1d86b6cc5cc792ff8b6985e65b04100b956813630acff72a"
     },
     {
      "id": "C03-04",
@@ -1855,13 +1861,13 @@ window.STUDIO.push({
      "sources": [
       "ad4618fc239a2bdb84a825157a47a49d2d127cbb2f6f8259a76003b3dc7222e8",
       "285077fb75d3e4ee3c166927ab0549bb0e0116fd0580bf777e890530f8d7432c",
-      "81eb08470fae38a010b22f7d63e7b1b1355506714c3ee4f6d04b62027db42024",
+      "ae3dd9bf222cb16d1d86b6cc5cc792ff8b6985e65b04100b956813630acff72a",
       "3e8a1fc8dab67ca275aac816eb48a5f000a5ffe88a585b0ed305f62e2cc0e3ea"
      ],
-     "revision": "61329e2f2089c7ea3641c7a1bc85480f48deec28f498bd363866d27fe371131a"
+     "revision": "a0cffdbc513138f0fca5e9657d55bbdc90593f5a07b79e265789ebdf2f2a06ed"
     }
    ],
-   "revision": "c9999e9ed2d417e3f11516df3f9f9aef29107ce9c6482273d34faf5baa28e1af"
+   "revision": "6faca4e2a32fda0b83f4d5897454109464f28deb956559edd9fd7ff37a0dbac6"
   },
   {
    "id": "C04",
@@ -2186,7 +2192,10 @@ window.STUDIO.push({
        {
         "item": "N02-11",
         "offset": 11,
-        "note": "左端已起，右端刚离。沿下一段的白端接到双边等高。"
+        "note": "左端已起，右端刚离。沿下一段的白端接到双边等高。",
+        "frame": 131,
+        "camera": "C",
+        "sha256": "e83a8fa4873a26a1c2b6d8548e6adc0d09f01fa4b7f96037748cc90590dfc479"
        }
       ],
       "keyFrame": 139
@@ -2209,7 +2218,7 @@ window.STUDIO.push({
       "item": "C04-03",
       "sha256": "7dfca4a80fbef594c55a720ce9553f0469004664348eb841cd8c06bdde27c602"
      },
-     "revision": "fd48f71807807cc0c59c1e06d0c8c9786e62bcc1cce6703a62293668df550515"
+     "revision": "13ed31ba8190b377b5ebcb594fd64622be36c34b37c763e43c2cbdfa8dbe1122"
     },
     {
      "id": "C04-04",
@@ -2319,13 +2328,13 @@ window.STUDIO.push({
      "sources": [
       "cea02c1369def106fafb2edf9f854b98f94092d97a013bc6e93cdf6e12de0df1",
       "7ddfe080a5b2fbbd712c8bf6a61e95b1598e4bc0cf6cc859fa3c68b11df29a37",
-      "fd48f71807807cc0c59c1e06d0c8c9786e62bcc1cce6703a62293668df550515",
+      "13ed31ba8190b377b5ebcb594fd64622be36c34b37c763e43c2cbdfa8dbe1122",
       "dc7a8e1c47623f2f1fb1bf9c174adbb7f4a1110157a8e22be12f75229b4858a9"
      ],
-     "revision": "90aac1b72743dd998eed99bbddd8ba604d296b710f00ebc6d653009666b42608"
+     "revision": "522ad33ac0157feb1cf47d3b3e7893eb85335fb8f15f75c6902c95ec4163fb48"
     }
    ],
-   "revision": "e0eb1869335b3a5695a35f6528a5d6c6b77a7e9ff81261ca371f887538f4998d"
+   "revision": "ecc727e3706f4a9ea7213d0e790aeac7e4016e0aaf4dc29b7ea7cfab99dedfe7"
   },
   {
    "id": "C05",
@@ -3127,7 +3136,10 @@ window.STUDIO.push({
        {
         "item": "T08-11",
         "offset": 4,
-        "note": "簧把窄尺收短，只剩最后几格。钢钩一翘，最小的珠先走。下个镜头追大滴。"
+        "note": "簧把窄尺收短，只剩最后几格。钢钩一翘，最小的珠先走。下个镜头追大滴。",
+        "frame": 124,
+        "camera": "A",
+        "sha256": "a2b5326870048dac9b3879318434040f487b5fca800455301d7c0292a6eae8b7"
        }
       ],
       "keyFrame": 138
@@ -3150,7 +3162,7 @@ window.STUDIO.push({
       "item": "C06-03",
       "sha256": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881"
      },
-     "revision": "3f8451b0a39415a34073988f4a3a69197fe3d6f60da49125c93a9a17b17e14ea"
+     "revision": "e812a9c9df9609235a5691bb4c0338dc446f7c15f1ef00ad36918e8300b156ac"
     },
     {
      "id": "C06-04",
@@ -3271,13 +3283,13 @@ window.STUDIO.push({
      "sources": [
       "932860330b27a65249f76ca58212cc0c48c542a1ec942fbb68d23c3f555a18d9",
       "6748573e9110b16eebd4e4d125f3c7a9f7409f9314a55fda996fb988f4a744a7",
-      "3f8451b0a39415a34073988f4a3a69197fe3d6f60da49125c93a9a17b17e14ea",
+      "e812a9c9df9609235a5691bb4c0338dc446f7c15f1ef00ad36918e8300b156ac",
       "68e8a3dedb0ce52981b2b4cd32e0040254d7243baf0afb6060708c8ab2842125"
      ],
-     "revision": "b6ffed4754b5eb69e34571a20ad8a1a8bb59231db613242852f1653055318573"
+     "revision": "bed22cee5c5d7e0c9df4692d34c7aca8eff55c0fb6bf14d19b4e819bf7d813d6"
     }
    ],
-   "revision": "4def4c6e0e8160d411f81b0e3226dcaccdc4b22691ec9f3afef91a9dd5b3b78a"
+   "revision": "e46daa877852356e1adfd99c7107527a5b0240d5ab34789480ba1888602dc8ac"
   },
   {
    "id": "C07",
