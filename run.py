@@ -44,6 +44,7 @@ def parser():
     for field in ("universe", "branch", "style", "production"):
         q.add_argument(field)
     q.add_argument("--profiles-from", help="显式沿用相同上下文封存批次的风格与制作配置")
+    q.add_argument("--no-deadline", action="store_true", help="仅记录起点，不按时间自动冻结或停工")
     add("status", "查看时钟、用量与状态")
     add("resume", "核对持久状态，刷新可审索引，不发请求")
     add("publish", "更新可审索引，封存批次只做校验")
@@ -102,6 +103,7 @@ def main(argv=None):
             a.brief,
             context=new_context(a.universe, a.branch, a.style, a.production),
             profiles_from=a.profiles_from,
+            no_deadline=a.no_deadline,
         )
         output(status(folder))
     elif a.cmd == "new":

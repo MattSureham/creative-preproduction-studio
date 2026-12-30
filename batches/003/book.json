@@ -1,0 +1,41 @@
+{
+  "universe": {
+    "id": "SILL",
+    "name": "SILL",
+    "version": 1,
+    "branch": "raincheck",
+    "branchName": "raincheck",
+    "tagline": "",
+    "description": "",
+    "bounds": []
+  },
+  "style": {
+    "id": "CLOUD3D-1",
+    "name": "绒光三维",
+    "version": 1,
+    "principles": [
+      "微距动画电影质感，边缘绒毛、薄膜、瓷釉与木纹分别受光。禁止插画描边、文字和拼贴。",
+      "用眼睑、触角、钳口、尾部或身体重心做表演。每个角色只留一两种最强的识别信号。",
+      "日间以蜂蜜木色和薄荷釉打底，夜间用蓝绿衬暖色。主光有来源。虚景仍要保留空间方向。"
+    ]
+  },
+  "production": {
+    "id": "SQ4-1",
+    "name": "方格短篇",
+    "version": 1,
+    "width": 1024,
+    "height": 1024,
+    "columns": 2,
+    "rows": 2,
+    "fps": 24,
+    "reading": "行先于列，左上到右下",
+    "rationale": "每张 1:1 原图独立构图，默认 1024 × 1024。方形便于手机放大，正方网格能让眼睛在两行之间迅速找到相同物件。人物和表演重心留在中间，方便后续向两边补景。画格下方单独排字，关掉文字即看无字版。"
+  },
+  "canonicalAssets": [],
+  "canonicalFacts": [],
+  "series": [],
+  "sets": [],
+  "props": [],
+  "facts": [],
+  "stories": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "SILL",
+  "edition": "批次 003",
+  "intro": "新一辑，待创作",
+  "approach": "",
+  "medium": "方格漫画",
+  "palette": "",
+  "scope": {
+    "cast": [],
+    "stories": [],
+    "worlds": [
+      "SILL"
+    ],
+    "sets": [],
+    "props": []
+  },
+  "version": 1,
+  "comic": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+  },
+  "display": {}
+}

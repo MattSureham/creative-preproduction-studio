@@ -30,12 +30,15 @@ from timing import (
     root_item,
     schedule,
     tick,
+    untimed,
     utc,
     wait_seconds,
 )
 
 
-def create(batch, brief, root=ROOT, *, context=None, profiles_from=None):
+def create(batch, brief, root=ROOT, *, context=None, profiles_from=None, no_deadline=False):
+    require(not no_deadline or context, "无期限模式仅支持漫画批次")
+    make_clock = untimed if no_deadline else comic_schedule if context else schedule
     folder = directory(batch, root)
     content = Path(brief).read_bytes()
     require(bool(content.decode("utf-8").strip()), "委托不能为空")
@@ -57,6 +60,10 @@ def create(batch, brief, root=ROOT, *, context=None, profiles_from=None):
         require((folder / "brief.md").read_bytes() == content, "批次同名但委托不同，不能覆盖")
         existing = read_json(folder / "run.json")
         require(context == existing.get("context"), "同名批次的创作上下文不符")
+        require(
+            (existing["clock"].get("mode") == "untimed") == no_deadline,
+            "同名批次的计时模式不同，不能覆盖",
+        )
         if profiles_from is not None:
             require(
                 existing.get("profile_source") == profiles_from
@@ -67,7 +74,7 @@ def create(batch, brief, root=ROOT, *, context=None, profiles_from=None):
         return existing
     parent = folder.parent
     parent.mkdir(parents=True, exist_ok=True)
-    clock = (comic_schedule if context else schedule)(now())
+    clock = make_clock(now())
     run = dict(
         batch=batch,
         clock=clock,

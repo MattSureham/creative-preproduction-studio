@@ -4,7 +4,7 @@ import re
 
 from catalog import mark, read, require
 from dispatch import asset_context, check_id, check_profiles
-from timing import comic_schedule
+from timing import comic_schedule, untimed
 
 
 def by_id(items, label):
@@ -19,8 +19,9 @@ def read_book(folder, project, run):
         run.get("context") == ctx and ctx["schema"] == 1 and ctx["definition"] == "book.json",
         "宇宙配置与账本不符",
     )
+    make_clock = untimed if run["clock"].get("mode") == "untimed" else comic_schedule
     require(
-        run["clock"] == comic_schedule(run["clock"]["t0"]) == read(folder / "clock.json"),
+        run["clock"] == make_clock(run["clock"]["t0"]) == read(folder / "clock.json"),
         "漫画时钟不符",
     )
     book = read(folder / "book.json")

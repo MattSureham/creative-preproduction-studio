@@ -1,0 +1,46 @@
+{
+  "batch": "003",
+  "clock": {
+    "mode": "untimed",
+    "t0": "2026-12-30T03:33:40.181412Z"
+  },
+  "clock_digest": "6f86881a69edb2ab806034f0469a4e0f3f82eb6f880d3c525e8315bd123f741d",
+  "state": "ACTIVE",
+  "current": "待选下一项",
+  "limit": 160,
+  "count": 0,
+  "attempts": [],
+  "completed": [],
+  "plan": {},
+  "checklist": [],
+  "scope": {
+    "cast": [],
+    "stories": [],
+    "worlds": [
+      "SILL"
+    ],
+    "sets": [],
+    "props": []
+  },
+  "mode": "comic",
+  "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+  },
+  "review": "AWAITING_HUMAN_REVIEW",
+  "profile_source": "002",
+  "profile_binding": {
+    "sha256": "e51e9741171929127557ad6779700752080e83aeb029c61065f4d24c28a390cb",
+    "bound_at": "2026-12-30T03:33:40.181569Z",
+    "prior_calls": 0
+  },
+  "phase": "PRODUCE",
+  "last_check": "2026-12-30T03:33:40.181573Z",
+  "unresolved": [],
+  "blocked": [],
+  "queue": []
+}

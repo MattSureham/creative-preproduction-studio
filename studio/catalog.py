@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from dispatch import ROOT, atomic_text, check_id, checksum, clock_digest
-from timing import MAX_TRIES, image_name, request_limit, revision, root_item, utc
+from timing import MAX_TRIES, image_name, in_dispatch_window, request_limit, revision, root_item
 
 
 def read(path, default=None):
@@ -140,7 +140,7 @@ def build(folder, full=False, strict=False):
     for i, entry in enumerate(attempts, 1):
         item = check_id(entry["item"])
         require(
-            utc(run["clock"]["t0"]) <= utc(entry["called_at"]) < utc(run["clock"]["stop"]),
+            in_dispatch_window(run["clock"], entry["called_at"]),
             "派发越过时间窗 " + item,
         )
         require(

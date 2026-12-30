@@ -27,6 +27,17 @@ def comic_schedule(t0):
     return {k: iso(utc(t0) + timedelta(minutes=m)) for (k, _), m in zip(STEPS, COMIC_STEPS)}
 
 
+def untimed(t0):
+    """不自动冻结或停止。起点仍用于核对调用顺序。"""
+    return {"mode": "untimed", "t0": iso(t0)}
+
+
+def in_dispatch_window(clock, at):
+    return utc(at) >= utc(clock["t0"]) and (
+        clock.get("mode") == "untimed" or utc(at) < utc(clock["stop"])
+    )
+
+
 def utc(value):
     if isinstance(value, str):
         value = datetime.fromisoformat(value.replace("Z", "+00:00"))
@@ -48,6 +59,10 @@ def schedule(t0):
 
 
 def phase(clock, at):
+    if clock.get("mode") == "untimed":
+        if clock != untimed(clock["t0"]) or utc(at) < utc(clock["t0"]):
+            raise ValueError("无期限时钟格式错误或当前时间早于 T0")
+        return "PRODUCE"
     keys = [k for k, _ in STEPS]
     cuts = [utc(clock[k]) for k in keys]
     if any(a >= b for a, b in zip(cuts, cuts[1:])):
@@ -59,6 +74,9 @@ def phase(clock, at):
 
 def wait_seconds(clock, at):
     """只允许等到下个关口，最长单次 120 秒。"""
+    if clock.get("mode") == "untimed":
+        phase(clock, at)
+        return MAX_WAIT
     at = utc(at)
     future = [(utc(clock[k]) - at).total_seconds() for k, _ in STEPS if utc(clock[k]) > at]
     return max(0, min(MAX_WAIT, int(min(future, default=0))))
@@ -170,7 +188,7 @@ def guard(run, at, kind, item=None):
             or any(
                 r["item"] == item
                 and r["status"] == "unknown"
-                and utc(r["called_at"]) < utc(run["clock"]["stop"])
+                and in_dispatch_window(run["clock"], r["called_at"])
                 for r in run["attempts"]
             )
         ):
