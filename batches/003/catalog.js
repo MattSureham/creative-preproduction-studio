@@ -1906,7 +1906,7 @@ window.STUDIO.push({
     "chain": "把两眼摊到两边，笑脸从红杆下过。镜头一抬，两边的白头都悬空了。他一路向前，两根空柱子在身后。",
     "risk": "第三格只见落点，没有从壳到架的滚动过程。第一格的笑也可能让人相信他本就来取货。",
     "keep": "第二格的眼柄向下、瞳仁向上。末格只让眼柄弹回，笑不变。",
-    "gap": "眼、壳与杆的结果可读，动机保持两可。轻杆滚过铜边的摩擦和配平只在分镜中提出，按真实物理需要另试。",
+    "gap": "眼、壳与杆的结果清楚，动机保持两可。分镜另画了红杆一高一低。轻杆滚过铜边的摩擦和配平需要实物或动态试验。",
     "page": "四根红线从斜向横再回斜。看排版先读到眼睛，后看到角落里的空柱。第三格的两道空隙不能在小屏丢掉。",
     "pace": "实播在第 48、120、144 帧切格。留三秒看他费力压低两只眼，一秒就把杆抬走。",
     "choice": "要不要让他回头确认一下？我保留没回头的版本，让取货这件事有两种读法。",
@@ -2146,7 +2146,7 @@ window.STUDIO.push({
       "gaze": "盯住红杆的两个白头下方，别跟脸走。",
       "vector": "壳向前，杆斜上滚，架子顶到中间。",
       "state": "两头都离开墩顶，中段贴着架沿。",
-      "bridge": "补杆从圆壳到架沿的一次小滚动，避免直接从两墩跳到架上。",
+      "bridge": "已补右端刚离墩时的偏斜姿势。还要补圆壳和杆第一次接触、越过架沿的一下小滚。",
       "beats": [
        {
         "camera": "C",
@@ -2182,6 +2182,13 @@ window.STUDIO.push({
         "cut": "接拍"
        }
       ],
+      "studies": [
+       {
+        "item": "N02-11",
+        "offset": 11,
+        "note": "左端已起，右端刚离。沿下一段的白端接到双边等高。"
+       }
+      ],
       "keyFrame": 139
      },
      "version": 1,
@@ -2202,7 +2209,7 @@ window.STUDIO.push({
       "item": "C04-03",
       "sha256": "7dfca4a80fbef594c55a720ce9553f0469004664348eb841cd8c06bdde27c602"
      },
-     "revision": "6e8b76a03eec89f450ab8c7617a7f4a8f2376075bf59b3a8ef6d105233fc9726"
+     "revision": "fd48f71807807cc0c59c1e06d0c8c9786e62bcc1cce6703a62293668df550515"
     },
     {
      "id": "C04-04",
@@ -2312,13 +2319,13 @@ window.STUDIO.push({
      "sources": [
       "cea02c1369def106fafb2edf9f854b98f94092d97a013bc6e93cdf6e12de0df1",
       "7ddfe080a5b2fbbd712c8bf6a61e95b1598e4bc0cf6cc859fa3c68b11df29a37",
-      "6e8b76a03eec89f450ab8c7617a7f4a8f2376075bf59b3a8ef6d105233fc9726",
+      "fd48f71807807cc0c59c1e06d0c8c9786e62bcc1cce6703a62293668df550515",
       "dc7a8e1c47623f2f1fb1bf9c174adbb7f4a1110157a8e22be12f75229b4858a9"
      ],
-     "revision": "3043ff59959ec5affdd2f2af6388a342d50f0fcabf6843c8af3f829517351933"
+     "revision": "90aac1b72743dd998eed99bbddd8ba604d296b710f00ebc6d653009666b42608"
     }
    ],
-   "revision": "5e7c8d104f8db1412f592d77f95ee7daaa9978129d1fea5f9f156e8502d56763"
+   "revision": "e0eb1869335b3a5695a35f6528a5d6c6b77a7e9ff81261ca371f887538f4998d"
   },
   {
    "id": "C05",
@@ -5833,6 +5840,46 @@ window.STUDIO.push({
    "revision": "a939a4bcc3fe8aedb4e3401532fa95e1dfc1996f494591a1021ec3c046a38c68",
    "version": 1,
    "target": "H06-11"
+  },
+  {
+   "no": 41,
+   "item": "N02-11",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:57:07.534919Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "One precise NEW contact pose from immediately BEFORE the first reference. Close-up on the top of the same snail's orange spiral shell with teal woven strap, tiny arched brass luggage rack with four little feet. Same summery gold-green bokeh, same camera as first reference. The two blue square wooden posts at the far left and far right are the same height as in image one. The key action is the transition between the two references. The bar is not balanced yet. Show ONE solid long thin straight RED bar with white tips across the entire picture on a SLIGHT DIAGONAL: HIGHER LEFT END and LOWER RIGHT END. Its white tip on the RIGHT OF THE IMAGE still rests TOUCHING THE TOP OF THE RIGHT BLUE POST, leaving ZERO gap there. The white tip at the LEFT OF THE IMAGE is already lifted a small distance clear of its blue post; visible thin gap on the left only. Snail´s upper shell and brass rack coming up from the bottom of frame have just bumped the underside of the red bar at the first, nearest rounded brass rail, lifting the left end. The bar partly eclipses the leading edge of the rack in front of it. All contacts visibly load-bearing, the rack itself staying fixed to the shell. Keep the red bar a single straight rod, slope very slight. Both white tips in picture. Camera close enough that the snail's head is entirely below frame. A beautifully textured high end stylized 3D animated film still, warm cinematic light. No faces, no extra pieces or other objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C04-03-v01.png",
+    "originals/C04-02-v01.png",
+    "../002/originals/N02-03-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/N02-11-v01.png",
+   "sha256": "e83a8fa4873a26a1c2b6d8548e6adc0d09f01fa4b7f96037748cc90590dfc479",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2292403,
+   "returned_at": "2026-12-30T04:58:16.175701Z",
+   "verified_at": "2026-12-30T04:58:16.221164Z",
+   "title": "一边先起来 · 过渡姿势",
+   "observed": "左端大缝，右端刚有极窄的缝。杆搭在铜架上，架面有一点倾斜，前后都有足。",
+   "issue": "右端离蓝墩还有几像素，不能作为仍压着柱子的图。把它放到交接中段，演成刚刚离开。",
+   "revision": "e83a8fa4873a26a1c2b6d8548e6adc0d09f01fa4b7f96037748cc90590dfc479",
+   "version": 1,
+   "target": "N02-11"
   }
  ],
  "clock": {
@@ -5840,7 +5887,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 40,
+ "requests": 41,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
