@@ -5,8 +5,8 @@
     "t0": "2026-12-30T03:33:40.181412Z"
   },
   "clock_digest": "6f86881a69edb2ab806034f0469a4e0f3f82eb6f880d3c525e8315bd123f741d",
-  "state": "ACTIVE",
-  "current": "待选下一项",
+  "state": "COMPLETE",
+  "current": "本轮结束",
   "limit": 160,
   "count": 41,
   "attempts": [
@@ -2145,7 +2145,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T05:32:12.388345Z",
+  "last_check": "2026-12-30T05:34:41.846191Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
@@ -2999,5 +2999,10 @@
         "review": "AWAITING_HUMAN_REVIEW"
       }
     }
-  }
+  },
+  "stop_reason": "八位各完成一篇无字四格，三类样片与后五篇均已目检、独立 AI 试读并按需要返修。四种停顿对照、分镜与补姿、离线阅读和隔离审阅恢复已核验。41 次回执齐全，未制作动画，全部待人工审阅。",
+  "ended_at": "2026-12-30T05:34:41.846180Z",
+  "gaps": [],
+  "snapshot_due": false,
+  "cancelled": []
 }
