@@ -156,6 +156,7 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         "标准页需要四格，短尾页的 lastPageSize 须与实际格数相符",
     )
     duration = 0
+    previous_camera = None
     for n, t in enumerate(shots, 1):
         key = f"{eid}-{n:02}"
         require(
@@ -192,6 +193,10 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         )
         selected = (display or {}).get(key, key)
         t["art"] = dict(item=selected, sha256=(rendered or {}).get(selected))
+        if "motion" in t:
+            from motion import compile_pose
+
+            previous_camera = compile_pose(t, data, previous_camera)
         mark(t)
         duration += t["sec"]
     require(
@@ -199,6 +204,10 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         "总时长或封面不匹配 " + eid,
     )
     require(set(sum((t["cast"] for t in shots), [])) == set(data["cast"]), "有角色未出场 " + eid)
+    if "casting" in book:
+        from motion import check_silent
+
+        check_silent(data, shots)
     if "blocking" in data:
         require(
             isinstance(data["blocking"], str)
@@ -353,6 +362,12 @@ def inspect_comic(data, run, notes, strict):
             if strict:
                 require(set(keys) <= pics.keys(), "缺少画格 " + page["id"])
     if strict:
+        if "casting" in book:
+            require(all("motion" in t for t in panels.values()), "无声短篇缺动作段")
+            for s in data["stories"]:
+                require(s.get("reading") and s["reading"].get("versions") == [t["art"]["item"] for t in s["shots"]], "静音目检与排版版本不符 " + s["id"])
+                if "pauseTest" in s:
+                    require(s["pauseTest"].get("result"), "试读未记录对比结论")
         require(set(notes) == set(pics) and ignored <= pics.keys(), "图像观察或备查清单不符")
         require(all(i["ref"] in sources for i in data["cast"]), "缺定妆基准")
         require(all(s.get("quality", "").strip() for s in data["stories"]), "单集还未做连贯性复核")

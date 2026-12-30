@@ -396,3 +396,27 @@
   #review .reviewFields fieldset { min-width:0; gap:4px }
   #review .reviewFields fieldset span { padding:8px 3px }
 }
+/* 无字试读，操作条独立于静帧。 */
+.silentPace .paceWords:empty,.silentPace .paceText[hidden] {display:none}
+.silentPace .paceView {height:clamp(154px,92dvh - 192px,84vw);margin-bottom:10px}
+.silentPace .paceButtons {flex-wrap:wrap}
+.silentPace .paceTest {display:flex;align-items:center;justify-content:center;gap:6px;color:#e2efe9;font-size:13px;margin:3px 0 9px}
+.paceTest button {border:1px solid #698380}
+.paceTest [aria-pressed="true"] {background:#ffca86;color:#182f31}
+.ccPace.onlyImage {width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#101716;overflow:hidden}
+.onlyImage .pacePane {padding:0}
+.onlyImage .pacePane>*:not(.paceView) {display:none}
+.onlyImage .paceView {width:100%;height:100dvh;cursor:pointer;margin:0}
+@media(max-width:450px){
+ .silentPace .pacePane header{gap:2px}
+ .silentPace .paceButtons{gap:1px}
+ .silentPace .paceButtons :is(button,a){font-size:12px;padding-inline:4px}
+}
+.ccMotion {margin:24px 0 36px;border-top:1px solid var(--rule);padding:16px 0}
+.ccMotion h3 {font-size:21px;margin:.35em 0}
+.ccMotion ol {list-style:none;padding:0}
+.ccMotion li {display:grid;grid-template-columns:clamp(11em,26%,18em) 1fr;line-height:1.7;padding:12px 14px;border-top:1px solid var(--rule);font-size:15px}
+.ccMotion b {font-variant-numeric:tabular-nums;color:var(--red);font-size:14px}
+.ccMotion small {display:block;margin-top:4px;color:var(--muted,#4b6568)}
+.ccMotion .keyBeat {background:#f7e7cd;color:#393428}
+@media(max-width:620px){.ccMotion li{grid-template-columns:1fr}}

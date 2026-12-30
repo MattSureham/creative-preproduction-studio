@@ -367,7 +367,8 @@ window.makeComicDesk = function (api) {
       return `<p><b>${esc(l.kind==='拟声'?'音效':name+(l.kind==='独白'?' · 心声':''))}</b>${esc(l.text)}</p>`;
     }).join('')||(!layer?'<i>无台词</i>':'')}</div>`;
   }
-  let lettering=true, fitted=true;
+  const silent=!!b.casting;
+  let lettering=!silent, fitted=true;
   function cell(t) {
     const i=frame(t.id);
     return `<figure class="ccCell" data-panel="${t.id}">
@@ -391,11 +392,12 @@ window.makeComicDesk = function (api) {
       <div class="spread">${anchor('story/'+s.series,'← '+esc(series.get(s.series).name),'lineLink')}${label(s.id+'　/　'+meta(s))}${ready(s)&&s.shots.length>1?anchor('pair/'+s.id+'/'+pg.number,'两格对照 ↗','lineLink'):''}</div>
       <div class="readHead"><h1>${esc(s.title)}</h1><div class="actions">
        <button id="fit" class="outline" data-do="fit" aria-pressed="${fitted}">${fitted?'放大排版':'整页适配'}</button>
-       <button id="letters" class="outline" data-do="lettering" aria-pressed="${lettering}">${lettering?'隐藏台词':'显示台词'}</button>
+       ${silent ? (ready(s)?btn('pace',s.id+'|1','从头静音试读','primary'):'') : `<button id="letters" class="outline" data-do="lettering" aria-pressed="${lettering}">${lettering?'隐藏台词':'显示台词'}</button>`}
        ${flag('story',s,'单集')}</div></div>
       <div class="ccPage ${lettering?'':'silent'}" data-page="${pg.id}">${s.shots.filter(t=>t.page===pg.number).map(cell).join('')}</div>
       ${browse(s,pg)}
-      <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${ready(s)?btn('pace',s.id+'|1','按秒试读','textBtn'):''}${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
+      <div class="spread">${castLinks(s.cast)?`<div>${castLinks(s.cast)}</div>`:''}<div class="actions">${silent?anchor('shots/'+s.id+'/1','动作分镜 ↗','lineLink'):ready(s)?btn('pace',s.id+'|1','按秒试读','textBtn'):''}${flag('page',pg,'本页')}${btn('print','','打印本页','textBtn')}</div></div>
+      ${readBack(s)}
       <details class="ccDirector"><summary>本集假设、连戏与拍摄建议</summary>
         ${dl([['仅本集',esc(s.assumption)],['演出',esc(s.direction)],['目检',esc(s.quality||'待连贯性复核')],['环境',names(s.settings,settings)],['道具',names(s.props,props)]])}
         ${s.blocking?'<p>'+esc(s.blocking)+'</p>':''}
@@ -467,6 +469,29 @@ function sourceSet(items) {
     }
     return {markup,connect,get value(){return pin}};
   }
+  function actionPlan(t) {
+    const m=t.motion;
+    if(!m) return '';
+    const timing=m.beats.map(x=>{
+      const key=m.keyFrame>=x.startFrame && m.keyFrame<x.endFrameExclusive;
+      return `<li class="${key?'keyBeat':''}"><b>${x.startFrame}–${x.endFrameExclusive-1}　·　${x.frames} 帧</b>
+        <div><strong>${esc(x.stage)}</strong>　${esc(x.action)}
+        <small>${esc(x.cut+' '+x.camera+'　'+x.lens)}　/　${esc(x.sound)}</small></div></li>`;
+    }).join('');
+    return `<section class="ccMotion"><h3>动作分解　·　关键姿势在第 ${m.keyFrame} 帧</h3>
+      ${dl([['视线',esc(m.gaze)],['方向',esc(m.vector)],['物态',esc(m.state)]])}
+      <ol>${timing}</ol>
+      <p>待补姿势　${esc(m.bridge)}</p><small>24 fps · 全篇从第 0 帧起算，含首尾帧。声音为拍摄建议。</small></section>`;
+  }
+
+  function readBack(s) {
+    const r=s.reading;
+    if(!r)return '';
+    return `<details class="ccDirector"><summary>无字试读与返修</summary>
+      ${dl([['自检',esc(r.chain)],['易误读',esc(r.risk)],['保留',esc(r.keep)],['图与设想',esc(r.gap)],['整页',esc(r.page)],['节奏',esc(r.pace)],['请判断',esc(r.choice)]])}
+      ${r.blind.map(x=>`<p><b>独立 AI 盲读　${esc(x.versions.join(' · '))}</b></p><p>${esc(x.text)}</p>`).join('')}
+      ${s.pauseTest?`<p>同图停顿对照　${esc(s.pauseTest.result)}</p>`:''}</details>`;
+  }
   function shot(s,n) {
     const t=s.shots[Number(n)-1]||s.shots[0], i=frame(t.id), variants=alternatives(t.id);
     const {note,pin}=last(entry('shot',t.id));
@@ -486,6 +511,7 @@ function sourceSet(items) {
         ${dl([['角色',castLinks(t.cast)||'空镜'],['场景',anchor('world/'+t.set,esc(settings.get(t.set).name),'lineLink')],['道具',t.props.map(p=>anchor('world/'+p,esc(props.get(p).name),'lineLink')).join('、')||'无'],
           ['构图',esc(t.composition)],['机位',esc(t.scale+' · '+t.angle)],['运镜',esc(t.move)],['表演',esc(t.action)],['神态',esc(t.expression+' · '+t.emotion)],['环境声',esc(t.sound)],['连戏',esc(t.match)],['起帧',esc(t.entry)],['尾帧',esc(t.exit)]])}
         </div></div>
+        ${actionPlan(t)}
         ${i?`${heading('01','本格实际参考图',label('按传入顺序'))}${sourceSet(i.refs.map(p=>byfile.get(p)))}
         ${heading('02','画面版本',label(variants.length+' 版'))}<section class="ccVariants">${variants.map(x=>`<article>${label(x===i?'本页选用':'另版备查')}${picture(x,'ccPanel')}${imageCaption(x)}${sourcePanel(x,false)}</article>`).join('')}</section>`:''}
         <p class="lead">${esc(s.direction)}</p>
@@ -511,7 +537,7 @@ function world(id) {
       <p>单独批准设定或原图时，勾选“同时指定为正式”才会出现在这里。角色和单集的选择互不影响。</p>
       <div class="ccNotes">${tag(canon.map(fact),'尚未指定正式设定。')}</div>
       ${assets.length?sourceSet(assets):'<p class="empty">尚未指定正式资产。</p>'}
-      ${d.library?`<h3>挂接自批次 ${esc(d.library.source)} · 人工指定的版本</h3>
+      ${d.library?`<h3>挂接自批次 ${esc(d.library.source)} · ${d.library.kind==='working'?'临时工作参考，待人工审阅':'人工指定的版本'}</h3>
       ${textList(d.library.facts.map(x=>x.title+'　'+x.text))}${sourceSet(imported)}`:''}
       ${heading('02','分支设定',label('仅供候选作品共享'))}
       <div class="ccNotes">${tag(pending.map(fact),'没有其他设定。')}</div>
@@ -553,9 +579,12 @@ function world(id) {
   function rehearsal(s, startAt) {
     if (!s || !ready(s) || document.querySelector('.ccPace[open]')) return;
     const modal=document.createElement('dialog');
-    modal.className='ccPace';
-    modal.setAttribute('aria-label','分镜试读 · '+s.title);
-    const total=s.seconds*s.fps;
+    modal.className='ccPace'+(silent?' silentPace':'');
+    modal.setAttribute('aria-label',silent?'无字静帧试读':'分镜试读 · '+s.title);
+    const test=s.pauseTest, duration=s.seconds*s.fps;
+    let alternate=false, total=duration;
+    const begin=t=>t.start*s.fps + (alternate && t.number>test.panel ? test.delta : 0);
+    const timecode=f=>tc(Math.floor(f/s.fps))+(silent?'·'+pad(f%s.fps):'');
     const first=s.shots.find(t=>t.number===startAt)||s.shots[0];
     let at=first.start*s.fps, index=-1, running=false, origin=0, loop=0, captions=lettering;
     let startWhenReady=true;
@@ -563,24 +592,29 @@ function world(id) {
     const one=key=>modal.querySelector('.'+key);
     modal.innerHTML=`<div class="pacePane">
       <header>
-        <b>${esc(s.title)}</b>
-        <small>静帧试读　·　无声</small>
+        ${silent?'':`<b>${esc(s.title)}</b>`}
+        <small>${silent?'静帧计时预演 · 无声 · 24 fps':'静帧试读　·　无声'}</small>
+        ${silent?'<button class="paceClean" aria-label="仅看画面，再点画面或按空格恢复控件">仅画面</button>':''}
         <button class="paceExit" aria-label="关闭试读">关闭 ×</button>
       </header>
       <div class="paceView">
-        ${s.shots.map(t=>`<img hidden src="${src(frame(t.id))}" alt="${esc(t.action)}" data-id="${t.id}">`).join('')}
+        ${s.shots.map(t=>`<img hidden src="${src(frame(t.id))}" alt="${silent?'第 '+t.number+' 格':esc(t.action)}" data-id="${t.id}">`).join('')}
       </div>
       <div class="paceWords" aria-live="polite"></div>
+      ${test?`<div class="paceTest">第 ${test.panel} 格停顿
+        <button type="button" aria-pressed="true" data-variant="a">A　${test.base} 帧</button>
+        <button type="button" aria-pressed="false" data-variant="b">B　${test.alternate} 帧</button></div>`:''}
       <div class="paceTime">
         <span class="paceCounter"></span>
         <input aria-label="分镜时间线" class="paceProgress" type="range" min="0" max="${total}" step="1">
-        <span>${tc(s.seconds)}</span>
+        <span class="paceEnd">${timecode(total)}</span>
       </div>
       <div class="paceButtons">
         <button class="paceBefore" aria-label="上一格">←</button>
         <button class="paceToggle" autofocus disabled>载入</button>
         <button class="paceNext" aria-label="下一格">→</button>
-        <button class="paceText"></button>
+        <button class="paceText" ${silent?'hidden':''}></button>
+        ${silent?'<button class="paceRestart">从头</button><button class="paceGrid">整页</button>':''}
         <a class="paceLink"></a>
       </div>
     </div>`;
@@ -589,7 +623,7 @@ function world(id) {
     const play=one('paceToggle'), slider=one('paceProgress'), words=one('paceWords');
     function paint() {
       const time=Math.min(at,total-1)/s.fps;
-      const n=s.shots.findIndex(t=>t.start+t.sec>time);
+      const n=s.shots.findIndex((t,i)=>!s.shots[i+1] || begin(s.shots[i+1])>Math.min(at,total-1));
       const t=s.shots[n];
       if(index!==n) {
         if(index>=0) images[index].hidden=true;
@@ -608,7 +642,7 @@ function world(id) {
       }
       slider.value=String(at);
       slider.setAttribute('aria-valuetext','第'+t.number+'格　'+tc(Math.floor(at/s.fps)));
-      one('paceCounter').textContent=tc(Math.floor(at/s.fps));
+      one('paceCounter').textContent=timecode(at);
       if(!play.disabled) play.textContent=running?'暂停':at===total?'重播':'播放';
     }
     function pause() {
@@ -637,13 +671,39 @@ function world(id) {
       step();
     }
     function seek(n) {
-      if(s.shots[n]) at=s.shots[n].start*s.fps;
+      if(s.shots[n]) at=begin(s.shots[n]);
       pause();
     }
     function letteringControl() {
       one('paceText').textContent=captions?'隐藏台词':'显示台词';
       one('paceText').setAttribute('aria-pressed',String(captions));
       paint();
+    }
+    function restart() {
+      pause();
+      at=0;
+      if(play.disabled) {startWhenReady=true;paint()}
+      else toggle();
+    }
+    if(silent) {
+      const clean=()=>modal.classList.toggle('onlyImage');
+      one('paceClean').onclick=clean;
+      one('paceView').onclick=()=>{if(modal.classList.contains('onlyImage')) clean()};
+      one('paceRestart').onclick=restart;
+      one('paceGrid').onclick=()=>{
+        modal.close();
+        location.hash=route('story/'+s.id+'/'+s.shots[index].page);
+      };
+    }
+    for(const button of modal.querySelectorAll('[data-variant]')){
+      button.onclick=()=>{
+        alternate=button.dataset.variant==='b';
+        total=duration+(alternate?test.delta:0);
+        slider.max=String(total);
+        one('paceEnd').textContent=timecode(total);
+        for(const opt of modal.querySelectorAll('[data-variant]')) opt.setAttribute('aria-pressed',String(opt===button));
+        restart();
+      };
     }
     play.onclick=toggle;
     one('paceExit').onclick=()=>modal.close();
@@ -655,6 +715,12 @@ function world(id) {
     modal.onclick=e=>{if(e.target===modal) modal.close()};
     modal.onkeydown=e=>{
       e.stopPropagation();
+      if(e.key===' ' && modal.classList.contains('onlyImage')) {
+        e.preventDefault();
+        modal.classList.remove('onlyImage');
+        play.focus();
+        return;
+      }
       if(e.target===slider || e.altKey || e.ctrlKey || e.metaKey) return;
       if(e.key==='ArrowLeft' || e.key==='ArrowRight') {
         e.preventDefault();
