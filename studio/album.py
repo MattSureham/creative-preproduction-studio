@@ -18,7 +18,8 @@ PAPER, INK, SEA, RUST, HAIR = "#fffdf8", "#193934", "#132d3b", "#a54123", "#ccd2
 DUSK, GOLD, MILK = "#59716c", "#fbbe73", "#fff9e9"
 
 
-def export(folder, back=None, root=ROOT):
+def export(folder, back=None, root=ROOT, *, blind=False):
+    require(not (back and blind), "盲读版不放封面和封底")
     if (folder / "sealed.json").exists():
         verify_seal(folder)
     data = build(folder, full=True, strict=True)
@@ -40,7 +41,7 @@ def export(folder, back=None, root=ROOT):
         "Strong": ("STHeiti Medium.ttc", 1),
         "Mono": ("Menlo.ttc", 0),
     }
-    for name, (file, index) in fonts.items():
+    for name, (file, index) in ({} if blind else fonts).items():
         path = Path("/System/Library/Fonts") / file
         require(path.is_file(), "合订本需要本机宋体、黑体和 Menlo 字体，其他系统可用阅读本打印")
         pdfmetrics.registerFont(TTFont(name, str(path), subfontIndex=index))
@@ -58,6 +59,7 @@ def export(folder, back=None, root=ROOT):
     shots = {t["id"]: t for s in episodes for t in s["shots"]}
     featured = project.get("featured") or [episodes[0]["id"]]
     lead = shots[stories[featured[0]]["cover"]]
+    silent = "casting" in data["book"]
     back = back or episodes[-1]["shots"][-1]["id"]
     require(back in shots, "封底应选择已有画格")
     closing = shots[back]
@@ -74,9 +76,10 @@ def export(folder, back=None, root=ROOT):
 
     rl_config.useA85 = False
     stream = io.BytesIO()
-    book = canvas.Canvas(stream, pagesize=(W, H), invariant=1, pageCompression=1)
-    book.setTitle(name + " · " + issue)
-    book.setAuthor(name)
+    paper_height = W if blind else H
+    book = canvas.Canvas(stream, pagesize=(W, paper_height), invariant=1, pageCompression=1)
+    book.setTitle(folder.name if blind else name + " · " + issue)
+    book.setAuthor("Creative Pre-production Studio" if blind else name)
     book.setSubject("候选漫画 · 待人工审阅")
     book.setCreator("Creative Pre-production Studio")
     book.setViewerPreference("DisplayDocTitle", "true")
@@ -125,15 +128,18 @@ def export(folder, back=None, root=ROOT):
         width, height = asset["width"], asset["height"]
         ratio = side / max(width, height)
         dw, dh = width * ratio, height * ratio
-        if asset.get("mode") == "RGB":
-            buf = io.BytesIO()
-            with Image.open(path) as original:
+        # 挂接的旧图清单可能未带 mode，直接读取实际通道数。
+        with Image.open(path) as original:
+            if original.mode == "RGB":
+                buf = io.BytesIO()
                 original.save(buf, format="JPEG", quality=92, subsampling=0, optimize=True)
-            buf.seek(0)
-            source = ImageReader(buf)
-        else:
-            source = ImageReader(str(path))
-        book.drawImage(source, x + (side - dw) / 2, H - top - (side + dh) / 2, dw, dh, mask="auto")
+                buf.seek(0)
+                source = ImageReader(buf)
+            else:
+                source = ImageReader(str(path))
+        book.drawImage(
+            source, x + (side - dw) / 2, paper_height - top - (side + dh) / 2, dw, dh, mask="auto"
+        )
 
     def finish(extra="", dest="contents0"):
         line(M, H - 45, W - M)
@@ -152,6 +158,20 @@ def export(folder, back=None, root=ROOT):
         link(dest, W - M - 72, H - 43, 45, 26)
         text(W - M, H - 25, f"{book.getPageNumber():02}", "Mono", 11, INK, "right")
         book.showPage()
+
+    if blind:
+        # 正方形无字本，原格序。缺格留空，不补图、不放书签或本机文件链接。
+        margin, gap = 18, 9
+        side = (W - margin * 2 - gap) / 2
+        for episode in episodes:
+            for pg in episode["pages"]:
+                for j, key in enumerate(pg["panels"]):
+                    x = margin + (side + gap) * (j % 2)
+                    y = margin + (side + gap) * (j // 2)
+                    photo(shots[key]["art"]["item"], x, y, side)
+                book.showPage()
+        book.save()
+        return store_pdf(stream, folder, root, "blind")
 
     start("front", "封面", SEA)
     text(M, 42, issue, "Strong", 12, GOLD, limit=280)
@@ -175,7 +195,23 @@ def export(folder, back=None, root=ROOT):
         )
         text(M - 2, 110, "目 录", "Song", 34, INK)
         text(M, 141, universe["tagline"], "Hei", 13, DUSK, limit=W - M * 2)
-        for j, s in enumerate(episodes[sheet * 20 : sheet * 20 + 20]):
+        entries = episodes[sheet * 20 : sheet * 20 + 20]
+        for j, s in enumerate(entries):
+            if silent and len(entries) <= 8:
+                top = 163 + j * 55
+                key = s["id"]
+                line(M, top, W - M)
+                photo(s["shots"][0]["art"]["item"], M, top + 6.5, 42)
+                text(M + 57, top + 31, key, "Mono", 10, RUST, limit=34)
+                text(M + 100, top + 33, s["title"], "Song", 17, INK, limit=137)
+                actors = "、".join(roles[c]["name"] for c in s["cast"])
+                text(M + 250, top + 31, actors, "Strong", 12, INK, limit=80)
+                family = roles[s["cast"][0]]["category"]
+                text(M + 342, top + 31, family, "Hei", 10, DUSK, limit=63)
+                text(W - M - 60, top + 31, f"{s['seconds']} 秒", "Hei", 10, DUSK, "right")
+                text(W - M, top + 31, f"{starts[key]:02}", "Mono", 11, RUST, "right")
+                link("episode-" + key, M, top, W - 2 * M, 55)
+                continue
             x = M + (W / 2 - M + 14) * (j // 10)
             top = 172 + (j % 10) * 44
             right = x + W / 2 - M - 14
@@ -218,7 +254,7 @@ def export(folder, back=None, root=ROOT):
             for j, key in enumerate(pg["panels"]):
                 shot = shots[key]
                 x = M + (SIDE + GAP) * (j % 2)
-                top = 80 + (SIDE + 45) * (j // 2)
+                top = 80 + (SIDE + (GAP if silent else 45)) * (j // 2)
                 photo(shot["art"]["item"], x, top, SIDE)
                 previous = None
                 block = shot["dialogue"]
@@ -244,6 +280,21 @@ def export(folder, back=None, root=ROOT):
                         limit=SIDE - offset,
                     )
                     previous = voice
+            if silent:
+                # 只在署题版给出本页的计时示意。所有文字均在四格之外。
+                performer = "、".join(roles[c]["name"] for c in episode["cast"])
+                text(M, 633, performer, "Strong", 12, INK, limit=215)
+                text(W - M, 633, "静帧试读   /   本页各格停留时间", "Hei", 10, DUSK, "right")
+                x = M
+                span = sum(shots[k]["sec"] for k in pg["panels"])
+                for j, key in enumerate(pg["panels"]):
+                    seconds = shots[key]["sec"]
+                    width = (W - 2 * M) * seconds / span
+                    tone = SEA if j % 2 == 0 else RUST
+                    line(x, 650, x + max(0, width - 3), tone, 3)
+                    if width >= 28:
+                        text(x, 670, str(seconds) + " 秒", "Hei", 10, tone, limit=width - 3)
+                    x += width
             finish()
     for sheet in range(cast_count):
         start("actors" + str(sheet), "角色索引" if not sheet else None)
@@ -284,7 +335,7 @@ def export(folder, back=None, root=ROOT):
                 text(
                     left,
                     top + 114,
-                    "初登场   /   " + debut["title"],
+                    ("本卷   /   " if silent else "初登场   /   ") + debut["title"],
                     "Hei",
                     9.3,
                     DUSK,
@@ -305,7 +356,10 @@ def export(folder, back=None, root=ROOT):
     book.showPage()
     require(not missing, "印刷字体缺字 " + "".join(sorted(missing)))
     book.save()
+    return store_pdf(stream, folder, root, "album")
 
+
+def store_pdf(stream, folder, root, edition):
     # 先完成整份，再按内容摘要落到本机。不会覆盖原有改动或修改源批次。
     output = root / "output/pdf"
     output.mkdir(parents=True, exist_ok=True)
@@ -313,7 +367,7 @@ def export(folder, back=None, root=ROOT):
         staged = Path(tmp) / "album.pdf"
         staged.write_bytes(stream.getbuffer())
         stamp = checksum(staged)
-        result = output / (folder.name + "-album-" + stamp[:16] + ".pdf")
+        result = output / (folder.name + "-" + edition + "-" + stamp[:16] + ".pdf")
         if result.exists():
             require(checksum(result) == stamp, "同名合订本已变化，请先移走该文件")
         else:

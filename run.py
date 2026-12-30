@@ -79,7 +79,9 @@ def parser():
     q.add_argument("actor")
     q.add_argument("--media", action="store_true", help="附带定妆、补充造型和表演选段的原图")
     q = add("album", "制作带跳转目录的本机漫画合订本 PDF")
-    q.add_argument("--back", help="封底所用的画格号，省略则取最后一格")
+    selection = q.add_mutually_exclusive_group()
+    selection.add_argument("--back", help="封底所用的画格号，省略则取最后一格")
+    selection.add_argument("--blind", action="store_true", help="仅排入选画格，不加篇名、文字与封面")
     add("workbooks", "生成本批次的本机制作手册和全卷镜头表")
     q = add("handoff", "生成单集图文分镜、镜头表、节奏字幕和引用清单")
     q.add_argument("episode")
@@ -215,7 +217,7 @@ def main(argv=None):
     elif a.cmd == "album":
         import album
 
-        print(album.export(folder, a.back).relative_to(ROOT))
+        print(album.export(folder, a.back, blind=a.blind).relative_to(ROOT))
     elif a.cmd == "workbooks":
         import workbooks
 
