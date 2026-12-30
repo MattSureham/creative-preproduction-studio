@@ -1,6 +1,22 @@
 # Creative Pre-production Studio
 
-从本地 [index.html](index.html) 进入审阅室，或在项目根目录执行 `open index.html`。右上角可切换两批独立作品。整份项目一起保留，图片、文字和审阅界面都能离线打开。
+从本地 [index.html](index.html) 进入审阅室，或在项目根目录执行 `open index.html`。右上角可切换三批作品。整份项目一起保留，图片、文字和审阅界面都能离线打开。
+
+## 003 · 窗沿小事 · 卷二《无声动作喜剧》
+
+八位住户各演一篇，每篇四格。先看动作。要是你能说出他们正忙着干什么，可以再问一句，哪一刻他们还以为自己做得很好？
+
+| [C05 · 绒灯](index.html#/003/clean/C05) | [C06 · 尺半](index.html#/003/clean/C06) | [C02 · 呵气](index.html#/003/clean/C02) |
+| --- | --- | --- |
+| [![绒灯第一格](batches/003/originals/C05-01-v01.png)](batches/003/reader.html#C05-P01) | [![尺半第一格](batches/003/originals/C06-01-v01.png)](batches/003/reader.html#C06-P01) | [![呵气第一格](batches/003/originals/C02-01-v01.png)](batches/003/reader.html#C02-P01) |
+| 寻常动物 · 8 秒 | 拟人静物 · 9 秒 | 幻想生物 · 8 秒 |
+
+- [试映厅](index.html#/003/home) 点封面静音试读，点名字看定妆和表演，按类别找演员。播放只按 24 fps 时间表换静帧。
+- [无字阅读本](batches/003/reader.html) 默认隐藏篇名和说明。点画面打开原图。要打印八页四格，保持无字模式。
+- [交付报告](STUDIO_003.md) 收录逐篇笑点、误读风险和审阅问题。建议在试读后打开。另见[导演记录](batches/003/direction.md)、[基础选角表和提案](batches/003/book.json)、[分镜](batches/003/stories/)、[逐图目检](batches/003/notes.json)。
+- [制作与导出](COMICS.md) 说明如何重建两种 PDF 和分镜手册。`python3 run.py check 003` 只读核验。[003 快照](snapshots/003-review.html) 固定本次界面和选图。请保留项目内的 `002` 来源图。
+
+本批在 `batch/003-silent-comedy` 本地交付，全部待人工审阅。未推送。卷一的选图、快照和审阅状态保持独立。
 
 ## 002 · 窗沿小事
 
@@ -108,6 +124,7 @@ python3 -m unittest discover -s tests -v
 python3 -m pip install --target .tmp/qa -r requirements-test.txt
 PYTHONPATH=.tmp/qa python3 tests/browser_checks.py
 PYTHONPATH=.tmp/qa python3 tests/comic_browser.py
+PYTHONPATH=.tmp/qa python3 tests/silent_browser.py
 ```
 
 浏览器测试使用本机 Chrome，检查入口页和交付快照的窄屏与桌面布局。真实批次只读取图片、链接、镜号、来源与筛选状态。隔离样例另测单个人物和单镜归档、跨批次误导入、切换新旧版本、导入去重与审阅恢复。所有写入演练都在临时目录、独立浏览器上下文和测试委托中执行，复用本批图片作解码样本，不发图。时间边界、额度和权限失败使用模拟条件。测试不会写入真实审阅数据。
