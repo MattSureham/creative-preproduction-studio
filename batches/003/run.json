@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 29,
+  "count": 34,
   "attempts": [
     {
       "no": 1,
@@ -980,6 +980,176 @@
       "bytes": 1978825,
       "returned_at": "2026-12-30T04:35:34.538366Z",
       "verified_at": "2026-12-30T04:35:34.587043Z"
+    },
+    {
+      "no": 30,
+      "item": "C07-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:36:40.201356Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "In a polished 3D animated short, the exact one distinctive tall gangly duckling in these two models carefully tests the water. New acting and prop. Same clean pale green tiled floor with thin cream grout and soft warm ivory background. Sunlight from upper left catching downy feathers. Full-body long shot, both feet, prop and crest in frame with air above. See from slightly above the water, 3/4 side view facing RIGHT. Put duck at left, dry floor extending to the right. A tiny squat round CORAL RED enamel washbasin, low rounded lip with ivory inside, full right up to its brim with sparkling transparent faintly aqua water, centered at about 57% across the picture, bottom fifth of frame. Basin only a bit wider than his pear-shaped bottom, very shallow, low as a saucer. Floor completely dry.\nA perfectly solemn, dainty gesture by a duck with HUGE feet. Balances on one long slender orange leg and orange webbed foot firmly planted on the tile left of the basin. His other long orange leg lifted high out front, the outermost TIP of that webbed foot bent down just barely touching the water making one tiny expanding circular ripple at the left rim. Anatomically clear, one pair of large webbed feet, THREE rounded front toes connected in a fan on each. Two little chestnut wings neatly tucked at sides. Slender long cream neck bowed forward, small shiny black eyes peering down at where his toe touches. Flat warm orange bill closed in intense concentration, apricot down on head, one dark brown tuft curling back. Balanced comedic silhouette. Beautiful tactile materials, clean staging for visual comedy, no clothes or accessories or other props.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/D03-02-v01.png",
+        "../002/originals/D03-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C07-01-v01.png",
+      "sha256": "96dbd89f0acc523aba69c79d9abbabcb976ffa12ebc2930fb8b11a85b02cdb35",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1899469,
+      "returned_at": "2026-12-30T04:38:01.522874Z",
+      "verified_at": "2026-12-30T04:38:01.566167Z"
+    },
+    {
+      "no": 31,
+      "item": "C07-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:38:18.029413Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "New action key pose in the exact scene of image one. Our same tall goofy long-necked duckling has sprung across from the left, and now in MID AIR strikes a very formal seated pose ABOVE the full red basin, like a little synchronized diver. This is a split second BEFORE contact. There is a clearly visible ribbon of empty space, about the height of the red basin, between his feathered seat and the untouched WATER SURFACE immediately below him. Round shadow below suspended body. Do NOT sit him on the rim, no splash yet. See the full ellipse of perfectly full, level, clear pale blue water, thin ivory inner rim, shallow coral red outside. Track the camera slightly right so the basin is now just left of center and both legs fit fully in the picture. Same tiles, ivory wall joints, light and body size as first reference. Feet NOT yet touching anything. Show the whole body, both feet and the basin.\nUse the SECOND image for seated leg pose, but he's airborne. Entire small pear-shaped bottom directly centered over the water. Long straight slender orange legs pressed together, sticking out horizontally to frame RIGHT like two oars, both big orange webbed feet snapped up VERTICALLY at right angles with all three rounded toes per foot visible. Two wings sleek against sides, fluffy cream neck very long and straight, apricot head and one hooked tuft. Eyes brightly forward, bill shut and chin up, serious and proud, absurdly precise, facing three-quarter right. Strong silhouette. Exact tactile feathered 3D character in cinematic golden sunlight. No additional objects, no extra limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C07-01-v01.png",
+        "../002/originals/D03-03-v01.png",
+        "../002/originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C07-02-v01.png",
+      "sha256": "ac5109fb0565d536e2cba87f8a82d3de2881ad2a1c49bf9460a256f36a4b1454",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1897131,
+      "returned_at": "2026-12-30T04:39:30.698724Z",
+      "verified_at": "2026-12-30T04:39:30.739956Z"
+    },
+    {
+      "no": 32,
+      "item": "C07-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:40:07.477689Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Impact! Next frame of the same tactile 3D short, camera locked on exactly the first image, same duck, basin, floor and soft warm rim light. Gravity has dropped him straight DOWN and his bottom is now deeply seated and squashed INSIDE the red basin on the tile floor. Keep the entire coral red front wall of the basin visible around his waist. Burst of displaced water: an exuberant high, thin, curved CROWN of transparent pale turquoise WATER erupts up and OUT from either side of his feathered bottom, shooting OVER the red rim, in midair, the sunlight refracting through broad sparkling sheets and droplets, splashing down on the tiles OUTSIDE the bowl. This beautiful instant of impact must read against a simple background. Keep all water below the chin, so we can see him clearly.\nHis long legs stick out TO THE RIGHT over the lip as in first reference but bounced apart slightly, both giant webbed orange feet up, bottoms facing us. Show TWO distinct feet with air between them, EACH with just three rounded front toes in a fan as in second reference. Wing tips flick a little outward. His tall neck has scrunched down slightly with the impact. Eyes squeezed shut, bill pinched tightly closed, little hooked tuft flying up. Should look comically braced. Keep the small black eyes (now closed), apricot fluffy head, cream pear body, short brown wings. Beautifully rendered high-speed cinematic moment, tangible weight and resistance, same scale. No extra limbs or props, no soap suds, no foam, no pool around the entire floor.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C07-02-v01.png",
+        "../002/originals/D03-03-v01.png",
+        "../002/originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C07-03-v01.png",
+      "sha256": "b83d824045573b944bf7ad4f547b7b7384237e31334178c4fdd8bf56e2e181d8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2269268,
+      "returned_at": "2026-12-30T04:40:57.947630Z",
+      "verified_at": "2026-12-30T04:40:57.990801Z"
+    },
+    {
+      "no": 33,
+      "item": "C07-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:41:39.397122Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "After the big splash, the comic reveal. Exact same warm 3D scene and framing as image one. THE DUCK'S BOTTOM IS BATHING IN AN EMPTY RED BASIN AND HIS FEET ARE SWIMMING IN THE SPILLED WATER ON THE FLOOR OUTSIDE IT. Hold the same scale and position of the shallow red pan. His pear shaped bottom stays snugly seated inside it, a dry crescent of its cream enamel interior now visible at the left of him. Not a drop left in the shallow pan. All the water is in a thin shiny irregular puddle on the mint tiles around it, extending out to the RIGHT. Keep distinct thin curved edge to the puddle. No high splash anywhere.\nThe two long slender orange legs from the first image have come down over the low right rim OUT to the right, right next to one another. Feet much lower than the rim. One broad orange webbed foot (3 connected rounded toes) slapping flat DOWN in the puddle on the tile floor with a little clear curling splash precisely around those toes, concentric ripples. Second orange webbed foot lifting, fan pointing up, a droplet falling off its tip, leg clearly separate from first. Both feet must be OUTSIDE and BEYOND the RIGHT EDGE of the red basin, fully in frame. Very clear: feet are having a little swim. No extra limbs.\nFrom the waist up, the little long necked duck is perfectly relaxed and still, brown wings folded, neck extended straight and long, chin lifted, one hooked brown tuft, half-closed blissful eyes, bill open in the self-satisfied happy smile of the third reference, as if in a spa. Same character and precise floor grid and camera as image one. Beautiful tactile cinematic animation, afternoon light and contact shadows. No other props.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C07-03-v01.png",
+        "originals/C07-02-v01.png",
+        "../002/originals/D03-03-v01.png",
+        "../002/originals/D03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C07-04-v01.png",
+      "sha256": "56d002f4e4fa6c0a3e653c6fb6b63a6bd2cf5c5a6314a760f93974ca2eef2f8e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1988580,
+      "returned_at": "2026-12-30T04:44:03.318599Z",
+      "verified_at": "2026-12-30T04:44:03.360353Z"
+    },
+    {
+      "no": 34,
+      "item": "C07-04_r2",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:44:31.481574Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Correct the lower leg anatomy in image 1. Keep that exact beautiful shot of the very same tall duckling contentedly bathing his FEET in the spilled water on the right, with his feathered seat still firmly inside the dry red basin. Same pose of his long neck, tuft, lazy smile, torso and little wings, same light, floor, puddle around the basin, and composition. Change both orange lower legs. Use the firm straight orange shin structure from reference two. Each leg comes out of the fluffy belly ABOVE the level of the low white lip, so it can rest over the rim and continue straight, a single slender rigid orange shin from plumage to heel. No bent knees visible, no wavy or rubbery sections. The nearer shin aims straight diagonally down and right across the top of the low rim, ending in one broad webbed foot just slapping the wet floor making a small clear splash precisely around its three toes. The farther orange shin sticks out straight and horizontally above the other leg, ending with its broad webbed foot lifted straight UP and a single drip of water hanging from one toe. Make an elegant L shape, exactly like the legs in model reference 2. Both feet still fully OUTSIDE the pan, each a fan of THREE webbed front toes with pale rounded tips. Two legs and two feet total. The puddle glints around the pan's base and beneath the feet on the right. Maintain the beautiful tactile stylized 3D film look of the original, with soft apricot and cream down, no new objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C07-04-v01.png",
+        "../002/originals/D03-03-v01.png",
+        "originals/C07-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C07-04-v02.png",
+      "sha256": "63881ba67514b3daf72cd28c1415227ed7478ea76c42f9fb8a1375d3c79af29c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1976013,
+      "returned_at": "2026-12-30T04:45:23.064394Z",
+      "verified_at": "2026-12-30T04:45:23.111701Z"
     }
   ],
   "completed": [
@@ -1011,7 +1181,12 @@
     "C06-02",
     "C06-03",
     "C06-04",
-    "T08-11"
+    "T08-11",
+    "C07-01",
+    "C07-02",
+    "C07-03",
+    "C07-04",
+    "C07-04_r2"
   ],
   "plan": {
     "C01-01": {
@@ -1462,6 +1637,86 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C07-01": {
+      "refs": [
+        "ref0019",
+        "ref0113"
+      ],
+      "input_sha256": "01991d7cee4342c943b39d79a396969da8b4093eb1f947aa15c63e35cda4b2ec",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C07-02": {
+      "refs": [
+        "C07-01",
+        "ref0080",
+        "ref0019"
+      ],
+      "input_sha256": "c0b9cee9ab611e56646108ac02c2b571cd42e86e2cc81763c08a30c02f1e7477",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C07-03": {
+      "refs": [
+        "C07-02",
+        "ref0080",
+        "ref0019"
+      ],
+      "input_sha256": "2b8b353688f5da3e9d22a0db2e4b85e32c1f9138556dbd385b0d847fee885d63",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C07-04": {
+      "refs": [
+        "C07-03",
+        "C07-02",
+        "ref0080",
+        "ref0019"
+      ],
+      "input_sha256": "b98953a6829cd6f6397f021a54350497c73ae9aa9d3c06bc20bf3bc130a7202c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C07-04_r2": {
+      "refs": [
+        "C07-04",
+        "ref0080",
+        "C07-03"
+      ],
+      "input_sha256": "1a6585eb5817f638e10ef0e5d0e5521e0b40c4a8911139e0ac4552a7fef096ef",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -1482,7 +1737,8 @@
       "C03",
       "C04",
       "C05",
-      "C06"
+      "C06",
+      "C07"
     ],
     "worlds": [
       "SILL"
@@ -1493,7 +1749,8 @@
       "L03",
       "L04",
       "L05",
-      "L06"
+      "L06",
+      "L07"
     ],
     "props": [
       "V01",
@@ -1501,7 +1758,8 @@
       "V03",
       "V04",
       "V05",
-      "V06"
+      "V06",
+      "V07"
     ]
   },
   "mode": "comic",
@@ -1521,7 +1779,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T04:35:47.224080Z",
+  "last_check": "2026-12-30T04:47:35.422361Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],

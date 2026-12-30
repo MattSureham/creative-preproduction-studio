@@ -24,7 +24,8 @@ window.STUDIO.push({
     "C03",
     "C04",
     "C05",
-    "C06"
+    "C06",
+    "C07"
    ],
    "worlds": [
     "SILL"
@@ -35,7 +36,8 @@ window.STUDIO.push({
     "L03",
     "L04",
     "L05",
-    "L06"
+    "L06",
+    "L07"
    ],
    "props": [
     "V01",
@@ -43,7 +45,8 @@ window.STUDIO.push({
     "V03",
     "V04",
     "V05",
-    "V06"
+    "V06",
+    "V07"
    ]
   },
   "version": 1,
@@ -59,13 +62,15 @@ window.STUDIO.push({
    "C01-01": "C01-01_r2",
    "C01-03": "C01-03_r2",
    "C03-04": "C03-04_r2",
-   "C04-01": "C04-01_r2"
+   "C04-01": "C04-01_r2",
+   "C07-04": "C07-04_r2"
   },
   "alternates": [
    "C01-01",
    "C01-03",
    "C03-04",
-   "C04-01"
+   "C04-01",
+   "C07-04"
   ],
   "featured": [
    "C01",
@@ -3249,6 +3254,494 @@ window.STUDIO.push({
     }
    ],
    "revision": "4def4c6e0e8160d411f81b0e3226dcaccdc4b22691ec9f3afef91a9dd5b3b78a"
+  },
+  {
+   "id": "C07",
+   "title": "满盆",
+   "version": 1,
+   "sourceStory": "J07A",
+   "series": "BODY",
+   "cast": [
+    "D03"
+   ],
+   "settings": [
+    "L07"
+   ],
+   "props": [
+    "V07"
+   ],
+   "assumption": "盆水齐沿。坐下时软羽和腹部占去几乎全部容积，把水挤到平地上。盆够浅，两条长腿能越过前沿。",
+   "direction": "把试水当成敬礼。进盆时脚收得比落座还规矩，坐定以后只让脚淘气，留住脖子那股正经劲。",
+   "highlight": "C07-01",
+   "seconds": 7,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "同一只小红盆，前后各一次脚尖碰水，水面却换了地方。"
+   },
+   "cameras": {
+    "A": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+    "B": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。"
+   },
+   "quality": "独脚试水与落座后双脚都有三趾。第二格两蹼并齐，内侧有一趾被相邻趾头挡住。首版末格腿像软管，改回坐姿定妆的直角。盆和头的大小有轻微变动。",
+   "reading": {
+    "versions": [
+     "C07-01",
+     "C07-02",
+     "C07-03",
+     "C07-04_r2"
+    ],
+    "chain": "他小心试了水，跳起来却连坐姿都摆好了。屁股一落，盆里水全飞到外边。空盆里坐得舒服，大脚在外面拍水。",
+    "risk": "第二格会像定在空中。盆从画右切到中间，别把它理解成盆自己在跑。",
+    "keep": "嘴抿紧，头顶那一钩朝上弹，脚也跟着弹。最后只剩一只蹼挂水，一只蹼玩水。",
+    "gap": "地上的水圈和两个落点成立。只能看到露出的干内壁，腹下是否还有水不得而知。别在镜头里硬交代盆底。",
+    "page": "最亮眼的是左下的大水花。读到右下才看到一次小水花，提前看到也不至于泄掉后半个包袱。",
+    "pace": "实播第 48、72、96 帧换格。起跳与落座一共两秒，把最长的三秒留给脚尖挂住的一滴。",
+    "choice": "先笑空中敬礼还是先笑水洼？我选把整齐留给起跳，把凌乱留给两只脚。",
+    "blind": [
+     {
+      "versions": [
+       "C07-01",
+       "C07-02",
+       "C07-03",
+       "C07-04_r2"
+      ],
+      "text": "小鸭先拿脚尖试了试水，接着挺胸并腿跳起来，一屁股坐进小盆，水全溅到了地上。它倒挺享受，坐在空盆里，两只脚在盆外的水洼里扑腾。最好笑的是它这一跳，浴盆成了小凳子，地板成了泳池。第二格最容易误读，姿势太稳，乍看像悬在半空。最想留的是最后一格一脚拍水、另一脚翘着滴水，还一脸陶醉。"
+     }
+    ]
+   },
+   "pitch": "踏踏在一只盛满水的小浅盆前高抬脚，试了试水，收紧短翅，端端正正坐了下去。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C07-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C07-01",
+     "cast": [
+      "D03"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "点一点",
+     "composition": "踏踏在左，身体直立，一蹼探到红盆左边，头垂着看水",
+     "scale": "全景",
+     "angle": "正侧略转向观众，略俯",
+     "move": "固定",
+     "action": "用一只大脚蹼的前趾轻轻点在水上，另一只脚站在干地。",
+     "expression": "低头睁眼，喙闭着",
+     "emotion": "认真",
+     "sound": "水轻点",
+     "match": "扇面三前趾，勾毛向后，盆放在砖缝旁",
+     "entry": "脚跟先离地",
+     "exit": "第一圈小涟漪",
+     "motion": {
+      "offset": 37,
+      "gaze": "让喙尖指向轻触水面的那根趾。",
+      "vector": "抬起一腿向右点水，另一蹼压实地面。",
+      "state": "瓷砖干燥，左趾的倒影碰到水面，盆沿以内有小圈水纹。",
+      "bridge": "补支撑腿下蹲，点水那只蹼尖上挂着一点水。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "起势",
+        "action": "收翅站正，俯下喙。",
+        "sound": "干脚掌擦地",
+        "startFrame": 0,
+        "endFrameExclusive": 14,
+        "lens": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 18,
+        "stage": "举腿",
+        "action": "提起一蹼跨过红边，三趾摊宽。",
+        "sound": "静",
+        "startFrame": 14,
+        "endFrameExclusive": 32,
+        "lens": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 9,
+        "stage": "接触",
+        "action": "只沾一根趾尖，水纹散开。",
+        "sound": "一点细响",
+        "startFrame": 32,
+        "endFrameExclusive": 41,
+        "lens": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 7,
+        "stage": "蓄势",
+        "action": "蹼收回，后脚掌压实瓷砖。",
+        "sound": "静",
+        "startFrame": 41,
+        "endFrameExclusive": 48,
+        "lens": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 37
+     },
+     "version": 1,
+     "story": "C07",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C07-01",
+      "sha256": "96dbd89f0acc523aba69c79d9abbabcb976ffa12ebc2930fb8b11a85b02cdb35"
+     },
+     "revision": "d68be1028ba31a52837d1a7c5208dd302f5dddb058a1b8a89d09e8d000ddbfb6"
+    },
+    {
+     "id": "C07-02",
+     "cast": [
+      "D03"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "收翅入座",
+     "composition": "居中悬在小盆正上方，翅膀贴身，两只脚已经并排伸向右边盆外",
+     "scale": "全景",
+     "angle": "同侧转正一点",
+     "move": "沿起跳方向换构图",
+     "action": "轻轻跳起，向右送脚，肚子已对准盆，脚尖齐翘。",
+     "expression": "抬头，闭喙",
+     "emotion": "郑重",
+     "sound": "羽毛轻蹭",
+     "match": "水仍满盆，体型不能变小",
+     "entry": "蹬地向右",
+     "exit": "脚跟还离水面一点距离",
+     "motion": {
+      "offset": 14,
+      "gaze": "头抬起，眼睛看平，下巴向前送。",
+      "vector": "先向右上，再竖着落。两脚迅速在空中收齐。",
+      "state": "满盆的水与身下还有窄缝，起跳脚完全离地。",
+      "bridge": "补双脚不齐时的悬空姿势。慢入最高点，臀下别先碰到水。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 5,
+        "stage": "发力",
+        "action": "背向前倾，后脚蹬地。",
+        "sound": "轻拍",
+        "startFrame": 48,
+        "endFrameExclusive": 53,
+        "lens": "从踏踏左前方看，蹼和盆沿之间要能看见水。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 6,
+        "stage": "并腿",
+        "action": "腿向前送，两片蹼齐齐上翘。",
+        "sound": "短风声",
+        "startFrame": 53,
+        "endFrameExclusive": 59,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "切入"
+       },
+       {
+        "camera": "B",
+        "frames": 7,
+        "stage": "停顿",
+        "action": "坐姿在空中对准盆，头和躯干像一条直线。",
+        "sound": "静",
+        "startFrame": 59,
+        "endFrameExclusive": 66,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 6,
+        "stage": "下沉",
+        "action": "先落身子，脚还留在高处。",
+        "sound": "静",
+        "startFrame": 66,
+        "endFrameExclusive": 72,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 62
+     },
+     "version": 1,
+     "story": "C07",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C07-02",
+      "sha256": "ac5109fb0565d536e2cba87f8a82d3de2881ad2a1c49bf9460a256f36a4b1454"
+     },
+     "revision": "6e8e74750233272ca733d75e63552800eab7683ee8b67745a82e46c3ce825f0e"
+    },
+    {
+     "id": "C07-03",
+     "cast": [
+      "D03"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "水出去了",
+     "composition": "红盆沿露在两腿下，水从两边高高涌出去，脚还悬着",
+     "scale": "全景",
+     "angle": "同第二格",
+     "move": "固定",
+     "action": "尾部一坐到底，水从身体四周溢到外边。",
+     "expression": "眼睛挤上，脖子缩出褶子，勾毛弹起",
+     "emotion": "用力",
+     "sound": "一记水花",
+     "match": "两只脚都在右侧，盆沿未移，水从盆里往外去",
+     "entry": "绒毛先触水",
+     "exit": "水花最高处",
+     "motion": {
+      "offset": 11,
+      "gaze": "眼睛夹紧，嘴也夹紧，看冲出的水墙。",
+      "vector": "身体下，水向两边上，双脚向右上弹开。",
+      "state": "水冲过红边，先出去的几滴已在地面反弹。",
+      "bridge": "补尾羽撞水、身子陷入盆中、薄水片向外翻的三个位置。",
+      "beats": [
+       {
+        "camera": "B",
+        "frames": 4,
+        "stage": "接触",
+        "action": "尾尖压破水面，前沿不能跳。",
+        "sound": "低扑",
+        "startFrame": 72,
+        "endFrameExclusive": 76,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 5,
+        "stage": "挤出",
+        "action": "身子入盆，水墙左右翻出，两腿分开。",
+        "sound": "两道粗水声",
+        "startFrame": 76,
+        "endFrameExclusive": 81,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 7,
+        "stage": "压缩",
+        "action": "脖子挤成三道褶，头毛最后才弹起来。",
+        "sound": "水珠脆响",
+        "startFrame": 81,
+        "endFrameExclusive": 88,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 8,
+        "stage": "余势",
+        "action": "水墙顶端碎开，双翅垂回去。",
+        "sound": "水落地",
+        "startFrame": 88,
+        "endFrameExclusive": 96,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 83
+     },
+     "version": 1,
+     "story": "C07",
+     "number": 3,
+     "start": 3,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C07-03",
+      "sha256": "b83d824045573b944bf7ad4f547b7b7384237e31334178c4fdd8bf56e2e181d8"
+     },
+     "revision": "cd738c4bad48341fd8dfcad2944c69a25a6b9a6a1824cceb55ff450c40669c72"
+    },
+    {
+     "id": "C07-04",
+     "cast": [
+      "D03"
+     ],
+     "set": "L07",
+     "props": [
+      "V07"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "脚在游泳",
+     "composition": "屁股仍在盆里，两只脚伸到右边地上，在盆外亮亮的浅水里一上一下",
+     "scale": "全景",
+     "angle": "同第三格",
+     "move": "固定",
+     "action": "落在外面的水连成小摊，一只蹼刚拍到水，另一只蹼趾尖还挂着水滴。",
+     "expression": "头微仰，半睁眼咧开喙",
+     "emotion": "舒服",
+     "sound": "两个轻拍",
+     "match": "腿越过盆沿，身子坐在盆里，白内壁露出",
+     "entry": "水从空中落下",
+     "exit": "远脚轻翘，近脚刚压住水",
+     "motion": {
+      "offset": 41,
+      "gaze": "眼神又向上飘，直到脚下那滴落完也别低头。",
+      "vector": "上身后倾，近脚向下压，远脚向上挑。",
+      "state": "盆内露出白壁，盆外水连成片，落脚处起圈。",
+      "bridge": "补双脚落到外面的水里、远侧脚蹬起、交替的另一拍。拍第二下时不要再溅高。",
+      "beats": [
+       {
+        "camera": "B",
+        "frames": 14,
+        "stage": "落水",
+        "action": "地上的水连起来，两脚向下，头回到高处。",
+        "sound": "水摊开",
+        "startFrame": 96,
+        "endFrameExclusive": 110,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 15,
+        "stage": "反应",
+        "action": "两腿松开，喙打开，眼皮半垂。",
+        "sound": "松气",
+        "startFrame": 110,
+        "endFrameExclusive": 125,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 20,
+        "stage": "反拍",
+        "action": "远脚先拍，再提起。近脚一落，水纹向外。",
+        "sound": "两个轻拍",
+        "startFrame": 125,
+        "endFrameExclusive": 145,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 23,
+        "stage": "收势",
+        "action": "只让远脚挂的一滴往下坠，胸脯还挺着。",
+        "sound": "一点细响",
+        "startFrame": 145,
+        "endFrameExclusive": 168,
+        "lens": "起跳时切到同侧较正的全景，盆居中稍偏左，右面留一双大脚的余地。落座到收尾都守住红盆前沿。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 137
+     },
+     "version": 1,
+     "story": "C07",
+     "number": 4,
+     "start": 4,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C07-04_r2",
+      "sha256": "63881ba67514b3daf72cd28c1415227ed7478ea76c42f9fb8a1375d3c79af29c"
+     },
+     "revision": "4c2fe5ef2d135bb662c3af14ebb5757b393cd54f6e35d59f11da01664ba2c744"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C07-P01",
+     "version": 1,
+     "episode": "C07",
+     "number": 1,
+     "panels": [
+      "C07-01",
+      "C07-02",
+      "C07-03",
+      "C07-04"
+     ],
+     "sources": [
+      "d68be1028ba31a52837d1a7c5208dd302f5dddb058a1b8a89d09e8d000ddbfb6",
+      "6e8e74750233272ca733d75e63552800eab7683ee8b67745a82e46c3ce825f0e",
+      "cd738c4bad48341fd8dfcad2944c69a25a6b9a6a1824cceb55ff450c40669c72",
+      "4c2fe5ef2d135bb662c3af14ebb5757b393cd54f6e35d59f11da01664ba2c744"
+     ],
+     "revision": "832479e98f49fe96c70e8f0d777d2027fab8eea5fd39f010dfebb5c2828a86f5"
+    }
+   ],
+   "revision": "88fa736a698ea0b6ddc7746204dafac22803185c71375cba2b1f9c2af8339a7f"
   }
  ],
  "images": [
@@ -4396,6 +4889,206 @@ window.STUDIO.push({
    "revision": "a2b5326870048dac9b3879318434040f487b5fca800455301d7c0292a6eae8b7",
    "version": 1,
    "target": "T08-11"
+  },
+  {
+   "no": 30,
+   "item": "C07-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:36:40.201356Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "In a polished 3D animated short, the exact one distinctive tall gangly duckling in these two models carefully tests the water. New acting and prop. Same clean pale green tiled floor with thin cream grout and soft warm ivory background. Sunlight from upper left catching downy feathers. Full-body long shot, both feet, prop and crest in frame with air above. See from slightly above the water, 3/4 side view facing RIGHT. Put duck at left, dry floor extending to the right. A tiny squat round CORAL RED enamel washbasin, low rounded lip with ivory inside, full right up to its brim with sparkling transparent faintly aqua water, centered at about 57% across the picture, bottom fifth of frame. Basin only a bit wider than his pear-shaped bottom, very shallow, low as a saucer. Floor completely dry.\nA perfectly solemn, dainty gesture by a duck with HUGE feet. Balances on one long slender orange leg and orange webbed foot firmly planted on the tile left of the basin. His other long orange leg lifted high out front, the outermost TIP of that webbed foot bent down just barely touching the water making one tiny expanding circular ripple at the left rim. Anatomically clear, one pair of large webbed feet, THREE rounded front toes connected in a fan on each. Two little chestnut wings neatly tucked at sides. Slender long cream neck bowed forward, small shiny black eyes peering down at where his toe touches. Flat warm orange bill closed in intense concentration, apricot down on head, one dark brown tuft curling back. Balanced comedic silhouette. Beautiful tactile materials, clean staging for visual comedy, no clothes or accessories or other props.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/D03-02-v01.png",
+    "../002/originals/D03-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C07-01-v01.png",
+   "sha256": "96dbd89f0acc523aba69c79d9abbabcb976ffa12ebc2930fb8b11a85b02cdb35",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1899469,
+   "returned_at": "2026-12-30T04:38:01.522874Z",
+   "verified_at": "2026-12-30T04:38:01.566167Z",
+   "title": "只试一点",
+   "observed": "站稳的一只脚三趾都能数，抬高的一只蹼只有居中的趾尖带起一圈涟漪。眼睛低垂，头毛有弯。",
+   "issue": "盆在画面偏右，坐下后要为伸直的脚留位置。",
+   "revision": "96dbd89f0acc523aba69c79d9abbabcb976ffa12ebc2930fb8b11a85b02cdb35",
+   "version": 1,
+   "target": "C07-01"
+  },
+  {
+   "no": 31,
+   "item": "C07-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:38:18.029413Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "New action key pose in the exact scene of image one. Our same tall goofy long-necked duckling has sprung across from the left, and now in MID AIR strikes a very formal seated pose ABOVE the full red basin, like a little synchronized diver. This is a split second BEFORE contact. There is a clearly visible ribbon of empty space, about the height of the red basin, between his feathered seat and the untouched WATER SURFACE immediately below him. Round shadow below suspended body. Do NOT sit him on the rim, no splash yet. See the full ellipse of perfectly full, level, clear pale blue water, thin ivory inner rim, shallow coral red outside. Track the camera slightly right so the basin is now just left of center and both legs fit fully in the picture. Same tiles, ivory wall joints, light and body size as first reference. Feet NOT yet touching anything. Show the whole body, both feet and the basin.\nUse the SECOND image for seated leg pose, but he's airborne. Entire small pear-shaped bottom directly centered over the water. Long straight slender orange legs pressed together, sticking out horizontally to frame RIGHT like two oars, both big orange webbed feet snapped up VERTICALLY at right angles with all three rounded toes per foot visible. Two wings sleek against sides, fluffy cream neck very long and straight, apricot head and one hooked tuft. Eyes brightly forward, bill shut and chin up, serious and proud, absurdly precise, facing three-quarter right. Strong silhouette. Exact tactile feathered 3D character in cinematic golden sunlight. No additional objects, no extra limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C07-01-v01.png",
+    "../002/originals/D03-03-v01.png",
+    "../002/originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C07-02-v01.png",
+   "sha256": "ac5109fb0565d536e2cba87f8a82d3de2881ad2a1c49bf9460a256f36a4b1454",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1897131,
+   "returned_at": "2026-12-30T04:39:30.698724Z",
+   "verified_at": "2026-12-30T04:39:30.739956Z",
+   "title": "悬空坐好",
+   "observed": "臀和清水留着一条空隙。短翅夹紧，下巴抬起来，两只大蹼脚跟排齐。小红盆移到正中。",
+   "issue": "内侧趾相叠，五个趾尖可见。盆比上格约宽一成，砖缝位置变化很小，作为重构机位切入。",
+   "revision": "ac5109fb0565d536e2cba87f8a82d3de2881ad2a1c49bf9460a256f36a4b1454",
+   "version": 1,
+   "target": "C07-02"
+  },
+  {
+   "no": 32,
+   "item": "C07-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:40:07.477689Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Impact! Next frame of the same tactile 3D short, camera locked on exactly the first image, same duck, basin, floor and soft warm rim light. Gravity has dropped him straight DOWN and his bottom is now deeply seated and squashed INSIDE the red basin on the tile floor. Keep the entire coral red front wall of the basin visible around his waist. Burst of displaced water: an exuberant high, thin, curved CROWN of transparent pale turquoise WATER erupts up and OUT from either side of his feathered bottom, shooting OVER the red rim, in midair, the sunlight refracting through broad sparkling sheets and droplets, splashing down on the tiles OUTSIDE the bowl. This beautiful instant of impact must read against a simple background. Keep all water below the chin, so we can see him clearly.\nHis long legs stick out TO THE RIGHT over the lip as in first reference but bounced apart slightly, both giant webbed orange feet up, bottoms facing us. Show TWO distinct feet with air between them, EACH with just three rounded front toes in a fan as in second reference. Wing tips flick a little outward. His tall neck has scrunched down slightly with the impact. Eyes squeezed shut, bill pinched tightly closed, little hooked tuft flying up. Should look comically braced. Keep the small black eyes (now closed), apricot fluffy head, cream pear body, short brown wings. Beautifully rendered high-speed cinematic moment, tangible weight and resistance, same scale. No extra limbs or props, no soap suds, no foam, no pool around the entire floor.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C07-02-v01.png",
+    "../002/originals/D03-03-v01.png",
+    "../002/originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C07-03-v01.png",
+   "sha256": "b83d824045573b944bf7ad4f547b7b7384237e31334178c4fdd8bf56e2e181d8",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2269268,
+   "returned_at": "2026-12-30T04:40:57.947630Z",
+   "verified_at": "2026-12-30T04:40:57.990801Z",
+   "title": "点出一大圈",
+   "observed": "红前沿和上格紧扣，水从两边冲出。两只脚各露三趾，脖子缩出几道褶，眼和嘴都抿死。",
+   "issue": "腿从并紧的透视变成向两边张开，视觉上比上格长。水后侧的盆沿被遮住。",
+   "revision": "b83d824045573b944bf7ad4f547b7b7384237e31334178c4fdd8bf56e2e181d8",
+   "version": 1,
+   "target": "C07-03"
+  },
+  {
+   "no": 33,
+   "item": "C07-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:41:39.397122Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "After the big splash, the comic reveal. Exact same warm 3D scene and framing as image one. THE DUCK'S BOTTOM IS BATHING IN AN EMPTY RED BASIN AND HIS FEET ARE SWIMMING IN THE SPILLED WATER ON THE FLOOR OUTSIDE IT. Hold the same scale and position of the shallow red pan. His pear shaped bottom stays snugly seated inside it, a dry crescent of its cream enamel interior now visible at the left of him. Not a drop left in the shallow pan. All the water is in a thin shiny irregular puddle on the mint tiles around it, extending out to the RIGHT. Keep distinct thin curved edge to the puddle. No high splash anywhere.\nThe two long slender orange legs from the first image have come down over the low right rim OUT to the right, right next to one another. Feet much lower than the rim. One broad orange webbed foot (3 connected rounded toes) slapping flat DOWN in the puddle on the tile floor with a little clear curling splash precisely around those toes, concentric ripples. Second orange webbed foot lifting, fan pointing up, a droplet falling off its tip, leg clearly separate from first. Both feet must be OUTSIDE and BEYOND the RIGHT EDGE of the red basin, fully in frame. Very clear: feet are having a little swim. No extra limbs.\nFrom the waist up, the little long necked duck is perfectly relaxed and still, brown wings folded, neck extended straight and long, chin lifted, one hooked brown tuft, half-closed blissful eyes, bill open in the self-satisfied happy smile of the third reference, as if in a spa. Same character and precise floor grid and camera as image one. Beautiful tactile cinematic animation, afternoon light and contact shadows. No other props.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C07-03-v01.png",
+    "originals/C07-02-v01.png",
+    "../002/originals/D03-03-v01.png",
+    "../002/originals/D03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C07-04-v01.png",
+   "sha256": "56d002f4e4fa6c0a3e653c6fb6b63a6bd2cf5c5a6314a760f93974ca2eef2f8e",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1988580,
+   "returned_at": "2026-12-30T04:44:03.318599Z",
+   "verified_at": "2026-12-30T04:44:03.360353Z",
+   "title": "脚在游泳",
+   "observed": "盆内露出干的白边，身下红盆没动。一只蹼的三趾上还挂着水，另三趾在盆外水洼压出涟漪。半睁着眼抬喙，表情接坐姿定妆。",
+   "issue": "两腿越过盆沿的曲线像软管，尤其远侧一条。检查能否把腿改得更直同时保住脚下那圈水。",
+   "revision": "56d002f4e4fa6c0a3e653c6fb6b63a6bd2cf5c5a6314a760f93974ca2eef2f8e",
+   "version": 1,
+   "target": "C07-04"
+  },
+  {
+   "no": 34,
+   "item": "C07-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:44:31.481574Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Correct the lower leg anatomy in image 1. Keep that exact beautiful shot of the very same tall duckling contentedly bathing his FEET in the spilled water on the right, with his feathered seat still firmly inside the dry red basin. Same pose of his long neck, tuft, lazy smile, torso and little wings, same light, floor, puddle around the basin, and composition. Change both orange lower legs. Use the firm straight orange shin structure from reference two. Each leg comes out of the fluffy belly ABOVE the level of the low white lip, so it can rest over the rim and continue straight, a single slender rigid orange shin from plumage to heel. No bent knees visible, no wavy or rubbery sections. The nearer shin aims straight diagonally down and right across the top of the low rim, ending in one broad webbed foot just slapping the wet floor making a small clear splash precisely around its three toes. The farther orange shin sticks out straight and horizontally above the other leg, ending with its broad webbed foot lifted straight UP and a single drip of water hanging from one toe. Make an elegant L shape, exactly like the legs in model reference 2. Both feet still fully OUTSIDE the pan, each a fan of THREE webbed front toes with pale rounded tips. Two legs and two feet total. The puddle glints around the pan's base and beneath the feet on the right. Maintain the beautiful tactile stylized 3D film look of the original, with soft apricot and cream down, no new objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C07-04-v01.png",
+    "../002/originals/D03-03-v01.png",
+    "originals/C07-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C07-04-v02.png",
+   "sha256": "63881ba67514b3daf72cd28c1415227ed7478ea76c42f9fb8a1375d3c79af29c",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1976013,
+   "returned_at": "2026-12-30T04:45:23.064394Z",
+   "verified_at": "2026-12-30T04:45:23.111701Z",
+   "title": "脚在游泳 · 直腿",
+   "observed": "远腿恢复坐姿定妆的直角，近腿从上方越过盆沿，在水里拍出三瓣亮边。勾毛、半睁的眼和水珠都留住了。",
+   "issue": "只能看到两侧干白的内壁，正下方余水量不可见。盆径比第二格约大几像素。",
+   "revision": "63881ba67514b3daf72cd28c1415227ed7478ea76c42f9fb8a1375d3c79af29c",
+   "version": 2,
+   "target": "C07-04"
   }
  ],
  "clock": {
@@ -4403,7 +5096,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 29,
+ "requests": 34,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -4537,6 +5230,17 @@ window.STUDIO.push({
      "C06-04"
     ],
     "revision": "6cca2cd6b17bf6b1a0b10342e42e8b5bc3eb6d58c92bcc13bbe2c2e3aff13acf"
+   },
+   {
+    "id": "L07",
+    "version": 1,
+    "name": "瓷砖上的浴场",
+    "description": "水绿哑釉大砖，米色砖缝。太阳从画面左边进来，照亮水的外缘。背景奶白，地上除了小盆什么也没有。",
+    "guides": [
+     "C07-01",
+     "C07-04_r2"
+    ],
+    "revision": "fe6a3fd544a6e407d341fd788c3321e3f1cd5a616305215ef6069751ea8cec10"
    }
   ],
   "props": [
@@ -4611,6 +5315,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "deed62bb9bb379dda43d321e8d5a880bc1a6a699dea28501338d6756a7ca7979"
+   },
+   {
+    "id": "V07",
+    "version": 1,
+    "name": "小红盆",
+    "description": "矮浅的珊瑚红搪瓷圆盆，内壁乳白色，光滑无花纹。装着正到盆沿的清水，几乎只够坐进一个小梨形肚子。",
+    "guides": [
+     "C07-01",
+     "C07-04_r2"
+    ],
+    "passive": true,
+    "revision": "a7185b5c469c1edaf54bfb6f41f00e8289a0ae4f7c91142f42f43da3fc939750"
    }
   ],
   "facts": [],
@@ -5043,6 +5759,23 @@ window.STUDIO.push({
      "panel": "C06-04",
      "label": "体面地空等",
      "direction": "眼睛摊成直线，嘴还在等。胡子上留一个垂下的尖。"
+    }
+   ],
+   "D03": [
+    {
+     "panel": "C07-01",
+     "label": "一根趾头试水",
+     "direction": "脖子弯下来，喙尖、水圈和那根趾连成线。"
+    },
+    {
+     "panel": "C07-02",
+     "label": "空中坐定",
+     "direction": "把脚跟压成水平线，眼睛却平视前方。"
+    },
+    {
+     "panel": "C07-04",
+     "label": "脚有脚的泳池",
+     "direction": "腿直，踝弯，脚离开水以后还挂着一滴。动作越小越好。"
     }
    ]
   }
