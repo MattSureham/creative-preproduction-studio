@@ -531,7 +531,7 @@ window.STUDIO.push({
     "chain": "有颗绿珠往下掉。红夹子张开、合住，满意地闭眼。脸还没变，珠子已经在木台上了。",
     "risk": "第 3 格一眼像扣得很牢。把珠子和木孔之间的暗弯留大，下一格不必再画开夹。",
     "keep": "第 4 格原地闭眼挑眉。绿珠越小，他的自信越大。",
-    "gap": "画面已交代珠子横向露头和落地，重力怎样带走最后一点支撑还缺一帧。首格视线偏左，接珠意图主要由开颚补足。",
+    "gap": "原四格交代珠子横向露头和落地，重力带走最后一点支撑只在另画的分镜补姿里。首格视线偏左，接珠意图主要由开颚补足。",
     "page": "上排把绿点交到正中，左下放大孔，右下木结旁的绿点最小。并排读时先看到笑，往下扫才看见落点。",
     "pace": "先两秒认孔，一秒看张口，一秒看闭眼，最后两秒让人自己发现。原机位收尾不追球。",
     "choice": "第四格一直闭眼，还是临出画前睁开一条缝？我倾向一直闭着。",
@@ -769,7 +769,7 @@ window.STUDIO.push({
       "gaze": "先看眉，顺闭合的眼线往左停在球边。",
       "vector": "木颚停止，珠沿孔轴向左前移。",
       "state": "孔后已经露黑，球底还压在木边。",
-      "bridge": "补珠心越过孔缘的侧视图，不能用张嘴替代。",
+      "bridge": "已补脱槽后半拍。若做成动画还要加珠心刚越过支点的一姿，不能在颚间凭空消失。",
       "beats": [
        {
         "camera": "C",
@@ -805,6 +805,13 @@ window.STUDIO.push({
         "cut": "接拍"
        }
       ],
+      "studies": [
+       {
+        "item": "P04-11",
+        "offset": 21,
+        "note": "钢圈以上，珠子与木边刚有一线天色。留住得意的脸，木颚别再开。"
+       }
+      ],
       "keyFrame": 88
      },
      "version": 1,
@@ -825,7 +832,7 @@ window.STUDIO.push({
       "item": "C01-03_r2",
       "sha256": "0be41d04fb06b76780c66e608c0e41f097f207c6c5166b33de0565477e2cabcc"
      },
-     "revision": "90cb41d58c59c7febc110b173b71ed44e409c70d788d33f348973f98a22af8bc"
+     "revision": "173cc7c1d11bddad6897c1170c3e186306d4569652ae128f92f7112018fc7bae"
     },
     {
      "id": "C01-04",
@@ -935,13 +942,13 @@ window.STUDIO.push({
      "sources": [
       "409061ac2c673a7a07e90ad6a18eda007a109912663aaab3c559b70fe2bdcca1",
       "aec2d65c80f3f9f14a47859bf040e6220efd16804bac3d5b7a6f50ecb7102f44",
-      "90cb41d58c59c7febc110b173b71ed44e409c70d788d33f348973f98a22af8bc",
+      "173cc7c1d11bddad6897c1170c3e186306d4569652ae128f92f7112018fc7bae",
       "acc04ca6aa0bad84823bbd874605aa29cf4880786eb62cb5f2134cfd0cb4cbea"
      ],
-     "revision": "a64f9d17a509e97084dd07bac64cebc6554f67952066b76073c5f69a0566c77d"
+     "revision": "ff722067f980f837da448f14535dd753ea7fa356d2306044b913ce9c486789a8"
     }
    ],
-   "revision": "2e39b6846af23e92f037387409ca1bdbc2a52d5f21500d7f85b2018fba24ba37"
+   "revision": "80170e3b615faa2e1c7cb518edca63c2000afb9cee9f9a71946df26b5e1499c5"
   },
   {
    "id": "C02",
@@ -1435,7 +1442,7 @@ window.STUDIO.push({
     "chain": "小仓鼠拍松枕头。她一躺，枕头上还垫着自己一整张脸。把枕头挪开，脸才落下来，枕头给脚用正好。",
     "risk": "第 3 格像从枕头上滑下来，小爪压在滚边上的方向要到末格才明白。分镜里补一条手边特写。",
     "keep": "第二格，下巴越仰越高，两爪僵在胸前。先不要切走，让观众数清两层枕头。",
-    "gap": "颊囊受压和最后的分工已画出来。只凭第三格看不出抽枕和推枕是先后两下。初读后仅调整末格枕头体积，修订版已整页自检。",
+    "gap": "颊囊受压和最后的分工已画出来。第三格抽和推难分，盲读后把末格枕头体积改回去，另画分镜爪尖推布。",
     "page": "上排堆高，下排身体放平。末格的脚靠近右边，先看见脸才留意脚。新图的枕头滚边出画，与第三格同厚。",
     "pace": "静音实播在 0、48、120、168 帧换图。第三格由一秒改成两秒，让斜瞟和枕角受压都被看清。",
     "choice": "第二格僵住三秒会不会太久？我倾向让这格和最后一觉一样长。",
@@ -1675,7 +1682,7 @@ window.STUDIO.push({
       "gaze": "看右下的枕角，眼珠先于爪尖往右动。",
       "vector": "先把枕角往身前拽，再推向画右。",
       "state": "泻出压力的枕芯鼓回，白边仍朝前，脸摊在左端。",
-      "bridge": "补勾边抽枕和小爪抹过去的插镜，避免枕头横穿身体。",
+      "bridge": "推枕插镜已有，仍要补抽出的一拍，先拉向自己再往右推，避免枕头横穿身体。",
       "beats": [
        {
         "camera": "A",
@@ -1711,6 +1718,13 @@ window.STUDIO.push({
         "cut": "切入"
        }
       ],
+      "studies": [
+       {
+        "item": "H06-11",
+        "offset": 39,
+        "note": "白滚边被挤了一个窝，放手前先让织纹恢复。接下一格的脚。"
+       }
+      ],
       "keyFrame": 144
      },
      "version": 1,
@@ -1731,7 +1745,7 @@ window.STUDIO.push({
       "item": "C03-03",
       "sha256": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b"
      },
-     "revision": "266d4177537b94ebb10bfd874588c3b90873f2b7b2bb95624b4d08387779dffc"
+     "revision": "81eb08470fae38a010b22f7d63e7b1b1355506714c3ee4f6d04b62027db42024"
     },
     {
      "id": "C03-04",
@@ -1841,13 +1855,13 @@ window.STUDIO.push({
      "sources": [
       "ad4618fc239a2bdb84a825157a47a49d2d127cbb2f6f8259a76003b3dc7222e8",
       "285077fb75d3e4ee3c166927ab0549bb0e0116fd0580bf777e890530f8d7432c",
-      "266d4177537b94ebb10bfd874588c3b90873f2b7b2bb95624b4d08387779dffc",
+      "81eb08470fae38a010b22f7d63e7b1b1355506714c3ee4f6d04b62027db42024",
       "3e8a1fc8dab67ca275aac816eb48a5f000a5ffe88a585b0ed305f62e2cc0e3ea"
      ],
-     "revision": "8908346f863b5d18f51f32409e88dd00150a2cf666d805679f4037be014b5703"
+     "revision": "61329e2f2089c7ea3641c7a1bc85480f48deec28f498bd363866d27fe371131a"
     }
    ],
-   "revision": "361088fd2643637bb7fc7daced3b0f5e7f0fb020bfd181ed6391b1e64090211b"
+   "revision": "c9999e9ed2d417e3f11516df3f9f9aef29107ce9c6482273d34faf5baa28e1af"
   },
   {
    "id": "C04",
@@ -5739,6 +5753,86 @@ window.STUDIO.push({
    "revision": "c9a75d004ad7ae577751330ac573156c93daef41a17825223dd9806d4f83f9e2",
    "version": 1,
    "target": "C08-04"
+  },
+  {
+   "no": 39,
+   "item": "P04-11",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:53:37.504605Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "A precise follow-up action pose to image 1 in this tactile 3D animated short. Locked camera on that exact tight shot. SAME confident wooden red clothespin with CLOSED EYES, single raised eyebrow on the right, sly closed smile, silver spring, chipped paint and two wooden jaws FIRMLY SHUT as in image 1. Keep him utterly still. The very round cutout in his upper left side is now visibly EMPTY and round, with a deep dark crescent of wood inside, like the second image. The single tiny translucent green glass marble with its inner lime swirl from image 1 has JUST SLIPPED CLEAR of the side opening. Show this marble IN FREE FALL in the blue air on the LEFT of the character. Center of the marble should be at about 21% from the left, and midway down between the bottom edge of the opening and the metal spring. A small but definite gap of blue sky, about one-third of the marble diameter, between the shiny marble and the left wooden outline. The entire green marble is separate from the red wood. Let the green inner stripe tumble to a diagonal. Warm pinpoint of sunlight on the glass. Absolutely no changes to the closed self-satisfied expression, the clip has not noticed. A new freeze frame at the moment the weight of the marble has won. Same blue sky, soft green bokeh as first reference. No table in frame. No other objects, no arms or limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C01-03-v02.png",
+    "originals/C01-04-v01.png",
+    "../002/originals/P04-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/P04-11-v01.png",
+   "sha256": "3fcff3421cc8c3dbdd2ab22316f57d639e118f8e215c58957451a59c64b4a3fb",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2096073,
+   "returned_at": "2026-12-30T04:55:36.595553Z",
+   "verified_at": "2026-12-30T04:55:36.635157Z",
+   "title": "一线蓝天 · 过渡姿势",
+   "observed": "闭眼和眉毛原地不动。孔完全空了，下落的珠子与红漆间有蓝色，内部亮丝转了一点。",
+   "issue": "插在切全景前。内孔看着较暗，实际制模应让另一面透光。",
+   "revision": "3fcff3421cc8c3dbdd2ab22316f57d639e118f8e215c58957451a59c64b4a3fb",
+   "version": 1,
+   "target": "P04-11"
+  },
+  {
+   "no": 40,
+   "item": "H06-11",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:56:05.352156Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "New extreme CLOSE-UP INSERT SHOT of deliberate pushing. Low macro lens at the wooden sill level, magnify ONLY the contact of two tiny hamster front paws and the LEFT EDGE of the ONE thick, dark teal woven cushion in picture one. Stay on the same side, looking across the wooden sill in pink and gold late afternoon window light. Both forepaws of the SAME hamster come from the left and press horizontally to the RIGHT into the left end of the teal cushion, one just above the other. Her little rounded pink fingers attached to short cream-furred arms are straining. Show actual force at the contact: the fabric and braided cream piping are buckling inwards under the pair of paws. Make a deep indentation plus radiating short creases in that richly detailed taut woven fabric; bulge of cushion occupies right 60 percent of the frame. A single cream cord is sewn around the middle of the cushion and curves inwards with the indentation. Its bottom is just skidding across the sill to the right. Very edge of a soft cream furry cheek out of focus to left. Keep face, eyes, head, hind legs OUTSIDE this very tight shot. Two tiny soft paws only, as in image 1 and the small hamster paw model in image three, no fingernails or added joints. Low pink sun grazing a few cream hairs and golden wood grain, stunning animation film macro, sharp on contact. No other objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C03-03-v01.png",
+    "originals/C03-04-v02.png",
+    "../002/originals/H06-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/H06-11-v01.png",
+   "sha256": "a939a4bcc3fe8aedb4e3401532fa95e1dfc1996f494591a1021ec3c046a38c68",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2656797,
+   "returned_at": "2026-12-30T04:56:38.152813Z",
+   "verified_at": "2026-12-30T04:56:38.198792Z",
+   "title": "爪尖特写 · 过渡姿势",
+   "observed": "两爪一上一下，白滚边在中间拐弯。前端的两处织纹朝画右挤起，木台仍在下面。",
+   "issue": "只给半秒插镜，接回全景要让下方那只爪最后离开。小爪在近景里显得长，别按手臂比例借到全身。",
+   "revision": "a939a4bcc3fe8aedb4e3401532fa95e1dfc1996f494591a1021ec3c046a38c68",
+   "version": 1,
+   "target": "H06-11"
   }
  ],
  "clock": {
@@ -5746,7 +5840,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 38,
+ "requests": 40,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
