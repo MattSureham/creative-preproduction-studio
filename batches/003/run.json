@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 20,
+  "count": 24,
   "attempts": [
     {
       "no": 1,
@@ -679,6 +679,140 @@
       "bytes": 2202503,
       "returned_at": "2026-12-30T04:14:03.290408Z",
       "verified_at": "2026-12-30T04:14:03.335759Z"
+    },
+    {
+      "no": 21,
+      "item": "C05-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:16:17.438286Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "New opening still for a character-driven 3D cartoon comedy, featuring the exact original moth diva of the two attached model sheets, all by herself. Straight-on full figure, feeling immaculately groomed. Place her a little LEFT of center, occupying 70 percent of frame height, both tiny boots planted on a smooth caramel wooden sill. She is carefully SMOOTHING DOWN the silky butter-yellow neck ruff with BOTH short dark mitten-like hands at the sides of her collar, left and right in a symmetrical gesture. The gold fur should be exquisitely groomed, swept neatly DOWN in glossy soft parallel locks. Her chin tipped up, a tiny prim satisfied smile, eyes gently closed with elegant dark lashes. Two beautiful dark burgundy feather antennae arch neatly, perfectly symmetrical, with tips curling OUT and down. Round ivory face, short cinnamon velvety belly, exactly TWO wine red velvet folded moth wings framing the body, each with ONE creamy crescent mark as in reference one, two short legs with dark little boot feet. Keep the confident triangular outline. No new costume. No additional limbs. Hair, fabric and wood as appealing and touchable as the reference.\nBackground is simply an out of focus deep petrol green velvet curtain with very soft vertical folds. Late afternoon honey-colored rim light from camera left, soft front fill. Empty space especially on the right. No props, no balloon yet, no other beings, no loose feathers. Crisp tiny shadows and exquisite sunlit fur. Keep headroom and her ENTIRE silhouette in frame.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/M01-01-v01.png",
+        "../002/originals/M01-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C05-01-v01.png",
+      "sha256": "757ef20d91b5ebf0f3a7b9bf6f9343853b1f1fb7dd3f50acb349434c0781e0e9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2284240,
+      "returned_at": "2026-12-30T04:17:06.760623Z",
+      "verified_at": "2026-12-30T04:17:06.802553Z"
+    },
+    {
+      "no": 22,
+      "item": "C05-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:17:39.189397Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Create the next precise beat of this 3D animated comedy from IMAGE ONE. SAME camera and stance, same tiny prim moth with the perfectly brushed golden collar, same warm wooden surface, dark petrol green curtain, same foot positions, amber rim at left. Match face identity and proportion from second reference. NEW thing: one smooth shiny rich sky-BLUE latex party balloon has drifted into the RIGHT side from offscreen. The balloon is large and partially outside the square at the upper right corner. Its oval left contour is very close to the right side of her face, and it has a little tied blue nozzle low at the right with a thin white string hanging down. No design, no face on balloon.\nThe comedy is one small but CLEAR asymmetry. Static cling: the curled tip of the moth's rightmost feather antenna lifts up contacting the left side of the balloon. ONE very distinct tapered tuft of long buttery yellow collar hairs sticks straight HORIZONTALLY toward the shiny rubber, tiny tips almost touching the BLUE surface, with a small sliver of dark background around it. Left antenna and entire left side are still perfectly groomed as before. All remaining silky ruff hair still combed down as in first reference. Her eyes are now half OPEN, heavy upper lids, rich amber irises, pupils giving a strongly suspicious SIDE EYE to the right at those hairs. One brow up. Her mouth is a tight little line. Her two tiny dark hands are frozen midway through grooming. Legs and wings don't move. Preserve two antennae, two crescent wings with ONE crescent each, two short arms, two little boots. High quality delicate tactile fur and highly readable micro expression. No effects, NO sparks, no lines, no starbursts, no additional objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C05-01-v01.png",
+        "../002/originals/M01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C05-02-v01.png",
+      "sha256": "abea017dd622f99c154b3feb76ec2e822023e722e5f1419900f533efac9e3846",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2315238,
+      "returned_at": "2026-12-30T04:18:19.061848Z",
+      "verified_at": "2026-12-30T04:18:19.111145Z"
+    },
+    {
+      "no": 23,
+      "item": "C05-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:18:49.556266Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "A comically STRONG action pose of the one original moth struggling against static cling. Same physical world, lighting, curtain and wooden sill as first reference. Repose her dramatically. The big shiny blue balloon is still at frame RIGHT with its tiny blue nozzle and loose white string. The right side of the moth's gold neck ruff is now magnetically STUCK to its curved surface by static. Her BOTH dark feather antennae are swept hard to screen RIGHT with their TIPS stuck flat to the blue rubber. A thick mass of golden fur is splayed out and stretched sideways between her collar and that same contact point on balloon. Make the attachment and tension unmistakable. All the hairs from right side of collar align sharply toward the blue balloon. No light effects.\nStrong opposing diagonal: the little moth is STRAINING BACK TOWARD SCREEN LEFT with her face tilted back to the left in resistance, eyes squeezed shut, brow scrunched, tiny clenched mouth, backwards weight over her left heel, her two dark boots braced wide apart sliding on the wood. Her two short brown mitten hands are clutching and tugging her own ruff toward the left, opposite the balloon, NO long arms or fingers. Preserve exactly two raspberry velvet wings pulled behind her angled back and down, a single pale crescent on each. Only two feather antennae, both grow out of her forehead and bend hard right. Only neck hair and feather tips contact the blue balloon. Same scale but allow just a bit wider view to accommodate this dramatic pose. Last two references for physical character proportions and fur. Extremely readable physical weight, sculpted cinematic 3D detail. No sparks, no lightning, no graphics, no blur, no new elements, no face on balloon.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C05-02-v01.png",
+        "../002/originals/M01-04-v01.png",
+        "../002/originals/M01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C05-03-v01.png",
+      "sha256": "898b272ee3ff19213ebf51877da932cbd2968c68632ef5a3730de005d1eacdb9",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2429197,
+      "returned_at": "2026-12-30T04:19:31.716202Z",
+      "verified_at": "2026-12-30T04:19:31.762128Z"
+    },
+    {
+      "no": 24,
+      "item": "C05-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:19:57.424043Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "A spectacularly funny but utterly deadpan new payoff pose. Match the first reference's frontal standing moth diva, warm left rim, simple petrol curtain and wooden sill. After releasing static cling, her GROOMED GOLD RUFF HAS EXPLODED OUTWARD into an astonishingly HUGE ROUND SHAGGY SPHERE of wild fine frizzy golden fur like a dandelion puff or shocked lion mane enveloping her entire head. All that previously smooth yellow fur around her neck is now comically sticking straight out evenly in ALL directions in hundreds of long delicate individual electrified hairs. A giant irregular circular golden sun of fine hair all around her VERY CLEAR small smooth white face. Her two long dark burgundy feather antennae poke up from the crown, both with awkward crinkled, bent tips. Keep only two antennae. Do not change the cream face, its size, the arched brows or long dark lashes. Her upper lids are heavily lowered over amber eyes looking sideways at her own ruff, tiny flattened unimpressed mouth, almost bored, too dignified to admit what happened. Both tiny brown mitten hands have dropped listlessly at her sides, both short boots firmly back together on ground in same formal upright pose as first image. Her TWO maroon velvet wings are neatly folded down like image one with their TWO pale crescent marks still visible below the hair. Wide enough to see the whole new absurd halo and feet. Balloon has drifted completely OFFSCREEN, no balloon or string now. Image 2 establishes eye design, image 3 is just the PREVIOUS cause. Tactile soft detailed stylized 3D character, incredible fine chaotic fluff lighting, minimal setting. NO added sparks, lines, special effects or props, no additional limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C05-01-v01.png",
+        "../002/originals/M01-01-v01.png",
+        "originals/C05-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C05-04-v01.png",
+      "sha256": "2b10c23f0668cfc51e42a3c45849e578c1ad6e38d67f20df12946d72b9e9b8d7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2750585,
+      "returned_at": "2026-12-30T04:20:41.155680Z",
+      "verified_at": "2026-12-30T04:20:41.199277Z"
     }
   ],
   "completed": [
@@ -701,7 +835,11 @@
     "C04-01_r2",
     "C04-02",
     "C04-03",
-    "C04-04"
+    "C04-04",
+    "C05-01",
+    "C05-02",
+    "C05-03",
+    "C05-04"
   ],
   "plan": {
     "C01-01": {
@@ -1013,6 +1151,68 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C05-01": {
+      "refs": [
+        "ref0001",
+        "ref0089"
+      ],
+      "input_sha256": "059011cd4b6f75e3d3e98aa7d54344a20cfcb46032501248a9583cc8bb58a962",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C05-02": {
+      "refs": [
+        "C05-01",
+        "ref0001"
+      ],
+      "input_sha256": "8ccfea063581e937f3de9e78a4acd0c2c8d9e5630c505f2f728b028610076fb4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C05-03": {
+      "refs": [
+        "C05-02",
+        "ref0089",
+        "ref0001"
+      ],
+      "input_sha256": "78ae9a1ff2d3485c3b84f4c82f3f93d367d1967c646e3936597fcdc3fb345c1a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C05-04": {
+      "refs": [
+        "C05-01",
+        "ref0001",
+        "C05-03"
+      ],
+      "input_sha256": "451c4ed91705440de6c7cb1c338b382365dcfd70c5915b518c77d05d10b68d10",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -1031,7 +1231,8 @@
       "C01",
       "C02",
       "C03",
-      "C04"
+      "C04",
+      "C05"
     ],
     "worlds": [
       "SILL"
@@ -1040,13 +1241,15 @@
       "L01",
       "L02",
       "L03",
-      "L04"
+      "L04",
+      "L05"
     ],
     "props": [
       "V01",
       "V02",
       "V03",
-      "V04"
+      "V04",
+      "V05"
     ]
   },
   "mode": "comic",
@@ -1066,7 +1269,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T04:15:43.930168Z",
+  "last_check": "2026-12-30T04:24:25.531371Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],

@@ -22,7 +22,8 @@ window.STUDIO.push({
     "C01",
     "C02",
     "C03",
-    "C04"
+    "C04",
+    "C05"
    ],
    "worlds": [
     "SILL"
@@ -31,13 +32,15 @@ window.STUDIO.push({
     "L01",
     "L02",
     "L03",
-    "L04"
+    "L04",
+    "L05"
    ],
    "props": [
     "V01",
     "V02",
     "V03",
-    "V04"
+    "V04",
+    "V05"
    ]
   },
   "version": 1,
@@ -2291,6 +2294,465 @@ window.STUDIO.push({
     }
    ],
    "revision": "5e7c8d104f8db1412f592d77f95ee7daaa9978129d1fea5f9f156e8502d56763"
+  },
+  {
+   "id": "C05",
+   "title": "只梳一下",
+   "version": 1,
+   "sourceStory": "J05A",
+   "series": "BODY",
+   "cast": [
+    "M01"
+   ],
+   "settings": [
+    "L05"
+   ],
+   "props": [
+    "V05"
+   ],
+   "assumption": "小气球带静电。轻毛朝同一处竖起，离开后仍炸着一会儿。夸大范围，毛根始终跟在领圈上。",
+   "direction": "第一格理得多规整，最后就让她有多难堪。只让毛发爆开，四肢和两只翅膀都试着回原位。",
+   "highlight": "C05-01",
+   "seconds": 8,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "同一圈毛从向下变成向外。触角从两道大弯变成末梢两道小折，脚倒站得更规矩了。"
+   },
+   "cameras": {
+    "A": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+    "B": "同侧正面稍向右重构，容下整圈毛。切点跟弹开的一刻。"
+   },
+   "pauseTest": {
+    "panel": 3,
+    "beat": 3,
+    "alternate": 25,
+    "result": "试播同组图，第三格的蓄劲从 7 帧改成 25 帧，揭晓从第 120 帧推到 138 帧。短版像猝不及防，长版能看清靴底却会预告将要松脱。首选短。",
+    "base": 7,
+    "delta": 18
+   },
+   "quality": "从梳开、抬起一束，到两支羽毛被拉直，最后半张脸埋进金色绒球。月牙、鞋底和毛根都在。第四格把角色往中间收了些，不能当锁机位直接套。",
+   "reading": {
+    "versions": [
+     "C05-01",
+     "C05-02",
+     "C05-03",
+     "C05-04"
+    ],
+    "chain": "她闭着眼理毛，蓝气球把触角和一撮毛带偏。往回猛拉，气球走了，身上整圈毛都竖起来。眼睛还斜着。",
+    "risk": "第二格的一小撮金毛很容易和轮廓光混在一起。只看到触角先被吸住，也能在第三格接上。",
+    "keep": "第三格双脚向外蹬，手向左攥，触角和毛却都指向右边。末格眼珠还在右侧。",
+    "gap": "看得出毛被吸住，气球离开、触角折回的过程在两张图之间。第三格没有画一条牵着手的线，不能把松手当作主动放掉气球。",
+    "page": "最后一大圈金毛会抢先入眼。整页适合比较开头与结尾的两副仪态，第一次推荐逐格。",
+    "pace": "实播先给 48 帧看抚毛，再留 48 帧给第一撮。极限姿势只占一秒这一格，末格的不高兴留足三秒。",
+    "choice": "要不要多让她拔一会儿？我偏向短停，拔得越干脆，下一秒装出来的端庄越好笑。",
+    "blind": [
+     {
+      "versions": [
+       "C05-01",
+       "C05-02",
+       "C05-03",
+       "C05-04"
+      ],
+      "text": "小飞蛾正闭眼得意地捧着毛领，蓝气球飘过来，静电把它的触角和毛都吸住了。它拼命往回拽，等气球没了，整圈毛炸成一颗蒲公英。第二格最容易误读，第一眼只觉得气球碰了它的触角，没留意那一小撮被吸过去的毛。最好笑的是最后只剩一张小脸，还在没好气地斜眼瞥气球离开的方向。最想保留第三格双脚蹬开、咬牙后仰、两只小手死死揪住毛领的动作。"
+     }
+    ]
+   },
+   "pitch": "绒灯抬手把两支羽毛触角理得对称。一只蓝气球靠过来，最外面的一撮绒毛先翘起。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C05-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C05-01",
+     "cast": [
+      "M01"
+     ],
+     "set": "L05",
+     "props": [],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "向两边理齐",
+     "composition": "正面两手拂过领圈，两根触角一左一右",
+     "scale": "全景",
+     "angle": "与领圈齐高",
+     "move": "固定",
+     "action": "绒灯用两只短手把领毛压平。",
+     "expression": "闭眼，颏微抬，嘴角规整地上弯",
+     "emotion": "讲究",
+     "sound": "细细的梳理声",
+     "match": "两月牙，触角的外尖回卷",
+     "entry": "一侧先服帖",
+     "exit": "轻毛刚落",
+     "motion": {
+      "offset": 27,
+      "gaze": "眼睛闭着，让人先看整齐的两边。",
+      "vector": "手指自两侧往下拂，触角向外卷。",
+      "state": "毛丝服帖，气球没入画。",
+      "bridge": "补右手最后一遍顺毛，画出手指过处立刻回齐的断面。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "起势",
+        "action": "下巴微抬，闭眼，靴底齐。",
+        "sound": "木台一轻响",
+        "startFrame": 0,
+        "endFrameExclusive": 12,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 23,
+        "stage": "梳理",
+        "action": "左右分开梳，把靠前的一撮压成尖。",
+        "sound": "绒毛轻擦",
+        "startFrame": 12,
+        "endFrameExclusive": 35,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 13,
+        "stage": "停顿",
+        "action": "抿起小笑，停手欣赏。",
+        "sound": "静",
+        "startFrame": 35,
+        "endFrameExclusive": 48,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 27
+     },
+     "version": 1,
+     "story": "C05",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C05-01",
+      "sha256": "757ef20d91b5ebf0f3a7b9bf6f9343853b1f1fb7dd3f50acb349434c0781e0e9"
+     },
+     "revision": "396c3d70e5356386db2a36880b932af66adf3d32d5251de693d27abfa6c1123f"
+    },
+    {
+     "id": "C05-02",
+     "cast": [
+      "M01"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "不听话的一撮",
+     "composition": "蓝气球沿画右边缘下来，触角尖指过去",
+     "scale": "全景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "一支触角不肯垂下去，一小撮领毛也抬起。",
+     "expression": "眼珠移向画右，压一边眉",
+     "emotion": "警觉",
+     "sound": "乳胶轻擦",
+     "match": "只有一只气球，系口朝下",
+     "entry": "气球沿帘边荡进来",
+     "exit": "毛发先贴上去",
+     "motion": {
+      "offset": 27,
+      "gaze": "先睁靠气球的一只眼，两瞳仁移到右上。",
+      "vector": "气球从右荡入。触角先贴，毛尖再跟。",
+      "state": "乳胶上缘出画，系口悬在右下，细线直垂。",
+      "bridge": "补右触角尖松开弯勾、第一缕金毛指过去的侧面。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 13,
+        "stage": "接近",
+        "action": "蓝色弧边压进留白，触角梢先打直。",
+        "sound": "极轻的橡胶响",
+        "startFrame": 48,
+        "endFrameExclusive": 61,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "接触",
+        "action": "球面沾住羽毛，下方一绺毛竖起来。",
+        "sound": "静",
+        "startFrame": 61,
+        "endFrameExclusive": 73,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 23,
+        "stage": "反应",
+        "action": "嘴角一收，斜眼盯住气球，两手还没撤。",
+        "sound": "静",
+        "startFrame": 73,
+        "endFrameExclusive": 96,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 75
+     },
+     "version": 1,
+     "story": "C05",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C05-02",
+      "sha256": "abea017dd622f99c154b3feb76ec2e822023e722e5f1419900f533efac9e3846"
+     },
+     "revision": "d4d7d3de3645ec2319a4a4fc0781102b701561ef6ad72681f65379049d610222"
+    },
+    {
+     "id": "C05-03",
+     "cast": [
+      "M01"
+     ],
+     "set": "L05",
+     "props": [
+      "V05"
+     ],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "越拉越长",
+     "composition": "两脚和上身用力向左，轻毛全指向右方",
+     "scale": "全景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "两脚分开和球较劲，双手往回扯领口，双触角与金毛一起绷向右上。",
+     "expression": "挤紧睫毛，咬紧牙",
+     "emotion": "奋力",
+     "sound": "木板上鞋底短擦",
+     "match": "毛尖吸附，翅膀不增加",
+     "entry": "脚尖先抵地",
+     "exit": "毛从气球表面脱开",
+     "motion": {
+      "offset": 19,
+      "gaze": "两条羽毛和领口同向，脸用力向反方向拧。",
+      "vector": "脚撑开，双手左拉，毛尖右上绷紧。",
+      "state": "线弯，球往右移，系口仍向下，气球没有破。",
+      "bridge": "补拉到极限松脱的一束根部、触角由直打回折弯。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 6,
+        "stage": "发力",
+        "action": "靴子分开，手在领口汇拢。",
+        "sound": "鞋底摩擦",
+        "startFrame": 96,
+        "endFrameExclusive": 102,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 9,
+        "stage": "对抗",
+        "action": "毛束带着第二条触角一起向右绷直。",
+        "sound": "布料绷紧",
+        "startFrame": 102,
+        "endFrameExclusive": 111,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 7,
+        "stage": "停顿",
+        "action": "抵住，咬紧，短腿不再向后滑。",
+        "sound": "憋气",
+        "startFrame": 111,
+        "endFrameExclusive": 118,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 2,
+        "stage": "松脱",
+        "action": "气球荡离，毛尖从球面揭下。",
+        "sound": "一声细啵",
+        "startFrame": 118,
+        "endFrameExclusive": 120,
+        "lens": "与脸齐高正面全景，左边为绒灯，右边留帘缝。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 115
+     },
+     "version": 1,
+     "story": "C05",
+     "number": 3,
+     "start": 4,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C05-03",
+      "sha256": "898b272ee3ff19213ebf51877da932cbd2968c68632ef5a3730de005d1eacdb9"
+     },
+     "revision": "3f866d5856080a855a3a3793fba358635556348ae010f29abaad2062529080a5"
+    },
+    {
+     "id": "C05-04",
+     "cast": [
+      "M01"
+     ],
+     "set": "L05",
+     "props": [],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "已经很整齐了",
+     "composition": "同首格，脸比一圈直竖的毛小得多",
+     "scale": "全景",
+     "angle": "同首格",
+     "move": "切回略向右的正面，固定",
+     "action": "气球离开。绒灯站直，领毛向四面炸开。",
+     "expression": "眼神横向留在气球离开的地方，嘴角抿平",
+     "emotion": "佯装镇静",
+     "sound": "静",
+     "match": "月牙翅还垂着，脚仍站在台面上",
+     "entry": "收拢靴子，两只手垂下来",
+     "exit": "触角最后折一下",
+     "motion": {
+      "offset": 44,
+      "gaze": "斜眼方向仍是右边，别让她正眼承认。",
+      "vector": "站姿由斜变直，毛发从领根往外弹，触角最后收。",
+      "state": "球已离开，金毛几乎填满上半幅，脚和双翅都归位。",
+      "bridge": "补气球完好地滑出、双脚合并和炸毛的三个过渡姿势。",
+      "beats": [
+       {
+        "camera": "B",
+        "frames": 10,
+        "stage": "回弹",
+        "action": "毛根先回，身体弹正，靴跟并紧。",
+        "sound": "靴底轻合",
+        "startFrame": 120,
+        "endFrameExclusive": 130,
+        "lens": "同侧正面稍向右重构，容下整圈毛。切点跟弹开的一刻。",
+        "cut": "切入"
+       },
+       {
+        "camera": "B",
+        "frames": 14,
+        "stage": "扩开",
+        "action": "金毛成圈，触角末端再各折两次。",
+        "sound": "极细的拂声",
+        "startFrame": 130,
+        "endFrameExclusive": 144,
+        "lens": "同侧正面稍向右重构，容下整圈毛。切点跟弹开的一刻。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 48,
+        "stage": "收势",
+        "action": "手放下，眼睑压住，斜着瞟，嘴角不动。",
+        "sound": "静",
+        "startFrame": 144,
+        "endFrameExclusive": 192,
+        "lens": "同侧正面稍向右重构，容下整圈毛。切点跟弹开的一刻。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 164
+     },
+     "version": 1,
+     "story": "C05",
+     "number": 4,
+     "start": 5,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C05-04",
+      "sha256": "2b10c23f0668cfc51e42a3c45849e578c1ad6e38d67f20df12946d72b9e9b8d7"
+     },
+     "revision": "bd28282794e3276a1de6147650c40e9b50f3d32b22a612bd484a166affe08e1b"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C05-P01",
+     "version": 1,
+     "episode": "C05",
+     "number": 1,
+     "panels": [
+      "C05-01",
+      "C05-02",
+      "C05-03",
+      "C05-04"
+     ],
+     "sources": [
+      "396c3d70e5356386db2a36880b932af66adf3d32d5251de693d27abfa6c1123f",
+      "d4d7d3de3645ec2319a4a4fc0781102b701561ef6ad72681f65379049d610222",
+      "3f866d5856080a855a3a3793fba358635556348ae010f29abaad2062529080a5",
+      "bd28282794e3276a1de6147650c40e9b50f3d32b22a612bd484a166affe08e1b"
+     ],
+     "revision": "098af9dc6ba5926b22f61e20fc8b66a8174ea2f691a4cde9f7fd644eee36503e"
+    }
+   ],
+   "revision": "2e0848063215ab868f814cc6c7efbed1092052cb394909cf0f5e3b57dfb6a573"
   }
  ],
  "images": [
@@ -3083,6 +3545,164 @@ window.STUDIO.push({
    "revision": "c4f630c3644ea4d3e7909f39bcb517ad189e7b3d9ed07b3e463bf2d0397062a6",
    "version": 1,
    "target": "C04-04"
+  },
+  {
+   "no": 21,
+   "item": "C05-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:16:17.438286Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "New opening still for a character-driven 3D cartoon comedy, featuring the exact original moth diva of the two attached model sheets, all by herself. Straight-on full figure, feeling immaculately groomed. Place her a little LEFT of center, occupying 70 percent of frame height, both tiny boots planted on a smooth caramel wooden sill. She is carefully SMOOTHING DOWN the silky butter-yellow neck ruff with BOTH short dark mitten-like hands at the sides of her collar, left and right in a symmetrical gesture. The gold fur should be exquisitely groomed, swept neatly DOWN in glossy soft parallel locks. Her chin tipped up, a tiny prim satisfied smile, eyes gently closed with elegant dark lashes. Two beautiful dark burgundy feather antennae arch neatly, perfectly symmetrical, with tips curling OUT and down. Round ivory face, short cinnamon velvety belly, exactly TWO wine red velvet folded moth wings framing the body, each with ONE creamy crescent mark as in reference one, two short legs with dark little boot feet. Keep the confident triangular outline. No new costume. No additional limbs. Hair, fabric and wood as appealing and touchable as the reference.\nBackground is simply an out of focus deep petrol green velvet curtain with very soft vertical folds. Late afternoon honey-colored rim light from camera left, soft front fill. Empty space especially on the right. No props, no balloon yet, no other beings, no loose feathers. Crisp tiny shadows and exquisite sunlit fur. Keep headroom and her ENTIRE silhouette in frame.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/M01-01-v01.png",
+    "../002/originals/M01-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C05-01-v01.png",
+   "sha256": "757ef20d91b5ebf0f3a7b9bf6f9343853b1f1fb7dd3f50acb349434c0781e0e9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2284240,
+   "returned_at": "2026-12-30T04:17:06.760623Z",
+   "verified_at": "2026-12-30T04:17:06.802553Z",
+   "title": "压得一丝不乱",
+   "observed": "短手一边一只压住丝滑金领，领端向下梳成尖。睫毛合起，触角左右成对，双翅各一条浅月，靴底压在木台上。",
+   "issue": "画左翅尖离边很近，下一格轻毛向右牵动时不能让整只蛾继续往左挪。",
+   "revision": "757ef20d91b5ebf0f3a7b9bf6f9343853b1f1fb7dd3f50acb349434c0781e0e9",
+   "version": 1,
+   "target": "C05-01"
+  },
+  {
+   "no": 22,
+   "item": "C05-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:17:39.189397Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Create the next precise beat of this 3D animated comedy from IMAGE ONE. SAME camera and stance, same tiny prim moth with the perfectly brushed golden collar, same warm wooden surface, dark petrol green curtain, same foot positions, amber rim at left. Match face identity and proportion from second reference. NEW thing: one smooth shiny rich sky-BLUE latex party balloon has drifted into the RIGHT side from offscreen. The balloon is large and partially outside the square at the upper right corner. Its oval left contour is very close to the right side of her face, and it has a little tied blue nozzle low at the right with a thin white string hanging down. No design, no face on balloon.\nThe comedy is one small but CLEAR asymmetry. Static cling: the curled tip of the moth's rightmost feather antenna lifts up contacting the left side of the balloon. ONE very distinct tapered tuft of long buttery yellow collar hairs sticks straight HORIZONTALLY toward the shiny rubber, tiny tips almost touching the BLUE surface, with a small sliver of dark background around it. Left antenna and entire left side are still perfectly groomed as before. All remaining silky ruff hair still combed down as in first reference. Her eyes are now half OPEN, heavy upper lids, rich amber irises, pupils giving a strongly suspicious SIDE EYE to the right at those hairs. One brow up. Her mouth is a tight little line. Her two tiny dark hands are frozen midway through grooming. Legs and wings don't move. Preserve two antennae, two crescent wings with ONE crescent each, two short arms, two little boots. High quality delicate tactile fur and highly readable micro expression. No effects, NO sparks, no lines, no starbursts, no additional objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C05-01-v01.png",
+    "../002/originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C05-02-v01.png",
+   "sha256": "abea017dd622f99c154b3feb76ec2e822023e722e5f1419900f533efac9e3846",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2315238,
+   "returned_at": "2026-12-30T04:18:19.061848Z",
+   "verified_at": "2026-12-30T04:18:19.111145Z",
+   "title": "偏偏这一撮",
+   "observed": "两脚和拢领的手都没动。一边触角已经贴球，下面一撮金毛水平抬起。眼睛斜向画右，和气球的弧边对上了。",
+   "issue": "白线刚到台面，像撑住了球。下一格让线从系口斜着带出来，表明球在晃动。",
+   "revision": "abea017dd622f99c154b3feb76ec2e822023e722e5f1419900f533efac9e3846",
+   "version": 1,
+   "target": "C05-02"
+  },
+  {
+   "no": 23,
+   "item": "C05-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:18:49.556266Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "A comically STRONG action pose of the one original moth struggling against static cling. Same physical world, lighting, curtain and wooden sill as first reference. Repose her dramatically. The big shiny blue balloon is still at frame RIGHT with its tiny blue nozzle and loose white string. The right side of the moth's gold neck ruff is now magnetically STUCK to its curved surface by static. Her BOTH dark feather antennae are swept hard to screen RIGHT with their TIPS stuck flat to the blue rubber. A thick mass of golden fur is splayed out and stretched sideways between her collar and that same contact point on balloon. Make the attachment and tension unmistakable. All the hairs from right side of collar align sharply toward the blue balloon. No light effects.\nStrong opposing diagonal: the little moth is STRAINING BACK TOWARD SCREEN LEFT with her face tilted back to the left in resistance, eyes squeezed shut, brow scrunched, tiny clenched mouth, backwards weight over her left heel, her two dark boots braced wide apart sliding on the wood. Her two short brown mitten hands are clutching and tugging her own ruff toward the left, opposite the balloon, NO long arms or fingers. Preserve exactly two raspberry velvet wings pulled behind her angled back and down, a single pale crescent on each. Only two feather antennae, both grow out of her forehead and bend hard right. Only neck hair and feather tips contact the blue balloon. Same scale but allow just a bit wider view to accommodate this dramatic pose. Last two references for physical character proportions and fur. Extremely readable physical weight, sculpted cinematic 3D detail. No sparks, no lightning, no graphics, no blur, no new elements, no face on balloon.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C05-02-v01.png",
+    "../002/originals/M01-04-v01.png",
+    "../002/originals/M01-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C05-03-v01.png",
+   "sha256": "898b272ee3ff19213ebf51877da932cbd2968c68632ef5a3730de005d1eacdb9",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2429197,
+   "returned_at": "2026-12-30T04:19:31.716202Z",
+   "verified_at": "2026-12-30T04:19:31.762128Z",
+   "title": "拔不下来的领子",
+   "observed": "两根羽触角向右扯平，毛束贴住蓝气球，两只手攥领，靴底向两侧抵。上身向左拧出清楚的反向斜线。两翅各一弯。",
+   "issue": "被拉直的触角与领毛有很大的卡通伸长，露齿也比定妆明显。只作极限受力一拍，复原时毛根不跟球走。",
+   "revision": "898b272ee3ff19213ebf51877da932cbd2968c68632ef5a3730de005d1eacdb9",
+   "version": 1,
+   "target": "C05-03"
+  },
+  {
+   "no": 24,
+   "item": "C05-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:19:57.424043Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "A spectacularly funny but utterly deadpan new payoff pose. Match the first reference's frontal standing moth diva, warm left rim, simple petrol curtain and wooden sill. After releasing static cling, her GROOMED GOLD RUFF HAS EXPLODED OUTWARD into an astonishingly HUGE ROUND SHAGGY SPHERE of wild fine frizzy golden fur like a dandelion puff or shocked lion mane enveloping her entire head. All that previously smooth yellow fur around her neck is now comically sticking straight out evenly in ALL directions in hundreds of long delicate individual electrified hairs. A giant irregular circular golden sun of fine hair all around her VERY CLEAR small smooth white face. Her two long dark burgundy feather antennae poke up from the crown, both with awkward crinkled, bent tips. Keep only two antennae. Do not change the cream face, its size, the arched brows or long dark lashes. Her upper lids are heavily lowered over amber eyes looking sideways at her own ruff, tiny flattened unimpressed mouth, almost bored, too dignified to admit what happened. Both tiny brown mitten hands have dropped listlessly at her sides, both short boots firmly back together on ground in same formal upright pose as first image. Her TWO maroon velvet wings are neatly folded down like image one with their TWO pale crescent marks still visible below the hair. Wide enough to see the whole new absurd halo and feet. Balloon has drifted completely OFFSCREEN, no balloon or string now. Image 2 establishes eye design, image 3 is just the PREVIOUS cause. Tactile soft detailed stylized 3D character, incredible fine chaotic fluff lighting, minimal setting. NO added sparks, lines, special effects or props, no additional limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C05-01-v01.png",
+    "../002/originals/M01-01-v01.png",
+    "originals/C05-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C05-04-v01.png",
+   "sha256": "2b10c23f0668cfc51e42a3c45849e578c1ad6e38d67f20df12946d72b9e9b8d7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2750585,
+   "returned_at": "2026-12-30T04:20:41.155680Z",
+   "verified_at": "2026-12-30T04:20:41.199277Z",
+   "title": "体面还在",
+   "observed": "脚跟收到一起，手臂垂下。眼神还是看向气球离开的方向。两支触角末端打了小折，金色毛丝向外立起，底下两片月牙翅还在。",
+   "issue": "比开场向画面中央移了小半张脸。上方几根毛越界，耳形触角并没有断。炸毛轮廓显眼，首读优先计时版。",
+   "revision": "2b10c23f0668cfc51e42a3c45849e578c1ad6e38d67f20df12946d72b9e9b8d7",
+   "version": 1,
+   "target": "C05-04"
   }
  ],
  "clock": {
@@ -3090,7 +3710,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 20,
+ "requests": 24,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -3202,6 +3822,17 @@ window.STUDIO.push({
      "C04-04"
     ],
     "revision": "d72b60c734fa289d6e9c47ee524c9730a9f2f51e62ecfdd6b37aca84a1117c3f"
+   },
+   {
+    "id": "L05",
+    "version": 1,
+    "name": "窗帘下摆",
+    "description": "木台后是柔焦的深青色布帘。左后暖光勾出领毛，右边留一大块给气球。",
+    "guides": [
+     "C05-01",
+     "C05-04"
+    ],
+    "revision": "828fe04b87cc2e9cb403dfa5b0dd8813fe92b734cadaac7b8282e3298356146a"
    }
   ],
   "props": [
@@ -3252,6 +3883,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "e4708f89a557d1e2dc0dc03a566e8d37563d35aedec748e7a9568ebcda47418f"
+   },
+   {
+    "id": "V05",
+    "version": 1,
+    "name": "蓝气球",
+    "description": "充气的钴蓝乳胶小气球，下方系白线。偏移时先吸轻毛，随后随线荡走，不自行追人。",
+    "guides": [
+     "C05-02",
+     "C05-03"
+    ],
+    "passive": true,
+    "revision": "5e973cc9238065e605abc36b6b9e87e3af66c54ec4a21643561c6c89abaea0c3"
    }
   ],
   "facts": [],
@@ -3650,6 +4293,23 @@ window.STUDIO.push({
      "panel": "C04-04",
      "label": "空车回不去",
      "direction": "把两眼的高度复原。让人自己发现只有空载的样子复原不了。"
+    }
+   ],
+   "M01": [
+    {
+     "panel": "C05-01",
+     "label": "手和触角分开",
+     "direction": "各向一侧拢好，头略抬，翅尖落地。"
+    },
+    {
+     "panel": "C05-03",
+     "label": "拽自己的领口",
+     "direction": "翅、靴和头尖拉成三角形，轻毛反向绷直。两根触角不要并成一根。"
+    },
+    {
+     "panel": "C05-04",
+     "label": "还在瞟",
+     "direction": "身体先回位，眼皮压低，瞳仁别顺着双脚回正。"
     }
    ]
   }
