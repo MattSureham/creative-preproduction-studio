@@ -165,6 +165,9 @@ def asset_context(folder, run, item, refs, *, bind=False, book=None, project=Non
         raise ValueError("不得跨宇宙、风格、制作配置或批次引用")
     if "_r" in item and not any(root_item(k) == root_item(item) for k in refs):
         raise ValueError("变体必须引用原画或前版")
+    from casting import check_inputs
+
+    check_inputs(folder, run, book, item, refs)
     return {"context": context}
 
 

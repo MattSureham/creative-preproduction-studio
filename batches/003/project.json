@@ -1,12 +1,21 @@
 {
-  "name": "SILL",
-  "edition": "批次 003",
-  "intro": "新一辑，待创作",
-  "approach": "",
-  "medium": "方格漫画",
-  "palette": "",
+  "name": "窗沿小事",
+  "edition": "卷二 · 无声动作喜剧",
+  "intro": "八位住户，没一句台词。",
+  "approach": "先看动作，再开分镜。每格一幅独立原图，按横向顺序读完两行。",
+  "medium": "无字四格 · 静帧计时预演",
+  "palette": "窗缝里的日光、暖木与一小块水蓝",
   "scope": {
-    "cast": [],
+    "cast": [
+      "F05",
+      "P04",
+      "T08",
+      "M01",
+      "N02",
+      "D03",
+      "H06",
+      "G07"
+    ],
     "stories": [],
     "worlds": [
       "SILL"
@@ -23,5 +32,7 @@
     "production": "SQ4-1",
     "definition": "book.json"
   },
-  "display": {}
+  "display": {},
+  "alternates": [],
+  "featured": []
 }

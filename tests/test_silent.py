@@ -69,3 +69,70 @@ class Untimed(Workspace):
             reserve("sample", "A-01", root=self.root)
         self.assertEqual(status(self.folder)["calls"], 3)
         self.assertEqual(len(build(self.folder)["pending"]), 3)
+
+
+class Casting(Workspace):
+    def setUp(self):
+        super().setUp()
+        base = self.folder
+        book = read_json(base / "book.json")
+        project = read_json(base / "project.json")
+        project["scope"].update(cast=["A", "B", "C"], stories=["E"], props=["P"])
+        book.update(
+            casting={
+                k: dict(
+                    group=g,
+                    why="形态",
+                    sign="轮廓",
+                    can="动作",
+                    limit="边界",
+                    studies={k + "-01": "定妆"},
+                )
+                for k, g in zip("ABC", ("寻常动物", "拟人静物", "寻常动物"))
+            },
+            stories=[dict(id="S", series="T", cast=["A"])],
+            series=[dict(id="T")],
+            props=[dict(id="P", name="普通卷尺", passive=True)],
+        )
+        write(base / "project.json", project)
+        self.book = book
+        self.path = base / "book.json"
+        write(self.path, book)
+        self.ep = dict(cast=["A"], sourceStory="S", panels=[dict(id="E-01", cast=["A"])])
+        self.story = base / "stories/E.json"
+        write(self.story, self.ep)
+        for key in ("A", "B", "C", "P", "E"):
+            (base / f"inputs/{key}-01.txt").write_text("isolated")
+            if key != "E":
+                plan_request(base, key + "-01", [])
+
+    def test_prop_vs_actor(self):
+        with self.assertRaisesRegex(ValueError, "跨类"):
+            plan_request(self.folder, "E-01", ["B-01"])
+        with self.assertRaisesRegex(ValueError, "未选演员"):
+            plan_request(self.folder, "E-01", ["C-01"])
+        self.assertEqual(plan_request(self.folder, "E-01", ["A-01", "P-01"]), "已登记")
+        self.book["props"][0]["passive"] = False
+        write(self.path, self.book)
+        with self.assertRaisesRegex(ValueError, "主动表演"):
+            reserve("sample", "P-01", root=self.root)
+        self.assertEqual(status(self.folder)["calls"], 0)
+
+    def test_cutaway_and_indirect_source(self):
+        write(self.story, dict(self.ep, cast=["A", "B"]))
+        with self.assertRaisesRegex(ValueError, "跨类"):
+            plan_request(self.folder, "E-01", ["A-01"])
+        write(self.story, self.ep)
+        # 向隔离账本插入被污染的普通道具计划，模拟间接引用。
+        run = read_json(self.folder / "run.json")
+        run["plan"]["P-01"]["refs"] = ["B-01"]
+        write(self.folder / "run.json", run)
+        with self.assertRaisesRegex(ValueError, "跨类"):
+            plan_request(self.folder, "E-01", ["A-01", "P-01"])
+        self.assertEqual(status(self.folder)["calls"], 0)
+
+    def test_same_group(self):
+        self.book["stories"][0]["cast"] = ["A", "C"]
+        write(self.path, self.book)
+        write(self.story, dict(self.ep, cast=["A", "C"], panels=[dict(id="E-01", cast=["A", "C"])]))
+        self.assertEqual(plan_request(self.folder, "E-01", ["A-01", "C-01", "P-01"]), "已登记")

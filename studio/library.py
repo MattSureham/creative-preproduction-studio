@@ -1,4 +1,4 @@
-"""对已封存的相容漫画显式挂接人工指定的正式资料。只存来源和选择，不复制原图和私人意见。"""
+"""对已封存的相容漫画显式挂接正式资料或仅限本轮的工作参考。只存来源和选择，不复制原图和私人意见。"""
 
 from pathlib import Path
 
@@ -100,6 +100,11 @@ def validate(folder, run, full=False):
         check_profiles(read(folder / "book.json"), run) == check_profiles(book, origin),
         "引用库实际视觉原则或制作规格不相容",
     )
+    if lib.get("kind") == "working":
+        table = read(folder / "book.json")["casting"]
+        require(working_record(source, origin, table, files) == lib, "临时参考与指定的源版本不一致")
+    else:
+        require("approval" in lib and "casting" not in lib, "正式引用缺人工审阅来源")
     expected = {asset_id(x): x for x in origin["attempts"] if x["status"] == "success"}
     for key, v in lib["assets"].items():
         original = expected[key]
@@ -114,10 +119,10 @@ def validate(folder, run, full=False):
             and p.resolve().parent == source / "originals"
             and v["sha256"] == original["sha256"] == files[original["file"]]
             and v["uid"] == f"image/{v['sourceItem']}@v{int(p.stem[-2:]):02}@{original['sha256']}",
-            "引用库的正式原件与清单不符",
+            "引用库的原件与清单不符",
         )
         if full:
-            require(checksum(p) == v["sha256"], "正式原件已改变")
+            require(checksum(p) == v["sha256"], "引用原件已改变")
     if lib["facts"]:
         from catalog import mark
 
@@ -136,3 +141,86 @@ def archive_name(image):
     if "sourceBatch" in image:
         return "library/" + image["sourceBatch"] + "/" + Path(image["file"]).name
     return image["file"]
+
+
+def working_record(source, origin, table, files):
+    """用已封存的定妆和动作图构建可复算的临时引用，不读取或产生人工决定。"""
+    from catalog import digest
+    from timing import revision
+
+    for name in ("project.json", "notes.json"):
+        require(checksum(source / name) == files[name], "来源索引已变化")
+    project = read(source / "project.json")
+    notes = read(source / "notes.json")
+    lookup = {r["item"]: r for r in origin["attempts"] if r["status"] == "success"}
+    assets = {}
+    cards = {}
+    for actor, row in table.items():
+        card = f"cast/{check_id(actor)}.json"
+        require(actor in project["scope"]["cast"] and card in files, "来源批次缺少演员 " + actor)
+        cards[actor] = dict(file=card, sha256=files[card])
+        for item, purpose in row["studies"].items():
+            require(
+                item in lookup
+                and item.startswith(actor + "-")
+                and item not in project.get("alternates", []),
+                "定妆须属于该演员且非备查版本 " + item,
+            )
+            r = lookup[item]
+            v = revision(item)
+            key = asset_id(r)
+            title, observed, issue = notes[item]
+            assets[key] = dict(
+                uid=f"image/{item}@v{v:02}@{r['sha256']}",
+                sourceItem=item,
+                sourceBatch=source.name,
+                version=v,
+                file="../" + source.name + "/" + r["file"],
+                sha256=r["sha256"],
+                context=r["context"],
+                item=key,
+                refs=[],
+                width=r["width"],
+                height=r["height"],
+                title=title,
+                observed=observed,
+                issue=issue,
+                purpose=purpose,
+                review="AWAITING_HUMAN_REVIEW",
+            )
+    return dict(
+        kind="working",
+        source=source.name,
+        seal=checksum(source / "sealed.json"),
+        context=origin["context"],
+        casting=digest(table),
+        cards=cards,
+        facts=[],
+        assets=assets,
+    )
+
+
+def attach_working(folder, source):
+    from casting import check_table
+    from workflow import verify_seal
+
+    require(source != folder and (source / "sealed.json").is_file(), "请指定另一封存漫画批次")
+    seal = verify_seal(source)
+    origin = read(source / "run.json")
+    with locked(folder) as run:
+        guard(run, now(), "expand")
+        require(
+            run.get("mode") == origin.get("mode") == "comic"
+            and run["context"] == origin["context"],
+            "漫画上下文不相容",
+        )
+        book = read(folder / "book.json")
+        check_profiles(book, run, bind=True)
+        check_table(book, run)
+        require(book.get("casting"), "先在选角表里逐图指定用途")
+        record = working_record(source, origin, book["casting"], seal["files"])
+        require(run.get("library", record) == record, "不可替换已挂接的清单")
+        require(not run["plan"] or "library" in run, "须在规划原图前挂接")
+        run["library"] = record
+        validate(folder, run, full=True)
+    return record

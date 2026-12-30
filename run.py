@@ -70,6 +70,8 @@ def parser():
     q = add("close", "收束并保护批次。无人工审阅动作")
     q.add_argument("result", choices=["COMPLETE", "PARTIAL", "BLOCKED"])
     q.add_argument("reason")
+    q = add("attach-work", "挂接选角表逐张指定的待审参考，不引入正式资料")
+    q.add_argument("source")
     q = add("attach", "显式挂接另一封存漫画批次中由人工指定的正式资料")
     q.add_argument("source")
     q.add_argument("review", type=Path)
@@ -195,6 +197,13 @@ def main(argv=None):
     elif a.cmd == "close":
         close(folder, a.result, a.reason)
         output(status(folder))
+    elif a.cmd == "attach-work":
+        from library import attach_working
+
+        attached = attach_working(folder, directory(a.source))
+        output(
+            dict(source=attached["source"], kind=attached["kind"], assets=len(attached["assets"]))
+        )
     elif a.cmd == "attach":
         from library import attach
 

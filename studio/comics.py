@@ -74,6 +74,9 @@ def read_book(folder, project, run):
             p["series"] in by_id(book["series"], "系列") and set(p["cast"]) <= set(scope["cast"]),
             p["id"] + " 创意归属错误",
         )
+    from casting import check_table
+
+    check_table(book, run)
     check_timelines(book)
     for item, plan in run["plan"].items():
         binding = asset_context(folder, run, item, plan["refs"], book=book, project=project)
@@ -130,6 +133,10 @@ def episode_data(path, book, ctx, *, rendered=None, display=None):
         data["series"] == source["series"] and data["cast"] == source["cast"],
         "单集与故事不符 " + eid,
     )
+    if "casting" in book:
+        from casting import check_cast
+
+        check_cast(book["casting"], data["cast"], eid)
     data["pitch"] = source["logline"]
     data["accent"] = data.get("accent", "#187362")
     data["fps"] = book["production"]["fps"]

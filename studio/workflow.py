@@ -391,7 +391,10 @@ def reviewed_versions(folder, path):
             c["id"],
             c,
             [i["item"] for i in data["images"] if i["item"].startswith(c["id"] + "-")]
-            + ([c["ref"]] if c.get("ref") in data.get("library", {}).get("assets", {}) else []),
+            + [
+                k for k, image in data.get("library", {}).get("assets", {}).items()
+                if k == c.get("ref") or (c.get("casting") and image["sourceItem"] in c["casting"]["studies"])
+            ],
         )
     for s in data["stories"]:
         studies = {t["study"]["item"] for t in s["shots"] if "study" in t}

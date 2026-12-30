@@ -21,7 +21,9 @@ def select(data, actor):
     ignored = set(data["project"].get("alternates", []))
     require(primary not in ignored, "不能用备查版作为定妆基准")
     studies = [primary] + [
-        k for k in images if k.startswith(actor + "-") and k != primary and k not in ignored
+        k
+        for k, i in images.items()
+        if i.get("sourceItem", k).startswith(actor + "-") and k != primary and k not in ignored
     ]
     performances = []
     shots = {t["id"]: (s, t) for s in data["stories"] for t in s["shots"]}
@@ -130,6 +132,16 @@ def render(spec, *, nested=False):
     def block(name, content):
         return f'<h2>{name}</h2><div class="grid">{content}</div>' if content else ""
 
+    if "casting" in a:
+        row = a["casting"]
+        headline = esc(a["category"] + " · " + row["sign"])
+        detail = "".join(
+            f"<p><b>{label}　</b>{esc(row[key])}</p>"
+            for label, key in (("选角", "why"), ("本领", "can"), ("边界", "limit"))
+        )
+    else:
+        headline = "「" + esc(a["quote"]) + "」"
+        detail = "<p><b>声音　</b>" + esc(a["voice"]) + "</p>"
     context = esc("　/　".join((spec["universe"], spec["branch"], ctx["style"], ctx["production"])))
     home = '<a href="../index.html">← 制作手册</a>' if nested else ""
     return f"""<!doctype html>
@@ -164,9 +176,9 @@ footer{{border-top:1px solid #b7c7ba;margin-top:32px;padding:18px 0}}
 <header>{home}<b>{context}</b><small>角色工作册　/　待人工审阅</small></header>
 <div class="lead"><div>{picture(lead, a["name"])}<small>{esc(lead)}　·　定妆参考　/　点图打开原件</small></div>
 <div><strong>{esc(a["id"])}　{esc(a["role"])}</strong>
-<h1>{esc(a["name"])}</h1><p class="quote">「{esc(a["quote"])}」</p>
+<h1>{esc(a["name"])}</h1><p class="quote">{headline}</p>
 <p>{esc(a["bio"])}</p><p><b>习惯　</b>{esc(a["habit"])}</p>
-<p><b>声音　</b>{esc(a["voice"])}</p><p><b>表演　</b>{esc(a["performance"])}</p>
+{detail}<p><b>表演　</b>{esc(a["performance"])}</p>
 <p><b>比例　</b>{esc(a["scale"])}</p></div></div>
 <div class="rules"><div><h3>识别特征</h3>{points("anchors")}</div><div><h3>允许变化</h3>{points("variables")}
 <p class="note">{esc(spec["assets"][lead].get("issue", ""))}</p></div></div>

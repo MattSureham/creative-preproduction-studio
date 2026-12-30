@@ -95,7 +95,7 @@ def build(folder, full=False, strict=False):
         require(clock_digest(run["clock"]) == run["clock_digest"], "时间表被更改")
     if "scope" in run and run.get("phase") != "PRODUCE":
         require(scope == run["scope"], "冻结范围变动")
-    cast = [mark(read(p)) for p in sorted((folder / "cast").glob("*.json"))]
+    cast = [read(p) for p in sorted((folder / "cast").glob("*.json"))]
     comic = run.get("mode") == "comic"
     stories_on_disk = sorted((folder / "stories").glob("*.json"))
     if comic:
@@ -109,6 +109,12 @@ def build(folder, full=False, strict=False):
         ]
     else:
         stories = [story_data(p) for p in stories_on_disk]
+    if comic and "casting" in book:
+        for c in cast:
+            c["casting"] = book["casting"][c["id"]]
+            c["category"] = c["casting"]["group"]
+    for c in cast:
+        mark(c)
     images = []
     from library import validate
 
