@@ -2798,7 +2798,7 @@ window.STUDIO.push({
     "chain": "卷尺探一下盘子，抬起来一滴酱，嘴还在等。尺带收进去了，酱擦过嘴。眼弧成了直线，脸上多出两撇翘胡子。",
     "risk": "第三格如果只看嘴会以为正要吸进去。看投影和拖尾，它已经飞得太高。",
     "keep": "第二格挑起钩子时，酱丝越拖越长，嘴却越缩越小。末格唯一垂下的那滴也没对准。",
-    "gap": "看得出弹回和飞溅的先后，观众未必看见刹车自己松开。胡子比钩上酱量厚，刻意把飞溅夸大。",
+    "gap": "看得出弹回和飞溅的先后，观众未必看见刹车自己松开。胡子比钩上酱量厚，刻意把飞溅夸大。 独立复述后为分镜另画回钩，不加到漫画或原四格试播。",
     "page": "小图上能看到酱丝。第三格大特写先拉住眼睛，右下的表情要稍后才看清，四格同看也合适。",
     "pace": "第 48、120、144 帧换格。第二格用三秒举高，第三格只空中停一秒。回切那张一点没动的圆嘴，多等一会儿。",
     "choice": "要让巧克力最后滴进嘴里吗？我把滴落点放在右边，保留第二次差一点。",
@@ -3047,7 +3047,7 @@ window.STUDIO.push({
       "gaze": "他还闭着眼，观众盯那滴酱的投影。",
       "vector": "钢钩向左下回弹，钢边上翘。酱朝左上甩出，略高过嘴。",
       "state": "金属片贴在黄壳上，酱滴后面还有一串小珠，带口右上沾一点。",
-      "bridge": "需要钩子临入槽时翘起和撞停的两姿。铆钉位置从带面到正面按 002 收回定妆切镜解决，制作实物要先定铆接位置。",
+      "bridge": "已另画回卷末段的翘钩。还需钢钩撞停的姿势。铆钉从带面到正面按 002 两种定妆切镜处理，装配前要统一铆接位置。",
       "beats": [
        {
         "camera": "A",
@@ -3094,6 +3094,13 @@ window.STUDIO.push({
         "cut": "接拍"
        }
       ],
+      "studies": [
+       {
+        "item": "T08-11",
+        "offset": 4,
+        "note": "簧把窄尺收短，只剩最后几格。钢钩一翘，最小的珠先走。下个镜头追大滴。"
+       }
+      ],
       "keyFrame": 138
      },
      "version": 1,
@@ -3114,7 +3121,7 @@ window.STUDIO.push({
       "item": "C06-03",
       "sha256": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881"
      },
-     "revision": "7804e3bab5e6acd76cc0fc0c98bea7ba997f404b47af0bea6d3fe58361ea8511"
+     "revision": "3f8451b0a39415a34073988f4a3a69197fe3d6f60da49125c93a9a17b17e14ea"
     },
     {
      "id": "C06-04",
@@ -3235,13 +3242,13 @@ window.STUDIO.push({
      "sources": [
       "932860330b27a65249f76ca58212cc0c48c542a1ec942fbb68d23c3f555a18d9",
       "6748573e9110b16eebd4e4d125f3c7a9f7409f9314a55fda996fb988f4a744a7",
-      "7804e3bab5e6acd76cc0fc0c98bea7ba997f404b47af0bea6d3fe58361ea8511",
+      "3f8451b0a39415a34073988f4a3a69197fe3d6f60da49125c93a9a17b17e14ea",
       "68e8a3dedb0ce52981b2b4cd32e0040254d7243baf0afb6060708c8ab2842125"
      ],
-     "revision": "e59677854e107fe1cb089108a11819daa976dae3fe4f5d0d9a86e6995a0de428"
+     "revision": "b6ffed4754b5eb69e34571a20ad8a1a8bb59231db613242852f1653055318573"
     }
    ],
-   "revision": "c34cd4e4294618ff3e6491c37f015d49cea8716fe6cc80fd6e6ad8207c3c60fb"
+   "revision": "4def4c6e0e8160d411f81b0e3226dcaccdc4b22691ec9f3afef91a9dd5b3b78a"
   }
  ],
  "images": [
@@ -4349,6 +4356,46 @@ window.STUDIO.push({
    "revision": "543af7ceaa4d8dc6474e597eec93aa9144dae4ebcf810750f39a38f033ba3626",
    "version": 1,
    "target": "C06-04"
+  },
+  {
+   "no": 29,
+   "item": "T08-11",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:33:55.684966Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Make a new, distinct IN-BETWEEN POSE of this original little tape measure actor in motion. Precisely the same wide shot as the first two pictures, same viewpoint, framing and relative positions of shell and small saucer, sunny countertop, same 3D animation materials. Keep his tiny eager OPEN O mouth and happy curved eyes from image 1. His spring is snapping the tape back with the chocolate.\nThe cream tape is already 80% RETRACTED: almost all inside the housing. A VERY SHORT, stubby length with only three black tick marks is still visible out of the bottom right port. That stub of tape is curled back UP in the air right beside the yellow face, like the very beginning of a tiny J, not going out sideways. The single riveted silver L-hook is now flipped upward and tilting back towards the mouth, very close to the port and still attached to it via the little stub. Catch the instant when the quick upward flick is starting to cast a dark brown glossy bead off that metal lip towards the upper left. The plump chocolate blob is STILL just in contact with the silver hook. A clear open empty expanse of counter between that hook and the faraway dish on the right. No trace of thread to the saucer. The chocolate in the saucer has settled to a flat swirl. Nothing has hit his face yet. Crisp freeze frame. No hands, no feet, no tongue, no nose, no eyeballs or pupils, no arrows or graphic marks.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C06-02-v01.png",
+    "originals/C06-01-v01.png",
+    "../002/originals/T08-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/T08-11-v01.png",
+   "sha256": "a2b5326870048dac9b3879318434040f487b5fca800455301d7c0292a6eae8b7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 1978825,
+   "returned_at": "2026-12-30T04:35:34.538366Z",
+   "verified_at": "2026-12-30T04:35:34.587043Z",
+   "title": "回钩 · 过渡姿势",
+   "observed": "短带弯向黄壳，铆钉翻起，酱的细尖已经向左飞。小碟还在原地，尺带并没有指向嘴。",
+   "issue": "只作分镜补姿。嘴比第二格往右一点，折角放大。接特写时追主滴，先飞的小点可作右颊残渍。",
+   "revision": "a2b5326870048dac9b3879318434040f487b5fca800455301d7c0292a6eae8b7",
+   "version": 1,
+   "target": "T08-11"
   }
  ],
  "clock": {
@@ -4356,7 +4403,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 28,
+ "requests": 29,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
