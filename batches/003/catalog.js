@@ -19,16 +19,19 @@ window.STUDIO.push({
     "G07"
    ],
    "stories": [
-    "C01"
+    "C01",
+    "C02"
    ],
    "worlds": [
     "SILL"
    ],
    "sets": [
-    "L01"
+    "L01",
+    "L02"
    ],
    "props": [
-    "V01"
+    "V01",
+    "V02"
    ]
   },
   "version": 1,
@@ -49,7 +52,8 @@ window.STUDIO.push({
    "C01-03"
   ],
   "featured": [
-   "C01"
+   "C01",
+   "C02"
   ]
  },
  "cast": [
@@ -913,6 +917,457 @@ window.STUDIO.push({
     }
    ],
    "revision": "2e39b6846af23e92f037387409ca1bdbc2a52d5f21500d7f85b2018fba24ba37"
+  },
+  {
+   "id": "C02",
+   "title": "严严实实",
+   "version": 1,
+   "sourceStory": "J02A",
+   "series": "FILM",
+   "cast": [
+    "F05"
+   ],
+   "settings": [
+    "L02"
+   ],
+   "props": [
+    "V02"
+   ],
+   "assumption": "这扇窗很薄。贴近玻璃的湿叶会透出紧靠它的尾光与水膜剪影。只在这一篇作夸张的透光处理。",
+   "direction": "从外向内看，位置不变。第一格给足光源与身体的连接，第二格只需看露在外面的尾巴。收掉最后一粒光，大轮廓随即冒出来。",
+   "highlight": "C02-01",
+   "seconds": 8,
+   "pair": {
+    "shots": [
+     3,
+     4
+    ],
+    "note": "对着主脉，找被叶沿切开的暖点。它从边缘缩进来，这下看见的反倒更多了。"
+   },
+   "cameras": {
+    "A": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。"
+   },
+   "pauseTest": {
+    "panel": 3,
+    "beat": 2,
+    "alternate": 36,
+    "result": "用同一组文件跑了两遍。第 3 格停 12 帧时第 120 帧显影，停 36 帧时第 144 帧才显影。长版让人盯住没动的雨滴。我选短版，末格留足时间看笑脸。",
+    "base": 12,
+    "delta": 24
+   },
+   "quality": "四幅图都保留了上扬的叶尖、左下的梗和两侧竖痕。鳍从展开到藏起只有一对，橙泡始终一个。末格按皮影处理，叶脉仍压在笑口和鳍前面。",
+   "reading": {
+    "versions": [
+     "C02-01",
+     "C02-02",
+     "C02-03",
+     "C02-04"
+    ],
+    "chain": "小水鳐往叶子后钻。先露半边脸和尾巴，接着连最后一点光都缩进去，整个笑脸反而被照了出来。",
+    "risk": "第 2 格头尾同在右边，像要掉头游回。下一格不让她游出来，只收掉那一小截光。",
+    "keep": "末格还在闭眼咧嘴，尾巴卷了一小圈。把这两处都留在叶面里面。",
+    "gap": "能看到探头和藏严。眼睛是弧线，没法证明她特意看了尾泡。叶面透出整张笑脸属于本集夸张。",
+    "page": "末格是暖色重心，整页会先瞥见一块亮。保留叶边的暗红。先看静帧试读更有悬念，第二遍整页看叶尖没动。",
+    "pace": "第三格留一秒，末格留三秒。暖点刚收走就让视线顺着光找回笑口。",
+    "choice": "让剪影保留这张笑脸，还是只留轮廓，让观众自己补表情？我选笑脸。",
+    "blind": [
+     {
+      "versions": [
+       "C02-01",
+       "C02-02",
+       "C02-03",
+       "C02-04"
+      ],
+      "text": "小飞鱼笑眯眯地钻到红叶背后，先露着半张脸和尾巴，再缩到只剩一点尾灯。等它终于把尾灯也藏好，整片叶子却亮了，连它偷乐的表情都看得一清二楚。最好笑的是越藏越显眼，它还觉得自己藏得挺好。第二格最容易误读，脑袋和尾巴都从同一侧伸出来，我以为它已经掉头要游回来。最想保留第四格那个舒展着双鳍、尾巴打弯、闭眼咧嘴笑的剪影。"
+     }
+    ]
+   },
+   "pitch": "一整片深红叶贴在湿窗上。呵气钻到叶后，只剩细尾和一颗橙泡露在外面。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C02-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C02-01",
+     "cast": [
+      "F05"
+     ],
+     "set": "L02",
+     "props": [
+      "V02"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "一张合适的藏身处",
+     "composition": "主脉斜分左半画，双翼展开，鼻尖在中线。橙泡压在最右边。",
+     "scale": "全景",
+     "angle": "窗外平视",
+     "move": "锁定",
+     "action": "前缘贴近叶片，细丝在后面兜一个小弯。",
+     "expression": "嘴角翘起，粉颊带光",
+     "emotion": "顽皮",
+     "sound": "小雨",
+     "match": "竖直雨滴，单叶不转",
+     "entry": "水翼从右滑进来",
+     "exit": "鼻尖朝着右侧叶缘",
+     "motion": {
+      "offset": 34,
+      "gaze": "鼻尖对着红色边缘，观众顺尾巴向右找到唯一的橙光。",
+      "vector": "鳍根向左压，尾泡还拖在右端。",
+      "state": "玻璃上的红叶不动，泡在叶外，周围的水滴只有冷亮边。",
+      "bridge": "补上下鳍错时合拢、圆脸刚被叶沿切过的姿势。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 16,
+        "stage": "起势",
+        "action": "水翼展开，垂直雨痕交代窗面。",
+        "sound": "细雨",
+        "startFrame": 0,
+        "endFrameExclusive": 16,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 19,
+        "stage": "预备",
+        "action": "鼻尖滑向叶边，尾泡轻弹，落后半个身长。",
+        "sound": "薄水膜轻颤",
+        "startFrame": 16,
+        "endFrameExclusive": 35,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 13,
+        "stage": "发力",
+        "action": "鳍根先折，鳍尖后跟，前缘钻到叶后。",
+        "sound": "短擦声",
+        "startFrame": 35,
+        "endFrameExclusive": 48,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 34
+     },
+     "version": 1,
+     "story": "C02",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C02-01",
+      "sha256": "d859fa8abf9a50fe7462421951281afe0f9f135ccf08740e8ef1d597232cbcbe"
+     },
+     "revision": "1fb5237c9e4129e3fe2c7366066524e14e9ff597f3ddf1b74416bef4c425e7a6"
+    },
+    {
+     "id": "C02-02",
+     "cast": [
+      "F05"
+     ],
+     "set": "L02",
+     "props": [
+      "V02"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "藏住翅膀，探出一点脸",
+     "composition": "从叶边露出一点脸，末端暖点仍悬在外面",
+     "scale": "全景",
+     "angle": "正对窗面",
+     "move": "锁定",
+     "action": "只有一只弧眼、一块粉颊和一段带暖点的尾巴还在叶外。",
+     "expression": "脸侧着，嘴藏在叶后",
+     "emotion": "悄悄探头",
+     "sound": "细水声",
+     "match": "叶片不挪，泡和尾丝连着",
+     "entry": "鳍尖折进去",
+     "exit": "头也缩回去",
+     "motion": {
+      "offset": 28,
+      "gaze": "半边蓝脸和橙点上下对读。眼仍是弧线，看不见瞳孔。",
+      "vector": "头向右折返，尾丝留在右下。",
+      "state": "头和尾从同一边缘上下两处露出。",
+      "bridge": "补绕回时外侧鳍包住内鳍的侧姿。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 15,
+        "stage": "转向",
+        "action": "头部在叶后兜回，躯干收成弧，尾根被牵到下方。",
+        "sound": "小水响",
+        "startFrame": 48,
+        "endFrameExclusive": 63,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 22,
+        "stage": "探看",
+        "action": "一边脸慢慢擦出叶沿。别带出鳍。",
+        "sound": "雨声稍近",
+        "startFrame": 63,
+        "endFrameExclusive": 85,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 11,
+        "stage": "收回",
+        "action": "先撤眼睛再带走脸颊，光点留在原处。",
+        "sound": "静",
+        "startFrame": 85,
+        "endFrameExclusive": 96,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 76
+     },
+     "version": 1,
+     "story": "C02",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C02-02",
+      "sha256": "59656fdf1bdefd7d6ba35a4e015a5909f44c8adca7cf3aacaa33518a8f7de345"
+     },
+     "revision": "d5c65367fe956eb318b2f4c35ab58b57cc194872442256b26bebcb7371cf09a2"
+    },
+    {
+     "id": "C02-03",
+     "cast": [
+      "F05"
+     ],
+     "set": "L02",
+     "props": [
+      "V02"
+     ],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "还差一点",
+     "composition": "左下深红叶缘只露半粒橙光，旁边已有小块透亮",
+     "scale": "全景",
+     "angle": "正对窗面",
+     "move": "锁定",
+     "action": "最后一截细丝进去了，泡被叶缘截掉一半。",
+     "expression": "整张脸都藏严了",
+     "emotion": "屏息",
+     "sound": "静",
+     "match": "泡不离尾，叶边挡住身体",
+     "entry": "细尾收弯",
+     "exit": "暖点刚没入",
+     "motion": {
+      "offset": 15,
+      "gaze": "跟住那颗橙点，直到它也只剩一半。",
+      "vector": "沿叶缘向左收，光点在脉后扩开。",
+      "state": "外侧一半是硬亮边，里侧是一小团橙色晕光。",
+      "bridge": "补光点全进、影子还没成形的暗格。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 8,
+        "stage": "牵动",
+        "action": "把水尾拉直，再往叶下拖。",
+        "sound": "水线轻弹",
+        "startFrame": 96,
+        "endFrameExclusive": 104,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "停顿",
+        "action": "在叶沿扣住半颗光，叶内稍稍发亮。",
+        "sound": "静",
+        "startFrame": 104,
+        "endFrameExclusive": 116,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 4,
+        "stage": "接触",
+        "action": "球心刚过叶缘，最后一丝外光没入。",
+        "sound": "静",
+        "startFrame": 116,
+        "endFrameExclusive": 120,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 111
+     },
+     "version": 1,
+     "story": "C02",
+     "number": 3,
+     "start": 4,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C02-03",
+      "sha256": "16feb0282eb15f99e58d3c37df3f01c0205f63bff3c6607f238947d08ee4ba14"
+     },
+     "revision": "348c712f5bced9bf2a71d854f18699050741c15f4b5eff30c2e1de2cb4033348"
+    },
+    {
+     "id": "C02-04",
+     "cast": [
+      "F05"
+     ],
+     "set": "L02",
+     "props": [
+      "V02"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "全藏进去了",
+     "composition": "叶脉下整个水鳐轮廓亮出来，右半幅空给雨点",
+     "scale": "全景",
+     "angle": "正对窗面",
+     "move": "锁定",
+     "action": "尾巴弯回，橙点在叶内。叶片隔着身子透亮，连笑都照了出来。",
+     "expression": "闭眼弧留在光里",
+     "emotion": "安心",
+     "sound": "雨滴落下",
+     "match": "叶脉仍清晰，叶片尺寸不变",
+     "entry": "一点橙扩过主脉",
+     "exit": "影子坐稳，尾尖再亮一拍",
+     "motion": {
+      "offset": 40,
+      "gaze": "先沿亮点向左找回两翼，再看见脸还在笑。",
+      "vector": "橙点回钩，亮面向左沿叶脉铺开。",
+      "state": "贴窗的叶和露珠盖在剪影上，光源只有尾端一粒。",
+      "bridge": "补背光先显尾弧、再显鼻尖，最后浮出眼线的三层曝光。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "透光",
+        "action": "尾端盘起，光沿叶肉传开，先显一根曲线。",
+        "sound": "静",
+        "startFrame": 120,
+        "endFrameExclusive": 132,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 20,
+        "stage": "显影",
+        "action": "两翼的尖头接上圆脸，笑口最后冒出来。",
+        "sound": "一滴水",
+        "startFrame": 132,
+        "endFrameExclusive": 152,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 40,
+        "stage": "收势",
+        "action": "尾巴不出叶边，得意地多藏一会儿。",
+        "sound": "小雨恢复",
+        "startFrame": 152,
+        "endFrameExclusive": 192,
+        "lens": "垂直窗面，一镜到底。左下的叶柄和右上叶尖都不出框。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 160
+     },
+     "version": 1,
+     "story": "C02",
+     "number": 4,
+     "start": 5,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C02-04",
+      "sha256": "6da29a917a00734665b51c218aab8d787aff5b1305cfab9b8333b324432278ec"
+     },
+     "revision": "1a688c70b4b0eec9f0b1daf791fe845463ca36336d11f4d1464860ceb93689e6"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C02-P01",
+     "version": 1,
+     "episode": "C02",
+     "number": 1,
+     "panels": [
+      "C02-01",
+      "C02-02",
+      "C02-03",
+      "C02-04"
+     ],
+     "sources": [
+      "1fb5237c9e4129e3fe2c7366066524e14e9ff597f3ddf1b74416bef4c425e7a6",
+      "d5c65367fe956eb318b2f4c35ab58b57cc194872442256b26bebcb7371cf09a2",
+      "348c712f5bced9bf2a71d854f18699050741c15f4b5eff30c2e1de2cb4033348",
+      "1a688c70b4b0eec9f0b1daf791fe845463ca36336d11f4d1464860ceb93689e6"
+     ],
+     "revision": "99737779a3b6b0f45266deca6ba91aaf90465928082f9c41788d609d8871eea7"
+    }
+   ],
+   "revision": "1a73856dc732048efae308d03e3ddb5059d6624ab40aac3dd4627a965086d765"
   }
  ],
  "images": [
@@ -1152,6 +1607,162 @@ window.STUDIO.push({
    "revision": "03dc0f28033b50caabbe5c271b857bc9a060777128bc9c5ef31b48b10c6cae48",
    "version": 2,
    "target": "C01-01"
+  },
+  {
+   "no": 7,
+   "item": "C02-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T03:54:00.810207Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "An original high-end 3D cartoon macro still. A quiet, mischievous, exquisitely simple nocturne. The camera is square-on to a vertical rain-spattered window at deep blue hour. TWO shapes read instantly: on the left, one large rich dark burgundy-red oval autumn leaf pressed flat against the NEAR side of the window, and on the right the tiny happy translucent water manta from the reference gliding LEFT right toward that leaf on the far side of the glass. A fine clear gap between the manta's round nose and the leaf's right edge. Show both in full. Leaf is much taller than the manta; one ordinary broad nearly ROUND crabapple leaf blade occupying the left 53 percent of the square, from about y=16% to y=81%, pointed tip upper right, short thin stem down left. Dark wine red velvet with a visible central vein, natural fine veins, a few glistening drops in focus. No glow inside the leaf yet. Give it an unforgettable silhouette. \nFaithfully preserve the little manta's charm from image one: a pearly clear WATER-BLUE round leading edge with two swept tapered translucent water wings, smiling delighted closed dark arc eyes, blush pink cheek spots, a tiny laughing mouth, just one continuous long wispy water tail curling to the right, ending in a single small transparent bead lit from WITHIN by a VERY BRIGHT glowing ORANGE dot. Make its spherical tail light unmissable against deep cool blue, casting a small warm reflection on adjacent raindrops. Delicate glints along fins, wingtips about 33% of frame height apart, manta incl tail occupies right 41% of frame width. Do not add fins, arms, gills or legs. Very deep, softly defocused midnight teal garden beyond glass, no other leaves or visible warm lights. A few vertical rain runnels. Cinematic soft rim, tactile 3D render like the reference, beautifully readable, all key silhouettes on the plane of the glass.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C02-01-v01.png",
+   "sha256": "d859fa8abf9a50fe7462421951281afe0f9f135ccf08740e8ef1d597232cbcbe",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2452159,
+   "returned_at": "2026-12-30T03:54:51.076438Z",
+   "verified_at": "2026-12-30T03:54:51.123595Z",
+   "title": "只差一道细缝",
+   "observed": "鼻尖离叶边只有一线蓝。双翼相连，右边细尾的橙珠是全画唯一暖光。主脉从左下到右上，叶柄端吊着一滴水。",
+   "issue": "右下鳍外轮廓有一条像小翅的高光，放大看仍是同一片膜。尾端贴近画边，后续不再朝右甩。",
+   "revision": "d859fa8abf9a50fe7462421951281afe0f9f135ccf08740e8ef1d597232cbcbe",
+   "version": 1,
+   "target": "C02-01"
+  },
+  {
+   "no": 8,
+   "item": "C02-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T03:55:16.424604Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Next still of hide and seek. LOCKED camera. Edit image 1, faithfully preserve the same red leaf on the left, exact position, size and shape, same blue glass, stem, leaf veins and glistening water droplets. Change ONLY the pose and position of the tiny translucent water manta. It has dived behind the opaque red leaf and is sneaking a peek BACK OUT around the leaf's right edge to inspect its OWN bright tail. The leaf is in front of it. Almost all its body and both wings are completely OCCLUDED by the leaf.\nShow two SMALL things just poking out from behind the RIGHT edge of the leaf: (1) in the upper half near y=34% the little blue round front of the character's face poking sideways out from behind the edge. Tilt the little face distinctly DOWNWARDS, trying to sneak a look, one tiny dark arc eye squinting, browless, blushed cheek and a tiny round O mouth of surprise. It looks down at (2) a slim little gently curling transparent WATER TAIL poking out from the same right leaf edge further down at y=59%, leading to the character's one warm glowing orange pearl tip. Tail sticks out to the right roughly one fifth of picture width. NO additional body is visible. Wide expanse of empty navy rain glass on right where character used to be. Keep facial features and bead scale identical to image 1. Image 2 is just an identification study of the same actor. Make this read as a sly peek around a screen. Exquisite 3D animated film materials, gentle comedy. No hands or legs, no new characters. No interior light or outline inside the leaf yet.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C02-01-v01.png",
+    "../002/originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C02-02-v01.png",
+   "sha256": "59656fdf1bdefd7d6ba35a4e015a5909f44c8adca7cf3aacaa33518a8f7de345",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2293643,
+   "returned_at": "2026-12-30T03:55:49.800200Z",
+   "verified_at": "2026-12-30T03:55:49.849038Z",
+   "title": "还在外头",
+   "observed": "向右折回的侧脸只露一只弧眼和一枚粉颊，下面那条尾弧仍露出整颗橙泡。叶尖与右边长雨痕没有跳。",
+   "issue": "嘴和另只眼藏在叶后，看不清她是否已经发现问题。画里能读的是探头，不把检查写成定论。",
+   "revision": "59656fdf1bdefd7d6ba35a4e015a5909f44c8adca7cf3aacaa33518a8f7de345",
+   "version": 1,
+   "target": "C02-02"
+  },
+  {
+   "no": 9,
+   "item": "C02-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T03:56:07.064999Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "One new moment in a silent hide-and-seek gag, on the same night glass. Work from the FIRST picture. Camera locked, preserve composition, scale, droplets, leaf veins, point, stem, dark burgundy leaf on left, blue night, dark teal garden and all landmarks exactly. The little face and ALL of its blue body and tail filament have now tucked in completely BEHIND the leaf. The orange tail bead is the very LAST thing slipping in. Only a partial glowing orange pearl is visible, peeking out from just behind the curved LOWER RIGHT edge of this red leaf (around x=46%, y=57% of frame). Its left half is hidden directly behind the leaf, only the right half still showing against the blue. The same small round vivid orange tail-tip like in image 1, no bigger. Crucial new light cue: a localized little halo of warm orange now shines THROUGH the red leaf nearby, just a small thumbprint of light behind the red veins exactly where the bead is passing under. Keep most of the leaf unlit and rich dark wine red. Leave all the rest of the glass to the right completely empty except for the original cool blue raindrops. No trace of a face or blue fish or water wing or tail elsewhere. Reference 2 for that bead only. Beautiful real-dimensional macro cinema, delicate wet edges, stylized CGI animation render. No added elements.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C02-02-v01.png",
+    "../002/originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C02-03-v01.png",
+   "sha256": "16feb0282eb15f99e58d3c37df3f01c0205f63bff3c6607f238947d08ee4ba14",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2211591,
+   "returned_at": "2026-12-30T03:57:06.446385Z",
+   "verified_at": "2026-12-30T03:57:06.493478Z",
+   "title": "收走最后半颗",
+   "observed": "脸和尾丝都看不见了。右下叶缘咬住半颗橙泡，暖光已经隔着几条叶脉透出来。叶片和雨痕仍对齐。",
+   "issue": "橙色反光容易被看成第二颗。看高光边界，只有叶外半圆有水泡的硬边，叶内只是晕光。",
+   "revision": "16feb0282eb15f99e58d3c37df3f01c0205f63bff3c6607f238947d08ee4ba14",
+   "version": 1,
+   "target": "C02-03"
+  },
+  {
+   "no": 10,
+   "item": "C02-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T03:57:23.496069Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Payoff still of a wordless visual gag, hidden in plain sight. Use the FIRST image as an exact LOCKED layout: do not change camera, deep rainy blue glass on right, same red leaf on left, same angle, size, shape, sharp leaf veins, raindrops and stem. The tiny happy water manta from image 2 is now COMPLETELY BEHIND the leaf including its glowing orange tail tip. Absolutely empty blue rain glass on the entire right half, nothing protruding.\nThe joke MUST READ CLEARLY within the one red leaf. The orange glow from its tucked-in tail backlights the thin leaf from BEHIND like a shadow puppet screen, hilariously revealing the dark translucent warm red silhouette of the whole curled-up manta through the leaf! Within the central area of the wine-red leaf create a localized round orange glow softly illuminating its veins from behind. Seen through that warm leaf tissue, a very recognizable maroon shadow with the exact silhouette of the water manta from image 2, nose pointing left, two beautiful swept pointed manta wings, chubby round leading edge, tiny happy arc eyes, pleased little smile, ONE single fine tail curling around toward the lower right WITHIN the leaf ending in the single little glowing amber round light source. This should be like a living shadow, no blue inside, not a pattern: red leaf surface and veins and dewdrops remain perfectly visible IN FRONT of the entire translucent shadow. Size of actor like image 2. Both wings and its face should be absolutely legible, comic secret smile, no other limbs. Do NOT light the entire leaf white or yellow. Keep dark red margins and everything else cool. Image 3 gives only the little character's silhouette. Subtle luscious stylized animation film CGI, macro translucency. Same framing as the FIRST image.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C02-03-v01.png",
+    "originals/C02-01-v01.png",
+    "../002/originals/F05-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C02-04-v01.png",
+   "sha256": "6da29a917a00734665b51c218aab8d787aff5b1305cfab9b8333b324432278ec",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2305325,
+   "returned_at": "2026-12-30T03:58:17.710624Z",
+   "verified_at": "2026-12-30T03:58:17.756721Z",
+   "title": "叶子里藏着谁",
+   "observed": "左下叶柄不动。鳍、弧眼、笑口和一根弯尾都在叶脉后，暖点也在里面。叶面雨滴保持冷的高光，右半边只剩夜色。",
+   "issue": "影子比实际透光更工整，面部尤像剪纸。保留这层皮影的夸张，不能据此设定她真的变成叶纹。",
+   "revision": "6da29a917a00734665b51c218aab8d787aff5b1305cfab9b8333b324432278ec",
+   "version": 1,
+   "target": "C02-04"
   }
  ],
  "clock": {
@@ -1159,7 +1770,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 6,
+ "requests": 10,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -1238,6 +1849,17 @@ window.STUDIO.push({
      "C01-04"
     ],
     "revision": "f16c4d3716b3897c5ff08282ff9ff8f1385070e11fff5c476a3c3ea076fe0f70"
+   },
+   {
+    "id": "L02",
+    "version": 1,
+    "name": "入夜的窗玻璃",
+    "description": "竖直的湿窗，远处一片深青。镜头在室外，叶贴在近面，水鳐游在背面。",
+    "guides": [
+     "C02-01",
+     "C02-04"
+    ],
+    "revision": "a650a0cf101e6315955e9281ffb717e1a451c578d4c4ac0b52473cf32209f415"
    }
   ],
   "props": [
@@ -1252,6 +1874,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "50c19d95145584f872f48a775d0c28d2161d5ca9bec8dd9072ce23662ded7714"
+   },
+   {
+    "id": "V02",
+    "version": 1,
+    "name": "海棠叶",
+    "description": "一片饱满卵圆的酒红叶片，短茎斜指左下，脉络与叶尖水滴作为对位点。没有脸和意志，遇到紧贴的强光会透亮。",
+    "guides": [
+     "C02-01",
+     "C02-04"
+    ],
+    "passive": true,
+    "revision": "98a1ac64e16f8b5e564fd7415de40e98ae9d169a50fff3200b992f1f6f51da4f"
    }
   ],
   "facts": [],
@@ -1614,6 +2248,18 @@ window.STUDIO.push({
      "panel": "C01-03",
      "label": "笑先到，珠后走",
      "direction": "下柄一分开，眼睛也合上。给珠子留下近侧出口，直到最后一格都别松眉。"
+    }
+   ],
+   "F05": [
+    {
+     "panel": "C02-02",
+     "label": "露馅",
+     "direction": "露出的脸只要一边，尾光却要一整颗。头的方向可以变，尾巴迟半拍。"
+    },
+    {
+     "panel": "C02-04",
+     "label": "全藏好",
+     "direction": "收进最后一点光以后，别动叶子。观众认回微笑的时间要比认回鳍尖长。"
     }
    ]
   }

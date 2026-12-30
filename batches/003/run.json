@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 6,
+  "count": 10,
   "attempts": [
     {
       "no": 1,
@@ -210,6 +210,138 @@
       "bytes": 1916826,
       "returned_at": "2026-12-30T03:48:54.866338Z",
       "verified_at": "2026-12-30T03:48:54.910804Z"
+    },
+    {
+      "no": 7,
+      "item": "C02-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:54:00.810207Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "An original high-end 3D cartoon macro still. A quiet, mischievous, exquisitely simple nocturne. The camera is square-on to a vertical rain-spattered window at deep blue hour. TWO shapes read instantly: on the left, one large rich dark burgundy-red oval autumn leaf pressed flat against the NEAR side of the window, and on the right the tiny happy translucent water manta from the reference gliding LEFT right toward that leaf on the far side of the glass. A fine clear gap between the manta's round nose and the leaf's right edge. Show both in full. Leaf is much taller than the manta; one ordinary broad nearly ROUND crabapple leaf blade occupying the left 53 percent of the square, from about y=16% to y=81%, pointed tip upper right, short thin stem down left. Dark wine red velvet with a visible central vein, natural fine veins, a few glistening drops in focus. No glow inside the leaf yet. Give it an unforgettable silhouette. \nFaithfully preserve the little manta's charm from image one: a pearly clear WATER-BLUE round leading edge with two swept tapered translucent water wings, smiling delighted closed dark arc eyes, blush pink cheek spots, a tiny laughing mouth, just one continuous long wispy water tail curling to the right, ending in a single small transparent bead lit from WITHIN by a VERY BRIGHT glowing ORANGE dot. Make its spherical tail light unmissable against deep cool blue, casting a small warm reflection on adjacent raindrops. Delicate glints along fins, wingtips about 33% of frame height apart, manta incl tail occupies right 41% of frame width. Do not add fins, arms, gills or legs. Very deep, softly defocused midnight teal garden beyond glass, no other leaves or visible warm lights. A few vertical rain runnels. Cinematic soft rim, tactile 3D render like the reference, beautifully readable, all key silhouettes on the plane of the glass.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-01-v01.png",
+      "sha256": "d859fa8abf9a50fe7462421951281afe0f9f135ccf08740e8ef1d597232cbcbe",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2452159,
+      "returned_at": "2026-12-30T03:54:51.076438Z",
+      "verified_at": "2026-12-30T03:54:51.123595Z"
+    },
+    {
+      "no": 8,
+      "item": "C02-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:55:16.424604Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Next still of hide and seek. LOCKED camera. Edit image 1, faithfully preserve the same red leaf on the left, exact position, size and shape, same blue glass, stem, leaf veins and glistening water droplets. Change ONLY the pose and position of the tiny translucent water manta. It has dived behind the opaque red leaf and is sneaking a peek BACK OUT around the leaf's right edge to inspect its OWN bright tail. The leaf is in front of it. Almost all its body and both wings are completely OCCLUDED by the leaf.\nShow two SMALL things just poking out from behind the RIGHT edge of the leaf: (1) in the upper half near y=34% the little blue round front of the character's face poking sideways out from behind the edge. Tilt the little face distinctly DOWNWARDS, trying to sneak a look, one tiny dark arc eye squinting, browless, blushed cheek and a tiny round O mouth of surprise. It looks down at (2) a slim little gently curling transparent WATER TAIL poking out from the same right leaf edge further down at y=59%, leading to the character's one warm glowing orange pearl tip. Tail sticks out to the right roughly one fifth of picture width. NO additional body is visible. Wide expanse of empty navy rain glass on right where character used to be. Keep facial features and bead scale identical to image 1. Image 2 is just an identification study of the same actor. Make this read as a sly peek around a screen. Exquisite 3D animated film materials, gentle comedy. No hands or legs, no new characters. No interior light or outline inside the leaf yet.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C02-01-v01.png",
+        "../002/originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-02-v01.png",
+      "sha256": "59656fdf1bdefd7d6ba35a4e015a5909f44c8adca7cf3aacaa33518a8f7de345",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2293643,
+      "returned_at": "2026-12-30T03:55:49.800200Z",
+      "verified_at": "2026-12-30T03:55:49.849038Z"
+    },
+    {
+      "no": 9,
+      "item": "C02-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:56:07.064999Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "One new moment in a silent hide-and-seek gag, on the same night glass. Work from the FIRST picture. Camera locked, preserve composition, scale, droplets, leaf veins, point, stem, dark burgundy leaf on left, blue night, dark teal garden and all landmarks exactly. The little face and ALL of its blue body and tail filament have now tucked in completely BEHIND the leaf. The orange tail bead is the very LAST thing slipping in. Only a partial glowing orange pearl is visible, peeking out from just behind the curved LOWER RIGHT edge of this red leaf (around x=46%, y=57% of frame). Its left half is hidden directly behind the leaf, only the right half still showing against the blue. The same small round vivid orange tail-tip like in image 1, no bigger. Crucial new light cue: a localized little halo of warm orange now shines THROUGH the red leaf nearby, just a small thumbprint of light behind the red veins exactly where the bead is passing under. Keep most of the leaf unlit and rich dark wine red. Leave all the rest of the glass to the right completely empty except for the original cool blue raindrops. No trace of a face or blue fish or water wing or tail elsewhere. Reference 2 for that bead only. Beautiful real-dimensional macro cinema, delicate wet edges, stylized CGI animation render. No added elements.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C02-02-v01.png",
+        "../002/originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-03-v01.png",
+      "sha256": "16feb0282eb15f99e58d3c37df3f01c0205f63bff3c6607f238947d08ee4ba14",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2211591,
+      "returned_at": "2026-12-30T03:57:06.446385Z",
+      "verified_at": "2026-12-30T03:57:06.493478Z"
+    },
+    {
+      "no": 10,
+      "item": "C02-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:57:23.496069Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Payoff still of a wordless visual gag, hidden in plain sight. Use the FIRST image as an exact LOCKED layout: do not change camera, deep rainy blue glass on right, same red leaf on left, same angle, size, shape, sharp leaf veins, raindrops and stem. The tiny happy water manta from image 2 is now COMPLETELY BEHIND the leaf including its glowing orange tail tip. Absolutely empty blue rain glass on the entire right half, nothing protruding.\nThe joke MUST READ CLEARLY within the one red leaf. The orange glow from its tucked-in tail backlights the thin leaf from BEHIND like a shadow puppet screen, hilariously revealing the dark translucent warm red silhouette of the whole curled-up manta through the leaf! Within the central area of the wine-red leaf create a localized round orange glow softly illuminating its veins from behind. Seen through that warm leaf tissue, a very recognizable maroon shadow with the exact silhouette of the water manta from image 2, nose pointing left, two beautiful swept pointed manta wings, chubby round leading edge, tiny happy arc eyes, pleased little smile, ONE single fine tail curling around toward the lower right WITHIN the leaf ending in the single little glowing amber round light source. This should be like a living shadow, no blue inside, not a pattern: red leaf surface and veins and dewdrops remain perfectly visible IN FRONT of the entire translucent shadow. Size of actor like image 2. Both wings and its face should be absolutely legible, comic secret smile, no other limbs. Do NOT light the entire leaf white or yellow. Keep dark red margins and everything else cool. Image 3 gives only the little character's silhouette. Subtle luscious stylized animation film CGI, macro translucency. Same framing as the FIRST image.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C02-03-v01.png",
+        "originals/C02-01-v01.png",
+        "../002/originals/F05-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C02-04-v01.png",
+      "sha256": "6da29a917a00734665b51c218aab8d787aff5b1305cfab9b8333b324432278ec",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2305325,
+      "returned_at": "2026-12-30T03:58:17.710624Z",
+      "verified_at": "2026-12-30T03:58:17.756721Z"
     }
   ],
   "completed": [
@@ -218,7 +350,11 @@
     "C01-03",
     "C01-04",
     "C01-03_r2",
-    "C01-01_r2"
+    "C01-01_r2",
+    "C02-01",
+    "C02-02",
+    "C02-03",
+    "C02-04"
   ],
   "plan": {
     "C01-01": {
@@ -313,6 +449,66 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C02-01": {
+      "refs": [
+        "ref0010"
+      ],
+      "input_sha256": "f9091bbdc584d124f25fe1ad8f24840759b874292d065c5ece1f1870aadde2cd",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C02-02": {
+      "refs": [
+        "C02-01",
+        "ref0010"
+      ],
+      "input_sha256": "69159169b31e89e2178039b6a0cdf6e8e2029bd3b0d4562861862a167e92fc67",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C02-03": {
+      "refs": [
+        "C02-02",
+        "ref0010"
+      ],
+      "input_sha256": "9ef7d6e334b018557871c0fe0e51f46bd23bc7b60543458725cb1bb334cf0f69",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C02-04": {
+      "refs": [
+        "C02-03",
+        "C02-01",
+        "ref0010"
+      ],
+      "input_sha256": "ef1c7d4c03db8587bbc8f553ef62a288fdd80de21cde5f001e88b748863ec895",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -328,16 +524,19 @@
       "G07"
     ],
     "stories": [
-      "C01"
+      "C01",
+      "C02"
     ],
     "worlds": [
       "SILL"
     ],
     "sets": [
-      "L01"
+      "L01",
+      "L02"
     ],
     "props": [
-      "V01"
+      "V01",
+      "V02"
     ]
   },
   "mode": "comic",
@@ -357,7 +556,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T03:53:08.365553Z",
+  "last_check": "2026-12-30T03:59:46.712282Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
