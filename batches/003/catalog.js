@@ -23,7 +23,8 @@ window.STUDIO.push({
     "C02",
     "C03",
     "C04",
-    "C05"
+    "C05",
+    "C06"
    ],
    "worlds": [
     "SILL"
@@ -33,14 +34,16 @@ window.STUDIO.push({
     "L02",
     "L03",
     "L04",
-    "L05"
+    "L05",
+    "L06"
    ],
    "props": [
     "V01",
     "V02",
     "V03",
     "V04",
-    "V05"
+    "V05",
+    "V06"
    ]
   },
   "version": 1,
@@ -2753,6 +2756,492 @@ window.STUDIO.push({
     }
    ],
    "revision": "2e0848063215ab868f814cc6c7efbed1092052cb394909cf0f5e3b57dfb6a573"
+  },
+  {
+   "id": "C06",
+   "title": "尝一点",
+   "version": 1,
+   "sourceStory": "J06A",
+   "series": "SPRING",
+   "cast": [
+    "T08"
+   ],
+   "settings": [
+    "L06"
+   ],
+   "props": [
+    "V06"
+   ],
+   "assumption": "锁扣压住尺带，钩子能上下晃很小的距离。响簧一放，钢钩回撤，黏在钢边的一点酱因急停继续往前飞。",
+   "direction": "挂了一丁点，就只许他张一丁点嘴。壳底要稳。钩子撞回出带口那一瞬，嘴与出带口之间留一截空，让那滴酱自己跑完。",
+   "highlight": "C06-02",
+   "seconds": 9,
+   "pair": {
+    "shots": [
+     2,
+     4
+    ],
+    "note": "看清两次的小圆嘴。酱往下滴的位置刚好还在它的右边。"
+   },
+   "cameras": {
+    "A": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+    "B": "同侧正对黄脸的大特写。带口在右下，嘴在左下，沿两点之间的斜线跟那滴酱。"
+   },
+   "quality": "前两格和回切的碟、壳、光带稳定。中间一格的投影交代液滴还在空中，末格的酱滴则贴在黄脸上。弧眼能压平，未加手脚。",
+   "reading": {
+    "versions": [
+     "C06-01",
+     "C06-02",
+     "C06-03",
+     "C06-04"
+    ],
+    "chain": "卷尺探一下盘子，抬起来一滴酱，嘴还在等。尺带收进去了，酱擦过嘴。眼弧成了直线，脸上多出两撇翘胡子。",
+    "risk": "第三格如果只看嘴会以为正要吸进去。看投影和拖尾，它已经飞得太高。",
+    "keep": "第二格挑起钩子时，酱丝越拖越长，嘴却越缩越小。末格唯一垂下的那滴也没对准。",
+    "gap": "看得出弹回和飞溅的先后，观众未必看见刹车自己松开。胡子比钩上酱量厚，刻意把飞溅夸大。",
+    "page": "小图上能看到酱丝。第三格大特写先拉住眼睛，右下的表情要稍后才看清，四格同看也合适。",
+    "pace": "第 48、120、144 帧换格。第二格用三秒举高，第三格只空中停一秒。回切那张一点没动的圆嘴，多等一会儿。",
+    "choice": "要让巧克力最后滴进嘴里吗？我把滴落点放在右边，保留第二次差一点。",
+    "blind": [
+     {
+      "versions": [
+       "C06-01",
+       "C06-02",
+       "C06-03",
+       "C06-04"
+      ],
+      "text": "小卷尺馋得伸出尺钩蘸巧克力酱，挑起老长一根丝，噌地收回去想吃，结果酱飞过了嘴，糊成一撇翘胡子。第三格最容易误读，特写里尺带已经收没了，我第一眼以为它正把巧克力吸进嘴里。最好笑的是它还噘着小圆嘴等吃，眼睛却已经僵成了两条横线，胡子上还挂着一滴酱。最想保留第二格高高扬起尺钩、闭眼噘嘴等着尝的姿势。"
+     }
+    ]
+   },
+   "pitch": "尺半伸出一长段干净的尺带，钩尖上挑起一点深色巧克力酱。酱丝还细细地连着小碟。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C06-02",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C06-01",
+     "cast": [
+      "T08"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "刚够得着",
+     "composition": "尺半在左，尺钩向右下探到盘子上方，左偏的小嘴已经张开",
+     "scale": "全景",
+     "angle": "正面稍偏侧俯视",
+     "move": "固定",
+     "action": "尺半伸长米白色尺带，折角钩悬在酱面上。",
+     "expression": "弧眼挑起，嘴角上提",
+     "emotion": "馋",
+     "sound": "尺带抽出时的细响",
+     "match": "亮釉盘在右边，尺带从右下口出来",
+     "entry": "钢钩在盘边",
+     "exit": "钩尖向下碰酱",
+     "motion": {
+      "offset": 35,
+      "gaze": "眼弧往上拱，嘴对着钩尖笑。",
+      "vector": "尺从左下伸向右边，贴碟内缘后降一点。",
+      "state": "碟中酱面带尖，钢钩和台面都干净。",
+      "bridge": "补钩尖下摆接触、酱尖被压平和铆钉上的亮点一沉。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "起势",
+        "action": "壳底受力，抬起眼弧，嘴角扯向左。",
+        "sound": "静",
+        "startFrame": 0,
+        "endFrameExclusive": 14,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 22,
+        "stage": "伸出",
+        "action": "窄尺拱起一条桥，钩尖瞄准盘中央。",
+        "sound": "细滑声",
+        "startFrame": 14,
+        "endFrameExclusive": 36,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 8,
+        "stage": "悬住",
+        "action": "留一点空，眼弧不动。",
+        "sound": "静",
+        "startFrame": 36,
+        "endFrameExclusive": 44,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 4,
+        "stage": "接触",
+        "action": "往下点到酱尖，钩背仍露在外面。",
+        "sound": "细小的啵声",
+        "startFrame": 44,
+        "endFrameExclusive": 48,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 35
+     },
+     "version": 1,
+     "story": "C06",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C06-01",
+      "sha256": "8173f6dd66e7a28938586054efcc47359fd973f639fdc72f02945c41a937b1f1"
+     },
+     "revision": "932860330b27a65249f76ca58212cc0c48c542a1ec942fbb68d23c3f555a18d9"
+    },
+    {
+     "id": "C06-02",
+     "cast": [
+      "T08"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "小心挑起",
+     "composition": "尺带向上拱，亮棕色细丝上下连住钢钩和酱面",
+     "scale": "全景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "钩子往上，巧克力成了一道细线。尺半还等着它断。",
+     "expression": "眼弧弯，一只小圆嘴",
+     "emotion": "等不及",
+     "sound": "细黏声",
+     "match": "一颗铆钉，钢钩弯端朝下",
+     "entry": "挂一滴巧克力",
+     "exit": "细丝拉到最细，嘴仍收得很小",
+     "motion": {
+      "offset": 46,
+      "gaze": "两道弧眼挤紧。用圆嘴的大小量那滴酱。",
+      "vector": "尺背向上弓。钩子竖直抬，重力向下。",
+      "state": "挂在钢边的一点巧克力牵出黏丝，盘子没有动。",
+      "bridge": "补一张酱丝中段先收细、断口向上下两头各缩回去的姿势。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "取样",
+        "action": "钩尖沉到一半。嘴角一缩，只留一个很小的洞。",
+        "sound": "黏响",
+        "startFrame": 48,
+        "endFrameExclusive": 62,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 23,
+        "stage": "发力",
+        "action": "钢钩上挑，酱面被拖起，细丝越拉越长。",
+        "sound": "尺簧受力",
+        "startFrame": 62,
+        "endFrameExclusive": 85,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 28,
+        "stage": "停顿",
+        "action": "刹车扣住，就等细丝断。",
+        "sound": "静",
+        "startFrame": 85,
+        "endFrameExclusive": 113,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 7,
+        "stage": "脱开",
+        "action": "下半截摔回盘中，刹车松。",
+        "sound": "一声轻扣",
+        "startFrame": 113,
+        "endFrameExclusive": 120,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 94
+     },
+     "version": 1,
+     "story": "C06",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C06-02",
+      "sha256": "89bac8079a0db1df282dc5dc26a9f1f68bb34d089e6641172f0db89736ae08d7"
+     },
+     "revision": "6748573e9110b16eebd4e4d125f3c7a9f7409f9314a55fda996fb988f4a744a7"
+    },
+    {
+     "id": "C06-03",
+     "cast": [
+      "T08"
+     ],
+     "set": "L06",
+     "props": [],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "抢跑",
+     "composition": "钢钩收紧在壳上，酱滴向侧上方飞，与张开的嘴之间还有一点距离",
+     "scale": "大特写",
+     "angle": "同侧正面",
+     "move": "切入",
+     "action": "刹车松开，钢钩急停。钩上的巧克力独自飞过最后一段。",
+     "expression": "弧眼还带笑，小嘴圆张",
+     "emotion": "急切",
+     "sound": "锁片轻响接钢钩撞壳",
+     "match": "钢钩只有一枚铆钉，出带口上沿有一点酱，液滴阴影落在下面",
+     "entry": "一滴酱带在钩上",
+     "exit": "飞向嘴的上方",
+     "motion": {
+      "offset": 18,
+      "gaze": "他还闭着眼，观众盯那滴酱的投影。",
+      "vector": "钢钩向左下回弹，钢边上翘。酱朝左上甩出，略高过嘴。",
+      "state": "金属片贴在黄壳上，酱滴后面还有一串小珠，带口右上沾一点。",
+      "bridge": "需要钩子临入槽时翘起和撞停的两姿。铆钉位置从带面到正面按 002 收回定妆切镜解决，制作实物要先定铆接位置。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 6,
+        "stage": "回卷",
+        "action": "尺背先扁，钢钩猛冲向带口。",
+        "sound": "回弹短响",
+        "startFrame": 120,
+        "endFrameExclusive": 126,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 5,
+        "stage": "急停",
+        "action": "钢钩磕在带口上，酱被翘边掀走。",
+        "sound": "金属脆响",
+        "startFrame": 126,
+        "endFrameExclusive": 131,
+        "lens": "同侧正对黄脸的大特写。带口在右下，嘴在左下，沿两点之间的斜线跟那滴酱。",
+        "cut": "切入"
+       },
+       {
+        "camera": "B",
+        "frames": 10,
+        "stage": "惯性",
+        "action": "放慢半拍，小珠的影子一路追着大滴跑。",
+        "sound": "静",
+        "startFrame": 131,
+        "endFrameExclusive": 141,
+        "lens": "同侧正对黄脸的大特写。带口在右下，嘴在左下，沿两点之间的斜线跟那滴酱。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 3,
+        "stage": "命中",
+        "action": "贴上嘴上方，先扁成一条短线。",
+        "sound": "很小的湿响",
+        "startFrame": 141,
+        "endFrameExclusive": 144,
+        "lens": "同侧正对黄脸的大特写。带口在右下，嘴在左下，沿两点之间的斜线跟那滴酱。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 138
+     },
+     "version": 1,
+     "story": "C06",
+     "number": 3,
+     "start": 5,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C06-03",
+      "sha256": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881"
+     },
+     "revision": "7804e3bab5e6acd76cc0fc0c98bea7ba997f404b47af0bea6d3fe58361ea8511"
+    },
+    {
+     "id": "C06-04",
+     "cast": [
+      "T08"
+     ],
+     "set": "L06",
+     "props": [
+      "V06"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "胡子",
+     "composition": "回原全景，干净的嘴上面横着两道飞翘的深棕色酱痕",
+     "scale": "全景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "钢钩贴紧出带口。两撇巧克力胡子尖向上，右边却有一滴往下坠。",
+     "expression": "眼弧压成两条平线，小嘴仍张着",
+     "emotion": "没尝着",
+     "sound": "轻微的湿响后静",
+     "match": "盘子原地，酱留在脸上",
+     "entry": "落点在上唇外",
+     "exit": "弧眼缓缓压低",
+     "motion": {
+      "offset": 51,
+      "gaze": "嘴还张着。两道弧眼摊平，视线就落在没对准的那一滴上。",
+      "vector": "酱左右分开，尖端上挑，右下方一滴慢慢坠住。",
+      "state": "碟中已无尖，带口余渍不动，胡子比真实量厚一些。",
+      "bridge": "补酱摊开时的薄边和弧眼压扁一半的中间表情。别让酱真掉进嘴里。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 9,
+        "stage": "摊开",
+        "action": "两头一翘，嘴的位置不许动。",
+        "sound": "静",
+        "startFrame": 144,
+        "endFrameExclusive": 153,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "切入"
+       },
+       {
+        "camera": "A",
+        "frames": 15,
+        "stage": "反应",
+        "action": "笑眼由弯变平。",
+        "sound": "静",
+        "startFrame": 153,
+        "endFrameExclusive": 168,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 20,
+        "stage": "余势",
+        "action": "一滴酱垂下去，离小嘴还差半个嘴宽。",
+        "sound": "静",
+        "startFrame": 168,
+        "endFrameExclusive": 188,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 28,
+        "stage": "收势",
+        "action": "钩不出，酱不掉，嘴也不合。",
+        "sound": "静",
+        "startFrame": 188,
+        "endFrameExclusive": 216,
+        "lens": "固定在左前方稍俯，砖缝、碟底、壳底不动。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 195
+     },
+     "version": 1,
+     "story": "C06",
+     "number": 4,
+     "start": 6,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C06-04",
+      "sha256": "543af7ceaa4d8dc6474e597eec93aa9144dae4ebcf810750f39a38f033ba3626"
+     },
+     "revision": "68e8a3dedb0ce52981b2b4cd32e0040254d7243baf0afb6060708c8ab2842125"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C06-P01",
+     "version": 1,
+     "episode": "C06",
+     "number": 1,
+     "panels": [
+      "C06-01",
+      "C06-02",
+      "C06-03",
+      "C06-04"
+     ],
+     "sources": [
+      "932860330b27a65249f76ca58212cc0c48c542a1ec942fbb68d23c3f555a18d9",
+      "6748573e9110b16eebd4e4d125f3c7a9f7409f9314a55fda996fb988f4a744a7",
+      "7804e3bab5e6acd76cc0fc0c98bea7ba997f404b47af0bea6d3fe58361ea8511",
+      "68e8a3dedb0ce52981b2b4cd32e0040254d7243baf0afb6060708c8ab2842125"
+     ],
+     "revision": "e59677854e107fe1cb089108a11819daa976dae3fe4f5d0d9a86e6995a0de428"
+    }
+   ],
+   "revision": "c34cd4e4294618ff3e6491c37f015d49cea8716fe6cc80fd6e6ad8207c3c60fb"
   }
  ],
  "images": [
@@ -3703,6 +4192,163 @@ window.STUDIO.push({
    "revision": "2b10c23f0668cfc51e42a3c45849e578c1ad6e38d67f20df12946d72b9e9b8d7",
    "version": 1,
    "target": "C05-04"
+  },
+  {
+   "no": 25,
+   "item": "C06-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:24:57.151774Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "A still from a tactile stylized 3D character short. The EXACT small animated tape measure from the supplied models, isolated with a tiny dish of thick melted chocolate. Camera very close to a pale speckled apricot stone countertop, seeing down slightly, three-quarter from his left so we see almost all of his face. Frame his entire upright body on the left (about 59 percent of image height) with breathing room. Soft distant mint backsplash, low angled slice of afternoon sunlight across the stone, shallow focus, no other clutter.\nThe gag starts with an extremely careful attempt to have just a taste. His only appendage, the cream measuring strip with fine black ticks only, comes exclusively out of a rectangular hole at the bottom RIGHT of his yellow face as in first reference. It extends purposefully to the right in a low convex arch, so its single silvery riveted L-hook pointing DOWN hovers just above the chocolate without touching it yet. Clear tiny air gap between hook and sauce. On the lower right is ONE little low turquoise blue porcelain saucer about 3/4 the width of the tape measure with a gleaming dark brown swirl of melted chocolate. Everything spotless. His two glossy raised navy arcs curve with anticipation, mouth offset to left open in a hungry, endearing, delighted smile. Keep exact ribbed navy top brake, navy rubber casing, golden ochre rounded face. Absolutely no arms or legs, no eyes other than two navy curves, no nose, no tongue, no digits. Crisp cinematic feature animation, rich subtle textures and bounce light. Make the spatial relationship instantly legible.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/T08-03-v01.png",
+    "../002/originals/T08-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C06-01-v01.png",
+   "sha256": "8173f6dd66e7a28938586054efcc47359fd973f639fdc72f02945c41a937b1f1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2102911,
+   "returned_at": "2026-12-30T04:27:41.979178Z",
+   "verified_at": "2026-12-30T04:27:42.023192Z",
+   "title": "一钩之遥",
+   "observed": "刻线只有一排，钩尖正悬在酱尖上，两者中间有一小道亮缝。弧眼和偏左的笑嘴没有和出带口混在一起。",
+   "issue": "小碟比设想的再小一些。钩子投下的影子靠近盘缘，适合后面作为原位参照。",
+   "revision": "8173f6dd66e7a28938586054efcc47359fd973f639fdc72f02945c41a937b1f1",
+   "version": 1,
+   "target": "C06-01"
+  },
+  {
+   "no": 26,
+   "item": "C06-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:28:01.091831Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Next moment in this tactile stylized 3D short. Maintain EXACT composition of image 1: locked camera, same countertop, light, tile joints, turquoise saucer, same size and position of the tape measure. Change the acting. He has just dipped the very tip of his L-shaped metal hook into the melted chocolate and now LIFTED it high over the dish. The ivory tape still comes from the same lower right hole, arches higher this time. It bears one riveted downturned hook. The hook tip is now at mid-face height with a SMALL glossy blob of rich dark brown sauce clinging to its end. A long gravity-stretched, extremely slender but clear continuous strand of chocolate connects that blob to the center of the sauce below. This one strand against a clean bright patch of stone is the focus. Do not lift the dish. His face is still clean. His off-center mouth pinches into a tiny expectant dark round O far left of the tape port. Both raised navy eye arcs are tightly curved up with anticipation. Match scuffs, rounded proportions, ribbed brake and tactile soft-rubber side from first reference. Only two curves for eyes, no added parts, no limbs, no nose, no pupils, no tongue. Numbers nowhere. High-end animation cinematography, crisp focus.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C06-01-v01.png",
+    "../002/originals/T08-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C06-02-v01.png",
+   "sha256": "89bac8079a0db1df282dc5dc26a9f1f68bb34d089e6641172f0db89736ae08d7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2071296,
+   "returned_at": "2026-12-30T04:30:38.597426Z",
+   "verified_at": "2026-12-30T04:30:38.642239Z",
+   "title": "拖得比想吃的还长",
+   "observed": "小嘴收成圆孔，钩尖上的酱连到小碟。壳边、日光和小碟与上格接近重合，刻度没有数字。",
+   "issue": "细丝在缩略图上会小于一个像素，需实看排版。",
+   "revision": "89bac8079a0db1df282dc5dc26a9f1f68bb34d089e6641172f0db89736ae08d7",
+   "version": 1,
+   "target": "C06-02"
+  },
+  {
+   "no": 27,
+   "item": "C06-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:31:13.009230Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "An extreme-action instant, new close-up in the same tactile animated film. Follow the exact kitchen, light, orientation (see the LEFT navy flank) and character of image 1. CUT IN until the yellow face fills the frame, see all of both navy eye arcs, mouth and lower right exit port, with a sliver of pale apricot counter, dish entirely out of this shot. The tape has just snapped ALL THE WAY IN! Only a single small silver rectangular end stop at the bottom RIGHT of his yellow face remains, seated flush as in the second model picture. NO visible tape. Steel is at rest.\nBut in foreground the chocolate is still flying. Freeze a very distinct, three-dimensional glossy dark chocolate droplet, suspended IN THE AIR just off his still-clean face, already a little higher than the mouth off to its right. Its fat rounded leading head is going toward the UPPER LEFT; a tapering diagonal comet tail of syrup with 2 diminishing satellite beads trails back toward the metal stop at LOWER RIGHT. Tiny chocolate residue on the metal lip. Strong highlights and a distinct cast shadow on the yellow face to give the flying chocolate depth. Keep a clear yellow gap from his mouth. This is chocolate in flight, not a face marking. His left-offset dark little mouth is open, round in eager anticipation. Squeeze both raised arc eyes in happy effort. Single pair of navy curved shapes, no pupils, no brows, no nose, no cheeks, no limbs. Vivid macro lens freeze, high-end 3D feature animation, same light direction.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C06-02-v01.png",
+    "../002/originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C06-03-v01.png",
+   "sha256": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2348207,
+   "returned_at": "2026-12-30T04:31:46.273720Z",
+   "verified_at": "2026-12-30T04:31:46.317083Z",
+   "title": "先飞过嘴",
+   "observed": "一条棕色细尾巴连回钢钩的右上角，大滴酱已经高过嘴。酱下有清晰投影，能够区分浮空和沾上。",
+   "issue": "画得比上一格的挂量稍多。钢边上铆钉的朝向按定妆收回版处理，动态里要解决翻转。",
+   "revision": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881",
+   "version": 1,
+   "target": "C06-03"
+  },
+  {
+   "no": 28,
+   "item": "C06-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:32:00.238746Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "PUNCHLINE: after an airborne drop of melted chocolate landed a little too high, our little tape measure has acquired an accidental comically distinguished chocolate moustache. In the exact wider establishing shot of the FIRST reference, REPLACE the happy eyes by a pair of quite straight short dark navy dashes for eyes. DEADPAN, affronted, no smile, freeze the tiny O mouth where it was left of center. Right above that mouth is one mustache-like horizontal SPLAT of shiny runny brown chocolate. Its middle has two plump pools, its ends taper and flick upward in outward curls a little like a fancy handlebar moustache. Wobbly, wet, slightly asymmetrical, one sagging drip, 2 or 3 tiny chocolate flecks nearby. Actual sauce with liquid specular highlights, no hair. Small clear gap above mouth. His mouth has missed all of it. Eyes still clearly separate above the splat. No nose, no pupils, no limbs.\nCrucially the measuring tape has fully REWOUND: use the silver rectangular stopper with center rivet flush in its little recess on the lower RIGHT exactly as in images 2-3, with a tiny chocolate smudge on the upper right corner of the metal where the drop started. NO extended tape or flying drops or threads anymore. The little turquoise dish still full of chocolate, bare counter clearly visible between dish and face. Match first reference camera and counter edges, dish and body size and placement, kitchen tile joints, warm afternoon sun, exact navy case and brake. Polished tactile stylized animated film, stillness.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C06-02-v01.png",
+    "originals/C06-03-v01.png",
+    "../002/originals/T08-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C06-04-v01.png",
+   "sha256": "543af7ceaa4d8dc6474e597eec93aa9144dae4ebcf810750f39a38f033ba3626",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2020714,
+   "returned_at": "2026-12-30T04:32:28.792514Z",
+   "verified_at": "2026-12-30T04:32:28.837236Z",
+   "title": "胡子还在往下滴",
+   "observed": "双眼由弧变平。小圆嘴还在原地，巧克力停在嘴上方，钢边那一小抹也还在。盘心的尖塌了。",
+   "issue": "胡子比真实一滴酱能摊出的厚，故意对称。要让滴向右侧的那一点保留液体感。",
+   "revision": "543af7ceaa4d8dc6474e597eec93aa9144dae4ebcf810750f39a38f033ba3626",
+   "version": 1,
+   "target": "C06-04"
   }
  ],
  "clock": {
@@ -3710,7 +4356,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 24,
+ "requests": 28,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -3833,6 +4479,17 @@ window.STUDIO.push({
      "C05-04"
     ],
     "revision": "828fe04b87cc2e9cb403dfa5b0dd8813fe92b734cadaac7b8282e3298356146a"
+   },
+   {
+    "id": "L06",
+    "version": 1,
+    "name": "点心台",
+    "description": "浅杏色人造石小台，后景是模糊的薄荷绿挡板和落在石面的窄窄日光。相机贴近台面能看到盘内。",
+    "guides": [
+     "C06-01",
+     "C06-04"
+    ],
+    "revision": "6cca2cd6b17bf6b1a0b10342e42e8b5bc3eb6d58c92bcc13bbe2c2e3aff13acf"
    }
   ],
   "props": [
@@ -3895,6 +4552,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "5e973cc9238065e605abc36b6b9e87e3af66c54ec4a21643561c6c89abaea0c3"
+   },
+   {
+    "id": "V06",
+    "version": 1,
+    "name": "一碟巧克力酱",
+    "description": "湖蓝瓷小浅碟中有厚稠的深褐巧克力酱，表面轻轻旋出一圈亮纹。钢钩抬起时酱能拖出细丝。",
+    "guides": [
+     "C06-01",
+     "C06-04"
+    ],
+    "passive": true,
+    "revision": "deed62bb9bb379dda43d321e8d5a880bc1a6a699dea28501338d6756a7ca7979"
    }
   ],
   "facts": [],
@@ -4310,6 +4979,23 @@ window.STUDIO.push({
      "panel": "C05-04",
      "label": "还在瞟",
      "direction": "身体先回位，眼皮压低，瞳仁别顺着双脚回正。"
+    }
+   ],
+   "T08": [
+    {
+     "panel": "C06-02",
+     "label": "一小口",
+     "direction": "钩子提到眼睛高。动尺、收嘴，不动盒子。"
+    },
+    {
+     "panel": "C06-03",
+     "label": "刹车刹不住酱",
+     "direction": "钢片停住，飞着的酱有自己的影子。"
+    },
+    {
+     "panel": "C06-04",
+     "label": "体面地空等",
+     "direction": "眼睛摊成直线，嘴还在等。胡子上留一个垂下的尖。"
     }
    ]
   }

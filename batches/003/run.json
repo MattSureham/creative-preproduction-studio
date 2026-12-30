@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 24,
+  "count": 28,
   "attempts": [
     {
       "no": 1,
@@ -813,6 +813,139 @@
       "bytes": 2750585,
       "returned_at": "2026-12-30T04:20:41.155680Z",
       "verified_at": "2026-12-30T04:20:41.199277Z"
+    },
+    {
+      "no": 25,
+      "item": "C06-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:24:57.151774Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "A still from a tactile stylized 3D character short. The EXACT small animated tape measure from the supplied models, isolated with a tiny dish of thick melted chocolate. Camera very close to a pale speckled apricot stone countertop, seeing down slightly, three-quarter from his left so we see almost all of his face. Frame his entire upright body on the left (about 59 percent of image height) with breathing room. Soft distant mint backsplash, low angled slice of afternoon sunlight across the stone, shallow focus, no other clutter.\nThe gag starts with an extremely careful attempt to have just a taste. His only appendage, the cream measuring strip with fine black ticks only, comes exclusively out of a rectangular hole at the bottom RIGHT of his yellow face as in first reference. It extends purposefully to the right in a low convex arch, so its single silvery riveted L-hook pointing DOWN hovers just above the chocolate without touching it yet. Clear tiny air gap between hook and sauce. On the lower right is ONE little low turquoise blue porcelain saucer about 3/4 the width of the tape measure with a gleaming dark brown swirl of melted chocolate. Everything spotless. His two glossy raised navy arcs curve with anticipation, mouth offset to left open in a hungry, endearing, delighted smile. Keep exact ribbed navy top brake, navy rubber casing, golden ochre rounded face. Absolutely no arms or legs, no eyes other than two navy curves, no nose, no tongue, no digits. Crisp cinematic feature animation, rich subtle textures and bounce light. Make the spatial relationship instantly legible.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/T08-03-v01.png",
+        "../002/originals/T08-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C06-01-v01.png",
+      "sha256": "8173f6dd66e7a28938586054efcc47359fd973f639fdc72f02945c41a937b1f1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2102911,
+      "returned_at": "2026-12-30T04:27:41.979178Z",
+      "verified_at": "2026-12-30T04:27:42.023192Z"
+    },
+    {
+      "no": 26,
+      "item": "C06-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:28:01.091831Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Next moment in this tactile stylized 3D short. Maintain EXACT composition of image 1: locked camera, same countertop, light, tile joints, turquoise saucer, same size and position of the tape measure. Change the acting. He has just dipped the very tip of his L-shaped metal hook into the melted chocolate and now LIFTED it high over the dish. The ivory tape still comes from the same lower right hole, arches higher this time. It bears one riveted downturned hook. The hook tip is now at mid-face height with a SMALL glossy blob of rich dark brown sauce clinging to its end. A long gravity-stretched, extremely slender but clear continuous strand of chocolate connects that blob to the center of the sauce below. This one strand against a clean bright patch of stone is the focus. Do not lift the dish. His face is still clean. His off-center mouth pinches into a tiny expectant dark round O far left of the tape port. Both raised navy eye arcs are tightly curved up with anticipation. Match scuffs, rounded proportions, ribbed brake and tactile soft-rubber side from first reference. Only two curves for eyes, no added parts, no limbs, no nose, no pupils, no tongue. Numbers nowhere. High-end animation cinematography, crisp focus.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C06-01-v01.png",
+        "../002/originals/T08-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C06-02-v01.png",
+      "sha256": "89bac8079a0db1df282dc5dc26a9f1f68bb34d089e6641172f0db89736ae08d7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2071296,
+      "returned_at": "2026-12-30T04:30:38.597426Z",
+      "verified_at": "2026-12-30T04:30:38.642239Z"
+    },
+    {
+      "no": 27,
+      "item": "C06-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:31:13.009230Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "An extreme-action instant, new close-up in the same tactile animated film. Follow the exact kitchen, light, orientation (see the LEFT navy flank) and character of image 1. CUT IN until the yellow face fills the frame, see all of both navy eye arcs, mouth and lower right exit port, with a sliver of pale apricot counter, dish entirely out of this shot. The tape has just snapped ALL THE WAY IN! Only a single small silver rectangular end stop at the bottom RIGHT of his yellow face remains, seated flush as in the second model picture. NO visible tape. Steel is at rest.\nBut in foreground the chocolate is still flying. Freeze a very distinct, three-dimensional glossy dark chocolate droplet, suspended IN THE AIR just off his still-clean face, already a little higher than the mouth off to its right. Its fat rounded leading head is going toward the UPPER LEFT; a tapering diagonal comet tail of syrup with 2 diminishing satellite beads trails back toward the metal stop at LOWER RIGHT. Tiny chocolate residue on the metal lip. Strong highlights and a distinct cast shadow on the yellow face to give the flying chocolate depth. Keep a clear yellow gap from his mouth. This is chocolate in flight, not a face marking. His left-offset dark little mouth is open, round in eager anticipation. Squeeze both raised arc eyes in happy effort. Single pair of navy curved shapes, no pupils, no brows, no nose, no cheeks, no limbs. Vivid macro lens freeze, high-end 3D feature animation, same light direction.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C06-02-v01.png",
+        "../002/originals/T08-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C06-03-v01.png",
+      "sha256": "fc55ee45fa091bc19627959fb65961b801ae61894bdb0f066a03bd064ce18881",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2348207,
+      "returned_at": "2026-12-30T04:31:46.273720Z",
+      "verified_at": "2026-12-30T04:31:46.317083Z"
+    },
+    {
+      "no": 28,
+      "item": "C06-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:32:00.238746Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "PUNCHLINE: after an airborne drop of melted chocolate landed a little too high, our little tape measure has acquired an accidental comically distinguished chocolate moustache. In the exact wider establishing shot of the FIRST reference, REPLACE the happy eyes by a pair of quite straight short dark navy dashes for eyes. DEADPAN, affronted, no smile, freeze the tiny O mouth where it was left of center. Right above that mouth is one mustache-like horizontal SPLAT of shiny runny brown chocolate. Its middle has two plump pools, its ends taper and flick upward in outward curls a little like a fancy handlebar moustache. Wobbly, wet, slightly asymmetrical, one sagging drip, 2 or 3 tiny chocolate flecks nearby. Actual sauce with liquid specular highlights, no hair. Small clear gap above mouth. His mouth has missed all of it. Eyes still clearly separate above the splat. No nose, no pupils, no limbs.\nCrucially the measuring tape has fully REWOUND: use the silver rectangular stopper with center rivet flush in its little recess on the lower RIGHT exactly as in images 2-3, with a tiny chocolate smudge on the upper right corner of the metal where the drop started. NO extended tape or flying drops or threads anymore. The little turquoise dish still full of chocolate, bare counter clearly visible between dish and face. Match first reference camera and counter edges, dish and body size and placement, kitchen tile joints, warm afternoon sun, exact navy case and brake. Polished tactile stylized animated film, stillness.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C06-02-v01.png",
+        "originals/C06-03-v01.png",
+        "../002/originals/T08-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C06-04-v01.png",
+      "sha256": "543af7ceaa4d8dc6474e597eec93aa9144dae4ebcf810750f39a38f033ba3626",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2020714,
+      "returned_at": "2026-12-30T04:32:28.792514Z",
+      "verified_at": "2026-12-30T04:32:28.837236Z"
     }
   ],
   "completed": [
@@ -839,7 +972,11 @@
     "C05-01",
     "C05-02",
     "C05-03",
-    "C05-04"
+    "C05-04",
+    "C06-01",
+    "C06-02",
+    "C06-03",
+    "C06-04"
   ],
   "plan": {
     "C01-01": {
@@ -1213,6 +1350,67 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C06-01": {
+      "refs": [
+        "ref0101",
+        "ref0013"
+      ],
+      "input_sha256": "1264e8ca50f9485bf437bb0e1be6490c74b749a53b6cda4e1757e5a494ae43d0",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C06-02": {
+      "refs": [
+        "C06-01",
+        "ref0101"
+      ],
+      "input_sha256": "21814379d72567d74f4fc6b19f7a711770eb29bea606cb3d9790285bc13e6b53",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C06-03": {
+      "refs": [
+        "C06-02",
+        "ref0051"
+      ],
+      "input_sha256": "e8fe8a397f23316261e63c21acfa41882557544b1b384b298cf739961c647f23",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C06-04": {
+      "refs": [
+        "C06-02",
+        "C06-03",
+        "ref0051"
+      ],
+      "input_sha256": "b2bbd5be540ec573dabd28b993a8c542e237ec706080e5c06db0685a8c3c6a11",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -1232,7 +1430,8 @@
       "C02",
       "C03",
       "C04",
-      "C05"
+      "C05",
+      "C06"
     ],
     "worlds": [
       "SILL"
@@ -1242,14 +1441,16 @@
       "L02",
       "L03",
       "L04",
-      "L05"
+      "L05",
+      "L06"
     ],
     "props": [
       "V01",
       "V02",
       "V03",
       "V04",
-      "V05"
+      "V05",
+      "V06"
     ]
   },
   "mode": "comic",
@@ -1269,7 +1470,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T04:24:25.531371Z",
+  "last_check": "2026-12-30T04:33:43.000380Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
