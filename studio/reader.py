@@ -56,6 +56,26 @@ footer {display:flex; justify-content:space-between; gap:8px; margin-top:18px; f
 """
 
 
+SILENT_STYLE = """
+#clean:checked~:is(header,main) .reveal {display:none}
+#clean:checked~header ol {grid-template-columns:repeat(auto-fit,minmax(68px,1fr))}
+#clean:checked~header ol a {display:block;border-bottom:1px solid #c3c7bb;padding:5px 0}
+#clean:checked~main h2 {margin:.25em 0 .75em}
+#clean:checked~main section {border-top:0;padding-top:0}
+#clean:checked~main figcaption {display:none}
+footer {flex-wrap:wrap}
+footer a {text-decoration:underline;text-underline-offset:4px}
+@media screen and (min-width:780px){
+ #clean:checked~main section {width:min(100%,max(470px,100dvh - 168px));margin-inline:auto}
+}
+@media print{
+ #clean:checked~main h2 {display:none}
+ #clean:checked~main section {height:260mm;display:grid;align-content:center}
+ #clean:checked~main .grid {width:100%;gap:3mm}
+}
+"""
+
+
 def reader(data):
     b = data["book"]
     batch = data["batch"]
@@ -67,6 +87,10 @@ def reader(data):
     choices = data["project"]["display"]
     home = "../../index.html#/" + batch + "/"
     title = esc(universe["name"])
+    silent = "casting" in b
+    hide = "隐藏篇名和动作说明" if silent else "隐藏台词"
+    checked = " checked" if silent else ""
+    summary = "从左上向右读，点画格看独立原图。" if silent else universe["tagline"]
     toc = []
     sections = []
     for ep in data["stories"]:
@@ -74,7 +98,10 @@ def reader(data):
         eid = ep["id"]
         if not all(choices.get(t["id"], t["id"]) in lookup for t in shots):
             continue
-        toc.append(f'<li><a href="#{eid}-P01"><b>{eid}</b>{esc(ep["title"])}</a></li>')
+        name = esc(ep["title"])
+        if silent:
+            name = f'<span class="reveal">{name}</span>'
+        toc.append(f'<li><a href="#{eid}-P01"><b>{eid}</b>{name}</a></li>')
         for pg in ep["pages"]:
             which = pg["number"]
             total = len(pg["panels"])
@@ -90,24 +117,31 @@ def reader(data):
                     label = f"<b>{esc(speaker)}</b>" if who != previous else ""
                     words += f"<p>{label}{esc(line['text'])}</p>"
                     previous = who
+                alt = esc(t["action"])
+                if silent:
+                    words = alt
+                    alt = f'{eid} 第 {t["number"]} 格，打开原图'
                 cells.append(
                     f'<figure data-panel="{t["id"]}"><a href="{esc(x["file"])}" target="_blank" rel="noopener">'
-                    f'<img src="{esc(x["file"])}" width="{x["width"]}" height="{x["height"]}" alt="{esc(t["action"])}">'
+                    f'<img src="{esc(x["file"])}" width="{x["width"]}" height="{x["height"]}" alt="{alt}">'
                     f"</a><figcaption>{words}</figcaption></figure>"
                 )
+            group = f'<span>{esc(series[ep["series"]])}</span>'
+            if silent:
+                group = f'<a href="{home}clean/{eid}/{which}">无字整页与静音试读 ↗</a>'
             sections.append(
-                f'<section id="{pg["id"]}"><h2>{esc(ep["title"])}'
+                f'<section id="{pg["id"]}"><h2>{name}'
                 f"<small>{eid}　·　{which} / {len(ep['pages'])}{size}</small></h2>"
                 f'<div class="grid">{"".join(cells)}</div>'
-                f'<footer><a href="#start">↑ 目录</a><span>{esc(series[ep["series"]])}</span>'
+                f'<footer><a href="#start">↑ 目录</a>{group}'
                 f'<a href="{home}story/{eid}/{which}">审阅与分镜 ↗</a></footer></section>'
             )
     return f"""<!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · 连续阅读本</title><style>{STYLE}</style></head>
-<body id="start"><input type="checkbox" id="clean" aria-label="隐藏台词">
-<aside><a href="{home}story">← 审阅室</a><a href="#start">目录</a><label for="clean">隐藏台词</label><button onclick="window.print()">打印全卷</button></aside>
-<header><h1>{title}</h1><p>{esc(universe["tagline"])}</p>
+<title>{title} · 连续阅读本</title><style>{STYLE}{SILENT_STYLE if silent else ""}</style></head>
+<body id="start"><input type="checkbox" id="clean" aria-label="{hide}"{checked}>
+<aside><a href="{home}story">← 审阅室</a><a href="#start">目录</a><label for="clean">{hide}</label><button onclick="window.print()">打印全卷</button></aside>
+<header><h1>{title}</h1><p>{esc(summary)}</p>
 <small>{esc(universe["branchName"])} · 候选集　/　{len(toc)} 篇　/　{len(sections)} 页</small>
 <ol>{"".join(toc)}</ol></header>
 <main>{"".join(sections)}</main></body></html>

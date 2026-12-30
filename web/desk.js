@@ -65,6 +65,7 @@
   function loadSet(d) {
     data = d;
     document.body.classList.toggle('comicMode', !!d.book);
+    document.body.classList.toggle('silentDesk', !!d.book?.casting);
     statusNames[1] = d.book ? '批准' : '保留';
     statusNames[2] = d.book ? '拒绝' : '退回';
     types = d.book ? {
@@ -212,7 +213,14 @@
     return `<div class="switches">${arr.map(o=>anchor(kind+'/'+o.id,esc(o.name||o.title),o.id===id?'chosen':'')).join('')}</div>`
   }
 
+  function linkedCredit(i) {
+    return `<a class="rawLink" target="_blank" rel="noopener" href="${src(i)}">${esc(i.sourceBatch+' / '+i.sourceItem)} ↗</a>`;
+  }
+
   function imageCaption(i) {
+    if (i.sourceBatch) return `<div class="figCap"><div class="spread">${linkedCredit(i)}<small>${data.library.kind==='working'?'工作参考 · 待审':'已挂接'}　${version(i.version)}</small></div>
+      <h3>${esc(i.purpose||i.title)}</h3><p>${esc(i.observed)}</p><p class="issue">${esc(i.issue)}</p>
+      <details class="ccFingerprint"><summary>版本来源与指纹</summary><p>${esc(i.uid)}</p><p>${esc(i.file)}</p></details>${comics?.usage(i)||''}</div>`;
     return `<div class="figCap"><div class="spread"><small class="mono">${i.item}　·　${version(i.version)}</small>${reviewBtn(entry('image',i.item),'原图')}</div><h3>${esc(i.title)}</h3><p>${esc(i.observed)}</p><p class="issue">${esc(i.issue)}</p></div>`
   }
 
@@ -222,25 +230,29 @@
     if (!p) return '还没有角色。';
     const e = entry('cast', p.id),
       pics = data.images.filter(i => i.item.startsWith(p.id + '-')).sort((a, b) => a.item.localeCompare(b.item));
+    if (p.casting) {
+      const linked = Object.values(data.library?.assets || {}).filter(i=>i.sourceItem.startsWith(p.id+'-'));
+      pics.unshift(...linked.sort((a,b)=>a.sourceItem.localeCompare(b.sourceItem)));
+    }
     if (comics) {
       const rank = i=>i.item===p.ref ? -1 : Number(data.project.alternates?.includes(i.item) || false);
       pics.sort((a,b)=>rank(a)-rank(b));
     }
     const picks = compare[p.id] || (compare[p.id] = pics.slice(0, 2).map(i => i.item));
     const col = (i, n) => `<div class="compareItem"><div class="spread"><span class="folio">对照 ${n?'乙':'甲'}</span>
- <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${j.item}　${esc(j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
+ <select aria-label="对照${n?'乙':'甲'}" data-compare="${p.id}" data-slot="${n}">${pics.map(j=>`<option value="${j.item}" ${j===i?'selected':''}>${esc(j.sourceItem||j.item)}　${esc(j.purpose||j.title)}</option>`).join('')}</select></div>${picture(i,'comparePic',true)}${imageCaption(i)}</div>`;
     return `<div class="spread">${crumb('角色手册')}${tabbar('cast',ps,p.id)}</div>
  <section class="bio" style="--accent:${p.accent}">${picture(reference(p.ref),'bioCover',true)}
  <div><span class="folio">${p.id}　/　${esc(p.role)}　/　${comics?esc(p.category):p.age+' 岁'}</span>
- <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,comics?'角色':'人物')}</div><blockquote>“${esc(p.quote)}”</blockquote>
+ <div class="spread"><h1>${esc(p.name)}</h1>${reviewBtn(e,comics?'角色':'人物')}</div>${p.quote?`<blockquote>“${esc(p.quote)}”</blockquote>`:''}
  <p>${esc(p.bio)}</p><dl class="facts">${[['所求',p.want],['盲点',p.blind],['代价',p.cost],['表演',p.performance]].map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div></section>
- ${comics?comics.profile(p):''}<section class="two notes"><div><h3>固定锚点</h3>${textList(p.anchors)}</div><div><h3>允许变化</h3>${textList(p.variables)}</div></section>
+ ${comics?comics.profile(p):''}${p.casting?comics.performances(p):''}<section class="two notes"><div><h3>固定锚点</h3>${textList(p.anchors)}</div><div><h3>允许变化</h3>${textList(p.variables)}</div></section>
  ${pics.length ? `${heading('01','逐图对照','<small>临时参考　'+esc(p.ref)+'　·　换图不会改变审阅状态</small>')}
- <div class="two compare">${picks.map((v,n)=>col(im(v),n)).join('')}</div>
- ${heading('02','全部造型',`<small>${pics.length} 张独立原图</small>`)}
- <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.title)}${comics&&data.project.alternates?.includes(i.item)?' <small class="ccLabel">备查</small>':''}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
- `:reference(p.ref)?.sourceBatch?'<p class="lead">定妆引用已挂接的正式原件，点击主图查看。</p>':'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
- ${comics?comics.performances(p):''}${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
+ <div class="two compare">${picks.map((v,n)=>col(reference(v),n)).join('')}</div>
+ ${heading('02',p.casting?'造型与补姿':'全部造型',`<small>${pics.length} 张独立原图</small>`)}
+ <div class="looks">${pics.map(i=>`<article>${picture(i,'lookPic')}<h3>${esc(i.purpose||i.title)}${comics&&data.project.alternates?.includes(i.item)?' <small class="ccLabel">备查</small>':''}</h3><div class="spread"><div>${btn('pick',i.item+'|0','放甲','textBtn')}　${btn('pick',i.item+'|1','放乙','textBtn')}</div>${i.sourceBatch?linkedCredit(i):reviewBtn(entry('image',i.item))}</div></article>`).join('')}</div>
+ `:reference(p.ref)?.sourceBatch?'<p class="lead">定妆引用来自已挂接的原件，点击主图查看。</p>':'<p class="lead">暂无实图，角色小传仍可独立审阅。</p>'}
+ ${comics&&!p.casting?comics.performances(p):''}${heading(pics.length?'03':'01','出演',anchor('home','回总览','more'))}<div class="links">${data.stories.filter(s=>s.cast.includes(p.id)).map(s=>anchor('story/'+s.id,esc(s.title)+' ↗','outline')).join('')}</div>`;
   }
 
   function storyMenu() {
@@ -380,7 +392,7 @@
       actors = [...ids].filter(k => d.cast.some(c => k.startsWith(c.id + '-'))).length,
       frames = d.stories.reduce((n, s) => n + s.shots.filter(t => ids.has(t.id)).length, 0);
     return `${crumb('制作记录')}<h1>制作记录</h1><p class="lead">${d.requests} / ${d.limit} 次请求　·　${d.images.length} 张原图　·　${d.pending.filter(x=>x.status==='failed').length} 次失败　·　${d.pending.filter(x=>x.status==='unknown').length} 次待核实</p>
- <p class="mono">${actors} 个角色图号　/　${frames} 个有图镜号　/　${rows.length-ids.size} 张追加版本</p>
+ <p class="mono">${actors} ${d.book?.casting?'张另画补姿　/　'+Object.keys(d.library?.assets||{}).length+' 张挂接参考':'个角色图号'}　/　${frames} 个有图镜号　/　${rows.length-ids.size} 张追加版本</p>
  <section class="two notes"><div><h3>本轮约定</h3><p>${esc(d.project.approach)}</p><p>${esc(d.project.palette)}</p></div><div><h3>输入与工具</h3><p>生图由本次 Codex 会话调用内置工具。脚本负责记账和验收，不会自行发图。未返回的模型与 seed 保留为 unknown。</p><div class="links"><a class="more" href="${base}brief.md" target="_blank" rel="noopener">原始委托 ↗</a><a class="more" href="${base}run.json" target="_blank" rel="noopener">请求账本 ↗</a></div></div></section>
  ${heading('','原图清单','<small>按调用顺序排列 · 点图查输入</small>')}
  <div class="boards ledger">${rows.map(i=>`<article>${picture(i,'wide')}<div class="spread under"><span>${pad(i.no)}　${i.item}　·　${i.width} × ${i.height}</span>${btn('source',i.item,'输入 ↗','textBtn')}</div></article>`).join('')}</div>
@@ -732,7 +744,7 @@
         return render(false);
       case 'pick': {
         const [id, k] = val.split('|');
-        compare[id.split('-')[0]][+k] = id;
+        compare[(reference(id)?.sourceItem || id).split('-')[0]][+k] = id;
         render(false);
         $('.compare')?.scrollIntoView({
           block: 'start'

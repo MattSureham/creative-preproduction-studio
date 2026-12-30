@@ -420,3 +420,113 @@
 .ccMotion small {display:block;margin-top:4px;color:var(--muted,#4b6568)}
 .ccMotion .keyBeat {background:#f7e7cd;color:#393428}
 @media(max-width:620px){.ccMotion li{grid-template-columns:1fr}}
+/* 无声卷。首层只见开场姿势，点开后才显示动作意图。 */
+.silentDesk {--paper:#faf8f2;--rule:#d4d8ce;--deep:#104742;--red:#a44222}
+.silentDesk :is(.rawLink,.ccFingerprint) {color:var(--red);font-size:13px;font-weight:550}
+.silentDesk .rawLink:hover {text-decoration:underline}
+.silentDesk .ccFingerprint p {margin-block:8px;font:12px/1.6 var(--mono);overflow-wrap:anywhere}
+.silentDesk :is(.looks article,.compareItem,.compareItem select,.ccGrid article,.ccRefs article) {overflow-wrap:anywhere;min-width:0}
+.silentDesk .looks .spread,.silentDesk .ccCell .spread {flex-wrap:wrap;gap:5px 10px}
+.silentDesk .ccGrid .jacket img {max-width:100%}
+.silentDesk .ccCell .spread .rawLink {margin-left:auto;margin-right:6px}
+.scMast,.scMast aside,.castHead,.scMark,.filmID,.filmLinks,.filmInfo,.scFilm h2,.scClean header {display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.scMast {padding:12px 0 9px;gap:22px}
+.scMast aside {align-items:end;flex-direction:column;gap:18px}
+.scOver {color:var(--red);font-weight:650;font-size:13px;letter-spacing:.165em}
+.scMast h1 {font:750 clamp(44px,5.2vw,74px)/1.18 var(--serif);margin:12px 0 10px;letter-spacing:.045em}
+.scMast p {color:var(--muted);margin:0}
+.filmInfo {gap:24px}
+.familyTabs {padding:4px;background:#edece3;border-radius:8px;gap:2px}
+.familyTabs a {font-size:14px}
+.scMark {border-top:2px solid var(--ink);margin:40px 0 20px;padding-top:15px;color:var(--muted);font-size:13px}
+.scMark:first-of-type {margin-top:24px}
+.scMark strong {font:700 23px/1.3 var(--serif);color:var(--ink)}
+.screenings {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+.scFilm {min-width:0}
+.playPoster {display:block;width:100%;padding:0;position:relative;overflow:hidden;border-radius:8px;background:#efe9db}
+.playPoster img,.scClean img {display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.playTag {position:absolute;left:15px;bottom:15px;display:grid;place-items:center;width:42px;height:42px;background:#0c2729cf;color:white;border-radius:50%;border:1px solid #fffbdf91;font:16px/1 var(--sans);padding-left:2px}
+.playHint {position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.playPoster:is(:hover,:focus-visible) .playTag {background:#fff1cb;color:#213329}
+.scFilm .filmID {margin:13px 0 3px}
+.filmID {color:var(--muted);font-size:13px;line-height:1.6;font-variant-numeric:tabular-nums}
+.family {color:var(--red);font-weight:600}
+.scFilm h2,.scResident h2 {font-size:clamp(23px,2.2vw,32px);margin:4px 0 9px}
+.scFilm h2 .textBtn {font:600 13px/1.7 var(--sans)}
+.scFilm .filmLinks {border-top:1px solid var(--rule);margin-top:auto;padding-top:12px}
+.filmLinks .lineLink {border:none;font-size:14px}
+.filmLinks a:hover {text-decoration:underline}
+.scResident .filmLinks {margin-top:8px;padding-top:8px;border-top:1px solid var(--rule)}
+.castHead {margin:2px 0 32px}
+.castHead h1 {font-size:40px}
+.scBio .facts {grid-template-columns:max-content 1fr}
+.scStudy {display:grid;grid-template-columns:min(35%,230px) minmax(0,1fr);gap:20px;align-items:center;background:#e8eeea;padding:15px;margin:16px 0}
+.scStudy p {margin:8px 0 12px}
+.scStudy .picture {border-radius:5px}
+.comicMode #page:has(.scClean) {padding-top:12px}
+.scClean {width:min(100%,max(390px,100dvh - 206px),1050px);margin:auto}
+.scClean header {margin-bottom:12px}
+.scClean header b {font:600 15px/1.7 var(--mono)}
+.scClean .ccPage {gap:clamp(6px,1vw,14px)}
+.scClean figure {margin:0;min-width:0}
+.scClean .rawLink {display:block;cursor:zoom-in}
+.scClean .actions {margin-top:16px;justify-content:center;gap:12px 20px}
+@media(max-width:1040px) {
+ .scMast aside {flex-direction:row;align-items:center;gap:15px;width:100%}
+ .scMast {gap:16px}
+}
+@media(max-width:760px) {
+ .scMast h1 {font-size:clamp(34px,8vw,46px)}
+ .scMast p,.scMast .lineLink,.scClean .lineLink {font-size:13px}
+ .scMast .primary,.scClean .primary {padding:6px 10px;font-size:13px}
+ .scMast {padding:0}
+ .scFilm h2 {font-size:22px;gap:6px}
+ .filmLinks,.filmID {gap:5px 9px}
+ .filmLinks .lineLink,.scFilm .textBtn,.scResident .textBtn,.filmID {font-size:12px}
+ .playTag {width:34px;height:34px;left:10px;bottom:10px;font-size:12px}
+ .scClean .actions {gap:8px 12px}
+ .silentDesk .ccCell .spread .rawLink {margin-right:0;font-size:12px}
+ .silentDesk .ccCell .spread {gap:4px}
+ .scStudy {padding:10px;gap:11px}
+ .scStudy p {font-size:13px;margin:5px 0}
+ .scStudy .actions {gap:5px 9px}
+}
+@media(max-width:630px) {
+ .castHead {gap:15px;margin-bottom:20px}
+ .castHead h1 {font-size:31px}
+ .familyTabs {width:100%;justify-content:space-between}
+ .familyTabs a {text-align:center;padding:7px 4px;flex:1 0 auto;font-size:13px}
+ .screenings {grid-template-columns:1fr;gap:14px}
+ .screenings .scFilm {display:grid;grid-template-columns:40% minmax(0,1fr);gap:0 14px;align-items:center}
+ .screenings .playPoster {grid-row:1/4}
+ .screenings .filmID {margin:0}
+ .screenings .filmLinks {margin:0;padding-top:9px}
+ .scMark {margin:24px 0 14px;padding-top:11px}
+ .scMark span,.scOver {font-size:11px}
+ .scMark strong {font-size:20px}
+ .scMast aside {gap:10px}
+ .scHome .filmInfo {width:100%}
+ .scClean .actions {gap:8px}
+ .scResident .filmLinks {margin-top:5px}
+}
+@media print {
+ .scClean {width:100%}
+ .scClean header,.scClean .actions {display:none}
+ #page:has(.scClean) {min-height:0;padding:0}
+}
+@media screen and (max-width:524px) {
+ .silentDesk .ccCell .spread {display:grid;grid-template-columns:1fr auto;gap:5px 2px}
+ .silentDesk .ccCell .lineLink {justify-self:start}
+ .silentDesk .ccCell .reviewBtn {grid-column:1/-1;justify-content:center;width:100%}
+ .silentDesk .ccPage {gap:14px 10px}
+ .silentDesk .scClean .ccPage {gap:8px}
+}
+@media screen and (max-width:370px) {
+ .silentDesk .ccCell .spread .rawLink,.silentDesk .ccCell .lineLink {font-size:11px}
+ .silentDesk .rail nav a,.familyTabs a {font-size:12px}
+ .silentDesk .progress select {width:124px}
+ .silentDesk .ccShot>.spread {flex-wrap:wrap}
+}
+@media print {
+ .silentDesk .ccPage.silent figcaption {display:none}
+}
