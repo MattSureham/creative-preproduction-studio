@@ -589,7 +589,7 @@ function sourceSet(items) {
     if(!r)return '';
     return `<details class="ccDirector"><summary>无字试读与返修</summary>
       ${dl([['自检',esc(r.chain)],['易误读',esc(r.risk)],['保留',esc(r.keep)],['图与设想',esc(r.gap)],['整页',esc(r.page)],['节奏',esc(r.pace)],['请判断',esc(r.choice)]])}
-      ${r.blind.map(x=>`<p><b>独立 AI 盲读　${esc(x.versions.join(' · '))}</b></p><p>${esc(x.text)}</p>`).join('')}
+      ${r.blind.map(x=>`<p><b>独立 AI 盲读　${esc(x.format||'顺序原图')}　${esc(x.versions.join(' · '))}</b></p><p>${esc(x.text)}</p>`).join('')}
       ${s.pauseTest?`<p>同图停顿对照　${esc(s.pauseTest.result)}</p>`:''}</details>`;
   }
   function shot(s,n) {
