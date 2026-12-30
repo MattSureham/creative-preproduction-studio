@@ -152,10 +152,16 @@
     }
     const html=[...groups].map(([id,volumes])=>{
       const group=id?volumes[0].book.universe.name+' · '+id:'静帧预演';
-      const unique=new Set(volumes.map(s=>s.project.name));
       const rows=volumes.map(s=>{
         const c=s.project.comic;
-        const label=c && unique.size<volumes.length?s.book.universe.branchName:s.project.name;
+        const sameName=volumes.filter(v=>v.project.name===s.project.name);
+        let label=s.project.name;
+        if(c && sameName.length>1) {
+          label=s.book.universe.branchName;
+          if(sameName.some(v=>v!==s && v.book.universe.branchName===label)) {
+            label=s.project.edition?.split(' · ').at(-1)||label;
+          }
+        }
         const scope=c?[s.book.universe.branchName,c.style,c.production].join(' / '):s.project.medium;
         return `<option value="${s.batch}" title="${esc(scope)}" ${s===data?'selected':''}>${s.batch} · ${esc(label)}</option>`;
       });

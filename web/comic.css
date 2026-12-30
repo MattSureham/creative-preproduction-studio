@@ -524,7 +524,7 @@
 @media screen and (max-width:370px) {
  .silentDesk .ccCell .spread .rawLink,.silentDesk .ccCell .lineLink {font-size:11px}
  .silentDesk .rail nav a,.familyTabs a {font-size:12px}
- .silentDesk .progress select {width:124px}
+ .silentDesk .progress select {width:144px}
  .silentDesk .ccShot>.spread {flex-wrap:wrap}
 }
 @media print {

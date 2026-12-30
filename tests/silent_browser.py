@@ -39,8 +39,10 @@ def inspect(browser, path, data):
     linked = data["library"]["assets"]
     assert page.locator(".scHome").count()
     if page.locator("#batch").count():
+        assert "无声动作喜剧" in page.locator("#batch option:checked").inner_text()
         page.select_option("#batch", "002")
         page.wait_for_selector(".sillCover")
+        assert "临窗住户" in page.locator("#batch option:checked").inner_text()
         page.select_option("#batch", "003")
         page.wait_for_selector(".scHome")
         decoded(page)
@@ -150,6 +152,7 @@ def inspect(browser, path, data):
         ):
             goto(page, "003", view)
             assert "undefined" not in page.locator("main").inner_text()
+    assert page.locator("main .shelf article").count() == page.locator("main .state0").count() == 130
     assert page.evaluate("localStorage.length") == 0
     assert not errors, errors
     page.context.close()
