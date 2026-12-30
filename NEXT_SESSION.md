@@ -4,7 +4,7 @@
 
 ## 接续到 003
 
-最后一卷见[无声动作喜剧交付报告](STUDIO_003.md)。`batch/003-silent-comedy` 只在本地，基于 `batch/002-sill` 的 `1b49588`。本卷不向公开远端推送。先核对当前 Git 分支和工作区，再查 `python3 run.py status 003`、`python3 run.py check 003`。`resume 003` 只核对封存版，不会重新生图或写入个人意见。
+最后一卷见[无声动作喜剧交付报告](STUDIO_003.md)。`batch/003-silent-comedy` 基于 `batch/002-sill` 的 `1b49588`，交付后按用户要求收录于公开的 `main` 分支。先核对当前 Git 分支和工作区，再查 `python3 run.py status 003`、`python3 run.py check 003`。`resume 003` 只核对封存版，不会重新生图或写入个人意见。
 
 `003` 的 `clock.mode` 为 `untimed`。后续按新委托显式选择 `--no-deadline`，不改旧钟。三类分演规则和上游挂接只适用于启用选角表的项目。定妆图来自 `002` 的临时工作清单，图像、角色和故事都需独立的人工决定。不自动继承试读意见或本集假设。保留两批相对路径。固定入口是 [003 快照](snapshots/003-review.html)。
 

@@ -16,7 +16,9 @@
 - [交付报告](STUDIO_003.md) 收录逐篇笑点、误读风险和审阅问题。建议在试读后打开。另见[导演记录](batches/003/direction.md)、[基础选角表和提案](batches/003/book.json)、[分镜](batches/003/stories/)、[逐图目检](batches/003/notes.json)。
 - [制作与导出](COMICS.md) 说明如何重建两种 PDF 和分镜手册。`python3 run.py check 003` 只读核验。[003 快照](snapshots/003-review.html) 固定本次界面和选图。请保留项目内的 `002` 来源图。
 
-本批在 `batch/003-silent-comedy` 本地交付，全部待人工审阅。未推送。卷一的选图、快照和审阅状态保持独立。
+第三批在 `batch/003-silent-comedy` 制作并封存，收录于 `main`，全部待人工审阅。卷一的选图、快照和审阅状态保持独立。
+
+从 GitHub 试读时，请[下载 main 分支的 ZIP](https://github.com/MattSureham/creative-preproduction-studio/archive/refs/heads/main.zip)，完整解压后打开根目录的 `index.html`。先看画面再看报告，可以避免提前读到结尾。无需启动服务器。个人审阅意见保存在本机浏览器中，需要交回时请从「审阅单」导出。
 
 ## 002 · 窗沿小事
 
