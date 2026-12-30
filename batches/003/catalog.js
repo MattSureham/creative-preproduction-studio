@@ -21,7 +21,8 @@ window.STUDIO.push({
    "stories": [
     "C01",
     "C02",
-    "C03"
+    "C03",
+    "C04"
    ],
    "worlds": [
     "SILL"
@@ -29,12 +30,14 @@ window.STUDIO.push({
    "sets": [
     "L01",
     "L02",
-    "L03"
+    "L03",
+    "L04"
    ],
    "props": [
     "V01",
     "V02",
-    "V03"
+    "V03",
+    "V04"
    ]
   },
   "version": 1,
@@ -49,12 +52,14 @@ window.STUDIO.push({
   "display": {
    "C01-01": "C01-01_r2",
    "C01-03": "C01-03_r2",
-   "C03-04": "C03-04_r2"
+   "C03-04": "C03-04_r2",
+   "C04-01": "C04-01_r2"
   },
   "alternates": [
    "C01-01",
    "C01-03",
-   "C03-04"
+   "C03-04",
+   "C04-01"
   ],
   "featured": [
    "C01",
@@ -1829,6 +1834,463 @@ window.STUDIO.push({
     }
    ],
    "revision": "361088fd2643637bb7fc7daced3b0f5e7f0fb020bfd181ed6391b1e64090211b"
+  },
+  {
+   "id": "C04",
+   "title": "顺路",
+   "version": 1,
+   "sourceStory": "J04A",
+   "series": "BODY",
+   "cast": [
+    "N02"
+   ],
+   "settings": [
+    "L04"
+   ],
+   "props": [
+    "V04"
+   ],
+   "assumption": "杆很轻，只松搁在两墩上，圆壳前坡能导它上移。铜架边缘把它接到后面。这个偶合只在本篇生效。",
+   "direction": "眼睛低头的动作要费一番工夫，送走整根杆只是一眨眼。末格让人看清两个空的蓝墩顶和一张没有丝毫变化的笑脸。",
+   "highlight": "C04-01",
+   "seconds": 9,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "找两只白头下面的支点。脸上的笑弯一点没变，运的东西却变了。"
+   },
+   "cameras": {
+    "A": "右前全景，两座蓝墩在空架前，左近右远。",
+    "B": "正迎来路，低机位，框完整的杆和两只眼。",
+    "C": "迎面略高特写，贴着杆取上下两层接点。",
+    "D": "过门后的侧前全景，两墩退出到左后方。"
+   },
+   "quality": "第一张低杆无法容纳头颈，改成高墩。随后按实际壳高修正接触次序。第三格能看到架面与杆接触，两端都有空隙。末格远处柱距收得偏紧。",
+   "reading": {
+    "versions": [
+     "C04-01_r2",
+     "C04-02",
+     "C04-03",
+     "C04-04"
+    ],
+    "chain": "把两眼摊到两边，笑脸从红杆下过。镜头一抬，两边的白头都悬空了。他一路向前，两根空柱子在身后。",
+    "risk": "第三格只见落点，没有从壳到架的滚动过程。第一格的笑也可能让人相信他本就来取货。",
+    "keep": "第二格的眼柄向下、瞳仁向上。末格只让眼柄弹回，笑不变。",
+    "gap": "眼、壳与杆的结果可读，动机保持两可。轻杆滚过铜边的摩擦和配平只在分镜中提出，按真实物理需要另试。",
+    "page": "四根红线从斜向横再回斜。看排版先读到眼睛，后看到角落里的空柱。第三格的两道空隙不能在小屏丢掉。",
+    "pace": "实播在第 48、120、144 帧切格。留三秒看他费力压低两只眼，一秒就把杆抬走。",
+    "choice": "要不要让他回头确认一下？我保留没回头的版本，让取货这件事有两种读法。",
+    "blind": [
+     {
+      "versions": [
+       "C04-01_r2",
+       "C04-02",
+       "C04-03",
+       "C04-04"
+      ],
+      "text": "蜗牛把两只眼睛往两边一摊，笑眯眯地钻过横杆，结果壳上的行李架把杆子整个驮走了。最好笑的是它都走出老远了，还一脸轻松，身后只剩两根空柱子。我有点拿不准它是不是早就打算把杆搬走。最想留第二格，眼睛都快贴地了，还在往上瞄。"
+     }
+    ]
+   },
+   "pitch": "逗号朝一根架在两座矮墩上的横杆滑去。两只眼睛先后低下，笑脸钻过去。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C04-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C04-01",
+     "cast": [
+      "N02"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "高度不合",
+     "composition": "逗号从左后向右前，眼柄高过红白杆，架子还空",
+     "scale": "全景",
+     "angle": "从目的地看回去",
+     "move": "固定",
+     "action": "他看向一根搭在两墩之间的细杆。",
+     "expression": "半垂眼睑，嘴角上弯",
+     "emotion": "算间距",
+     "sound": "缓慢的湿擦",
+     "match": "两端落在墩上，杆横在路上",
+     "entry": "空架进入左侧",
+     "exit": "颈子先短一截",
+     "motion": {
+      "offset": 19,
+      "gaze": "两瞳仁都往下看，杆在笑纹下面。",
+      "vector": "沿木纹从左后朝右前滑，眼柄向前探。",
+      "state": "白杆头落在墩顶，壳顶的架子空。",
+      "bridge": "补一高一低的两眼先后望向最近白头。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "起势",
+        "action": "空架滑进来，先定嘴角。",
+        "sound": "木沿水响",
+        "startFrame": 0,
+        "endFrameExclusive": 14,
+        "lens": "右前全景，两座蓝墩在空架前，左近右远。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 17,
+        "stage": "估量",
+        "action": "瞳仁向下，眼帽略高出檐口。",
+        "sound": "静",
+        "startFrame": 14,
+        "endFrameExclusive": 31,
+        "lens": "右前全景，两座蓝墩在空架前，左近右远。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 17,
+        "stage": "预备",
+        "action": "压短颈子，两眼向两边分。",
+        "sound": "薄水擦木",
+        "startFrame": 31,
+        "endFrameExclusive": 48,
+        "lens": "右前全景，两座蓝墩在空架前，左近右远。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 19
+     },
+     "version": 1,
+     "story": "C04",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C04-01_r2",
+      "sha256": "157751fac3984a0b1e6b5186e2dc1d59bf60ae812885c9143ec1bcbef0b9e6f1"
+     },
+     "revision": "cea02c1369def106fafb2edf9f854b98f94092d97a013bc6e93cdf6e12de0df1"
+    },
+    {
+     "id": "C04-02",
+     "cast": [
+      "N02"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "脸先过去",
+     "composition": "两眼左右摊低，和红杆之间留出一条空带，中央笑脸离地不远",
+     "scale": "中景",
+     "angle": "低位迎面",
+     "move": "切近",
+     "action": "眼柄向两边低下，笑脸压得扁扁地钻到杆下。",
+     "expression": "两眼上瞟",
+     "emotion": "小心",
+     "sound": "很轻的挤压声",
+     "match": "杆不弯，眼柄绝不穿杆",
+     "entry": "先压近眼",
+     "exit": "壳顶靠近横杆",
+     "motion": {
+      "offset": 48,
+      "gaze": "两眼下垂却各往上翻，视线折在杆底。",
+      "vector": "近眼先折，远眼再折，头从中间往前探。",
+      "state": "两墩没动，横杆与眼睛完全错开，壳还高出一截。",
+      "bridge": "补两眼垂到一半、先过一只再过另一只的前后关系。",
+      "beats": [
+       {
+        "camera": "B",
+        "frames": 17,
+        "stage": "让路",
+        "action": "左眼先垂到木板旁，瞳仁迅速翻上去。",
+        "sound": "一短擦",
+        "startFrame": 48,
+        "endFrameExclusive": 65,
+        "lens": "正迎来路，低机位，框完整的杆和两只眼。",
+        "cut": "切入"
+       },
+       {
+        "camera": "B",
+        "frames": 13,
+        "stage": "重复",
+        "action": "右眼仿照，离桌面还多一小段。",
+        "sound": "更短一擦",
+        "startFrame": 65,
+        "endFrameExclusive": 78,
+        "lens": "正迎来路，低机位，框完整的杆和两只眼。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 27,
+        "stage": "停顿",
+        "action": "两边的眼都瞥见杆底，笑脸从中间往前挪。",
+        "sound": "静",
+        "startFrame": 78,
+        "endFrameExclusive": 105,
+        "lens": "正迎来路，低机位，框完整的杆和两只眼。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 15,
+        "stage": "送出",
+        "action": "脸先过，腹足沿原方向接着滑。",
+        "sound": "轻擦",
+        "startFrame": 105,
+        "endFrameExclusive": 120,
+        "lens": "正迎来路，低机位，框完整的杆和两只眼。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 96
+     },
+     "version": 1,
+     "story": "C04",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C04-02",
+      "sha256": "76ea22e39894e529c29cc056d866839f70c5a95ffeade54586f3d85421c8f7ea"
+     },
+     "revision": "7ddfe080a5b2fbbd712c8bf6a61e95b1598e4bc0cf6cc859fa3c68b11df29a37"
+    },
+    {
+     "id": "C04-03",
+     "cast": [
+      "N02"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 1,
+     "dialogue": [],
+     "purpose": "硬的那块到了",
+     "composition": "横杆在中央铜架上，两头刚离开墩顶",
+     "scale": "特写",
+     "angle": "略俯向铜架",
+     "move": "切近",
+     "action": "圆壳前坡把轻杆略顶起，红杆落在架沿上，两个墩顶都空了。",
+     "expression": "焦点离开脸",
+     "emotion": "毫无察觉",
+     "sound": "铜边轻碰木杆",
+     "match": "红杆垂直路线，架上青带不变",
+     "entry": "壳顶弧面擦到杆底",
+     "exit": "红杆落定，壳继续前送",
+     "motion": {
+      "offset": 19,
+      "gaze": "盯住红杆的两个白头下方，别跟脸走。",
+      "vector": "壳向前，杆斜上滚，架子顶到中间。",
+      "state": "两头都离开墩顶，中段贴着架沿。",
+      "bridge": "补杆从圆壳到架沿的一次小滚动，避免直接从两墩跳到架上。",
+      "beats": [
+       {
+        "camera": "C",
+        "frames": 8,
+        "stage": "接触",
+        "action": "滑动的圆壳顶起杆，先露近端的缝。",
+        "sound": "极轻木擦",
+        "startFrame": 120,
+        "endFrameExclusive": 128,
+        "lens": "迎面略高特写，贴着杆取上下两层接点。",
+        "cut": "切入"
+       },
+       {
+        "camera": "C",
+        "frames": 7,
+        "stage": "交接",
+        "action": "杆过第一道棱，远端也悬空。",
+        "sound": "细嗒",
+        "startFrame": 128,
+        "endFrameExclusive": 135,
+        "lens": "迎面略高特写，贴着杆取上下两层接点。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "C",
+        "frames": 9,
+        "stage": "落定",
+        "action": "杆压在铜边，碰一下即停。",
+        "sound": "一点铜声",
+        "startFrame": 135,
+        "endFrameExclusive": 144,
+        "lens": "迎面略高特写，贴着杆取上下两层接点。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 139
+     },
+     "version": 1,
+     "story": "C04",
+     "number": 3,
+     "start": 5,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C04-03",
+      "sha256": "7dfca4a80fbef594c55a720ce9553f0469004664348eb841cd8c06bdde27c602"
+     },
+     "revision": "6e8b76a03eec89f450ab8c7617a7f4a8f2376075bf59b3a8ef6d105233fc9726"
+    },
+    {
+     "id": "C04-04",
+     "cast": [
+      "N02"
+     ],
+     "set": "L04",
+     "props": [
+      "V04"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "空车变成送货",
+     "composition": "两空墩在左后，横杆过架，头在右下",
+     "scale": "全景",
+     "angle": "右前回望",
+     "move": "切回侧前全景，间隔一段路",
+     "action": "两眼重新升高，横杆已在背上，腹足还朝右前。",
+     "expression": "笑纹一动没动",
+     "emotion": "放松",
+     "sound": "安静",
+     "match": "两块蓝墩没动，白端数目相同",
+     "entry": "腹足从两墩中出来",
+     "exit": "只剩杆的一端还在摆",
+     "motion": {
+      "offset": 43,
+      "gaze": "眼柄又朝右上。观众从两空墩寻向白色杆头。",
+      "vector": "继续向右，两眼一前一后弹回去。",
+      "state": "一杆横跨架心，两空墩在后，无新道具。",
+      "bridge": "补杆在架中归位、前眼抬起而后眼还没离地的瞬间。",
+      "beats": [
+       {
+        "camera": "D",
+        "frames": 19,
+        "stage": "省略",
+        "action": "切过一段路，架子入景，两个空墩露在后面。",
+        "sound": "木面细响",
+        "startFrame": 144,
+        "endFrameExclusive": 163,
+        "lens": "过门后的侧前全景，两墩退出到左后方。",
+        "cut": "切入"
+       },
+       {
+        "camera": "D",
+        "frames": 20,
+        "stage": "恢复",
+        "action": "竖起眼柄，一只比另一只高一点。",
+        "sound": "安静",
+        "startFrame": 163,
+        "endFrameExclusive": 183,
+        "lens": "过门后的侧前全景，两墩退出到左后方。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "D",
+        "frames": 33,
+        "stage": "收势",
+        "action": "脸仍是过杆前的笑，白杆头轻微回摆一下。",
+        "sound": "一声小颤",
+        "startFrame": 183,
+        "endFrameExclusive": 216,
+        "lens": "过门后的侧前全景，两墩退出到左后方。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 187
+     },
+     "version": 1,
+     "story": "C04",
+     "number": 4,
+     "start": 6,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C04-04",
+      "sha256": "c4f630c3644ea4d3e7909f39bcb517ad189e7b3d9ed07b3e463bf2d0397062a6"
+     },
+     "revision": "dc7a8e1c47623f2f1fb1bf9c174adbb7f4a1110157a8e22be12f75229b4858a9"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C04-P01",
+     "version": 1,
+     "episode": "C04",
+     "number": 1,
+     "panels": [
+      "C04-01",
+      "C04-02",
+      "C04-03",
+      "C04-04"
+     ],
+     "sources": [
+      "cea02c1369def106fafb2edf9f854b98f94092d97a013bc6e93cdf6e12de0df1",
+      "7ddfe080a5b2fbbd712c8bf6a61e95b1598e4bc0cf6cc859fa3c68b11df29a37",
+      "6e8b76a03eec89f450ab8c7617a7f4a8f2376075bf59b3a8ef6d105233fc9726",
+      "dc7a8e1c47623f2f1fb1bf9c174adbb7f4a1110157a8e22be12f75229b4858a9"
+     ],
+     "revision": "3043ff59959ec5affdd2f2af6388a342d50f0fcabf6843c8af3f829517351933"
+    }
+   ],
+   "revision": "5e7c8d104f8db1412f592d77f95ee7daaa9978129d1fea5f9f156e8502d56763"
   }
  ],
  "images": [
@@ -2423,6 +2885,204 @@ window.STUDIO.push({
    "revision": "03fd0e33defa9d689a61e3a19aabd0e21b7a72bc860a661d363b69722de569f7",
    "version": 2,
    "target": "C03-04"
+  },
+  {
+   "no": 16,
+   "item": "C04-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:07:55.776218Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "An original square, high-end, soft stylized 3D feature animation still. Establish a very tiny limbo challenge on a golden wood balcony table. Only the exact little pear-green courier snail from the references, and a single miniature limbo gate made of two blocks and a red stick. Three-quarter FRONT view from just above. Important clear spatial layout: the snail is on the LEFT just BEHIND the gate, approaching the opening toward the right foreground. Snail fully visible. It has stopped to judge the height of this bar, its two tall flexible eyestalks are higher than the bar and its two pupils look DOWN at it, with a tiny untroubled smile. Its head has yet to go under the bar. The cinnamon shell with cream spiral, ONE teal fabric band and tiny empty brass luggage rack exactly like reference 1, still clearly visible to the left. Three little ochre freckles on each cheek. No hands, legs or extra eyes.\nThe one gate is a very simple object in front of the snail, on the RIGHT half. A long, thin straight cherry RED round wooden dowel with a short white painted tip at each end rests LOOSELY across the flat tops of two separated vertical toy building blocks painted clear cornflower BLUE, one block closer to us in the lower middle of the picture, the other at far right deeper in the scene. Exactly two plain blue wooden pillars, no grooves, no hardware. This forms a low wide doorway with empty space underneath, across the snail's path. Bar perpendicular to direction of travel, parallel to the table, slanting up to the right in perspective. Bar only about as high above the wood as the brass rack on the snail's back, far lower than his raised eye stalks. Keep these three toy pieces large, simple and distinct, separated from his face. Full figures, nothing clipped. Focus on the tactile materials and inviting body language. Warm early sunlight from upper left, dew sparkle, natural shadows, distant soft bokeh of teal green rail and garden. No other props or creatures.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/N02-01-v01.png",
+    "../002/originals/N02-03-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C04-01-v01.png",
+   "sha256": "feb775dd9ecf088f07b42b2e49c4f2c3e1112ae53a92ca4a3fb2b78ab3e8b5c6",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2351296,
+   "returned_at": "2026-12-30T04:08:48.707099Z",
+   "verified_at": "2026-12-30T04:08:48.753089Z",
+   "title": "量高度 · 低杆初稿",
+   "observed": "铜架、织带、三点黄雀斑，两个眼柄都在。双眼向下看红杆，左右白头都搁在蓝积木上。",
+   "issue": "蓝墩比壳顶矮得多，杆会先撞壳，也放不下两颗低头的眼睛。提高支点后再画入杆。",
+   "revision": "feb775dd9ecf088f07b42b2e49c4f2c3e1112ae53a92ca4a3fb2b78ab3e8b5c6",
+   "version": 1,
+   "target": "C04-01"
+  },
+  {
+   "no": 17,
+   "item": "C04-01_r2",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:09:06.788773Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Specific height correction to image 1, keep everything recognizable. Both BLUE wooden support pillars in image 1 are FAR TOO SHORT. Double the HEIGHT of the two upright blue blocks. Keep their bases placed on the same wood, keep their widths the same. They are now tall slender rectangular pillars. The red bar with white tips rests on top of the two newly raised pillars about twice as high over the tabletop. Goal: a low limbo gate which can clear the HEIGHT OF THE CINNAMON SHELL (but not the two much taller eye stalks). Raise the nearer blue top to about y=43% of the frame from the top and the far blue top to y=32%, the two white ends of the same simple thin red stick lying ON TOP OF these tall pillars. There is a great deal more room under the bar. The pin straight red dowel is horizontal in world space. Preserve the same three quarter composition, the snail waits left and a bit behind the gate. Adjust the snail slightly left and the gate a little toward the right if necessary to keep his smile visible. The two beautiful eyes on tall stalks look down at the red bar. Three yellow freckles EACH side. Reference 2 for identity, no feet, arms or hands. Keep camera, luminous sunrise, surfaces, green railing and delicate shadows of reference 1. Nothing new apart from the SIGNIFICANTLY TALLER GATE. Full scene hand crafted animated-film 3D render. One snail, exactly two blue posts, one red dowel across them.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C04-01-v01.png",
+    "../002/originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C04-01-v02.png",
+   "sha256": "157751fac3984a0b1e6b5186e2dc1d59bf60ae812885c9143ec1bcbef0b9e6f1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2199354,
+   "returned_at": "2026-12-30T04:09:45.333959Z",
+   "verified_at": "2026-12-30T04:09:45.380584Z",
+   "title": "先过哪儿",
+   "observed": "蓝积木的高度长到壳顶附近。铜架略高，两只眼睛的瞳仁都打向杆，嘴角刚好在红杆上方。左后旋壳、青带与空架能读清。",
+   "issue": "杆与笑纹相当近，不能再抬高。两支柱远近有透视差，下一格切到眼高核对。",
+   "revision": "157751fac3984a0b1e6b5186e2dc1d59bf60ae812885c9143ec1bcbef0b9e6f1",
+   "version": 2,
+   "target": "C04-01"
+  },
+  {
+   "no": 18,
+   "item": "C04-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:10:03.171596Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Next moment of a 3D animated limbo visual joke. CUT to a close shot straight on from the front of the little gate in image 1 at wood-level. Use reference image 1 for the exact colors and set, two blue block posts, same one thin red wooden crossbar with short white-painted ends, resting across the post tops. Now the little courier snail is squeezing his FACE underneath that red bar toward us as if in a limbo contest.\nKey readable silhouette. The whole smiling pear green head, neck AND BOTH ROUND EYES are very LOW to the wood entirely BELOW the stick. He has DUCKED his head and bent both flexible eyestalks way down and OUT horizontally like two droopy sideways ears. Two long soft stalks from the top of his little head fold out LEFT and RIGHT, both big eyeballs side by side at about cheek height, one a bit lower. The two eyes are looking UP at the underside of the bar. Face stays proud, cool little smile, THREE yellow freckles per cheek. Unmistakable snail, no other eyes, no arms or legs, flat sliding belly on wood. References 2 and 3 show face and ability to bend the stalks, do not copy their upright pose. Shell with ONE teal belt and little EMPTY brass luggage rack still behind the gate, partly occluded. View is tight with two upright blue posts bracketing outer edges left and right; the one straight red rod crosses horizontally across upper quarter of image ABOVE the ducking eyes with a clean sliver of air. Nothing intersects the red bar. Make the folded eyestalks the most striking funny gesture in this frame. Softly glowing golden wood and diffused green garden like image 1, very fine tactile materials and soft contact shadows, macro animated cinema.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C04-01-v02.png",
+    "../002/originals/N02-02-v01.png",
+    "../002/originals/N02-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C04-02-v01.png",
+   "sha256": "76ea22e39894e529c29cc056d866839f70c5a95ffeade54586f3d85421c8f7ea",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2116582,
+   "returned_at": "2026-12-30T04:10:51.174030Z",
+   "verified_at": "2026-12-30T04:10:51.220460Z",
+   "title": "都低头",
+   "observed": "杆从左到右横在两蓝墩上，两眼弯低、各向上偷看，嘴角还在笑。两颊各三点黄，眼、杆和架之间没有穿透。",
+   "issue": "正看壳顶已经高过横杆，架更高。将接力改成弧面先把杆导上去，再由铜架接住。青带略斜，身体还没摆正。",
+   "revision": "76ea22e39894e529c29cc056d866839f70c5a95ffeade54586f3d85421c8f7ea",
+   "version": 1,
+   "target": "C04-02"
+  },
+  {
+   "no": 19,
+   "item": "C04-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:11:12.707457Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "A very precise macro detail insert in the same animation. The camera has tilted up a little from image 1 and is now on the snail's BACK, the single cinnamon shell has glided forward underneath that very same thin red dowel. The shell CARRIES the bar off its supports! Show this EXACT moment of physical contact. Front elevation of the TOP HALF of the shell only, lower part, eyes, face and neck completely out below the bottom of picture. Keep the bold cream spiral at left and textured teal strap. Same brass rack, two rails with center crosspiece on four brass feet, see image 2 for structure. One thin bright red rod with little white ends is now visibly resting ACROSS and ON TOP OF the brass rack. It lies horizontally like a long load on a luggage rack, spanning from the far left edge to far right across the middle. Rod balanced at its middle on the golden rack. Clearly show the contact shadow exactly where the curved dowel meets the gold metal. Red rod must touch the very top of the rack. Important: the bar is no longer touching the BLUE blocks. At the far left and far right edges, keep the tops of the same two blue posts visible, but show an unmistakable clear AIR GAP of two rod thicknesses between the bottom of EACH white bar tip and the blue support below it. This gap tells the joke. The rack has LIFTED IT OFF. Macro close up, cropped just below upper third of shell, only the shell, its rack, one single red crossbar with white tips and the tops of two blue posts. Level camera looking into the spare space. Warm pale green garden bokeh and the same raking sunlight. No face, no eyes, no text, no arrows, no limbs, no fasteners. Exquisite tactile soft 3D feature film quality.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C04-02-v01.png",
+    "../002/originals/N02-03-v02.png",
+    "originals/C04-01-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C04-03-v01.png",
+   "sha256": "7dfca4a80fbef594c55a720ce9553f0469004664348eb841cd8c06bdde27c602",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2354184,
+   "returned_at": "2026-12-30T04:11:55.643227Z",
+   "verified_at": "2026-12-30T04:11:55.688730Z",
+   "title": "两个空隙",
+   "observed": "眼睛退出，架顶托起杆，两个白头下面都露出绿色空隙，中央交界有压暗的影。青带从图底通到铜架底下。",
+   "issue": "横杆在远侧架沿上，靠前的架沿还空着。实体有向后滚滑的风险，动画需让杆过一点棱，再落稳在横档上。",
+   "revision": "7dfca4a80fbef594c55a720ce9553f0469004664348eb841cd8c06bdde27c602",
+   "version": 1,
+   "target": "C04-03"
+  },
+  {
+   "no": 20,
+   "item": "C04-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:12:16.183612Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "The payoff frame of a limbo comedy. Camera has pulled back and turned to a more side-on three quarter view along the same warm balcony ledge. The same smiling pear-green courier snail has ALREADY PASSED the gate and glides serenely to screen RIGHT. He now CARRIES THE ONE LONG RED CROSSBAR WITH WHITE ENDS sideways ON TOP OF his brass luggage rack like an oversized delivery, completely oblivious. Both blue posts were left behind.\nStage this spatially clearly: snail occupies lower right foreground, fully in view from tail tip to eyes, head at right. Exactly the upright identity in image 3, two long stalks raised again with sleepy lids gazing FRONT RIGHT, the same tiny contented smile, three yellow dots on each cheek, no limbs. His brown cream spiral shell is centered with its teal strap and brass rack on top. IMPORTANT the same long, thin, straight red stick with short white painted ends from images 1 and 2 is balanced across the CENTER of the golden rack resting in full contact. It runs ACROSS the path of travel, in perspective on a clear diagonal from lower LEFT near end to upper RIGHT far end across the rack, not lengthways. Show BOTH white ends. It extends well beyond both sides of the rack without touching snail's face or stalks. Please ensure this looks like a cargo pole balanced on the back.\nIn the TOP LEFT background, at some distance BEHIND him, both of the two tall blue blocks from image 1 are still standing up separately, both tops clearly bare, nothing across them. Much smaller in distance, one closer to us than the other, leave a distinct large empty gap between them and the shell. Only ONE red stick on the snail, NO other bars. Same sun from upper left, leaves, wooden surface and softly blurred green rail. Beautiful tactile feature animation CGI. Ensure full figures fit with room, charming panel with clear silhouette, actor taking his time. No more objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C04-01-v02.png",
+    "originals/C04-03-v01.png",
+    "../002/originals/N02-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C04-04-v01.png",
+   "sha256": "c4f630c3644ea4d3e7909f39bcb517ad189e7b3d9ed07b3e463bf2d0397062a6",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2202503,
+   "returned_at": "2026-12-30T04:14:03.290408Z",
+   "verified_at": "2026-12-30T04:14:03.335759Z",
+   "title": "顺路带走",
+   "observed": "两块蓝积木的顶面都空着。杆的两头还是白色，杆身压在空架的中间，尾尖和腹足仍贴着木面。眼柄恢复一高一低，两颊各能找到三点。",
+   "issue": "背景空墩刻意压小，左后方的间距也收窄。远处实际比例和架内横档数量需回定妆统一，拍成动画时不能靠改物距拉开。",
+   "revision": "c4f630c3644ea4d3e7909f39bcb517ad189e7b3d9ed07b3e463bf2d0397062a6",
+   "version": 1,
+   "target": "C04-04"
   }
  ],
  "clock": {
@@ -2430,7 +3090,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 15,
+ "requests": 20,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -2531,6 +3191,17 @@ window.STUDIO.push({
      "C03-04_r2"
     ],
     "revision": "e432fb3b004c4db1807556eeb59b4b1f4f190e1d87f9242c63976f8ba8a0bcc1"
+   },
+   {
+    "id": "L04",
+    "version": 1,
+    "name": "阳台上的跨栏",
+    "description": "木板纹从左后通向右前，两只湖蓝矮墩一近一远。绿栏杆留在远处。",
+    "guides": [
+     "C04-01_r2",
+     "C04-04"
+    ],
+    "revision": "d72b60c734fa289d6e9c47ee524c9730a9f2f51e62ecfdd6b37aca84a1117c3f"
    }
   ],
   "props": [
@@ -2569,6 +3240,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "238d4bacf6cc16f7a0ce0f12951f550a41e82b8632a85464c703e91be7bac712"
+   },
+   {
+    "id": "V04",
+    "version": 1,
+    "name": "一根红白杆",
+    "description": "一根细小的红色横杆，两头白色。两块蓝积木只托住两端。杆轻，无钉，架子从下面略顶就能把它带起来。",
+    "guides": [
+     "C04-01_r2",
+     "C04-04"
+    ],
+    "passive": true,
+    "revision": "e4708f89a557d1e2dc0dc03a566e8d37563d35aedec748e7a9568ebcda47418f"
    }
   ],
   "facts": [],
@@ -2955,6 +3638,18 @@ window.STUDIO.push({
      "panel": "C03-04",
      "label": "让脚也枕一下",
      "direction": "脸先落下，肩向后翻，后跟一前一后挨到蓝布。用窝的深浅演重量。"
+    }
+   ],
+   "N02": [
+    {
+     "panel": "C04-02",
+     "label": "眼睛都过了",
+     "direction": "瞳仁必须向上，眼柄却贴着地。下压时留住嘴角的弧度。"
+    },
+    {
+     "panel": "C04-04",
+     "label": "空车回不去",
+     "direction": "把两眼的高度复原。让人自己发现只有空载的样子复原不了。"
     }
    ]
   }
