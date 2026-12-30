@@ -16,12 +16,18 @@
       "H06",
       "G07"
     ],
-    "stories": [],
+    "stories": [
+      "C01"
+    ],
     "worlds": [
       "SILL"
     ],
-    "sets": [],
-    "props": []
+    "sets": [
+      "L01"
+    ],
+    "props": [
+      "V01"
+    ]
   },
   "version": 1,
   "comic": {
@@ -32,7 +38,15 @@
     "production": "SQ4-1",
     "definition": "book.json"
   },
-  "display": {},
-  "alternates": [],
-  "featured": []
+  "display": {
+    "C01-01": "C01-01_r2",
+    "C01-03": "C01-03_r2"
+  },
+  "alternates": [
+    "C01-01",
+    "C01-03"
+  ],
+  "featured": [
+    "C01"
+  ]
 }

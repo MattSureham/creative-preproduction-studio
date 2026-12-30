@@ -8,10 +8,313 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 0,
-  "attempts": [],
-  "completed": [],
-  "plan": {},
+  "count": 6,
+  "attempts": [
+    {
+      "no": 1,
+      "item": "C01-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:41:54.191137Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Create a new cinematic stylized 3D animated short film still. Use the attached image as the precise single character identity, geometry and tactile render reference. A very small worn red painted wooden clothespin stands proudly upright on a sunlit honey wood balcony ledge. Silhouette completely in frame. Its face on the broad plane of the short closed jaw has just noticed ONE glossy bright emerald green translucent glass marble falling from directly above. Freeze it high in the air centered precisely over the closed jaw tips, with clear air between. Marble round and luminous with a white glint, about the diameter of that wooden notch, no hole in the marble. The pin's two tiny dark eyes distinctly looking UP toward it under the raised single eyebrow, self-assured asymmetrical little smile. Charming and readable. Make the spectator see both that gaze and the dark circular opening on the left side in the red wood near the top.\nCamera low and close, vertical wood pin a little right of image center, three quarters showing a bit MORE of the side hole than in the reference. Full pin takes 65% of frame height. Silvery coil with one round pivot below the face. Exactly two rigid wooden halves, longer handle ends planted apart, neither arms nor legs. Keep the blonde paint chips, warm grazing light from upper right, crisp contact shadows and fine wood grain. Fresh environment, distant very soft bokeh of clear turquoise summer sky and pale leafy greens, no laundry or line. One small distinct dark oval wood knot low left in foreground. The only prop is that little green marble against clear sky. Feature quality micro cinematography, richly tactile, no motion blur.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/P04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-01-v01.png",
+      "sha256": "6469ee98d7c270f5240c42a910da1ef2182294590089be0f31e345a5be6bf21d",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2034968,
+      "returned_at": "2026-12-30T03:42:47.254715Z",
+      "verified_at": "2026-12-30T03:42:47.297282Z"
+    },
+    {
+      "no": 2,
+      "item": "C01-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:43:12.241901Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Render one precise new close-up in the same beautiful tactile animated short as image 2. Image 1 is the authoritative side profile of the OPEN red wooden clothespin. Use that exact geometry, no face visible from this angle. Image 2 defines the same emerald glass marble and sunlit sky. One pin and one marble only. Cut to a dramatic crisp macro insert along the pivot so the action is instantly clear. Compose JUST the top 60 percent of the tall upright pin as seen exactly side on in image 1 with the two short jaws forming a broad wide V at top and the two parallel long straight handles fully pressed TOGETHER beneath the ONE circular metal pivot. Include both complete jaw tips and pivot. The lower handles continue out of frame below.\nAt this instant a single sparkling emerald green glass marble, about as wide as the metal pivot, is falling straight DOWN INSIDE the V. Entire green sphere now just BELOW the two high wooden tips, centrally suspended between them in open air, immediately about to reach the pair of matching semicircular wooden notches. Preserve the little scoops cut into BOTH inner edges of the jaw. Clearly see sky on either side of the green marble. Nothing above the fork. A touch of refracted green light on the red wood. Warm rim light from upper right. Same blurred saturated cyan sky and sunlit summer green bokeh as image 2; exquisite woodgrain, chipped geranium-red paint. No face because pure profile. No accessories or limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/P04-04-v01.png",
+        "originals/C01-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-02-v01.png",
+      "sha256": "cd32a79a23b45ce1087dca8eb9884d2367246ac34365cb7a12602632ee8ea42c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2055123,
+      "returned_at": "2026-12-30T03:44:13.579250Z",
+      "verified_at": "2026-12-30T03:44:13.619515Z"
+    },
+    {
+      "no": 3,
+      "item": "C01-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:44:35.530963Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "New cinematic action still continuing the catch. CRUCIAL subject: one green marble is nestled INSIDE the upper circular wooden side-hole, occupying that opening. Image 1 is the master shot. Go in close on its top two-thirds with sky behind. Use image 2 for exact face style, image 3 for marble material. Three quarter left side like image 1. Same two rigid red wooden halves. The top jaws have just CLOSED tight, with tips fully together. The vertical seam is shut, the long handles spread in inverted V out through the bottom edge below the silver spring. Replace the upper dark round wood hole at the left of his face with the view of the single green glass marble pressed loosely inside that very hole, catching light. Its lower rim rests on the wood, the spherical green glass still slightly protrudes toward us, leaving a thin dark crescent of air within the red wood bore. NO green anywhere else. Clear empty sky above the closed top tips. Below, keep the metal coil's round pivot dark and empty as in the first image.\nHis tiny slit eyes are now both serenely CLOSED as two dark narrow curved lines in triumph, one eyebrow cocked very high, an exaggeratedly proud self-satisfied curved little smirk on the front right face. Show its anticipation in miniature. Framing tight and striking with plenty of room to see the upper jaw and marble and small face together. Keep exactly same sunlit tactile wood grain, honey chips, red lacquer, bright cyan-sky blurred leafy bokeh. No limbs. Just one pin, one marble. Premium soft stylized 3D.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C01-01-v01.png",
+        "../002/originals/P04-01-v01.png",
+        "originals/C01-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-03-v01.png",
+      "sha256": "202df18a65948ef470afdd9a70210dad4513499915b20441f23d3748eee5407c",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2080115,
+      "returned_at": "2026-12-30T03:45:06.920347Z",
+      "verified_at": "2026-12-30T03:45:06.961653Z"
+    },
+    {
+      "no": 4,
+      "item": "C01-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:45:21.497156Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "New payoff still of a silent comedy. Exactly match the original wider camera and environment of IMAGE 1. Same ledge, same oval wood knot bottom left, same blurred leaves and blue sky, same sun from upper right. Keep the single red wooden pin's position, size, chipped paint, feet of the two long handles still firmly planted apart and same anatomy of image 1. The single little glass marble has escaped. Only ONE emerald green marble is visible, very LOW in the bottom LEFT now, rolling away toward the wood knot on top of the ledge, well to the LEFT of both handles. Its bottom touches the wooden tabletop with a tiny bright green oval caustic and a contact shadow. Match its size and bright green swirls from image 1. Nothing in the sky. The round red WOODEN side hole above the metal spring is visibly dark and EMPTY just like image 1. The silver spring center is empty also.\nThe visual joke: JAUNTY RED PIN COMPLETELY UNAWARE. Face taken from IMAGE 2, eyes still peacefully shut, just two thin curved lines, one eyebrow raised, even more proud and insufferably smug crooked smile, confident the ball is still inside. His two upper jaw tips remain clamped tight together. Absolutely no limbs or additional props. Keep precise scale, cinematic stylized animated 3D, tactile sunlit miniature materials. Show the entire pin and the escaped ball in sharp focus.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C01-01-v01.png",
+        "originals/C01-03-v01.png",
+        "../002/originals/P04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-04-v01.png",
+      "sha256": "e438a7d894d7e06198e22560026fa04d1ae87fb67b2c04027352e9e6b7b9174a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1910496,
+      "returned_at": "2026-12-30T03:46:27.015072Z",
+      "verified_at": "2026-12-30T03:46:27.058811Z"
+    },
+    {
+      "no": 5,
+      "item": "C01-03_r2",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:47:38.103991Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Refine this one silent comedy pose for physical clarity. Use the FIRST image exactly for framing, face, closed eye curves, proud smirk, raised brow, red wood texture, camera, blue background, and the EMPTY grey metal spring pivot. All that is right. Fix just the physical gag in the UPPER wooden opening on the left side of his face: the marble must look like it is already starting to slip OUT to the left, not a jewel set into wood. Keep ONE emerald glass sphere. Reduce its diameter a little to roughly 76% of the vertical height of this upper dark wooden hole. Move this marble noticeably toward CAMERA LEFT and slightly down, so that its center is at the near outer lip of this hole and the leftmost part projects BEYOND the red silhouette against the sky. The marble is gently balanced on that near bottom lip, just beginning to roll out under gravity. Leave a very easy to read dark empty crescent of the wooden bore visible behind the marble on its UPPER RIGHT. The full round outline of the sphere must be visible. Keep the pin's upright closed jaws and the same pleasantly oblivious expression — he is yet to find out. Do not change the long handles or the spring. Images 2 and 3 only confirm the empty side hole and character. No loose parts or extra objects or limbs. Gorgeous tactile cinematic 3D render.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C01-03-v01.png",
+        "originals/C01-01-v01.png",
+        "../002/originals/P04-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-03-v02.png",
+      "sha256": "0be41d04fb06b76780c66e608c0e41f097f207c6c5166b33de0565477e2cabcc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2043049,
+      "returned_at": "2026-12-30T03:48:09.554373Z",
+      "verified_at": "2026-12-30T03:48:09.594892Z"
+    },
+    {
+      "no": 6,
+      "item": "C01-01_r2",
+      "attempt": 1,
+      "called_at": "2026-12-30T03:48:24.480569Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Careful continuity retake. Recreate the FIRST image as a high quality new square render, matching its full shot of this single red wooden clothespin, SAME world and pose, with just two subtle but important refinements. (1) The one glossy green glass marble suspended in midair over the closed tips at the top of image 1 is a bit too large. Shrink its diameter to about FOUR FIFTHS of the current size, roughly 7.4 percent of picture width. Match the size and glint of the little emerald marble in the last reference. Keep this green sphere high in the clear blue sky, directly over the seam of the top jaw tips, no green ball below. No loose objects on wood. (2) Have the eyes glance UPWARDS slightly toward image LEFT in the precise direction of the incoming marble. Tiny narrow black eyes below nearly horizontal upper lids like the original model sheet in image 2, very little sclera showing, single arched raised eyebrow, tiny confident smirk. Preserve all other details of image 1 including the dark EMPTY wooden side-bore at left of the face, two solid halves with no limbs, silver double wire and empty round metal pivot, splayed bottom handles, wood knot and glowing tactile textures. Final image is for marble size only. Only one marble in air, clear wood surface under pin. Same wide framing, warm light and sky as the first image.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C01-01-v01.png",
+        "../002/originals/P04-01-v01.png",
+        "originals/C01-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C01-01-v02.png",
+      "sha256": "03dc0f28033b50caabbe5c271b857bc9a060777128bc9c5ef31b48b10c6cae48",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1916826,
+      "returned_at": "2026-12-30T03:48:54.866338Z",
+      "verified_at": "2026-12-30T03:48:54.910804Z"
+    }
+  ],
+  "completed": [
+    "C01-01",
+    "C01-02",
+    "C01-03",
+    "C01-04",
+    "C01-03_r2",
+    "C01-01_r2"
+  ],
+  "plan": {
+    "C01-01": {
+      "refs": [
+        "ref0009"
+      ],
+      "input_sha256": "5bd9f9e7b32e512daba2b02f7210edf3a4154a252a3f9c747aec699e3acedecf",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C01-02": {
+      "refs": [
+        "ref0159",
+        "C01-01"
+      ],
+      "input_sha256": "6442ed6bfb81bd7005d78dea813ef135b431f806195f3f465905ed9d42175ab5",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C01-03": {
+      "refs": [
+        "C01-01",
+        "ref0009",
+        "C01-02"
+      ],
+      "input_sha256": "0b55b740424faac3eddc0a77b13b2cd73d638a2d506304b67bb9c778a6c5829e",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C01-04": {
+      "refs": [
+        "C01-01",
+        "C01-03",
+        "ref0009"
+      ],
+      "input_sha256": "14c5ea5c76585239c7b480e0afaa9209dc5c649eac54f2c1b9c5fa4814af8b80",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C01-03_r2": {
+      "refs": [
+        "C01-03",
+        "C01-01",
+        "ref0009"
+      ],
+      "input_sha256": "0e5265eb92f81058a57c251219b4f94bb7db23d6214ace4e021de37b5af54650",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C01-01_r2": {
+      "refs": [
+        "C01-01",
+        "ref0009",
+        "C01-04"
+      ],
+      "input_sha256": "1311d76c6f3c8bb3ea5f804b953f24128c4e58754aa976ce768da2d4593d2f86",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    }
+  },
   "checklist": [],
   "scope": {
     "cast": [
@@ -24,12 +327,18 @@
       "H06",
       "G07"
     ],
-    "stories": [],
+    "stories": [
+      "C01"
+    ],
     "worlds": [
       "SILL"
     ],
-    "sets": [],
-    "props": []
+    "sets": [
+      "L01"
+    ],
+    "props": [
+      "V01"
+    ]
   },
   "mode": "comic",
   "context": {
@@ -48,7 +357,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T03:36:03.952907Z",
+  "last_check": "2026-12-30T03:53:08.365553Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],
