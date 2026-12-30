@@ -397,7 +397,12 @@ def reviewed_versions(folder, path):
             ],
         )
     for s in data["stories"]:
-        studies = {t["study"]["item"] for t in s["shots"] if "study" in t}
+        by_shot = {
+            t["id"]: {x["item"] for x in t.get("motion", {}).get("studies", [])}
+            | ({t["study"]["item"]} if "study" in t else set())
+            for t in s["shots"]
+        }
+        studies = set().union(*by_shot.values())
         register(
             "story",
             s["id"],
@@ -417,7 +422,7 @@ def reviewed_versions(folder, path):
                     i["item"]
                     for i in data["images"]
                     if root_item(i["item"]) == t["id"]
-                    or i["item"] == t.get("study", {}).get("item")
+                    or i["item"] in by_shot[t["id"]]
                 ],
             )
         for pg in s.get("pages", []):
@@ -554,6 +559,12 @@ def archive(folder, path, root=ROOT):
                 )
             if kind == "image":
                 keys.extend((t, item.split("-")[0]) for t in ("place", "prop"))
+                keys.extend(
+                    ("shot", t["id"])
+                    for s in data["stories"]
+                    for t in s["shots"]
+                    if any(x["item"] == item for x in t.get("motion", {}).get("studies", []))
+                )
         if kind == "image":
             keys.append(("shot", content["target"]))
             keys.append(("cast", item.split("-", 1)[0]))

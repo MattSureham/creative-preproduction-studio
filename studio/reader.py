@@ -120,13 +120,13 @@ def reader(data):
                 alt = esc(t["action"])
                 if silent:
                     words = alt
-                    alt = f'{eid} 第 {t["number"]} 格，打开原图'
+                    alt = f"{eid} 第 {t['number']} 格，打开原图"
                 cells.append(
                     f'<figure data-panel="{t["id"]}"><a href="{esc(x["file"])}" target="_blank" rel="noopener">'
                     f'<img src="{esc(x["file"])}" width="{x["width"]}" height="{x["height"]}" alt="{alt}">'
                     f"</a><figcaption>{words}</figcaption></figure>"
                 )
-            group = f'<span>{esc(series[ep["series"]])}</span>'
+            group = f"<span>{esc(series[ep['series']])}</span>"
             if silent:
                 group = f'<a href="{home}clean/{eid}/{which}">无字整页与静音试读 ↗</a>'
             sections.append(

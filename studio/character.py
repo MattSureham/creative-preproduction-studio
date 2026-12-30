@@ -25,6 +25,9 @@ def select(data, actor):
         for k, i in images.items()
         if i.get("sourceItem", k).startswith(actor + "-") and k != primary and k not in ignored
     ]
+    if person.get("casting"):
+        # 先看来源定妆与动作图，再看本轮补姿。
+        studies[1:] = sorted(studies[1:], key=lambda k: "sourceBatch" not in images[k])
     performances = []
     shots = {t["id"]: (s, t) for s in data["stories"] for t in s["shots"]}
     for pick in book.get("performances", {}).get(actor, []):
@@ -104,13 +107,18 @@ def render(spec, *, nested=False):
     def points(key):
         return "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in a[key]) + "</ul>"
 
+    def origin(k):
+        x = spec["assets"][k]
+        if not x.get("sourceBatch"):
+            return esc(k)
+        source = f"取自 {esc(x['sourceBatch'])} / {esc(x['sourceItem'])}"
+        if "purpose" in x:
+            source += f" v{x['version']:02}　·　待审工作参考　·　{esc(x['purpose'])}"
+        return source
+
     def study(k):
         x = spec["assets"][k]
-        source = (
-            f"取自 {esc(x['sourceBatch'])} / {esc(x['sourceItem'])}"
-            if x.get("sourceBatch")
-            else esc(k)
-        )
+        source = origin(k)
         return f"""<article>{picture(k, x["title"])}
         <small>{source}　·　{x["width"]} × {x["height"]}</small>
         <h3>{esc(x["title"])}</h3><p>{esc(x.get("observed", ""))}</p>
@@ -125,6 +133,9 @@ def render(spec, *, nested=False):
         <details><summary>动作与连续性</summary><p>{esc(pick["action"])}</p>
         <p>{esc(pick["expression"])}</p><p>{esc(pick["match"])}</p></details>{related}</article>"""
 
+    gallery_title = "补充造型"
+    if a.get("casting") and any("sourceBatch" not in spec["assets"][k] for k in spec["studies"]):
+        gallery_title += "与过渡姿势"
     gallery = "".join(study(k) for k in spec["studies"][1:])
     examples = "".join(moment(p) for p in spec["performances"])
     lead = spec["studies"][0]
@@ -174,7 +185,7 @@ footer{{border-top:1px solid #b7c7ba;margin-top:32px;padding:18px 0}}
 @media print{{body{{padding:0;font-size:11pt}}h2{{break-after:avoid}} .lead{{break-inside:avoid}}}}
 </style>
 <header>{home}<b>{context}</b><small>角色工作册　/　待人工审阅</small></header>
-<div class="lead"><div>{picture(lead, a["name"])}<small>{esc(lead)}　·　定妆参考　/　点图打开原件</small></div>
+<div class="lead"><div>{picture(lead, a["name"])}<small>{origin(lead)}　·　定妆参考　/　点图打开原件</small></div>
 <div><strong>{esc(a["id"])}　{esc(a["role"])}</strong>
 <h1>{esc(a["name"])}</h1><p class="quote">{headline}</p>
 <p>{esc(a["bio"])}</p><p><b>习惯　</b>{esc(a["habit"])}</p>
@@ -182,6 +193,6 @@ footer{{border-top:1px solid #b7c7ba;margin-top:32px;padding:18px 0}}
 <p><b>比例　</b>{esc(a["scale"])}</p></div></div>
 <div class="rules"><div><h3>识别特征</h3>{points("anchors")}</div><div><h3>允许变化</h3>{points("variables")}
 <p class="note">{esc(spec["assets"][lead].get("issue", ""))}</p></div></div>
-{block("补充造型", gallery)}{block("表演选段", examples)}
+{block(gallery_title, gallery)}{block("表演选段", examples)}
 <footer><span>批次 {esc(spec["batch"])}　·　候选资料，不改变审阅决定</span><span>原始提示与图源见 character.json</span></footer>
 </html>"""

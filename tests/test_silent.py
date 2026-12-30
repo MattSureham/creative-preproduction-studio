@@ -210,3 +210,136 @@ class Timing(unittest.TestCase):
         report["versions"] = ["E-01"]
         with self.assertRaisesRegex(ValueError, "目检"):
             check_reading(self.episode, pics, set(), 1254)
+
+
+class Release(unittest.TestCase):
+    """核对交付卷的只读派生结果。错误输入仅存于内存或临时目录。"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.folder = ROOT / "batches/003"
+        cls.data = build(cls.folder, strict=True)
+        cls.ledger = read_json(cls.folder / "run.json")
+
+    def test_working_record(self):
+        from copy import deepcopy
+
+        from casting import check_inputs, check_table
+        from library import validate
+
+        book = read_json(self.folder / "book.json")
+        self.assertEqual(self.ledger["library"]["facts"], [])
+        images = validate(self.folder, self.ledger)
+        self.assertEqual(len(images), 32)
+        for key in ("version", "sourceItem", "sourceBatch", "purpose", "sha256", "review"):
+            with self.subTest(field=key):
+                damaged = deepcopy(self.ledger)
+                next(iter(damaged["library"]["assets"].values()))[key] = "changed"
+                with self.assertRaisesRegex(ValueError, "临时参考"):
+                    validate(self.folder, damaged)
+        ref = next(k for k, x in images.items() if x["sourceItem"].startswith("M01-"))
+        with self.assertRaisesRegex(ValueError, "跨类"):
+            check_inputs(self.folder, self.ledger, book, "C01-03", [ref])
+        book["casting"]["M01"]["group"] = "幻想生物"
+        with self.assertRaisesRegex(ValueError, "已绑定选角表"):
+            check_table(book, self.ledger)
+
+    def test_generation_inputs(self):
+        from dispatch import checksum
+
+        assets = self.ledger["library"]["assets"]
+        names = {k: x["file"] for k, x in assets.items()}
+        self.assertEqual(len(self.ledger["attempts"]), 41)
+        self.assertEqual(len({x["sha256"] for x in self.ledger["attempts"]}), 41)
+        for receipt in self.ledger["attempts"]:
+            key = receipt["item"]
+            plan = self.ledger["plan"][key]
+            prompt = self.folder / "inputs" / (key + ".txt")
+            self.assertEqual(checksum(prompt), plan["input_sha256"])
+            self.assertEqual(receipt["status"], "success")
+            self.assertEqual((receipt["width"], receipt["height"]), (1254, 1254))
+            self.assertEqual(receipt["refs"], [names[k] for k in plan["refs"]])
+            self.assertTrue(set(plan["refs"]) & set(assets), key)
+            names[key] = receipt["file"]
+
+    def test_motion_tables(self):
+        import csv
+        import io
+
+        import workbooks
+
+        entries = workbooks.contents(self.folder, self.data)
+        rows = list(csv.DictReader(io.StringIO(entries["motion.csv"].decode("utf-8-sig"))))
+        self.assertEqual(len(rows), 110)
+        self.assertEqual(sum(int(row["段长（帧）"]) for row in rows), 66 * 24)
+        self.assertEqual(len([row for row in rows if row["本段关键帧"]]), 32)
+        self.assertEqual(len([row for row in rows if row["备选停顿（帧）"]]), 4)
+        self.assertEqual(
+            sorted(
+                int(x.split()[0]) for row in rows if (x := row["本段另画姿势（帧 / 图号 / 路径）"])
+            ),
+            [93, 124, 131, 159],
+        )
+        for ep in self.data["stories"]:
+            at = 0
+            for row in (r for r in rows if r["单集号"] == ep["id"]):
+                self.assertEqual(int(row["首帧"]), at)
+                at += int(row["段长（帧）"])
+                self.assertEqual(at, int(row["止帧（不含）"]))
+                self.assertEqual(
+                    row["实传图号（依次）"].split(), self.ledger["plan"][row["原图版本"]]["refs"]
+                )
+            self.assertEqual(at, 24 * ep["seconds"])
+            self.assertNotIn(b"-->", entries[ep["id"] + "/dialogue.vtt"])
+
+    def test_pose_links_exclude_comic_page(self):
+        from workflow import reviewed_versions
+
+        with tempfile.TemporaryDirectory() as tmp:
+            report = Path(tmp) / "empty.json"
+            write(
+                report,
+                dict(
+                    format="chaosheng.review.1",
+                    batch="003",
+                    brief=self.data["brief"],
+                    context=self.data["project"]["comic"],
+                    events=[],
+                ),
+            )
+            _, events, _, links, uid, _, _ = reviewed_versions(self.folder, report)
+        self.assertFalse(events)
+        for ep in self.data["stories"]:
+            for t in ep["shots"]:
+                for extra in t["motion"].get("studies", []):
+                    for kind, key in [
+                        ("story", ep["id"]),
+                        ("shot", t["id"]),
+                        ("cast", t["cast"][0]),
+                    ]:
+                        self.assertIn(extra["item"], links[uid[kind, key]])
+                    self.assertNotIn(extra["item"], links[uid["page", ep["pages"][0]["id"]]])
+
+    def test_plate_selection(self):
+        import character
+        import handoff
+
+        for ep in self.data["stories"]:
+            a = ep["cast"][0]
+            items = character.select(self.data, a)
+            pack, files = handoff.contents(self.folder, self.data, ep["id"], True)
+            self.assertEqual(items["review"], "AWAITING_HUMAN_REVIEW")
+            self.assertEqual(pack["review"], items["review"])
+            self.assertEqual(len(pack["timeline"]), 4)
+            self.assertTrue(
+                all(
+                    ".." not in Path(p).parts and not Path(p).is_absolute()
+                    for p in pack["assetPaths"].values()
+                )
+            )
+            self.assertNotIn(b"/Users/", files["index.html"])
+            for shot in ep["shots"]:
+                for pose in shot["motion"].get("studies", []):
+                    self.assertIn(pose["item"], items["studies"])
+                    self.assertIn(pose["item"], pack["assetPaths"])
+                    self.assertIn(pose["item"].encode(), files["index.html"])

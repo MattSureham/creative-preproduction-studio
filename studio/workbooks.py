@@ -22,6 +22,7 @@ def contents(folder, data):
     stream = io.StringIO(newline="")
     rows = csv.writer(stream)
     first = True
+    timed = []
 
     def include(group, key, display, caption, cover, items):
         check_id(key)
@@ -42,6 +43,8 @@ def contents(folder, data):
         label = f"{len(story['shots'])} 格 · {story['seconds']} 秒"
         chosen = data["project"]["display"].get(story["cover"], story["cover"])
         include("单集", key, story["title"], label, spec["assets"][chosen], items)
+        if "motion.csv" in items:
+            timed.append(spec)
         table = csv.reader(io.StringIO(items["shots.csv"].decode("utf-8-sig")))
         header = next(table)
         if first:
@@ -51,7 +54,9 @@ def contents(folder, data):
     require(names, "本批次暂无可交接内容")
     if not first:
         files["shots.csv"] = stream.getvalue().encode("utf-8-sig")
-    files["index.html"] = index(data, groups).encode("utf-8")
+    if timed:
+        files["motion.csv"] = handoff.motion_csv(timed, volume=True)
+    files["index.html"] = index(data, groups, motion=bool(timed)).encode("utf-8")
     return files
 
 
@@ -81,7 +86,7 @@ def export(folder, root=ROOT):
     return dest / "index.html"
 
 
-def index(data, groups):
+def index(data, groups, motion=False):
     batch = esc(data["batch"])
     book = data["book"]
     world = book["universe"]
@@ -102,6 +107,8 @@ def index(data, groups):
         if rows
     )
     links = '<a href="shots.csv">全卷镜头表 ↓</a>' if total else ""
+    if motion:
+        links += '<a href="motion.csv">全卷动作段 ↓</a>'
     return f"""<!doctype html>
 <html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{name} · 制作手册</title>

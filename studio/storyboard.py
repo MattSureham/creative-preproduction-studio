@@ -74,7 +74,35 @@ def render(spec, *, nested=False):
             rows.append(f"<p><b>{esc(who)}</b>　{esc(line['text'])}</p>")
         return '<div class="words">' + "".join(rows) + "</div>" if rows else "<small>无台词</small>"
 
+    def motion_notes(t):
+        m = t.get("motion")
+        if not m:
+            return "", ""
+        additions = []
+        for x in m.get("studies", []):
+            key = x["item"]
+            additions.append(f"""<div class="insert"><a href="{path(key)}">
+            <img src="{path(key)}" alt="过渡姿势 {esc(key)}"></a>
+            <b>第 {x["frame"]} 帧 · 补姿 {esc(key)}</b>
+            <p>{esc(x["note"])}</p></div>""")
+        rows = []
+        for beat in m["beats"]:
+            lo, hi = beat["startFrame"], beat["endFrameExclusive"]
+            cls = "key" if lo <= m["keyFrame"] < hi else ""
+            rows.append(f"""<li class="{cls}"><b>{lo}–{hi - 1} · {beat["frames"]} 帧　{esc(beat["stage"])}</b>
+            <p>{esc(beat["action"])}</p>
+            <small>{esc(beat["cut"])} {esc(beat["camera"])}　{esc(beat["lens"])}　/　{esc(beat["sound"])}</small></li>""")
+        return (
+            "".join(additions),
+            f"""<section class="movement">
+          <b>关键姿势 · 第 {m["keyFrame"]} 帧</b>
+          <dl><dt>视线</dt><dd>{esc(m["gaze"])}</dd><dt>方向</dt><dd>{esc(m["vector"])}</dd>
+          <dt>物态</dt><dd>{esc(m["state"])}</dd></dl>
+          <ol>{"".join(rows)}</ol><p>衔接与补姿　{esc(m["bridge"])}</p></section>""",
+        )
+
     def shot(t, cue):
+        inserts, movement = motion_notes(t)
         key = cue["image"]
         image = spec["assets"][key]
         identity = "、".join(cast[i] for i in t["cast"]) or "空镜"
@@ -94,11 +122,11 @@ def render(spec, *, nested=False):
         links = "".join(f'<a href="{path(k)}">{esc(k)}</a>' for k in cue["inputs"])
         return f"""<article id="{esc(t["id"])}" data-image="{esc(key)}">
         <figure><a href="{path(key)}"><img src="{path(key)}" width="{image["width"]}" height="{image["height"]}" alt="{esc(t["composition"])}"></a>
-        <figcaption><span>{esc(key)}　·　{image["width"]} × {image["height"]}</span><span>页 {t["page"]}　格 {t["cell"]}</span></figcaption></figure>
+        <figcaption><span>{esc(key)}　·　{image["width"]} × {image["height"]}</span><span>页 {t["page"]}　格 {t["cell"]}</span></figcaption>{inserts}</figure>
         <div><div class="top"><b>{esc(t["id"])}　/　{tc(t["start"])} → {tc(t["start"] + t["sec"])}　·　{t["sec"]} 秒</b>
         <span>第 {cue["startFrame"]} 至 {cue["endFrameExclusive"] - 1} 帧</span></div>
         <h2>{esc(t["purpose"])}</h2><p class="action">{esc(t["action"])}</p>
-        {words(t)}<dl>{details}</dl>
+        {words(t)}<dl>{details}</dl>{movement}
         <details><summary>目检、输入与原始参考</summary><p>{esc(image["observed"])}</p><p>{esc(image["issue"])}</p>
         <div class="links">{links or "未传入参考"}</div><p class="prompt">{esc(image["prompt"])}</p>
         <p class="refs">SHA-256　{esc(image["sha256"])}</p></details>
@@ -109,6 +137,23 @@ def render(spec, *, nested=False):
         for t in shots
     )
     collection = "".join(shot(t, c) for t, c in zip(shots, timeline))
+    extra_style = ""
+    extra_link = '<a href="dialogue.vtt">试排字幕</a>'
+    editor = ""
+    if all("motion" in t for t in shots):
+        extra_link = '<a href="motion.csv">动作段表</a>'
+        extra_style = """
+        .insert{margin-top:24px;font-size:14px}
+        .insert a{display:block;width:68%;margin:0 0 7px}
+        .movement{margin:15px 0;border-top:1px solid #b3bfb9;padding-top:12px}
+        .movement ol{list-style:none;padding:0}
+        .movement li{padding:9px 12px;border-top:1px solid #d8d9ca}
+        .movement .key{background:#f3e7cc}
+        @media print{.movement{font-size:9pt}.movement li{padding:2px 4px}article{break-before:page}}
+        """
+        test = story.get("pauseTest")
+        if test:
+            editor = f"<p><b>停顿对照　</b>{esc(test.get('result', ''))}</p>"
     identity = "　/　".join(esc(ctx[k]) for k in ("universe", "branch", "style", "production"))
     blocking = f"<p><b>同框走位　</b>{esc(story['blocking'])}</p>" if story.get("blocking") else ""
     home = ""
@@ -123,7 +168,7 @@ def render(spec, *, nested=False):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(story["title"])} · 图文分镜</title>
-<style>{STYLE}</style>
+<style>{STYLE}{extra_style}</style>
 <header id="top">{home}
 <div class="top"><span>{identity}</span><span class="state">图文分镜　/　待人工审阅</span></div>
 <h1>{esc(story["title"])}</h1>
@@ -133,8 +178,8 @@ def render(spec, *, nested=False):
 <small class="navtip">轻点格号跳转，点画面打开原件。帧号从 0 开始，此处显示每格首帧至最后一帧。可再细分镜头或补帧。</small></header>
 <main>{collection}</main>
 <footer>
-<p><b>仅本集　</b>{esc(story["assumption"])}</p><p><b>连戏复核　</b>{esc(story["quality"])}</p>
+{editor}<p><b>仅本集　</b>{esc(story["assumption"])}</p><p><b>连戏复核　</b>{esc(story["quality"])}</p>
 <div class="links"><a href="#top">回到顶部 ↑</a><a href="shots.csv">镜头表</a>
-<a href="dialogue.vtt">试排字幕</a><a href="episode.json">单集与来源</a></div>
+{extra_link}<a href="episode.json">单集与来源</a></div>
 <small>本册给出静帧和拍摄建议，未制作视频或录音。意见和决定保留在原项目的审阅室。</small>
 </footer></html>"""

@@ -19,6 +19,105 @@ def ms(time):
     return f"{hour:02d}:{minute:02d}:{sec:02d}.{part:03d}"
 
 
+def literal(value):
+    # 表格中的自由文本按字面量导出。
+    if isinstance(value, str) and value.lstrip().startswith(("=", "+", "-", "@")):
+        return "'" + value
+    return value
+
+
+def motion_csv(specs, *, volume=False):
+    """单集与全卷共用的主版逐段时间表。补姿落在某一段内，不增加格数或时长。"""
+    stream = io.StringIO(newline="")
+    table = csv.writer(stream)
+    table.writerow(
+        [
+            "单集号",
+            "画格",
+            "格内段号",
+            "每秒帧数",
+            "首帧",
+            "止帧（不含）",
+            "段长（帧）",
+            "阶段",
+            "切点",
+            "机位号",
+            "机位",
+            "演员",
+            "动作",
+            "声音建议",
+            "本段关键帧",
+            "视线",
+            "方向",
+            "物态",
+            "衔接与补姿",
+            "本段另画姿势（帧 / 图号 / 路径）",
+            "原图版本",
+            "原图路径",
+            "SHA256",
+            "实传图号（依次）",
+            "备选停顿（帧）",
+        ]
+    )
+    for spec in specs:
+        story = spec["story"]
+        test = story.get("pauseTest") or {}
+
+        base = spec["sourceRoot"]
+        if volume:
+            # 整卷表在单集手册的上一级，同一列的路径始终相对 CSV 文件。
+            base = base.removeprefix("../")
+
+        def path(key):
+            return spec.get("assetPaths", {}).get(key, base + "/" + spec["assets"][key]["file"])
+
+        for t, cue in zip(story["shots"], spec["timeline"]):
+            motion = t["motion"]
+            key = cue["image"]
+            for i, beat in enumerate(motion["beats"], 1):
+                start, end = beat["startFrame"], beat["endFrameExclusive"]
+                at = motion["keyFrame"]
+                extra = "、".join(
+                    f"{x['frame']} / {x['item']} / {path(x['item'])}"
+                    for x in motion.get("studies", [])
+                    if start <= x["frame"] < end
+                )
+                variant = test.get("panel") == t["number"] and test.get("beat") == i
+                table.writerow(
+                    map(
+                        literal,
+                        [
+                            story["id"],
+                            t["id"],
+                            i,
+                            story["fps"],
+                            start,
+                            end,
+                            beat["frames"],
+                            beat["stage"],
+                            beat["cut"],
+                            beat["camera"],
+                            beat["lens"],
+                            "、".join(spec["cast"][a]["name"] for a in t["cast"]),
+                            beat["action"],
+                            beat["sound"],
+                            at if start <= at < end else "",
+                            motion["gaze"],
+                            motion["vector"],
+                            motion["state"],
+                            motion["bridge"],
+                            extra,
+                            key,
+                            path(key),
+                            spec["assets"][key]["sha256"],
+                            " ".join(cue["inputs"]),
+                            test["alternate"] if variant else "",
+                        ],
+                    )
+                )
+    return stream.getvalue().encode("utf-8-sig")
+
+
 def materials(data, eid):
     """沿实际引用查回上游，文字、字幕和画格分开，排除其他候选版本。"""
     book = data["book"]
@@ -82,6 +181,8 @@ def materials(data, eid):
     for t in story["shots"]:
         key = t["art"]["item"]
         collect(key)
+        for extra in t.get("motion", {}).get("studies", []):
+            collect(extra["item"])
         image = images[key]
         start = t["start"]
         end = start + t["sec"]
@@ -138,13 +239,7 @@ def materials(data, eid):
             " ".join(refs),
             story.get("blocking", "") if len(t["cast"]) > 1 else "",
         ]
-        # 表格中的自由文本按字面量导出。
-        out.writerow(
-            [
-                "'" + x if isinstance(x, str) and x.lstrip().startswith(("=", "+", "-", "@")) else x
-                for x in row
-            ]
-        )
+        out.writerow(map(literal, row))
     spec = dict(
         batch=data["batch"],
         context=data["project"]["comic"],
@@ -159,6 +254,11 @@ def materials(data, eid):
         timeline=timeline,
         assets=assets,
     )
+    if "casting" in book:
+        spec["purpose"] = (
+            "无字四格与静帧计时分镜。帧号从 0 起，含首不含尾。补姿不占漫画格。声音仅为建议，未制作音视频。"
+        )
+        cues = ["WEBVTT", "", "NOTE 无字短篇，无字幕。", ""]
     return spec, rows.getvalue().encode("utf-8-sig"), ("\n".join(cues) + "\n").encode("utf-8")
 
 
@@ -175,12 +275,15 @@ def handoff(folder, eid, media=False, root=ROOT):
 def contents(folder, data, eid, media, *, nested=False):
     spec, csv_data, subtitles = materials(data, eid)
     add_paths(folder, spec, media, nested=nested)
-    return spec, {
+    files = {
         "index.html": render(spec, nested=nested).encode("utf-8"),
         "episode.json": json.dumps(spec, ensure_ascii=False, indent=2).encode("utf-8"),
         "shots.csv": csv_data,
         "dialogue.vtt": subtitles,
     }
+    if all("motion" in panel for panel in spec["story"]["shots"]):
+        files["motion.csv"] = motion_csv([spec])
+    return spec, files
 
 
 def add_paths(folder, spec, media, *, nested=False):

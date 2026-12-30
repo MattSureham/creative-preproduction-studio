@@ -158,6 +158,7 @@ def working_record(source, origin, table, files):
     for actor, row in table.items():
         card = f"cast/{check_id(actor)}.json"
         require(actor in project["scope"]["cast"] and card in files, "来源批次缺少演员 " + actor)
+        require(checksum(source / card) == files[card], "来源角色卡已变化 " + actor)
         cards[actor] = dict(file=card, sha256=files[card])
         for item, purpose in row["studies"].items():
             require(
