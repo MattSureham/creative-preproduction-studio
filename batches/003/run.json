@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 34,
+  "count": 38,
   "attempts": [
     {
       "no": 1,
@@ -1150,6 +1150,145 @@
       "bytes": 1976013,
       "returned_at": "2026-12-30T04:45:23.064394Z",
       "verified_at": "2026-12-30T04:45:23.111701Z"
+    },
+    {
+      "no": 35,
+      "item": "C08-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:47:51.338607Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "An original high-end tactile 3D silent comedy. A NEW beautifully staged symmetrical close-up shot of the lilac gecko actor in the references, seen straight ON, face toward us, eyes glancing to screen LEFT. Camera looking up through a clear glass awning at this gecko leaning over us. Only frame his broad triangular face, pale cream throat, shoulders and BOTH forepaws, torso continues below bottom edge. Two splayed lilac gecko front feet, palms facing us, one on each side below the face in the foreground. Each is a starburst of exactly FIVE separate lemon yellow ribbed toe pads on delicate slender purple toes just like image 3. No claws. His elbows stay below, wrists bent. Both forefeet entirely within frame with breathing space. Eye line in upper third.\nThe simple tiny problem: stuck broadside against the center of the paw on the LEFT OF THE PICTURE is a SINGLE beautiful vivid scarlet rose PETAL with fine veins, slightly ruffled broad top with a tiny notch, pale tapered base. About the width of the palm, flat, conspicuous, clearly a loose floral petal with the yellow sticky pads visible around it. The right paw is empty and pressed flat on the glass, tiny condensation droplets at its edge. His gold irises with dark vertical slit pupils are unmistakably turned to the LEFT, staring down sideways at the petal with exquisite deadpan irritation, both lavender eyelids low, small flat mouth. No smiling yet. Match pebbled skin, drowsy expression, face and soft highlights of reference 1. Through the glass distant soft deep blue-green leafy bokeh, warm amber light spot upper left, a few little droplets only at margins, no other sharp shapes, clean silhouette. No other feet visible, no tail in shot. No icons or heart shapes. Just one gecko with two front feet and one real petal.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/G07-02-v02.png",
+        "../002/originals/G07-01-v02.png",
+        "../002/originals/G07-03-v01.png",
+        "../002/originals/G07-04-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C08-01-v01.png",
+      "sha256": "8a33b2d9cdc6499f8dac168ac4eae673df59894ec5cc76661351945b0c889590",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2297080,
+      "returned_at": "2026-12-30T04:48:44.244890Z",
+      "verified_at": "2026-12-30T04:48:44.291118Z"
+    },
+    {
+      "no": 36,
+      "item": "C08-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:48:57.718555Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Next frame. Continue the EXACT first reference close-up of the lilac gecko seen through damp glass. Same fixed composition, head size, face, wide golden slit eyes under lilac lids, deep teal bokeh and spot of sun upper left. New acting: he is carefully PEELING the ONE real red rose petal off the palm on the left of the image using his other sticky paw. The two paws have risen off the glass, rotated inward and come together below the chin, very close, in center. The paw coming in from screen RIGHT curls its sticky yellow toe pads onto the right edge of the petal and PULLS it towards the RIGHT, visibly lifting and folding the petal. The ONE soft red petal is now arched like a bit of flexible damp fabric bridging the gap between his two paws, still attached at its left edge to the open paw on the left. Show contact at both ends of this curved short bridge and a little air beneath. Preserve its blood red veins, soft scalloped notch, pale base and same SIZE, no stem. Both gold irises, vertical pupils comically crossed pointing down toward that particular point of contact. Pinched tight-lipped concentration. Just two lilac front feet, five lemon-yellow ribbed rounded sticky tips on each, fingertips can naturally overlap but never any extra toes. Only one petal. Shoulders and arms enter from below. Cinematic tactile stylized 3D animation, no other objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C08-01-v01.png",
+        "../002/originals/G07-03-v01.png",
+        "../002/originals/G07-02-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C08-02-v01.png",
+      "sha256": "d59c2c0563405a7743b39150d589ab01c4b8a4cd394aa7d058172ab69e05aca1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2211932,
+      "returned_at": "2026-12-30T04:49:33.010440Z",
+      "verified_at": "2026-12-30T04:49:33.055540Z"
+    },
+    {
+      "no": 37,
+      "item": "C08-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:49:49.588245Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Make the next character pose of this precise tactile 3D shot, the instant of premature satisfaction. The petal is now completely OFF the forepaw at screen LEFT. Just like the second picture's layout, the two gecko paws are SEPARATED again, one on either side of the cream throat. Screen LEFT palm is now perfectly empty, spread proudly flat toward us, all FIVE individual yellow teardrop toe pads in a beautiful fan visible on that open clean lilac palm. He tilts his head very slightly to the LEFT admiring that clean paw with a smug, lazy self-congratulatory smile like the third image. Droopy lavender eyelids and golden eyes, both dark vertical pupils aimed LEFT.\nMeanwhile, the other lilac paw on the RIGHT of the image has moved aside and turned away, curled inward loosely below shoulder height, with its knuckles towards us. It still has the single red petal but ALMOST ENTIRELY concealed by the curled paw. Show only a very narrow curved red sliver peeking out beyond the right edge of that closed paw. No petal anywhere else. The gecko has not noticed. Let us feel exactly how the heavy lidded smug face contrasts with the worried concentration of the first picture. Precise placement of the wet glass droplets around frame and amber light bokeh upper left. Delicate pebbled skin, only two forepaws, each has five toes including ones occluded in the curl, no extra appendages, no new objects. High-end feature animated movie.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C08-02-v01.png",
+        "originals/C08-01-v01.png",
+        "../002/originals/G07-02-v02.png",
+        "../002/originals/G07-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C08-03-v01.png",
+      "sha256": "7fbe674dbd03984a01a9c817149d103a6341b31eaea6216da1f35a3623e643dc",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2105005,
+      "returned_at": "2026-12-30T04:50:47.864756Z",
+      "verified_at": "2026-12-30T04:50:47.909930Z"
+    },
+    {
+      "no": 38,
+      "item": "C08-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:51:02.886082Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "The payoff of the same quiet comedy. EXACT composition of the SECOND image, facing us straight on, SAME background with the warm light and water drops still at UPPER LEFT. Change ONLY the acting. The very same scarlet rose petal that was on the palm at picture left is now STUCK FLAT in the middle of the wide OPEN PAW ON THE RIGHT HAND SIDE OF THE IMAGE. Both front paws are facing us showing all five yellow sticky pads each. The paw on the viewer's LEFT is now COMPLETELY EMPTY. Begin to curl just the one innermost toe of the empty paw at left slightly inward, in the direction of the other paw, as if about to pick the petal off all over again. Keep five distinct yellow oval ridged fingertips on each paw, no extras. One red petal total, on viewer's RIGHT, flat with soft veining, notch at the top and pale point below. It stays attached even though the whole palm has opened flat.\nHis smile is GONE, his mouth has fallen back to a flat line with a tiny droop. Two tired, utterly deadpan amber eyes glance WAY RIGHT, both dark slit pupils shifted far to viewer's RIGHT at his newly offending paw. Slightly lower his purple eyelids. No eyebrows or extra limbs. Do NOT mirror the whole scene: warm glow and droplet cluster stay in upper LEFT corner, same head and glass awning. Cinematic tactile 3D, same beautiful pebbled lilac skin, cream throat, framing, light, contrast and sharpness. Symmetric, understated and funny.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C08-03-v01.png",
+        "originals/C08-01-v01.png",
+        "../002/originals/G07-03-v01.png",
+        "../002/originals/G07-02-v02.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C08-04-v01.png",
+      "sha256": "c9a75d004ad7ae577751330ac573156c93daef41a17825223dd9806d4f83f9e2",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2200679,
+      "returned_at": "2026-12-30T04:51:44.132345Z",
+      "verified_at": "2026-12-30T04:51:44.178110Z"
     }
   ],
   "completed": [
@@ -1186,7 +1325,11 @@
     "C07-02",
     "C07-03",
     "C07-04",
-    "C07-04_r2"
+    "C07-04_r2",
+    "C08-01",
+    "C08-02",
+    "C08-03",
+    "C08-04"
   ],
   "plan": {
     "C01-01": {
@@ -1717,6 +1860,73 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C08-01": {
+      "refs": [
+        "ref0083",
+        "ref0014",
+        "ref0119",
+        "ref0121"
+      ],
+      "input_sha256": "c0109cfd700b8c883c4f38cd3d703b7d64491cf139971259c669e1684cdfa7e7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C08-02": {
+      "refs": [
+        "C08-01",
+        "ref0119",
+        "ref0083"
+      ],
+      "input_sha256": "84567e82bc8e370a7c40f5bd66c113e2f52fecf5c079be8a99ff2a4e46f23035",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C08-03": {
+      "refs": [
+        "C08-02",
+        "C08-01",
+        "ref0083",
+        "ref0119"
+      ],
+      "input_sha256": "8fed8645174e9f3f2091ec01b9649264d65d2e0db26f962be9f5a48e45871eb7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C08-04": {
+      "refs": [
+        "C08-03",
+        "C08-01",
+        "ref0119",
+        "ref0083"
+      ],
+      "input_sha256": "c8f37b6a390be060495a1545ba9d555bdd57de0742bb8d393ff1bae0fb3f1bdb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -1738,7 +1948,8 @@
       "C04",
       "C05",
       "C06",
-      "C07"
+      "C07",
+      "C08"
     ],
     "worlds": [
       "SILL"
@@ -1750,7 +1961,8 @@
       "L04",
       "L05",
       "L06",
-      "L07"
+      "L07",
+      "L08"
     ],
     "props": [
       "V01",
@@ -1759,7 +1971,8 @@
       "V04",
       "V05",
       "V06",
-      "V07"
+      "V07",
+      "V08"
     ]
   },
   "mode": "comic",
@@ -1779,7 +1992,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T04:47:35.422361Z",
+  "last_check": "2026-12-30T04:53:06.623606Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],

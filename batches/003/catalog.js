@@ -25,7 +25,8 @@ window.STUDIO.push({
     "C04",
     "C05",
     "C06",
-    "C07"
+    "C07",
+    "C08"
    ],
    "worlds": [
     "SILL"
@@ -37,7 +38,8 @@ window.STUDIO.push({
     "L04",
     "L05",
     "L06",
-    "L07"
+    "L07",
+    "L08"
    ],
    "props": [
     "V01",
@@ -46,7 +48,8 @@ window.STUDIO.push({
     "V04",
     "V05",
     "V06",
-    "V07"
+    "V07",
+    "V08"
    ]
   },
   "version": 1,
@@ -73,9 +76,9 @@ window.STUDIO.push({
    "C07-04"
   ],
   "featured": [
-   "C01",
-   "C02",
-   "C03"
+   "C05",
+   "C06",
+   "C02"
   ]
  },
  "cast": [
@@ -3742,6 +3745,490 @@ window.STUDIO.push({
     }
    ],
    "revision": "88fa736a698ea0b6ddc7746204dafac22803185c71375cba2b1f9c2af8339a7f"
+  },
+  {
+   "id": "C08",
+   "title": "换手",
+   "version": 1,
+   "sourceStory": "J08A",
+   "series": "BODY",
+   "cast": [
+    "G07"
+   ],
+   "settings": [
+    "L08"
+   ],
+   "props": [
+    "V08"
+   ],
+   "assumption": "承重的两只后爪和腹部在画面下方，能腾出两只前爪。潮湿的花瓣每次都会粘到最后按住它的那只脚。",
+   "direction": "让观众比他先看见那一点红挪了地方。第一格和最后一格最积极的动作是两只瞳孔。左右均按观众方向。",
+   "highlight": "C08-01",
+   "seconds": 9,
+   "pair": {
+    "shots": [
+     1,
+     4
+    ],
+    "note": "盯着左上暖光对照。只有瞳孔和红色换边，左掌内趾又有点不老实。"
+   },
+   "cameras": {
+    "A": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。"
+   },
+   "pauseTest": {
+    "panel": 3,
+    "beat": 3,
+    "alternate": 7,
+    "result": "第三格得意后停 21 帧，第四格在第 144 帧出现。缩到 7 帧后第 130 帧便换掌，像马上交还花瓣，来不及偷看那一抹红。保留长停 A。",
+    "base": 21,
+    "delta": -14
+   },
+   "quality": "首尾十枚黄垫齐，左上反光、水珠、底色未翻面。中段被红瓣盖住一趾，握拳时内趾不可见。重看眼神，嘴角消失的重要性不亚于换掌。",
+   "reading": {
+    "versions": [
+     "C08-01",
+     "C08-02",
+     "C08-03",
+     "C08-04"
+    ],
+    "chain": "一片红粘在左掌。他拿右爪慢慢剥下，欣赏干净的左手。再一摊开，红瓣在右掌，眼睛也跟了过去。",
+    "risk": "第三格右爪攥起来，容易以为他满意地把花瓣收了。要看到摊开还粘着，才知道他高兴得早了。",
+    "keep": "第三格歪嘴笑，右侧只留窄红边。第四格两个瞳孔换边，鼻尖留在中间。",
+    "gap": "花瓣换了边，空爪最内的趾有点往里扣。是否真会再去揭一次留白。前爪都有水珠，后脚和檐面的支点在画外。",
+    "page": "两块红色落在整页对角，眼睛从左上直达右下。推荐先逐格看他得意，再整页比两边的眼神。",
+    "pace": "A 在 48、96、144 帧换格，B 仅把末格提前到 130 帧。第一遍给眼睛看完笑脸，再去发现拳头那边透着红。",
+    "choice": "要把第三格的红边完全藏掉吗？我留下很窄一点，让观众比他早半拍明白。",
+    "blind": [
+     {
+      "versions": [
+       "C08-01",
+       "C08-02",
+       "C08-03",
+       "C08-04"
+      ],
+      "text": "小壁虎发现一只手掌上粘了片红花瓣，用另一只手把它揭下来，得意地看着干净的手掌。等它把两手一摊，花瓣又粘在另一只手上了。第三格最容易误读，拳头边露出一点红，我以为它还主动攥着花瓣。最好笑的是最后几乎回到第一格，连嫌弃的眼神都跟着花瓣换了边。最想保留第三格一手摊开、一手攥拳，歪着嘴提前得意的动作。"
+     }
+    ]
+   },
+   "pitch": "反面三脚贴墙，一只前爪举着一片黏住的红花瓣。他用另一只前爪把花瓣揭下。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C08-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C08-01",
+     "cast": [
+      "G07"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "左边的麻烦",
+     "composition": "宽脸朝观众，画面左掌带着一片红，另一掌贴在玻璃上",
+     "scale": "近景",
+     "angle": "隔玻璃从下面看",
+     "move": "固定",
+     "action": "两掌贴在玻璃上。左边的掌心压着一枚花瓣，反面先动瞳仁。",
+     "expression": "眼皮半垂，瞳仁靠左",
+     "emotion": "嫌麻烦",
+     "sound": "湿趾揭开",
+     "match": "两只前爪，露全的各五垫，单片花瓣",
+     "entry": "两爪各自贴住玻璃",
+     "exit": "瞳仁一起移到左边",
+     "motion": {
+      "offset": 34,
+      "gaze": "左下那枚红色，两个竖瞳慢慢靠过去。",
+      "vector": "肘收在下方。两爪平贴，左掌一动，花瓣跟着动。",
+      "state": "浅底向下，红瓣铺在左掌。右边五垫全贴住玻璃。",
+      "bridge": "补左掌抬开一点又贴回，带动花瓣但不脱手，玻璃上水珠原地不动。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 11,
+        "stage": "起势",
+        "action": "四肢压稳，喉下伏，两前爪并排落在玻璃上。",
+        "sound": "极轻的碰响",
+        "startFrame": 0,
+        "endFrameExclusive": 11,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "试探",
+        "action": "左爪离开一线，薄瓣贴着掌心回来。",
+        "sound": "潮湿的剥离声",
+        "startFrame": 11,
+        "endFrameExclusive": 25,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 23,
+        "stage": "发现",
+        "action": "脸不转，先把两条黑线挪去左边。",
+        "sound": "静",
+        "startFrame": 25,
+        "endFrameExclusive": 48,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 34
+     },
+     "version": 1,
+     "story": "C08",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C08-01",
+      "sha256": "8a33b2d9cdc6499f8dac168ac4eae673df59894ec5cc76661351945b0c889590"
+     },
+     "revision": "df681e24cd5066aff05d41851bdc6664d6d7920b908fddcb8809715a767ee730"
+    },
+    {
+     "id": "C08-02",
+     "cast": [
+      "G07"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "揭下来",
+     "composition": "两只前爪靠拢，花瓣一侧从趾垫上拱起",
+     "scale": "近景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "右边几枚趾垫捏住花瓣上缘，向右揭开。花瓣浅色的底还贴着左掌。",
+     "expression": "眼睛向中间靠，嘴抿住",
+     "emotion": "小心",
+     "sound": "一声黏响",
+     "match": "花瓣只有一片，连接两只脚",
+     "entry": "右侧的爪子抬起来",
+     "exit": "花瓣边缘翻起",
+     "motion": {
+      "offset": 36,
+      "gaze": "两条瞳线挤到中间，压在花瓣折弯处。",
+      "vector": "右爪抬起向左捏，往右拉，左掌反撑。",
+      "state": "浅色底还贴着左边，红边已经在另一掌，半弧下透光。",
+      "bridge": "补右掌向内翻，张开的五垫从小趾起逐枚离开玻璃，碰到红边后逐枚收拢。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "起爪",
+        "action": "腹部伏住，两后爪撑住。右爪转向左掌。",
+        "sound": "五枚趾垫依次揭开",
+        "startFrame": 48,
+        "endFrameExclusive": 62,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 11,
+        "stage": "接触",
+        "action": "黄色趾垫依次捏住一瓣的边。",
+        "sound": "极细的挤水声",
+        "startFrame": 62,
+        "endFrameExclusive": 73,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 17,
+        "stage": "发力",
+        "action": "右爪外拉，左掌绷平，花瓣先弓起来。",
+        "sound": "静",
+        "startFrame": 73,
+        "endFrameExclusive": 90,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 6,
+        "stage": "松脱",
+        "action": "浅色的根部最后一下离开。",
+        "sound": "一声细啵",
+        "startFrame": 90,
+        "endFrameExclusive": 96,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 84
+     },
+     "version": 1,
+     "story": "C08",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C08-02",
+      "sha256": "d59c2c0563405a7743b39150d589ab01c4b8a4cd394aa7d058172ab69e05aca1"
+     },
+     "revision": "c7e1b86b8eca8bb90270944d808e4ea4b1c8c2e3361f186e75c8fb62ca836fec"
+    },
+    {
+     "id": "C08-03",
+     "cast": [
+      "G07"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "好了",
+     "composition": "空掌重新张开，右爪半合，藏着花瓣，略露一线红",
+     "scale": "近景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "他单看干净的那只左掌，松了一口气。",
+     "expression": "眼皮松下，嘴角抬起",
+     "emotion": "满意",
+     "sound": "轻吐气",
+     "match": "观众看到红边，反面还没发现",
+     "entry": "两爪分开",
+     "exit": "持瓣爪准备打开",
+     "motion": {
+      "offset": 30,
+      "gaze": "眼睛只看干净的左边。让红边留在视野相反的一角。",
+      "vector": "右爪移开半握，左掌完全展开，头向左偏一点。",
+      "state": "掌中看不见红了，右爪背后还藏着一小段红弧。",
+      "bridge": "补花瓣被压在右掌心的折叠和转腕。不可画成从爪缝漏走。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 10,
+        "stage": "分开",
+        "action": "左爪张成扇形，右爪合住，朝画外翻去。",
+        "sound": "静",
+        "startFrame": 96,
+        "endFrameExclusive": 106,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "得意",
+        "action": "眼皮放松，嘴角往上一挑。",
+        "sound": "一点鼻息",
+        "startFrame": 106,
+        "endFrameExclusive": 118,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 21,
+        "stage": "停顿",
+        "action": "欣赏干净的五枚趾垫。画右只留一丝红。",
+        "sound": "静",
+        "startFrame": 118,
+        "endFrameExclusive": 139,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 5,
+        "stage": "转腕",
+        "action": "右爪转回来，最小的趾头先张开。",
+        "sound": "静",
+        "startFrame": 139,
+        "endFrameExclusive": 144,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 126
+     },
+     "version": 1,
+     "story": "C08",
+     "number": 3,
+     "start": 4,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C08-03",
+      "sha256": "7fbe674dbd03984a01a9c817149d103a6341b31eaea6216da1f35a3623e643dc"
+     },
+     "revision": "f10fdf2d89fda5ea1977fdac5435a2b49b9d7e71a3c72a77d53c4cb7a6aa5d3d"
+    },
+    {
+     "id": "C08-04",
+     "cast": [
+      "G07"
+     ],
+     "set": "L08",
+     "props": [
+      "V08"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "轮到右边",
+     "composition": "第一格的构图，花瓣出现在右爪，左爪开始向右靠",
+     "scale": "近景",
+     "angle": "同首格",
+     "move": "固定",
+     "action": "右侧五趾摊开，花瓣粘在掌心。竖瞳一齐移向右，左掌内趾微勾。",
+     "expression": "瞳孔靠右，嘴角掉回去",
+     "emotion": "又来了",
+     "sound": "静",
+     "match": "红瓣没有落到玻璃上，两掌反过来",
+     "entry": "只有一角红",
+     "exit": "留住一枚卷进去的趾",
+     "motion": {
+      "offset": 50,
+      "gaze": "等右掌开全，再让两条瞳线挪过去。最后看左爪内侧。",
+      "vector": "头回正，竖瞳向右横移，空掌最里一趾由外向内卷。",
+      "state": "红瓣在右边铺开，五垫尽露，浅色底仍向下，缺口朝上。",
+      "bridge": "补掌刚开而眼睛未动的一张和左掌最内侧一趾试抬，再接第二格的反向动作。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "展开",
+        "action": "掌心的红色露全，眼睛还在看左边。",
+        "sound": "极轻的拍玻璃声",
+        "startFrame": 144,
+        "endFrameExclusive": 158,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 10,
+        "stage": "停顿",
+        "action": "脸回正，嘴角来不及往下。",
+        "sound": "静",
+        "startFrame": 158,
+        "endFrameExclusive": 168,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 13,
+        "stage": "反应",
+        "action": "竖瞳一起扫向右，笑意消掉。",
+        "sound": "静",
+        "startFrame": 168,
+        "endFrameExclusive": 181,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 35,
+        "stage": "收势",
+        "action": "两爪各就各位，左掌只有一枚黄垫慢慢内卷。",
+        "sound": "静",
+        "startFrame": 181,
+        "endFrameExclusive": 216,
+        "lens": "仰拍玻璃檐上的腹面。鼻尖压在中线上，玻璃角落的水点和左上光斑固定。全篇一镜。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 194
+     },
+     "version": 1,
+     "story": "C08",
+     "number": 4,
+     "start": 6,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C08-04",
+      "sha256": "c9a75d004ad7ae577751330ac573156c93daef41a17825223dd9806d4f83f9e2"
+     },
+     "revision": "eb7719d8b6920497e4410268197c268802f286dfe0b65059ad07b18b3a1da31d"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C08-P01",
+     "version": 1,
+     "episode": "C08",
+     "number": 1,
+     "panels": [
+      "C08-01",
+      "C08-02",
+      "C08-03",
+      "C08-04"
+     ],
+     "sources": [
+      "df681e24cd5066aff05d41851bdc6664d6d7920b908fddcb8809715a767ee730",
+      "c7e1b86b8eca8bb90270944d808e4ea4b1c8c2e3361f186e75c8fb62ca836fec",
+      "f10fdf2d89fda5ea1977fdac5435a2b49b9d7e71a3c72a77d53c4cb7a6aa5d3d",
+      "eb7719d8b6920497e4410268197c268802f286dfe0b65059ad07b18b3a1da31d"
+     ],
+     "revision": "0ced09535bda5b10ae739502713ff5920a7ebe1b0850b8b5b6e4f12bdbdf52f7"
+    }
+   ],
+   "revision": "717627154d5245207049ecc1157cfe491b899a9555b1a453da67c5e78f9c9751"
   }
  ],
  "images": [
@@ -5089,6 +5576,169 @@ window.STUDIO.push({
    "revision": "63881ba67514b3daf72cd28c1415227ed7478ea76c42f9fb8a1375d3c79af29c",
    "version": 2,
    "target": "C07-04"
+  },
+  {
+   "no": 35,
+   "item": "C08-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:47:51.338607Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "An original high-end tactile 3D silent comedy. A NEW beautifully staged symmetrical close-up shot of the lilac gecko actor in the references, seen straight ON, face toward us, eyes glancing to screen LEFT. Camera looking up through a clear glass awning at this gecko leaning over us. Only frame his broad triangular face, pale cream throat, shoulders and BOTH forepaws, torso continues below bottom edge. Two splayed lilac gecko front feet, palms facing us, one on each side below the face in the foreground. Each is a starburst of exactly FIVE separate lemon yellow ribbed toe pads on delicate slender purple toes just like image 3. No claws. His elbows stay below, wrists bent. Both forefeet entirely within frame with breathing space. Eye line in upper third.\nThe simple tiny problem: stuck broadside against the center of the paw on the LEFT OF THE PICTURE is a SINGLE beautiful vivid scarlet rose PETAL with fine veins, slightly ruffled broad top with a tiny notch, pale tapered base. About the width of the palm, flat, conspicuous, clearly a loose floral petal with the yellow sticky pads visible around it. The right paw is empty and pressed flat on the glass, tiny condensation droplets at its edge. His gold irises with dark vertical slit pupils are unmistakably turned to the LEFT, staring down sideways at the petal with exquisite deadpan irritation, both lavender eyelids low, small flat mouth. No smiling yet. Match pebbled skin, drowsy expression, face and soft highlights of reference 1. Through the glass distant soft deep blue-green leafy bokeh, warm amber light spot upper left, a few little droplets only at margins, no other sharp shapes, clean silhouette. No other feet visible, no tail in shot. No icons or heart shapes. Just one gecko with two front feet and one real petal.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/G07-02-v02.png",
+    "../002/originals/G07-01-v02.png",
+    "../002/originals/G07-03-v01.png",
+    "../002/originals/G07-04-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C08-01-v01.png",
+   "sha256": "8a33b2d9cdc6499f8dac168ac4eae673df59894ec5cc76661351945b0c889590",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2297080,
+   "returned_at": "2026-12-30T04:48:44.244890Z",
+   "verified_at": "2026-12-30T04:48:44.291118Z",
+   "title": "左下有一点红",
+   "observed": "两个扇面各五垫。暖光在左上，竖瞳移向左下，掌中单片有浅底和小缺口，是可追踪的红色。",
+   "issue": "没有明显的抬掌间隙，水珠围住两爪。按已贴到玻璃又抬爪的次序排。",
+   "revision": "8a33b2d9cdc6499f8dac168ac4eae673df59894ec5cc76661351945b0c889590",
+   "version": 1,
+   "target": "C08-01"
+  },
+  {
+   "no": 36,
+   "item": "C08-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:48:57.718555Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Next frame. Continue the EXACT first reference close-up of the lilac gecko seen through damp glass. Same fixed composition, head size, face, wide golden slit eyes under lilac lids, deep teal bokeh and spot of sun upper left. New acting: he is carefully PEELING the ONE real red rose petal off the palm on the left of the image using his other sticky paw. The two paws have risen off the glass, rotated inward and come together below the chin, very close, in center. The paw coming in from screen RIGHT curls its sticky yellow toe pads onto the right edge of the petal and PULLS it towards the RIGHT, visibly lifting and folding the petal. The ONE soft red petal is now arched like a bit of flexible damp fabric bridging the gap between his two paws, still attached at its left edge to the open paw on the left. Show contact at both ends of this curved short bridge and a little air beneath. Preserve its blood red veins, soft scalloped notch, pale base and same SIZE, no stem. Both gold irises, vertical pupils comically crossed pointing down toward that particular point of contact. Pinched tight-lipped concentration. Just two lilac front feet, five lemon-yellow ribbed rounded sticky tips on each, fingertips can naturally overlap but never any extra toes. Only one petal. Shoulders and arms enter from below. Cinematic tactile stylized 3D animation, no other objects.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C08-01-v01.png",
+    "../002/originals/G07-03-v01.png",
+    "../002/originals/G07-02-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C08-02-v01.png",
+   "sha256": "d59c2c0563405a7743b39150d589ab01c4b8a4cd394aa7d058172ab69e05aca1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2211932,
+   "returned_at": "2026-12-30T04:49:33.010440Z",
+   "verified_at": "2026-12-30T04:49:33.055540Z",
+   "title": "慢慢揭",
+   "observed": "两颗金眼珠向下对到一起。花瓣浅底还留在左掌，深红边被右爪三根趾挑高，能看到花瓣下面的空隙。",
+   "issue": "左侧内趾被花瓣盖住，右爪从背面看有趾相叠。若放慢播放要让一枚趾垫先露出来。",
+   "revision": "d59c2c0563405a7743b39150d589ab01c4b8a4cd394aa7d058172ab69e05aca1",
+   "version": 1,
+   "target": "C08-02"
+  },
+  {
+   "no": 37,
+   "item": "C08-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:49:49.588245Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Make the next character pose of this precise tactile 3D shot, the instant of premature satisfaction. The petal is now completely OFF the forepaw at screen LEFT. Just like the second picture's layout, the two gecko paws are SEPARATED again, one on either side of the cream throat. Screen LEFT palm is now perfectly empty, spread proudly flat toward us, all FIVE individual yellow teardrop toe pads in a beautiful fan visible on that open clean lilac palm. He tilts his head very slightly to the LEFT admiring that clean paw with a smug, lazy self-congratulatory smile like the third image. Droopy lavender eyelids and golden eyes, both dark vertical pupils aimed LEFT.\nMeanwhile, the other lilac paw on the RIGHT of the image has moved aside and turned away, curled inward loosely below shoulder height, with its knuckles towards us. It still has the single red petal but ALMOST ENTIRELY concealed by the curled paw. Show only a very narrow curved red sliver peeking out beyond the right edge of that closed paw. No petal anywhere else. The gecko has not noticed. Let us feel exactly how the heavy lidded smug face contrasts with the worried concentration of the first picture. Precise placement of the wet glass droplets around frame and amber light bokeh upper left. Delicate pebbled skin, only two forepaws, each has five toes including ones occluded in the curl, no extra appendages, no new objects. High-end feature animated movie.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C08-02-v01.png",
+    "originals/C08-01-v01.png",
+    "../002/originals/G07-02-v02.png",
+    "../002/originals/G07-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C08-03-v01.png",
+   "sha256": "7fbe674dbd03984a01a9c817149d103a6341b31eaea6216da1f35a3623e643dc",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2105005,
+   "returned_at": "2026-12-30T04:50:47.864756Z",
+   "verified_at": "2026-12-30T04:50:47.909930Z",
+   "title": "左掌干净了",
+   "observed": "左掌摊开数得出五枚，右边一爪缩起来只露四个趾尖和一条窄红边。两眼盯住干净的左掌，右边嘴角先笑。",
+   "issue": "右爪握住的形状容易像他有意拿着。要在下格打开，没有抓握也留住花瓣。",
+   "revision": "7fbe674dbd03984a01a9c817149d103a6341b31eaea6216da1f35a3623e643dc",
+   "version": 1,
+   "target": "C08-03"
+  },
+  {
+   "no": 38,
+   "item": "C08-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:51:02.886082Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "The payoff of the same quiet comedy. EXACT composition of the SECOND image, facing us straight on, SAME background with the warm light and water drops still at UPPER LEFT. Change ONLY the acting. The very same scarlet rose petal that was on the palm at picture left is now STUCK FLAT in the middle of the wide OPEN PAW ON THE RIGHT HAND SIDE OF THE IMAGE. Both front paws are facing us showing all five yellow sticky pads each. The paw on the viewer's LEFT is now COMPLETELY EMPTY. Begin to curl just the one innermost toe of the empty paw at left slightly inward, in the direction of the other paw, as if about to pick the petal off all over again. Keep five distinct yellow oval ridged fingertips on each paw, no extras. One red petal total, on viewer's RIGHT, flat with soft veining, notch at the top and pale point below. It stays attached even though the whole palm has opened flat.\nHis smile is GONE, his mouth has fallen back to a flat line with a tiny droop. Two tired, utterly deadpan amber eyes glance WAY RIGHT, both dark slit pupils shifted far to viewer's RIGHT at his newly offending paw. Slightly lower his purple eyelids. No eyebrows or extra limbs. Do NOT mirror the whole scene: warm glow and droplet cluster stay in upper LEFT corner, same head and glass awning. Cinematic tactile 3D, same beautiful pebbled lilac skin, cream throat, framing, light, contrast and sharpness. Symmetric, understated and funny.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C08-03-v01.png",
+    "originals/C08-01-v01.png",
+    "../002/originals/G07-03-v01.png",
+    "../002/originals/G07-02-v02.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C08-04-v01.png",
+   "sha256": "c9a75d004ad7ae577751330ac573156c93daef41a17825223dd9806d4f83f9e2",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2200679,
+   "returned_at": "2026-12-30T04:51:44.132345Z",
+   "verified_at": "2026-12-30T04:51:44.178110Z",
+   "title": "右下有一点红",
+   "observed": "暖斑还是左上，花瓣已经换到右边。两边各数得到五枚。两眼移向右，左爪最里面那一枚趾垫微微内扣。",
+   "issue": "花瓣展开以后宽度约比第一格小两成，底端仍浅。空掌复起的动作只有一趾，不指望读者单凭此格看到又揭一次。",
+   "revision": "c9a75d004ad7ae577751330ac573156c93daef41a17825223dd9806d4f83f9e2",
+   "version": 1,
+   "target": "C08-04"
   }
  ],
  "clock": {
@@ -5096,7 +5746,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 34,
+ "requests": 38,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -5241,6 +5891,17 @@ window.STUDIO.push({
      "C07-04_r2"
     ],
     "revision": "fe6a3fd544a6e407d341fd788c3321e3f1cd5a616305215ef6069751ea8cec10"
+   },
+   {
+    "id": "L08",
+    "version": 1,
+    "name": "雨后的玻璃檐",
+    "description": "相机在檐下隔透明玻璃看上去。反面的腹面朝下，镜外的两后爪和腹部搁在玻璃上，前爪能随时抬起。远处是散焦的蓝绿树影，左上有一斑暖光。",
+    "guides": [
+     "C08-01",
+     "C08-04"
+    ],
+    "revision": "5bd353e16d11e9ebc3d4b8b5176a63e723c036f9fc68865a3563e7734b8e56a4"
    }
   ],
   "props": [
@@ -5327,6 +5988,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "a7185b5c469c1edaf54bfb6f41f00e8289a0ae4f7c91142f42f43da3fc939750"
+   },
+   {
+    "id": "V08",
+    "version": 1,
+    "name": "半弯的花瓣",
+    "description": "一枚绯红玫瑰花瓣。边缘有微卷的小缺口，底端浅，贴上黄色趾垫后靠微量水分黏住。",
+    "guides": [
+     "C08-01",
+     "C08-04"
+    ],
+    "passive": true,
+    "revision": "3473baed2a3227f401fd1c917a4af6eb7a85c4a06b4bdd8a97a31c09fe5a96d8"
    }
   ],
   "facts": [],
@@ -5776,6 +6449,23 @@ window.STUDIO.push({
      "panel": "C07-04",
      "label": "脚有脚的泳池",
      "direction": "腿直，踝弯，脚离开水以后还挂着一滴。动作越小越好。"
+    }
+   ],
+   "G07": [
+    {
+     "panel": "C08-02",
+     "label": "两眼对在一起",
+     "direction": "卷起的红边与左掌之间要透一点光。"
+    },
+    {
+     "panel": "C08-03",
+     "label": "提前庆祝",
+     "direction": "把空爪摊大，瞳仁只去那里。嘴角往上提。"
+    },
+    {
+     "panel": "C08-04",
+     "label": "同一副嫌弃",
+     "direction": "鼻尖回正，头不转，眼神横移。最后才收一下内趾。"
     }
    ]
   }
