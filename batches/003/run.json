@@ -8,7 +8,7 @@
   "state": "ACTIVE",
   "current": "待选下一项",
   "limit": 160,
-  "count": 10,
+  "count": 15,
   "attempts": [
     {
       "no": 1,
@@ -342,6 +342,175 @@
       "bytes": 2305325,
       "returned_at": "2026-12-30T03:58:17.710624Z",
       "verified_at": "2026-12-30T03:58:17.756721Z"
+    },
+    {
+      "no": 11,
+      "item": "C03-01",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:00:29.329982Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Opening key pose of a silent physical comedy. Exquisite stylized 3D animated feature macro still, sunset on a bare honey colored wooden windowsill, a blurred lavender pane in background with one vertical window mullion to the right. Peach sunset rim from the right, soft lavender fill from left. Camera level with the top of a tiny cushion looking down very slightly, whole body and floor contacts visible. On the RIGHT half the round little cream striped hamster from both references is squatting happily beside a little PILLOW at screen LEFT, sleepily patting its puffy top with her tiny pink forepaws. Clearly convey she is getting ready to sleep. One gentle smiling drowsy face, eyes gazing down at the cushion, short pink nose, one little crooked tooth. The cute, ridiculously full unilateral cheek pouch on VIEWER LEFT should be comically inflated as in reference 1, the other cheek much smaller. The big cheek has to be as plump as the pillow. Dark cocoa ear patch on viewer RIGHT, pale ear on viewer left, a narrow warm brown stripe at forehead and warm cocoa stripes around flank, short pink paws just like in the studies. No food or objects in her mouth, no human fingers.\nOne distinctive small, very overstuffed, unusually thick rectangular peacock teal woven cotton pillow in lower LEFT of frame. Plump rounded square with cream piping all the way around the middle edge and just four little pointed pillow corners. No pattern, buttons or tassels. The fabric dimples under the paws. Pillow width about 38% of picture, thickness about 21% of picture. Hamster head incl giant cheek about 46% of picture width. Show both at once without overlap of cheek and pillow yet. The two separate volumes should rhyme. Keep it simple, cosy and irresistibly tactile. No blanket, no other props, no clothes.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "../002/originals/H06-04-v01.png",
+        "../002/originals/H06-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-01-v01.png",
+      "sha256": "d2d84b108baa11e37e91b640c5e4b469cd4ef154426b418381a9e642a9f75432",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2330293,
+      "returned_at": "2026-12-30T04:01:11.699885Z",
+      "verified_at": "2026-12-30T04:01:11.745530Z"
+    },
+    {
+      "no": 12,
+      "item": "C03-02",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:01:28.924373Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Create the awkward physical comedy pose in the next single frame of the film of IMAGE ONE. A drastic pose change, same single striped hamster, same one plump teal pillow left with cream piping, same low camera on bare wooden sill against mauve and apricot sunset. She has flopped to sleep, trying to lie DOWN ON HER SIDE with her HEAD on the LEFT and her little BODY stretched out toward screen RIGHT, but it is impossible to get comfortable! Show a sight gag: two pillows stacked too HIGH. Bottom is the teal pillow. The second 'pillow' is HER OWN comically huge fluffy cream inflated cheek (viewer LEFT like image 2), squished sideways on top of it. The absurdly fat round cheek is attached to her little face and is the ONLY part touching the fabric. The actual nose and eyes are way up in the air and her head tilted uncomfortably, with nose pointing up, as if her chin were being pushed up into the sky by the bulging cheek. One eye is squeezed SHUT by her full cheek and the other eye below the dark ear is popped WIDE OPEN with a raised brow looking down at the problem. Tiny crooked tooth. Ridiculously uncomfortable. The torso forms a distinctly steep diagonal ramp down to the right where her rump sits low on the wooden floor. Little pink back feet stick straight out sideways toward the right. Short front paws are curled tight at her chest, OFF the pillow. No paws propping up her head. Strong cheek-on-cushion compression, not standing. Preserve just one dark ear on viewer right, side stripes and fur identity. Ref 3 for anatomy only, don't copy that comfortable pose. Show the WHOLE body in shot, pull back slightly to accommodate if necessary. Minimal, warm peach rim, irresistibly tactile fine fur and linen fibers, stylized 3D comedy. No other objects or appendages.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C03-01-v01.png",
+        "../002/originals/H06-04-v01.png",
+        "../002/originals/H06-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-02-v01.png",
+      "sha256": "c707b9d800e5089196ef6a9f02dfbeb3249cbd39f5913a4755fe2f8b3c497099",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2342844,
+      "returned_at": "2026-12-30T04:02:10.757514Z",
+      "verified_at": "2026-12-30T04:02:10.802291Z"
+    },
+    {
+      "no": 13,
+      "item": "C03-03",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:02:28.847331Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "An expressive next pose in this wordless cartoon. Same single hamster now solving the pillow problem by PUSHING the teal cushion AWAY toward her FEET. Use reference 1 for the camera, sunset colors, pink lavender sky, wooden plane, right window post, full bulging cream cheek on the LEFT, little body stretched to the RIGHT on its side. Important CHANGE: the teal cushion has been yanked COMPLETELY OUT from under the swollen cheek. Her head has sunk all the way down. Her giant soft cheek on screen LEFT is now visibly flattened comfortably directly on the bare wooden floor with a warm contact shadow, exactly as the natural pillow pose in image 2. Both ears, one pale and one cocoa, now visible. Her nose is LOW and relaxed. Eyes half open, a determined little sideways squint toward the lower RIGHT, one crooked tooth. The large puffy teal cushion with its ivory piping has moved to lower center-right in the FOREGROUND, directly beside her BELLY. Show her short tiny pink front paws actively leaning against the LEFT end of the cushion, a dimple in the fabric underneath her little paws, shoving it sideways to the right toward her stretched-out back feet. Her little back toes are still on the floor on the right, not on the pillow yet. Can be partly hidden behind cushion. The composition must clearly show LEFT cheek on bare wood, then little pink paw PUSHING, then teal pillow on RIGHT. No hands, keep paws short. No arms trapped under her head. Beautifully clear and physical. Keep same size pillow in frame with cream trim and same plump little body, tiny pink nose, same fur markings as references. Pull the camera back a fraction to see everything. Luminous stylized animated movie 3D, precise soft contact shadows. Exactly one pillow. No extra props, characters or limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C03-02-v01.png",
+        "../002/originals/H06-03-v01.png",
+        "originals/C03-01-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-03-v01.png",
+      "sha256": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2327023,
+      "returned_at": "2026-12-30T04:03:09.091725Z",
+      "verified_at": "2026-12-30T04:03:09.136592Z"
+    },
+    {
+      "no": 14,
+      "item": "C03-04",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:03:26.773336Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "The blissfully funny payoff, a new still from the same beautiful 3D cartoon. Same camera angle, lavender peach sunset, wooden surface and right window bar as the first image. SAME single striped little cream hamster and one teal cushion. The joke MUST be unmistakable. HER HEAD AT LEFT SLEEPS ON HER OWN ENORMOUS SQUASHED FLUFFY CHEEK ON THE BARE WOOD, BUT HER TWO TINY PINK HIND FEET AT THE FAR RIGHT ARE NOW PROPPED UP ON TOP OF THE PUFFY TEAL PILLOW like a miniature footrest.\nHer body has rolled a little onto her back and sunk comfortably LOW, soft rounded belly up, rump supported by the wood in the middle. Two tiny SHORT FOREPAWS curled peacefully on her chest well AWAY from the pillow. Both little back feet extend to screen right, pink soles side by side resting firmly on the TOP face of the cushion on the RIGHT side. Two little indentations under those two feet. The pillow still lies flat on the wood, has slid further right so only her hind heels rest on its near left end. Pillow about as thick as her flattened cheek and retains the same woven teal cotton, ivory curved piping, pointed corners. Pillow not covering her body, leave a strip of wood between her face and pillow. No paws on the floor. Her head is on the LEFT tilted down toward us, with her own giant cheek flattened wide against wood as in image 2. Face in bliss like image 2, both eyes closed, crooked tooth and soft little sleeping smile. Dark brown patch at the ear on screen right, pale near ear left. Same forehead and flank stripes, preserve short plump proportions like the last reference. TWO forepaws, TWO tiny hind feet, no human features or long limbs. No other props. Slightly wider shot if needed. All four contact points legible, still show her full face and the pillow top in frame. Warm soft fur rim. One ordinary tiny sleeping victory.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C03-03-v01.png",
+        "../002/originals/H06-03-v01.png",
+        "originals/C03-02-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-04-v01.png",
+      "sha256": "e46b4ab8aa554af79c500c53d390beb3c271b53464719a351dae50e47b932cf1",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2190354,
+      "returned_at": "2026-12-30T04:04:01.910473Z",
+      "verified_at": "2026-12-30T04:04:01.958945Z"
+    },
+    {
+      "no": 15,
+      "item": "C03-04_r2",
+      "attempt": 1,
+      "called_at": "2026-12-30T04:04:37.133088Z",
+      "status": "success",
+      "tool": "image_gen__imagegen",
+      "model": "unknown",
+      "seed": "unknown",
+      "prompt": "Continuity retake of the FIRST image, a silent end beat. Preserve its same camera, background, light and exactly the same adorable SLEEPING posture of the one short round hamster: on its back, face low at left resting on its own huge flattening cheek touching BARE WOOD. One dark brown ear patch on the viewer right. Eyes closed, crooked tooth, front paws curled at chest and both tiny pink back heels up on the pillow. Very important fix: The teal cotton pillow in the first picture is now too small for continuity. The SECOND reference shows its correct size and thickness. REDRAW this ONE pillow 35% larger laterally and considerably PLUMPER, like image 2. Keep the left cream-piped corner in the same general position next to her right hindquarters but draw the pillow CONTINUING BEYOND the right frame border. The right end of the pillow should be cut by the right frame, never shrunken to fit. Cream-colored piping runs horizontally off the RIGHT EDGE of the square. Have her tiny back feet firmly resting together in two little visible indentations on the top in the LEFT HALF of this fat pillow, angling those little pink toes up slightly, the hammy's round bottom stays on the wooden floor. Preserve round anatomy, two tiny curled front paws on belly, two tiny hind feet on top of pillow, no new limbs, no human parts. A blissful little sleeping smile. Last image for face identity. The same soft rich cinematic CGI and glowy apricot peach rim. No new objects or changes to the scenery.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+      "refs": [
+        "originals/C03-04-v01.png",
+        "originals/C03-03-v01.png",
+        "../002/originals/H06-03-v01.png"
+      ],
+      "transparent_background": false,
+      "file": "originals/C03-04-v02.png",
+      "sha256": "03fd0e33defa9d689a61e3a19aabd0e21b7a72bc860a661d363b69722de569f7",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      },
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2139310,
+      "returned_at": "2026-12-30T04:05:28.903024Z",
+      "verified_at": "2026-12-30T04:05:28.953358Z"
     }
   ],
   "completed": [
@@ -354,7 +523,12 @@
     "C02-01",
     "C02-02",
     "C02-03",
-    "C02-04"
+    "C02-04",
+    "C03-01",
+    "C03-02",
+    "C03-03",
+    "C03-04",
+    "C03-04_r2"
   ],
   "plan": {
     "C01-01": {
@@ -509,6 +683,85 @@
         "production": "SQ4-1",
         "definition": "book.json"
       }
+    },
+    "C03-01": {
+      "refs": [
+        "ref0107",
+        "ref0038"
+      ],
+      "input_sha256": "0b8e56a4f73c5413a11c4eeefaa2a7d2c55c7d82e9c617aa83eca0c3d5a4209a",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C03-02": {
+      "refs": [
+        "C03-01",
+        "ref0107",
+        "ref0069"
+      ],
+      "input_sha256": "c612bde869ac4d2bcfe653102eae9750a68801e1a4c4de27f50b6b97f99720c4",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C03-03": {
+      "refs": [
+        "C03-02",
+        "ref0069",
+        "C03-01"
+      ],
+      "input_sha256": "cd52789684bc7b4d262a40a4cbbe0f5a6fd3a7a619725efd45e78720a4da8930",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C03-04": {
+      "refs": [
+        "C03-03",
+        "ref0069",
+        "C03-02"
+      ],
+      "input_sha256": "648704af6d200e24f54f8548dbdefc4887f285dab4b4bb514768953d40c5bcb8",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
+    },
+    "C03-04_r2": {
+      "refs": [
+        "C03-04",
+        "C03-03",
+        "ref0069"
+      ],
+      "input_sha256": "75de6e2ada403664ad77fea12d7448649a9e567f32a50d5ad5ffa95341f07dfb",
+      "context": {
+        "schema": 1,
+        "universe": "SILL",
+        "branch": "raincheck",
+        "style": "CLOUD3D-1",
+        "production": "SQ4-1",
+        "definition": "book.json"
+      }
     }
   },
   "checklist": [],
@@ -525,18 +778,21 @@
     ],
     "stories": [
       "C01",
-      "C02"
+      "C02",
+      "C03"
     ],
     "worlds": [
       "SILL"
     ],
     "sets": [
       "L01",
-      "L02"
+      "L02",
+      "L03"
     ],
     "props": [
       "V01",
-      "V02"
+      "V02",
+      "V03"
     ]
   },
   "mode": "comic",
@@ -556,7 +812,7 @@
     "prior_calls": 0
   },
   "phase": "PRODUCE",
-  "last_check": "2026-12-30T03:59:46.712282Z",
+  "last_check": "2026-12-30T04:06:34.284359Z",
   "unresolved": [],
   "blocked": [],
   "queue": [],

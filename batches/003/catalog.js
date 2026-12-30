@@ -20,18 +20,21 @@ window.STUDIO.push({
    ],
    "stories": [
     "C01",
-    "C02"
+    "C02",
+    "C03"
    ],
    "worlds": [
     "SILL"
    ],
    "sets": [
     "L01",
-    "L02"
+    "L02",
+    "L03"
    ],
    "props": [
     "V01",
-    "V02"
+    "V02",
+    "V03"
    ]
   },
   "version": 1,
@@ -45,15 +48,18 @@ window.STUDIO.push({
   },
   "display": {
    "C01-01": "C01-01_r2",
-   "C01-03": "C01-03_r2"
+   "C01-03": "C01-03_r2",
+   "C03-04": "C03-04_r2"
   },
   "alternates": [
    "C01-01",
-   "C01-03"
+   "C01-03",
+   "C03-04"
   ],
   "featured": [
    "C01",
-   "C02"
+   "C02",
+   "C03"
   ]
  },
  "cast": [
@@ -1368,6 +1374,461 @@ window.STUDIO.push({
     }
    ],
    "revision": "1a73856dc732048efae308d03e3ddb5059d6624ab40aac3dd4627a965086d765"
+  },
+  {
+   "id": "C03",
+   "title": "垫高一点",
+   "version": 1,
+   "sourceStory": "J03A",
+   "series": "BODY",
+   "cast": [
+    "H06"
+   ],
+   "settings": [
+    "L03"
+   ],
+   "props": [
+    "V03"
+   ],
+   "assumption": "晚点的右颊已经鼓起来。软枕很有回弹，放到腮帮下面时会把另一侧肩膀抬得很高。",
+   "direction": "从略高于枕边的位置看两次躺下。把右颊、枕面和屁股拍在一个平面。最后让脚尖接管枕头。",
+   "highlight": "C03-01",
+   "seconds": 10,
+   "pair": {
+    "shots": [
+     2,
+     4
+    ],
+    "note": "把鼻尖、歪牙和两个小脚跟连成一条线，看它怎样从左高右低换到两头平。"
+   },
+   "cameras": {
+    "A": "枕沿全景，画右窗棂不动，给两脚留位置。",
+    "B": "低机位补一条爪尖推滚边的特写。只拍蓝布和两枚爪尖。"
+   },
+   "quality": "修订末格，把同一只枕头的右端留在画外，厚度与第三格相合。全篇深耳与鼓脸不换边。斜坡到平躺的受力变化清楚，第三格加到两秒才有空看爪尖。",
+   "reading": {
+    "versions": [
+     "C03-01",
+     "C03-02",
+     "C03-03",
+     "C03-04_r2"
+    ],
+    "chain": "小仓鼠拍松枕头。她一躺，枕头上还垫着自己一整张脸。把枕头挪开，脸才落下来，枕头给脚用正好。",
+    "risk": "第 3 格像从枕头上滑下来，小爪压在滚边上的方向要到末格才明白。分镜里补一条手边特写。",
+    "keep": "第二格，下巴越仰越高，两爪僵在胸前。先不要切走，让观众数清两层枕头。",
+    "gap": "颊囊受压和最后的分工已画出来。只凭第三格看不出抽枕和推枕是先后两下。初读后仅调整末格枕头体积，修订版已整页自检。",
+    "page": "上排堆高，下排身体放平。末格的脚靠近右边，先看见脸才留意脚。新图的枕头滚边出画，与第三格同厚。",
+    "pace": "静音实播在 0、48、120、168 帧换图。第三格由一秒改成两秒，让斜瞟和枕角受压都被看清。",
+    "choice": "第二格僵住三秒会不会太久？我倾向让这格和最后一觉一样长。",
+    "blind": [
+     {
+      "versions": [
+       "C03-01",
+       "C03-02",
+       "C03-03",
+       "C03-04"
+      ],
+      "text": "小仓鼠先按了按枕头，满心得意地躺下，结果鼓鼓的腮帮子再加个枕头，把脑袋顶得老高，连一只眼都挤闭了。它索性枕着自己的腮帮子，把枕头挪去垫脚，舒舒服服睡着了。最好笑的是它自带枕头，还给真枕头找了份活。第三格最容易误读，第一眼像它从枕头上滑下来了，到第四格才明白它在往脚边推。最想保留第二格那一下，仰着下巴、一只眼瞪圆，两只小爪僵在胸前。"
+     }
+    ]
+   },
+   "pitch": "晚点把小枕头拍得蓬松，往鼓脸那边一躺。枕头加颊囊把脑袋架得老高。",
+   "accent": "#187362",
+   "fps": 24,
+   "cover": "C03-01",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "shots": [
+    {
+     "id": "C03-01",
+     "cast": [
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V03"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "先把枕头拍好",
+     "composition": "孔雀蓝枕在左前，鼓鼓的右颊和深色耳根分守脸两边",
+     "scale": "全景",
+     "angle": "枕沿稍高的平视",
+     "move": "固定",
+     "action": "晚点用粉色小爪按按枕面，脸向左低。",
+     "expression": "眼睛半垂，露一颗小歪牙",
+     "emotion": "期待",
+     "sound": "棉布沙响",
+     "match": "鼓颊在画左，耳斑在画右",
+     "entry": "枕面蓬起",
+     "exit": "爪子一松，脑袋落向左边",
+     "motion": {
+      "offset": 21,
+      "gaze": "眼皮压低，瞳仁向下，顺两臂落到枕心。",
+      "vector": "两爪下压，鼻尖往左下。",
+      "state": "厚枕在左，拍出两只浅窝，脸还没挨到上面。",
+      "bridge": "两次拍打之间补一张爪悬空、枕芯鼓回。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 12,
+        "stage": "起势",
+        "action": "先用一只爪试软硬。",
+        "sound": "轻沙",
+        "startFrame": 0,
+        "endFrameExclusive": 12,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "起镜"
+       },
+       {
+        "camera": "A",
+        "frames": 20,
+        "stage": "预备",
+        "action": "第二次两只一起按，颊囊跟着晃一下。",
+        "sound": "短短两声",
+        "startFrame": 12,
+        "endFrameExclusive": 32,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 16,
+        "stage": "发力",
+        "action": "小爪收回，身体往左倾，屁股留在原地。",
+        "sound": "绒毛轻擦",
+        "startFrame": 32,
+        "endFrameExclusive": 48,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 21
+     },
+     "version": 1,
+     "story": "C03",
+     "number": 1,
+     "start": 0,
+     "page": 1,
+     "cell": 1,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C03-01",
+      "sha256": "d2d84b108baa11e37e91b640c5e4b469cd4ef154426b418381a9e642a9f75432"
+     },
+     "revision": "ad4618fc239a2bdb84a825157a47a49d2d127cbb2f6f8259a76003b3dc7222e8"
+    },
+    {
+     "id": "C03-02",
+     "cast": [
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V03"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "垫得过高",
+     "composition": "枕头、鼓脸、头依次叠高，后半身留在低处",
+     "scale": "全景",
+     "angle": "枕沿稍高的平视",
+     "move": "固定",
+     "action": "结实的鼓脸先着枕，鼻子朝上，两爪僵在胸前。后脚还在板上。",
+     "expression": "一只眼挤扁，一只眼瞪圆",
+     "emotion": "吃惊",
+     "sound": "枕芯回弹",
+     "match": "颊在枕上，两个圆体分清",
+     "entry": "颊囊先碰布",
+     "exit": "视线落回枕角",
+     "motion": {
+      "offset": 39,
+      "gaze": "一只眼被鼓颊挤住，另一只向下找支点。",
+      "vector": "脸朝左下落，鼻尖被反顶向上。",
+      "state": "枕被压矮，颊囊横向鼓，后脚仍在右下。",
+      "bridge": "补闭眼落枕、鼻尖刚被弹回的两张反向姿势。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 10,
+        "stage": "接触",
+        "action": "脸压布，头顶跟着低一拍。",
+        "sound": "闷扑",
+        "startFrame": 48,
+        "endFrameExclusive": 58,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "失衡",
+        "action": "枕芯回弹，垫在脸下的脸把鼻子推得更高。",
+        "sound": "憋一口气",
+        "startFrame": 58,
+        "endFrameExclusive": 72,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 16,
+        "stage": "反应",
+        "action": "小爪同时缩起，深耳下的眼睛一下睁圆。",
+        "sound": "静",
+        "startFrame": 72,
+        "endFrameExclusive": 88,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 32,
+        "stage": "停顿",
+        "action": "谁也不肯再扁一点。只动一根胡须。",
+        "sound": "一小声鼻息",
+        "startFrame": 88,
+        "endFrameExclusive": 120,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 87
+     },
+     "version": 1,
+     "story": "C03",
+     "number": 2,
+     "start": 2,
+     "page": 1,
+     "cell": 2,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C03-02",
+      "sha256": "c707b9d800e5089196ef6a9f02dfbeb3249cbd39f5913a4755fe2f8b3c497099"
+     },
+     "revision": "285077fb75d3e4ee3c166927ab0549bb0e0116fd0580bf777e890530f8d7432c"
+    },
+    {
+     "id": "C03-03",
+     "cast": [
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V03"
+     ],
+     "sec": 2,
+     "dialogue": [],
+     "purpose": "抽掉多余一层",
+     "composition": "脸颊落到木面，枕头从前景滑出",
+     "scale": "全景",
+     "angle": "枕沿稍高的平视",
+     "move": "接全景，短切接触特写",
+     "action": "一次把枕头挤到肚子前，两爪顶住左角，右颊落到木板上。",
+     "expression": "斜瞟枕头，歪牙松下来",
+     "emotion": "松快",
+     "sound": "滚边擦木",
+     "match": "枕头仍在画内，不能跳到背后",
+     "entry": "爪勾住滚边",
+     "exit": "枕头向脚边去",
+     "motion": {
+      "offset": 24,
+      "gaze": "看右下的枕角，眼珠先于爪尖往右动。",
+      "vector": "先把枕角往身前拽，再推向画右。",
+      "state": "泻出压力的枕芯鼓回，白边仍朝前，脸摊在左端。",
+      "bridge": "补勾边抽枕和小爪抹过去的插镜，避免枕头横穿身体。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 14,
+        "stage": "换力",
+        "action": "撑头，爪子把尖角从颊底拽出来。",
+        "sound": "布擦木",
+        "startFrame": 120,
+        "endFrameExclusive": 134,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 22,
+        "stage": "推",
+        "action": "脸颊铺平，双爪一起压住左角往脚边送。",
+        "sound": "松气",
+        "startFrame": 134,
+        "endFrameExclusive": 156,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "B",
+        "frames": 12,
+        "stage": "接触",
+        "action": "两枚爪尖退出，白滚边向右挪半个角。",
+        "sound": "沙",
+        "startFrame": 156,
+        "endFrameExclusive": 168,
+        "lens": "低机位补一条爪尖推滚边的特写。只拍蓝布和两枚爪尖。",
+        "cut": "切入"
+       }
+      ],
+      "keyFrame": 144
+     },
+     "version": 1,
+     "story": "C03",
+     "number": 3,
+     "start": 5,
+     "page": 1,
+     "cell": 3,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C03-03",
+      "sha256": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b"
+     },
+     "revision": "266d4177537b94ebb10bfd874588c3b90873f2b7b2bb95624b4d08387779dffc"
+    },
+    {
+     "id": "C03-04",
+     "cast": [
+      "H06"
+     ],
+     "set": "L03",
+     "props": [
+      "V03"
+     ],
+     "sec": 3,
+     "dialogue": [],
+     "purpose": "脚也要枕",
+     "composition": "左边一只软脸，右边一只小枕头",
+     "scale": "全景",
+     "angle": "枕沿稍高的平视",
+     "move": "切回原全景固定",
+     "action": "脑袋枕着右颊。后脚压出一个小窝，前爪收在胸前。",
+     "expression": "双眼舒展，歪牙垂下来",
+     "emotion": "安心",
+     "sound": "轻鼻息",
+     "match": "画左颊压扁，枕头只托脚",
+     "entry": "后腿抬高",
+     "exit": "爪尖一松",
+     "motion": {
+      "offset": 45,
+      "gaze": "从放松的歪牙沿腹线走到右边脚底。",
+      "vector": "肩膀向后滚，后腿上抬，脚跟向下按。",
+      "state": "枕的右端在画外，脚跟在同个凹窝，脸贴木面。",
+      "bridge": "补侧卧翻仰卧、双足悬在枕上的半拍。",
+      "beats": [
+       {
+        "camera": "A",
+        "frames": 16,
+        "stage": "转身",
+        "action": "右颊不能离木面，腰先翻，前爪放上肚子。",
+        "sound": "绒毛擦木",
+        "startFrame": 168,
+        "endFrameExclusive": 184,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "切入"
+       },
+       {
+        "camera": "A",
+        "frames": 13,
+        "stage": "落脚",
+        "action": "抬起的两只脚啪嗒一下放进同一只窝里。",
+        "sound": "小闷响",
+        "startFrame": 184,
+        "endFrameExclusive": 197,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       },
+       {
+        "camera": "A",
+        "frames": 43,
+        "stage": "收势",
+        "action": "两爪一松，眼皮完全合拢，肚皮随呼吸升起。",
+        "sound": "慢鼻息",
+        "startFrame": 197,
+        "endFrameExclusive": 240,
+        "lens": "枕沿全景，画右窗棂不动，给两脚留位置。",
+        "cut": "接拍"
+       }
+      ],
+      "keyFrame": 213
+     },
+     "version": 1,
+     "story": "C03",
+     "number": 4,
+     "start": 7,
+     "page": 1,
+     "cell": 4,
+     "context": {
+      "schema": 1,
+      "universe": "SILL",
+      "branch": "raincheck",
+      "style": "CLOUD3D-1",
+      "production": "SQ4-1",
+      "definition": "book.json"
+     },
+     "art": {
+      "item": "C03-04_r2",
+      "sha256": "03fd0e33defa9d689a61e3a19aabd0e21b7a72bc860a661d363b69722de569f7"
+     },
+     "revision": "3e8a1fc8dab67ca275aac816eb48a5f000a5ffe88a585b0ed305f62e2cc0e3ea"
+    }
+   ],
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pages": [
+    {
+     "id": "C03-P01",
+     "version": 1,
+     "episode": "C03",
+     "number": 1,
+     "panels": [
+      "C03-01",
+      "C03-02",
+      "C03-03",
+      "C03-04"
+     ],
+     "sources": [
+      "ad4618fc239a2bdb84a825157a47a49d2d127cbb2f6f8259a76003b3dc7222e8",
+      "285077fb75d3e4ee3c166927ab0549bb0e0116fd0580bf777e890530f8d7432c",
+      "266d4177537b94ebb10bfd874588c3b90873f2b7b2bb95624b4d08387779dffc",
+      "3e8a1fc8dab67ca275aac816eb48a5f000a5ffe88a585b0ed305f62e2cc0e3ea"
+     ],
+     "revision": "8908346f863b5d18f51f32409e88dd00150a2cf666d805679f4037be014b5703"
+    }
+   ],
+   "revision": "361088fd2643637bb7fc7daced3b0f5e7f0fb020bfd181ed6391b1e64090211b"
   }
  ],
  "images": [
@@ -1763,6 +2224,205 @@ window.STUDIO.push({
    "revision": "6da29a917a00734665b51c218aab8d787aff5b1305cfab9b8333b324432278ec",
    "version": 1,
    "target": "C02-04"
+  },
+  {
+   "no": 11,
+   "item": "C03-01",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:00:29.329982Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Opening key pose of a silent physical comedy. Exquisite stylized 3D animated feature macro still, sunset on a bare honey colored wooden windowsill, a blurred lavender pane in background with one vertical window mullion to the right. Peach sunset rim from the right, soft lavender fill from left. Camera level with the top of a tiny cushion looking down very slightly, whole body and floor contacts visible. On the RIGHT half the round little cream striped hamster from both references is squatting happily beside a little PILLOW at screen LEFT, sleepily patting its puffy top with her tiny pink forepaws. Clearly convey she is getting ready to sleep. One gentle smiling drowsy face, eyes gazing down at the cushion, short pink nose, one little crooked tooth. The cute, ridiculously full unilateral cheek pouch on VIEWER LEFT should be comically inflated as in reference 1, the other cheek much smaller. The big cheek has to be as plump as the pillow. Dark cocoa ear patch on viewer RIGHT, pale ear on viewer left, a narrow warm brown stripe at forehead and warm cocoa stripes around flank, short pink paws just like in the studies. No food or objects in her mouth, no human fingers.\nOne distinctive small, very overstuffed, unusually thick rectangular peacock teal woven cotton pillow in lower LEFT of frame. Plump rounded square with cream piping all the way around the middle edge and just four little pointed pillow corners. No pattern, buttons or tassels. The fabric dimples under the paws. Pillow width about 38% of picture, thickness about 21% of picture. Hamster head incl giant cheek about 46% of picture width. Show both at once without overlap of cheek and pillow yet. The two separate volumes should rhyme. Keep it simple, cosy and irresistibly tactile. No blanket, no other props, no clothes.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "../002/originals/H06-04-v01.png",
+    "../002/originals/H06-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-01-v01.png",
+   "sha256": "d2d84b108baa11e37e91b640c5e4b469cd4ef154426b418381a9e642a9f75432",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2330293,
+   "returned_at": "2026-12-30T04:01:11.699885Z",
+   "verified_at": "2026-12-30T04:01:11.745530Z",
+   "title": "拍到正蓬松",
+   "observed": "两只爪子在蓝枕头上压出小窝，双眼垂向手边，门牙偏在深耳一侧。画左的右颊已接近枕芯的厚度。",
+   "issue": "枕头横向比预想大，接下来的两次躺倒需要给脚多让位置。",
+   "revision": "d2d84b108baa11e37e91b640c5e4b469cd4ef154426b418381a9e642a9f75432",
+   "version": 1,
+   "target": "C03-01"
+  },
+  {
+   "no": 12,
+   "item": "C03-02",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:01:28.924373Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Create the awkward physical comedy pose in the next single frame of the film of IMAGE ONE. A drastic pose change, same single striped hamster, same one plump teal pillow left with cream piping, same low camera on bare wooden sill against mauve and apricot sunset. She has flopped to sleep, trying to lie DOWN ON HER SIDE with her HEAD on the LEFT and her little BODY stretched out toward screen RIGHT, but it is impossible to get comfortable! Show a sight gag: two pillows stacked too HIGH. Bottom is the teal pillow. The second 'pillow' is HER OWN comically huge fluffy cream inflated cheek (viewer LEFT like image 2), squished sideways on top of it. The absurdly fat round cheek is attached to her little face and is the ONLY part touching the fabric. The actual nose and eyes are way up in the air and her head tilted uncomfortably, with nose pointing up, as if her chin were being pushed up into the sky by the bulging cheek. One eye is squeezed SHUT by her full cheek and the other eye below the dark ear is popped WIDE OPEN with a raised brow looking down at the problem. Tiny crooked tooth. Ridiculously uncomfortable. The torso forms a distinctly steep diagonal ramp down to the right where her rump sits low on the wooden floor. Little pink back feet stick straight out sideways toward the right. Short front paws are curled tight at her chest, OFF the pillow. No paws propping up her head. Strong cheek-on-cushion compression, not standing. Preserve just one dark ear on viewer right, side stripes and fur identity. Ref 3 for anatomy only, don't copy that comfortable pose. Show the WHOLE body in shot, pull back slightly to accommodate if necessary. Minimal, warm peach rim, irresistibly tactile fine fur and linen fibers, stylized 3D comedy. No other objects or appendages.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C03-01-v01.png",
+    "../002/originals/H06-04-v01.png",
+    "../002/originals/H06-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-02-v01.png",
+   "sha256": "c707b9d800e5089196ef6a9f02dfbeb3249cbd39f5913a4755fe2f8b3c497099",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2342844,
+   "returned_at": "2026-12-30T04:02:10.757514Z",
+   "verified_at": "2026-12-30T04:02:10.802291Z",
+   "title": "多垫了一层",
+   "observed": "奶油色颊囊坐实在蓝枕上，肩背从左向右形成一个斜坡，两后脚和屁股贴地。小前爪缩回，歪牙朝上，一眼瞪住硌着自己的脸。",
+   "issue": "浅色耳朵被朝后仰的脑袋遮没，深耳位置没换。身体略拉长，下一格要把后腿仍留在画面右端。",
+   "revision": "c707b9d800e5089196ef6a9f02dfbeb3249cbd39f5913a4755fe2f8b3c497099",
+   "version": 1,
+   "target": "C03-02"
+  },
+  {
+   "no": 13,
+   "item": "C03-03",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:02:28.847331Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "An expressive next pose in this wordless cartoon. Same single hamster now solving the pillow problem by PUSHING the teal cushion AWAY toward her FEET. Use reference 1 for the camera, sunset colors, pink lavender sky, wooden plane, right window post, full bulging cream cheek on the LEFT, little body stretched to the RIGHT on its side. Important CHANGE: the teal cushion has been yanked COMPLETELY OUT from under the swollen cheek. Her head has sunk all the way down. Her giant soft cheek on screen LEFT is now visibly flattened comfortably directly on the bare wooden floor with a warm contact shadow, exactly as the natural pillow pose in image 2. Both ears, one pale and one cocoa, now visible. Her nose is LOW and relaxed. Eyes half open, a determined little sideways squint toward the lower RIGHT, one crooked tooth. The large puffy teal cushion with its ivory piping has moved to lower center-right in the FOREGROUND, directly beside her BELLY. Show her short tiny pink front paws actively leaning against the LEFT end of the cushion, a dimple in the fabric underneath her little paws, shoving it sideways to the right toward her stretched-out back feet. Her little back toes are still on the floor on the right, not on the pillow yet. Can be partly hidden behind cushion. The composition must clearly show LEFT cheek on bare wood, then little pink paw PUSHING, then teal pillow on RIGHT. No hands, keep paws short. No arms trapped under her head. Beautifully clear and physical. Keep same size pillow in frame with cream trim and same plump little body, tiny pink nose, same fur markings as references. Pull the camera back a fraction to see everything. Luminous stylized animated movie 3D, precise soft contact shadows. Exactly one pillow. No extra props, characters or limbs.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C03-02-v01.png",
+    "../002/originals/H06-03-v01.png",
+    "originals/C03-01-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-03-v01.png",
+   "sha256": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2327023,
+   "returned_at": "2026-12-30T04:03:09.091725Z",
+   "verified_at": "2026-12-30T04:03:09.136592Z",
+   "title": "借过，别挡脸",
+   "observed": "蓝枕头从下巴到了肚子前，左角被两只爪子压紧。鼓颊横摊到木面上，两只眼斜瞟枕角，后脚还有一点粉色在最右边。",
+   "issue": "无法单凭触点判定在拉还是在推，运动方向由前后两格给出。近侧小爪在绒毛中只露出掌尖。",
+   "revision": "7587b5a8563a4450b6e19399d6fa1b1cf2a83fe4d3d17eff31cf9903e856a49b",
+   "version": 1,
+   "target": "C03-03"
+  },
+  {
+   "no": 14,
+   "item": "C03-04",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:03:26.773336Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "The blissfully funny payoff, a new still from the same beautiful 3D cartoon. Same camera angle, lavender peach sunset, wooden surface and right window bar as the first image. SAME single striped little cream hamster and one teal cushion. The joke MUST be unmistakable. HER HEAD AT LEFT SLEEPS ON HER OWN ENORMOUS SQUASHED FLUFFY CHEEK ON THE BARE WOOD, BUT HER TWO TINY PINK HIND FEET AT THE FAR RIGHT ARE NOW PROPPED UP ON TOP OF THE PUFFY TEAL PILLOW like a miniature footrest.\nHer body has rolled a little onto her back and sunk comfortably LOW, soft rounded belly up, rump supported by the wood in the middle. Two tiny SHORT FOREPAWS curled peacefully on her chest well AWAY from the pillow. Both little back feet extend to screen right, pink soles side by side resting firmly on the TOP face of the cushion on the RIGHT side. Two little indentations under those two feet. The pillow still lies flat on the wood, has slid further right so only her hind heels rest on its near left end. Pillow about as thick as her flattened cheek and retains the same woven teal cotton, ivory curved piping, pointed corners. Pillow not covering her body, leave a strip of wood between her face and pillow. No paws on the floor. Her head is on the LEFT tilted down toward us, with her own giant cheek flattened wide against wood as in image 2. Face in bliss like image 2, both eyes closed, crooked tooth and soft little sleeping smile. Dark brown patch at the ear on screen right, pale near ear left. Same forehead and flank stripes, preserve short plump proportions like the last reference. TWO forepaws, TWO tiny hind feet, no human features or long limbs. No other props. Slightly wider shot if needed. All four contact points legible, still show her full face and the pillow top in frame. Warm soft fur rim. One ordinary tiny sleeping victory.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C03-03-v01.png",
+    "../002/originals/H06-03-v01.png",
+    "originals/C03-02-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-04-v01.png",
+   "sha256": "e46b4ab8aa554af79c500c53d390beb3c271b53464719a351dae50e47b932cf1",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2190354,
+   "returned_at": "2026-12-30T04:04:01.910473Z",
+   "verified_at": "2026-12-30T04:04:01.958945Z",
+   "title": "脚也要睡 · 初版",
+   "observed": "闭眼的脸、腹前两粉爪、并到枕头上的两后脚都很清楚，右颊扁在画左，耳斑仍在右。",
+   "issue": "枕头从第三格约 600 像素宽收成约 450，近四分之一。为了把道具放进画幅而缩小，削弱了连戏。再试右端出画。",
+   "revision": "e46b4ab8aa554af79c500c53d390beb3c271b53464719a351dae50e47b932cf1",
+   "version": 1,
+   "target": "C03-04"
+  },
+  {
+   "no": 15,
+   "item": "C03-04_r2",
+   "attempt": 1,
+   "called_at": "2026-12-30T04:04:37.133088Z",
+   "status": "success",
+   "tool": "image_gen__imagegen",
+   "model": "unknown",
+   "seed": "unknown",
+   "prompt": "Continuity retake of the FIRST image, a silent end beat. Preserve its same camera, background, light and exactly the same adorable SLEEPING posture of the one short round hamster: on its back, face low at left resting on its own huge flattening cheek touching BARE WOOD. One dark brown ear patch on the viewer right. Eyes closed, crooked tooth, front paws curled at chest and both tiny pink back heels up on the pillow. Very important fix: The teal cotton pillow in the first picture is now too small for continuity. The SECOND reference shows its correct size and thickness. REDRAW this ONE pillow 35% larger laterally and considerably PLUMPER, like image 2. Keep the left cream-piped corner in the same general position next to her right hindquarters but draw the pillow CONTINUING BEYOND the right frame border. The right end of the pillow should be cut by the right frame, never shrunken to fit. Cream-colored piping runs horizontally off the RIGHT EDGE of the square. Have her tiny back feet firmly resting together in two little visible indentations on the top in the LEFT HALF of this fat pillow, angling those little pink toes up slightly, the hammy's round bottom stays on the wooden floor. Preserve round anatomy, two tiny curled front paws on belly, two tiny hind feet on top of pillow, no new limbs, no human parts. A blissful little sleeping smile. Last image for face identity. The same soft rich cinematic CGI and glowy apricot peach rim. No new objects or changes to the scenery.\nOne new single clean square 1:1 HD still. No captions, text, letters, symbols, numerals, speed lines, borders, watermark, collage, split screen or layout. No extra characters, human parts or reflections of others.",
+   "refs": [
+    "originals/C03-04-v01.png",
+    "originals/C03-03-v01.png",
+    "../002/originals/H06-03-v01.png"
+   ],
+   "transparent_background": false,
+   "file": "originals/C03-04-v02.png",
+   "sha256": "03fd0e33defa9d689a61e3a19aabd0e21b7a72bc860a661d363b69722de569f7",
+   "context": {
+    "schema": 1,
+    "universe": "SILL",
+    "branch": "raincheck",
+    "style": "CLOUD3D-1",
+    "production": "SQ4-1",
+    "definition": "book.json"
+   },
+   "format": "PNG",
+   "width": 1254,
+   "height": 1254,
+   "mode": "RGB",
+   "bytes": 2139310,
+   "returned_at": "2026-12-30T04:05:28.903024Z",
+   "verified_at": "2026-12-30T04:05:28.953358Z",
+   "title": "两头都好睡",
+   "observed": "修订后枕头的奶白边继续出画，厚度回到约一只鼓脸。两脚跟压在同个凹窝，上方两只小爪刚好收在肚子上，鼓脸在画左落地。",
+   "issue": "画右肩与背条纹向上翻，睡姿比第三格更仰。用滚身把两次姿势接起来，短后腿藏在毛里，不能照着伸长。",
+   "revision": "03fd0e33defa9d689a61e3a19aabd0e21b7a72bc860a661d363b69722de569f7",
+   "version": 2,
+   "target": "C03-04"
   }
  ],
  "clock": {
@@ -1770,7 +2430,7 @@ window.STUDIO.push({
   "t0": "2026-12-30T03:33:40.181412Z"
  },
  "state": "ACTIVE",
- "requests": 10,
+ "requests": 15,
  "limit": 160,
  "pending": [],
  "brief": "9d75f137ea0c78257669848f4054e589fdb4a5f88357c599be4e005a8786552b",
@@ -1860,6 +2520,17 @@ window.STUDIO.push({
      "C02-04"
     ],
     "revision": "a650a0cf101e6315955e9281ffb717e1a451c578d4c4ac0b52473cf32209f415"
+   },
+   {
+    "id": "L03",
+    "version": 1,
+    "name": "晚霞里的矮窗台",
+    "description": "一块清浅的蜜色硬木板，背景是散焦的淡紫窗景。橙色侧光从右侧打过来。",
+    "guides": [
+     "C03-01",
+     "C03-04_r2"
+    ],
+    "revision": "e432fb3b004c4db1807556eeb59b4b1f4f190e1d87f9242c63976f8ba8a0bcc1"
    }
   ],
   "props": [
@@ -1886,6 +2557,18 @@ window.STUDIO.push({
     ],
     "passive": true,
     "revision": "98a1ac64e16f8b5e564fd7415de40e98ae9d169a50fff3200b992f1f6f51da4f"
+   },
+   {
+    "id": "V03",
+    "version": 1,
+    "name": "小方枕",
+    "description": "鼓鼓的孔雀蓝棉枕，奶油白窄滚边。高过仓鼠的短腿，能被小爪推动。",
+    "guides": [
+     "C03-01",
+     "C03-04_r2"
+    ],
+    "passive": true,
+    "revision": "238d4bacf6cc16f7a0ce0f12951f550a41e82b8632a85464c703e91be7bac712"
    }
   ],
   "facts": [],
@@ -2260,6 +2943,18 @@ window.STUDIO.push({
      "panel": "C02-04",
      "label": "全藏好",
      "direction": "收进最后一点光以后，别动叶子。观众认回微笑的时间要比认回鳍尖长。"
+    }
+   ],
+   "H06": [
+    {
+     "panel": "C03-02",
+     "label": "委屈全在一只眼",
+     "direction": "先压扁鼓脸一侧的眼皮，再让另一只瞪向正下方。两只小爪停在半空。"
+    },
+    {
+     "panel": "C03-04",
+     "label": "让脚也枕一下",
+     "direction": "脸先落下，肩向后翻，后跟一前一后挨到蓝布。用窝的深浅演重量。"
     }
    ]
   }
